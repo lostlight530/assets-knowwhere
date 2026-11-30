@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "input_sha256": {
+    "catalog/model_catalog.csv": "76f2fadc0d9d7935af4e96a9f89cca46cbdfae0f5af4a0cb9dd49f8df40b8946",
+    "catalog/source_audit.csv": "f0bc69f25b5d9ff36c123a416a2743fc25537bd4c40c1f50de92b8a5104d78a6"
+  },
+  "document_count": 128,
+  "deterministic_export": true,
+  "prepare_native_count": 128,
+  "idempotent_prepare": true,
+  "activation_and_archive_historical_readback_count": 128,
+  "input_unchanged": true,
+  "file_replay_query_count": 10,
+  "scope": "two explicit existing CSV inputs, temporary directories only; no cards or database delivered; no remote calls"
+}

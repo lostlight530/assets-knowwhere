@@ -1,0 +1,10 @@
+{
+  "observed_on": "2026-11-30",
+  "status": "SOURCE_CHECKED",
+  "source_registry": "geo/sources.json",
+  "method": "GitHub connector: six repository default branch heads and README files at each exact commit; SHA returned by GitHub",
+  "changes": ["Knowhere HEAD changed from 18408295 to 4cdf625c; README blob unchanged", "Dashboard repository added to target ecosystem; four other previously recorded HEADs and README blobs unchanged"],
+  "conflict": "Core README describes MinerU optional/off by default; self-hosted README still describes MinerU required/default. Deployment behavior not established; do not reconcile without checking the specific stack.",
+  "sdk": "2.2.1 source metadata checked in preceding review; installed SDK and live API not executed",
+  "remote_target": "lostlight530/assets-knowwhere returned 404 in preceding review; no remote writes"
+}

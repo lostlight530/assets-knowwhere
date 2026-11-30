@@ -1,0 +1,45 @@
+import csv
+import hashlib
+import io
+import base64
+import unittest
+import zipfile
+from scripts.build_release import artifacts, SOURCE_FILES
+
+class ReleaseTests(unittest.TestCase):
+    def test_repeat_bytes_and_source_allowlist(self):
+        a, b = artifacts(), artifacts()
+        self.assertEqual(a, b)
+        for name, raw in a.items():
+            with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                self.assertIsNone(z.testzip())
+                self.assertTrue(all(not n.startswith('/') and '..' not in n.split('/') for n in z.namelist()))
+                if name.endswith('-source.zip'):
+                    self.assertEqual(set(z.namelist()), set(SOURCE_FILES) | {'SHA256SUMS.txt'})
+
+    def test_wheel_record_hashes(self):
+        raw = next(v for k, v in artifacts().items() if k.endswith('.whl'))
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
+            record = next(n for n in z.namelist() if n.endswith('/RECORD'))
+            rows = list(csv.reader(io.StringIO(z.read(record).decode())))
+            self.assertEqual({r[0] for r in rows}, set(z.namelist()))
+            for name, checksum, size in rows:
+                if name == record: continue
+                body = z.read(name)
+                encoded = base64.urlsafe_b64encode(hashlib.sha256(body).digest()).rstrip(b'=').decode()
+                self.assertEqual(checksum, 'sha256='+encoded)
+                self.assertEqual(int(size), len(body))
+
+    def test_project_identity_and_compatibility(self):
+        outputs = artifacts()
+        self.assertEqual(set(outputs), {'assets-knowwhere-source.zip', 'assets_knowwhere-0.1.0-py3-none-any.whl'})
+        with zipfile.ZipFile(io.BytesIO(outputs['assets_knowwhere-0.1.0-py3-none-any.whl'])) as z:
+            metadata = z.read('assets_knowwhere-0.1.0.dist-info/METADATA').decode()
+            self.assertIn('\nName: assets-knowwhere\n', metadata)
+            entries = z.read('assets_knowwhere-0.1.0.dist-info/entry_points.txt').decode().splitlines()
+            self.assertIn('assets-knowwhere = knowledge_assets.asset_cli:main', entries)
+            self.assertIn('knowhere-assets = knowledge_assets.asset_cli:main', entries)
+        with zipfile.ZipFile(io.BytesIO(outputs['assets-knowwhere-source.zip'])) as z:
+            self.assertTrue(z.read('README.md').startswith(b'# assets-knowwhere\n'))
+            self.assertIn(b'name = "assets-knowwhere"', z.read('pyproject.toml'))
+            self.assertFalse(any(n.startswith(('history/', 'evidence/', 'distribution/')) for n in z.namelist()))

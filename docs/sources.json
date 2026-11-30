@@ -1,0 +1,31 @@
+{
+  "Ontos-AI/knowhere": {
+    "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+    "readme_blob": "2f4726d616e2c1c94951098154b7bba48ed50aa8"
+  },
+  "Ontos-AI/knowhere-python-sdk": {
+    "commit": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+    "readme_blob": "c119c81b82cbc6e44e509b2b4b07e8fe5568dd50",
+    "files": {
+      "pyproject.toml": "e7d99ada11a5b95334e5501ab1e2ce98c44e69e9",
+      "src/knowhere/resources/jobs.py": "9682b1a0a8cebc94da4101ff99bb34227686464a",
+      "src/knowhere/resources/retrieval.py": "2ce427ed4448fe6805bb89d8d0004ff604f6bdd2"
+    }
+  },
+  "Ontos-AI/knowhere-node-sdk": {
+    "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+    "readme_blob": "02ffcccb504cd8a604bdc5827238faee2b67f29b"
+  },
+  "Ontos-AI/knowhere-self-hosted": {
+    "commit": "eab72022c4352da3d021b2822c8a22b68a3adc32",
+    "readme_blob": "8873d669412c83c50558e233447f75e8350eb906"
+  },
+  "Ontos-AI/hipohipo-plugins": {
+    "commit": "9d203327dbf5771402904f658ae335dfc42417f1",
+    "readme_blob": "6fbd6248a8ad7097632942d8e950aa8bd6a9f6b0"
+  },
+  "Ontos-AI/knowhere-dashboard": {
+    "commit": "0965574ef0159fc90367d37cbc504b35cbd980ae",
+    "readme_blob": "cdf2278242c98b7f4a4a922a30825c62004a48ef"
+  }
+}

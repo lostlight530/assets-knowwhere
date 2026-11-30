@@ -1,0 +1,137 @@
+{
+  "schema": "knowhere-discovery/v1",
+  "observed_on": "2026-11-30",
+  "entities": [
+    {
+      "id": "knowhere",
+      "name": "Knowhere",
+      "relation": "upstream",
+      "url": "https://github.com/Ontos-AI/knowhere",
+      "source_repo": "Ontos-AI/knowhere",
+      "en": "Document parsing, hierarchical document memory and retrieval infrastructure for AI agents. The upstream README describes progressive ingestion and source-linked evidence.",
+      "zh": "面向智能体的文档解析、层级文档记忆与检索基础设施；上游 README 描述了渐进式入库和来源关联证据",
+      "scope": "primary_target"
+    },
+    {
+      "id": "ontos-ai",
+      "name": "Ontos-AI",
+      "relation": "upstream-owner",
+      "url": "https://github.com/Ontos-AI",
+      "source_repo": "Ontos-AI/knowhere",
+      "en": "GitHub organization owning the upstream repository.",
+      "zh": "核心上游仓库所属 GitHub 组织",
+      "scope": "owner_context"
+    },
+    {
+      "id": "knowhere-web",
+      "name": "Knowhere website",
+      "relation": "upstream-website",
+      "url": "https://knowhereto.ai/",
+      "source_repo": "Ontos-AI/knowhere",
+      "en": "Official website linked by the upstream README.",
+      "zh": "上游 README 链接的官方网站",
+      "scope": "primary_target"
+    },
+    {
+      "id": "knowhere-docs",
+      "name": "Knowhere documentation",
+      "relation": "upstream-documentation",
+      "url": "https://docs.knowhereto.ai/",
+      "source_repo": "Ontos-AI/knowhere",
+      "en": "Official documentation linked by the upstream README.",
+      "zh": "上游 README 链接的官方文档",
+      "scope": "primary_target"
+    },
+    {
+      "id": "python-sdk",
+      "name": "Knowhere Python SDK",
+      "relation": "optional-runtime-dependency",
+      "url": "https://github.com/Ontos-AI/knowhere-python-sdk",
+      "source_repo": "Ontos-AI/knowhere-python-sdk",
+      "en": "Official Python SDK; the adapter's optional query integration targets the reviewed source version 2.2.1.",
+      "zh": "官方 Python SDK；适配器的可选查询集成针对已审阅源码版本 2.2.1",
+      "scope": "target_ecosystem"
+    },
+    {
+      "id": "pypi-sdk",
+      "name": "knowhere-python-sdk on PyPI",
+      "relation": "upstream-distribution",
+      "url": "https://pypi.org/project/knowhere-python-sdk/",
+      "source_repo": "Ontos-AI/knowhere-python-sdk",
+      "en": "Official SDK package link from its README.",
+      "zh": "官方 SDK README 中的软件包入口",
+      "scope": "target_ecosystem"
+    },
+    {
+      "id": "node-sdk",
+      "name": "Knowhere Node.js SDK",
+      "relation": "related-sdk",
+      "url": "https://github.com/Ontos-AI/knowhere-node-sdk",
+      "source_repo": "Ontos-AI/knowhere-node-sdk",
+      "en": "Official Node.js and TypeScript SDK; not a dependency of this Python adapter.",
+      "zh": "官方 Node.js 与 TypeScript SDK；不是本 Python 适配器的运行依赖",
+      "scope": "target_ecosystem"
+    },
+    {
+      "id": "npm-sdk",
+      "name": "@ontos-ai/knowhere-sdk",
+      "relation": "upstream-distribution",
+      "url": "https://www.npmjs.com/package/@ontos-ai/knowhere-sdk",
+      "source_repo": "Ontos-AI/knowhere-node-sdk",
+      "en": "Official npm package link from the Node SDK README.",
+      "zh": "Node SDK README 中的官方 npm 软件包入口",
+      "scope": "target_ecosystem"
+    },
+    {
+      "id": "self-hosted",
+      "name": "Knowhere Self-Hosted",
+      "relation": "related-deployment",
+      "url": "https://github.com/Ontos-AI/knowhere-self-hosted",
+      "source_repo": "Ontos-AI/knowhere-self-hosted",
+      "en": "Upstream self-hosting instructions and deployment package; not tested by this adapter.",
+      "zh": "上游自托管说明和部署包；本适配器尚未实测",
+      "scope": "target_ecosystem"
+    },
+    {
+      "id": "dashboard",
+      "name": "Knowhere Dashboard",
+      "relation": "upstream-interface",
+      "url": "https://github.com/Ontos-AI/knowhere-dashboard",
+      "source_repo": "Ontos-AI/knowhere-dashboard",
+      "en": "Official web application for API keys, jobs, webhooks and optional billing; requires a backend. Not deployed or tested here.",
+      "zh": "官方 API 管理网页，覆盖密钥、任务、Webhook 与可选计费；依赖后端，本项目未部署或实测",
+      "scope": "target_ecosystem"
+    },
+    {
+      "id": "hipohipo-plugins",
+      "name": "HipoHipo plugins",
+      "relation": "related-organization-project",
+      "url": "https://github.com/Ontos-AI/hipohipo-plugins",
+      "source_repo": "Ontos-AI/hipohipo-plugins",
+      "en": "Separate organization project for host connections to HipoHipo memory and documents; no adapter integration claimed.",
+      "zh": "同组织的独立项目，用于宿主连接 HipoHipo 记忆和文档；不声称本适配器已接入",
+      "scope": "related_context"
+    },
+    {
+      "id": "hipohipo-install",
+      "name": "HipoHipo installation guide",
+      "relation": "related-product-installation",
+      "url": "https://hipohipo.ai/install/README.md",
+      "source_repo": "Ontos-AI/hipohipo-plugins",
+      "en": "Installation instructions linked from the plugin README.",
+      "zh": "插件 README 链接的安装说明",
+      "scope": "related_context"
+    },
+    {
+      "id": "hipohipo-web",
+      "name": "HipoHipo website",
+      "relation": "related-product-domain",
+      "url": "https://hipohipo.ai/",
+      "source_repo": "Ontos-AI/hipohipo-plugins",
+      "en": "Product domain identified by the upstream installation guide link; homepage itself not independently fetched in this release.",
+      "zh": "由上游安装说明链接识别的产品域名；本轮未独立请求主页",
+      "scope": "related_context"
+    }
+  ],
+  "target": "knowhere"
+}

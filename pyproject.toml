@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assets-knowwhere"
+version = "0.1.0"
+description = "Local versioned knowledge assets and explicit optional Knowhere integration"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+knowhere = ["knowhere-python-sdk==2.2.1"]
+
+[project.scripts]
+assets-knowwhere = "knowledge_assets.asset_cli:main"
+knowhere-assets = "knowledge_assets.asset_cli:main"
+
+[tool.setuptools.packages.find]
+include = ["knowledge_assets*"]

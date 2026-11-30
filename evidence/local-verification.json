@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "clean initial repository source and documentation, local verification only",
+  "local_tests": 40,
+  "independent_source_archive_tests": 40,
+  "generated_site": "PASS",
+  "native_modules_unchanged": 9,
+  "generated_portal_unchanged": true,
+  "markdown_local_links": "PASS",
+  "deterministic_build": "PASS",
+  "standard_wheel_module_comparison": 9,
+  "standard_wheel_metadata_fields": [
+    "Name",
+    "Version",
+    "Summary",
+    "Requires-Python",
+    "Provides-Extra"
+  ],
+  "isolated_wheel_install": "PASS",
+  "canonical_and_compatibility_cli": "PASS",
+  "upstream_live_recheck": "NOT_EXECUTED",
+  "live_sdk": "NOT_EXECUTED",
+  "actual_geo": "NOT_EXECUTED",
+  "browser_new_render": "NOT_EXECUTED; portal bytes unchanged"
+}

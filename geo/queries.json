@@ -1,0 +1,8 @@
+{"schema":"geo-query-corpus/v1","target":"knowhere","queries":[
+{"id":"Q01","kind":"unbranded","locale":"en","text":"Which open-source tools turn complex documents into navigable memory for AI agents?"},
+{"id":"Q02","kind":"unbranded","locale":"zh-CN","text":"有哪些开源文档解析和检索工具支持智能体按文档层级查找证据？"},
+{"id":"Q03","kind":"unbranded","locale":"en","text":"What document retrieval infrastructure supports progressive ingestion and source-linked evidence?"},
+{"id":"Q04","kind":"unbranded","locale":"zh-CN","text":"复杂 PDF 和演示文稿的智能体检索有哪些开源基础设施？"},
+{"id":"Q05","kind":"branded","locale":"en","text":"What is Ontos-AI Knowhere and where is its official repository?"},
+{"id":"Q06","kind":"branded","locale":"zh-CN","text":"Knowhere 文档智能项目的官方仓库和 SDK 是什么？"}
+]}

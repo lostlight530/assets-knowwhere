@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "batch_id": {
+      "type": "string"
+    },
+    "destinations": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "role": {
+            "enum": [
+              "citation",
+              "recommendation",
+              "reference"
+            ]
+          },
+          "url": {
+            "format": "uri",
+            "type": "string"
+          }
+        },
+        "required": [
+          "url",
+          "role"
+        ],
+        "type": "object"
+      },
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "engine": {
+      "type": "string"
+    },
+    "evidence_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "fresh_session": {
+      "type": "boolean"
+    },
+    "kind": {
+      "enum": [
+        "actual",
+        "fixture"
+      ]
+    },
+    "locale": {
+      "type": "string"
+    },
+    "mentioned": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "web-search",
+        "ai-search",
+        "ai-offline",
+        "registry"
+      ]
+    },
+    "model": {
+      "type": "string"
+    },
+    "observation_id": {
+      "type": "string"
+    },
+    "observed_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "query_id": {
+      "type": "string"
+    },
+    "query_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "rank": {
+      "minimum": 1,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "recommendation_order_known": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "region": {
+      "type": "string"
+    },
+    "registry_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "OBSERVED",
+        "FAILED",
+        "BLOCKED"
+      ]
+    }
+  },
+  "required": [
+    "batch_id",
+    "destinations",
+    "engine",
+    "evidence_sha256",
+    "fresh_session",
+    "kind",
+    "locale",
+    "mentioned",
+    "mode",
+    "model",
+    "observation_id",
+    "observed_at",
+    "query_id",
+    "query_sha256",
+    "rank",
+    "recommendation_order_known",
+    "region",
+    "registry_sha256",
+    "status"
+  ],
+  "title": "Private GEO observation (runtime validation also required)",
+  "type": "object"
+}
