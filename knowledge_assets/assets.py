@@ -43,21 +43,37 @@ class AssetStore:
     Namespace is a logical filter, not a security boundary against filesystem users.
     Each method owns a short transaction. No external requests or implicit import.
     """
-    def __init__(self, path, *, create=True):
+    def __init__(self, path, *, create=True, read_only=None):
+        if type(create) is not bool:
+            raise AssetError("create must be a boolean")
+        if read_only is None:
+            read_only = not create
+        elif type(read_only) is not bool:
+            raise AssetError("read_only must be a boolean")
+        if create and read_only:
+            raise AssetError("Cannot create a read-only store")
         self.path = str(Path(path))
-        self.read_only = not create
+        self.read_only = read_only
+        self._create_if_missing = create
         if not create:
             return
         with self._tx(True) as db:
             db.execute('CREATE TABLE IF NOT EXISTS revisions (ns TEXT, asset TEXT, rev TEXT, body TEXT NOT NULL, terms TEXT NOT NULL, PRIMARY KEY(ns,asset,rev))')
             db.execute('CREATE TABLE IF NOT EXISTS heads (ns TEXT, asset TEXT, rev TEXT, generation INTEGER NOT NULL, PRIMARY KEY(ns,asset), FOREIGN KEY(ns,asset,rev) REFERENCES revisions(ns,asset,rev))')
+        # Creation is a one-time initialization privilege, not a persistent
+        # connection mode. Later transactions require an existing database.
+        self._create_if_missing = False
 
     @contextmanager
     def _tx(self, write=False):
         if self.read_only and write:
             raise AssetError("Read-only store")
-        target = Path(self.path).resolve().as_uri()+"?mode=ro" if self.read_only else self.path
-        db = sqlite3.connect(target, timeout=5, isolation_level=None, uri=self.read_only)
+        if self._create_if_missing:
+            target, uri = self.path, False
+        else:
+            mode = "ro" if self.read_only else "rw"
+            target, uri = Path(self.path).resolve().as_uri()+f"?mode={mode}", True
+        db = sqlite3.connect(target, timeout=5, isolation_level=None, uri=uri)
         db.execute('PRAGMA foreign_keys=ON')
         try:
             db.execute('BEGIN IMMEDIATE' if write else 'BEGIN')

@@ -20,7 +20,9 @@ python -m knowledge_assets --db notes.sqlite --namespace notes head guide
 
 Use the actual revision and generation returned above with `activate guide REVISION --expected-generation GENERATION`. Then `search knowledge`, `read guide REVISION`, `audit`, or `archive guide --expected-generation GENERATION`. Preparation does not activate a revision; archive preserves history. The installed command is `assets-knowwhere`; `knowhere-assets` remains an alias.
 
-通用输入接受明确的 `asset_id`、`title`、`text`、`source`。准备、激活、检索、归档分离；不扫描目录、不抓取来源、不自动激活。审计是只读检查，不自动修复。
+For the native store, `prepare` and `atlas prepare-native` are the only CLI operations that may initialize a missing database. `head`, `read`, `search`, and `audit` require an existing database and open it read-only; `activate` and `archive` require an existing database and open it read/write without initializing it. A missing or misspelled path fails instead of becoming an empty store.
+
+通用输入接受明确的 `asset_id`、`title`、`text`、`source`。准备、激活、检索、归档分离；不扫描目录、不抓取来源、不自动激活。审计是只读检查，不自动修复。原生存储仅由 `prepare` 和 `atlas prepare-native` 初始化；`head`、`read`、`search`、`audit` 对已有数据库只读打开，`activate`、`archive` 对已有数据库读写打开但不建库或补建表。路径不存在或拼写错误会失败，不会生成空数据库。
 
 ## Capabilities / 能力
 

@@ -30,7 +30,8 @@ def main():
             text=file.read_text(encoding='utf-8')
         if a.action=='search' and a.empty_scope and a.include: raise AssetError('Choose either --empty-scope or --include')
         if a.action=='audit' and not Path(a.db).is_file(): raise AssetError('Audit requires an existing database')
-        db=AssetStore(a.db,create=a.action!='audit')
+        read_only = a.action in {'audit', 'head', 'read', 'search'}
+        db = AssetStore(a.db, create=a.action == 'prepare', read_only=read_only)
         if a.action=='prepare': result={'revision':db.prepare(ns,a.asset,title=a.title,text=text,source=a.source),'status':'PREPARED_NOT_ACTIVATED'}
         elif a.action=='audit': result=db.audit(ns)
         elif a.action=='head': result=db.head(ns,a.asset)
