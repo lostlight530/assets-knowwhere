@@ -39,7 +39,7 @@ def main():
             result = {"mode":"LOCAL_REPLAY","release_id":publish(a.bundle,a.store,a.namespace)}
         elif a.action == "prepare-native":
             from .assets import AssetStore
-            result = prepare_native(a.bundle, AssetStore(a.db), a.namespace, a.entry)
+            result = prepare_native(a.bundle, AssetStore(a.db, create=True), a.namespace, a.entry)
         elif a.action == "sdk-plan":
             result = sdk_plan(a.bundle,a.namespace,a.entry)
         else:

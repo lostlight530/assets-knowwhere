@@ -24,6 +24,35 @@ class AssetTests(unittest.TestCase):
         self.assertEqual(self.s.read('n','a',a)['citation'],c)
         self.s.archive('n','a',expected_generation=2);self.assertEqual(self.s.search('n','beta'),[])
         self.assertEqual(self.s.read('n','a',b)['text'],'beta')
+    def test_store_open_modes_are_explicit_and_non_creating(self):
+        missing = Path(self.tmp.name)/'missing.sqlite'
+        writable = AssetStore(missing, create=False, read_only=False)
+        with self.assertRaises(sqlite3.OperationalError):
+            writable.head('n', 'a')
+        self.assertFalse(missing.exists())
+
+        empty = Path(self.tmp.name)/'empty.sqlite'
+        sqlite3.connect(empty).close()
+        uninitialized = AssetStore(empty, create=False, read_only=False)
+        with self.assertRaises(sqlite3.OperationalError):
+            uninitialized.head('n', 'a')
+        self.assertEqual(empty.stat().st_size, 0)
+
+        revision = self.prep()
+        reopened = AssetStore(self.path, create=False, read_only=False)
+        self.assertEqual(
+            reopened.activate('n', 'a', revision, expected_generation=0),
+            {'revision': revision, 'generation': 1},
+        )
+
+        initialized = Path(self.tmp.name)/'initialized.sqlite'
+        one_shot = AssetStore(initialized)
+        self.assertTrue(initialized.is_file())
+        initialized.unlink()
+        with self.assertRaises(sqlite3.OperationalError):
+            one_shot.head('n', 'a')
+        self.assertFalse(initialized.exists())
+
     def test_scope(self):
         for ns,asset in [('n','a'),('n','b'),('other','a')]:
             self.s.activate(ns,asset,self.prep(asset=asset,ns=ns),expected_generation=0)
