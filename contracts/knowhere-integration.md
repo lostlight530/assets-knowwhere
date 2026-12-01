@@ -82,3 +82,19 @@ Original CLI and all original acceptance limits still apply. Optional `knowledge
 
 ## Independent native assets / 独立原生资产
 The legacy CSV workflow above remains a separate optional bridge. The SQLite native store and explicit composition interface are governed by [the runtime contract](runtime.md). `project` returns a plan for one selected revision; `query_bound` requires explicit existing remote IDs and preserves local citations separately from remote responses. A supplied binding is not verified remote identity. No live upload is implemented. See the current release acceptance for actual execution scope.
+
+## Current source-backed boundaries / 当前源码接入边界
+
+Use [the capability catalog](../geo/capabilities.json) and pinned code in [sources](../geo/sources.json), checked 2026-12-01. Six recorded heads/README identities are unchanged. The review retrieved 92 selected files and inspected key paths, not every source line. Python SDK 2.2.1 and Node SDK 3.0.0 are source metadata, not verification of installed or published package bytes.
+
+- ADR 0031 supersedes the old public split-completion plan: initial `done` / `job.completed` means the initial body and searchable index are available; later progressive enrichment is demand-driven. An older proposed Python `wait_for` option is not an implemented API contract
+- `documents.get(document_id)` is document readback, not proof that a remote revision equals the local input. Verify exact identity and actual scoped query evidence separately
+- Node local outline/read/grep, parsed storage, immutable readable snapshots and full archive replication are distinct from the Python query surface. Do not copy Node-only types into Python examples or assume Python models preserve all version fields
+- Node `knowledge.search({localDocumentIds})` maps local cache identities, not the remote allowlist. Use low-level `includeDocumentIds` / `include_document_ids`; our query wrapper already sends the latter
+- `snapshotId`, `jobResultId`, `documentId` and a local SHA-256 revision are separate identities. Readable core is not a full-copy commit; current document readback cannot certify a historical remote snapshot
+- Backend remote MCP / HTTP corpus tools and Node local stdio MCP are separate entry points. This project implements neither server and does not install them
+- Query-only is not zero side effect: retrieval may update activity or queue enhancement. Confirm target authorization, retention and quota before service calls
+- The reviewed Python SDK defaults to five retries. `connect_explicit` sets `max_retries=0`; caller-supplied clients retain their own retry/timeout/endpoint policy. No automatic resubmission or backend fallback is added
+- Core MinerU defaults and the self-hosted README disagree. A combined image selects API and Dashboard refs independently. Future deployment evidence must pin the image digest and component labels, not infer them from `main` or `latest`
+
+中文：以现有代码和取代旧方案的新决定为准，区分语言 SDK、两类 MCP、可读与完整复制、文档与不可变版本；远端查询可能产生状态变化及额度消耗；本封装关闭隐含重试，不把源码或 Mock 当作真实接入完成

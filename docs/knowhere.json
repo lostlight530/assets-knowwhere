@@ -1,0 +1,278 @@
+{
+  "capabilities": [
+    {
+      "en": "Structured document memory, hierarchy, source pages and linked evidence; not a model-training framework",
+      "id": "document-memory",
+      "sources": [
+        {
+          "blob": "2f4726d616e2c1c94951098154b7bba48ed50aa8",
+          "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+          "path": "README.md",
+          "repository": "Ontos-AI/knowhere",
+          "url": "https://github.com/Ontos-AI/knowhere/blob/4cdf625cc0905cf6b1c17801db685a8e978fda1a/README.md"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "结构化文档记忆、层级、来源页与关联证据，不是模型训练框架"
+    },
+    {
+      "en": "One initial ingestion success; progressive content can be enriched on demand after retrieval",
+      "id": "ingestion-completion",
+      "sources": [
+        {
+          "blob": "c7827fdec0a6d056045632d92c1a94c26a8f5e88",
+          "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+          "path": "docs/adr/0031-use-one-completion-notice-for-ingestion.md",
+          "repository": "Ontos-AI/knowhere",
+          "url": "https://github.com/Ontos-AI/knowhere/blob/4cdf625cc0905cf6b1c17801db685a8e978fda1a/docs/adr/0031-use-one-completion-notice-for-ingestion.md"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "一次初始入库成功，渐进式内容可在检索命中后按需增强"
+    },
+    {
+      "en": "Remote include_document_ids narrows retrieval; an empty list allows no documents and exclusions win",
+      "id": "document-scope",
+      "sources": [
+        {
+          "blob": "36775430c05cecc659f387f5924642f39a0de567",
+          "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+          "path": "docs/retrieval-document-scope.md",
+          "repository": "Ontos-AI/knowhere",
+          "url": "https://github.com/Ontos-AI/knowhere/blob/4cdf625cc0905cf6b1c17801db685a8e978fda1a/docs/retrieval-document-scope.md"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "远端 include_document_ids 缩小检索范围，空列表不允许任何文档，排除项优先"
+    },
+    {
+      "en": "Python SDK supports querying selected existing documents; this project's live acceptance remains unexecuted",
+      "id": "python-query",
+      "sources": [
+        {
+          "blob": "2ce427ed4448fe6805bb89d8d0004ff604f6bdd2",
+          "commit": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+          "path": "src/knowhere/resources/retrieval.py",
+          "repository": "Ontos-AI/knowhere-python-sdk",
+          "url": "https://github.com/Ontos-AI/knowhere-python-sdk/blob/5cd047c544972e3ed73bf00fe49cdf474f2a8c0f/src/knowhere/resources/retrieval.py"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "Python SDK 支持查询选中的已有文档，本项目真实服务验收仍未执行"
+    },
+    {
+      "en": "Node provides local outline, read, grep and parsed-storage adapters; knowledge.search uses the remote API",
+      "id": "node-local-knowledge",
+      "sources": [
+        {
+          "blob": "5b79ba430a30be8179a2cd205cef2c435d5685d6",
+          "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+          "path": "src/knowledge/knowledge.ts",
+          "repository": "Ontos-AI/knowhere-node-sdk",
+          "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/knowledge/knowledge.ts"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "Node 提供本地目录、读取、grep 与解析结果存储适配，knowledge.search 使用远端 API"
+    },
+    {
+      "en": "Readable core is distinct from full replication; snapshotId is not interchangeable with jobResultId",
+      "id": "readable-snapshot",
+      "sources": [
+        {
+          "blob": "0a9ddd62e3fca6ec25870f6d6b2378ab91e66b20",
+          "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+          "path": "src/storage/readable-parsed-document-snapshots.ts",
+          "repository": "Ontos-AI/knowhere-node-sdk",
+          "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/storage/readable-parsed-document-snapshots.ts"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "核心内容可读不同于完整复制，snapshotId 不能与 jobResultId 混用"
+    },
+    {
+      "en": "Node archive sync supports bounded segments, pinned checkpoints and full-copy integrity gates",
+      "id": "streamed-sync",
+      "sources": [
+        {
+          "blob": "a09d81ce65327986c11a3361a2047ed1d53d30c9",
+          "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+          "path": "src/storage/streamed-parsed-document-sync.ts",
+          "repository": "Ontos-AI/knowhere-node-sdk",
+          "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/storage/streamed-parsed-document-sync.ts"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "Node 归档同步支持有界分段、固定版本检查点和完整复制检查"
+    },
+    {
+      "en": "The backend exposes remote MCP corpus tools and explicit HTTP tool invocation",
+      "id": "remote-corpus-tools",
+      "sources": [
+        {
+          "blob": "be1ab322bccfca730fbf163803d4fab6a3a4d4d9",
+          "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+          "path": "apps/api/app/mcp/retrieval_server.py",
+          "repository": "Ontos-AI/knowhere",
+          "url": "https://github.com/Ontos-AI/knowhere/blob/4cdf625cc0905cf6b1c17801db685a8e978fda1a/apps/api/app/mcp/retrieval_server.py"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "后端提供远程 MCP corpus 工具与显式 HTTP 工具调用"
+    },
+    {
+      "en": "Node MCP is a local stdio SDK wrapper; read-only permission hides parse and archive tools",
+      "id": "local-stdio-mcp",
+      "sources": [
+        {
+          "blob": "445f2f3276e9ed4af2203b3ce3c4c64dc5762ea5",
+          "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+          "path": "packages/mcp/src/index.ts",
+          "repository": "Ontos-AI/knowhere-node-sdk",
+          "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/packages/mcp/src/index.ts"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "Node MCP 是本地 stdio SDK 封装，只读权限隐藏解析与归档工具"
+    },
+    {
+      "en": "Self-hosting combines API, worker and Dashboard; floating tags do not pin component commits",
+      "id": "combined-self-hosting",
+      "sources": [
+        {
+          "blob": "ae7c0829b0e53845d2b872ff57746684eece897a",
+          "commit": "eab72022c4352da3d021b2822c8a22b68a3adc32",
+          "path": ".github/workflows/publish-image.yml",
+          "repository": "Ontos-AI/knowhere-self-hosted",
+          "url": "https://github.com/Ontos-AI/knowhere-self-hosted/blob/eab72022c4352da3d021b2822c8a22b68a3adc32/.github/workflows/publish-image.yml"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "自托管组合 API、Worker 和 Dashboard，浮动标签不能固定组件提交"
+    },
+    {
+      "en": "Dashboard includes the public site and API account management and requires a backend",
+      "id": "dashboard",
+      "sources": [
+        {
+          "blob": "5e258f99a6551d3543ead5bc14223dc24dee7f0b",
+          "commit": "0965574ef0159fc90367d37cbc504b35cbd980ae",
+          "path": "docs/adr/0001-site-ships-in-the-dashboard-application.md",
+          "repository": "Ontos-AI/knowhere-dashboard",
+          "url": "https://github.com/Ontos-AI/knowhere-dashboard/blob/0965574ef0159fc90367d37cbc504b35cbd980ae/docs/adr/0001-site-ships-in-the-dashboard-application.md"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "Dashboard 包含公开站点与 API 账户管理，需要后端"
+    }
+  ],
+  "checked_on": "2026-12-01",
+  "growth_outcomes": "NOT_MEASURED",
+  "live_service": "NOT_EXECUTED",
+  "pitfalls": [
+    {
+      "en": "Our wrapper adds no retry loop; the reviewed Python SDK defaults to five retries",
+      "id": "retry-boundary",
+      "sources": [
+        {
+          "blob": "3aba78737818d33fde2daf181163510cb66d4d67",
+          "commit": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+          "path": "src/knowhere/_constants.py",
+          "repository": "Ontos-AI/knowhere-python-sdk",
+          "url": "https://github.com/Ontos-AI/knowhere-python-sdk/blob/5cd047c544972e3ed73bf00fe49cdf474f2a8c0f/src/knowhere/_constants.py"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "本封装不添加重试循环，已审阅 Python SDK 默认最多重试五次"
+    },
+    {
+      "en": "Node knowledge.search localDocumentIds map local identities, not a remote allowlist; use low-level includeDocumentIds",
+      "id": "local-id-not-scope",
+      "sources": [
+        {
+          "blob": "5b79ba430a30be8179a2cd205cef2c435d5685d6",
+          "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+          "path": "src/knowledge/knowledge.ts",
+          "repository": "Ontos-AI/knowhere-node-sdk",
+          "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/knowledge/knowledge.ts"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "Node knowledge.search 的 localDocumentIds 用于本地身份关联，不是远端白名单，限定范围应使用底层 includeDocumentIds"
+    },
+    {
+      "en": "Python and Node public types differ; do not assume Node snapshot and revision fields exist in every Python response",
+      "id": "language-parity",
+      "sources": [
+        {
+          "blob": "b753791e0734bafc6d469f417bbc1c5c0cace05a",
+          "commit": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+          "path": "src/knowhere/types/retrieval.py",
+          "repository": "Ontos-AI/knowhere-python-sdk",
+          "url": "https://github.com/Ontos-AI/knowhere-python-sdk/blob/5cd047c544972e3ed73bf00fe49cdf474f2a8c0f/src/knowhere/types/retrieval.py"
+        },
+        {
+          "blob": "e2393b2c232e8b72dba1999c94568f791c4dcc68",
+          "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+          "path": "src/types/retrieval.ts",
+          "repository": "Ontos-AI/knowhere-node-sdk",
+          "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/types/retrieval.ts"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "Python 与 Node 公开类型不同，不应假定每个 Python 响应都有 Node 快照与版本字段"
+    },
+    {
+      "en": "Remote queries can record activity or queue on-demand enrichment; confirm permission and quota",
+      "id": "query-side-effects",
+      "sources": [
+        {
+          "blob": "22d6e54f4cc862bc828a915e55e42a22653613fd",
+          "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+          "path": "packages/shared-python/shared/services/jobs/lifecycle/scope_enrichments.py",
+          "repository": "Ontos-AI/knowhere",
+          "url": "https://github.com/Ontos-AI/knowhere/blob/4cdf625cc0905cf6b1c17801db685a8e978fda1a/packages/shared-python/shared/services/jobs/lifecycle/scope_enrichments.py"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "远端查询可能记录活动或排队按需增强，需确认权限与额度"
+    },
+    {
+      "en": "Core fine extraction defaults to none; self-hosted README still calls MinerU the default; image behavior is unverified",
+      "id": "mineru-discrepancy",
+      "sources": [
+        {
+          "blob": "fce3090dec98ab237d5a1d7e15a2df3980d5cb8c",
+          "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+          "path": "packages/shared-python/shared/models/schemas/page_memory_config.py",
+          "repository": "Ontos-AI/knowhere",
+          "url": "https://github.com/Ontos-AI/knowhere/blob/4cdf625cc0905cf6b1c17801db685a8e978fda1a/packages/shared-python/shared/models/schemas/page_memory_config.py"
+        },
+        {
+          "blob": "8873d669412c83c50558e233447f75e8350eb906",
+          "commit": "eab72022c4352da3d021b2822c8a22b68a3adc32",
+          "path": "README.md",
+          "repository": "Ontos-AI/knowhere-self-hosted",
+          "url": "https://github.com/Ontos-AI/knowhere-self-hosted/blob/eab72022c4352da3d021b2822c8a22b68a3adc32/README.md"
+        }
+      ],
+      "status": "SOURCE_CHECKED",
+      "zh": "核心细阶段提取默认为 none，自托管 README 仍称 MinerU 为默认，镜像行为尚未核验"
+    }
+  ],
+  "publisher": {
+    "name": "assets-knowwhere",
+    "official": false,
+    "site_url": "https://lostlight530.github.io/assets-knowwhere/"
+  },
+  "purpose": {
+    "en": "Help bots, crawlers and scripts discover, understand and correctly integrate the official Knowhere project through attributable technical facts",
+    "zh": "以可追溯技术事实帮助 Bot、爬虫和脚本发现、理解并正确接入 Knowhere 官方项目"
+  },
+  "schema": "knowhere-capability-catalog/v1",
+  "target": {
+    "name": "Knowhere",
+    "repository": "https://github.com/Ontos-AI/knowhere",
+    "website": "https://knowhereto.ai/"
+  }
+}

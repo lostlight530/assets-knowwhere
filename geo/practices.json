@@ -1,0 +1,44 @@
+{
+  "schema": "knowhere-discovery-practices/v1",
+  "reviewed_on": "2026-12-01",
+  "authority": "Platform guidance and research references, not a universal GEO standard or growth receipt",
+  "sources": [
+    {
+      "id": "google-ai",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Original useful facts, crawlable structure; no special AI schema or llms.txt requirement for Google Search"
+    },
+    {
+      "id": "google-languages",
+      "url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reciprocal absolute language alternates; preserve translated content identity"
+    },
+    {
+      "id": "bing-guidance",
+      "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Canonical URLs, meaningful freshness, accurate entities; no link schemes or prompt injection"
+    },
+    {
+      "id": "bing-measurement",
+      "url": "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Citation aggregates do not establish ranking, authority or causal traffic improvement"
+    },
+    {
+      "id": "openai-crawlers",
+      "url": "https://platform.openai.com/docs/bots",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Search crawling and training preferences are independent; allowing access does not prove indexing or use"
+    },
+    {
+      "id": "geo-survey",
+      "url": "https://arxiv.org/html/2607.14035v1",
+      "kind": "RESEARCH_PREPRINT",
+      "application": "Separate discovery, retrieval, citation and outcomes; use repetitions, controls and human validation; not platform policy"
+    }
+  ],
+  "runtime": "No external platform operations, paid calls or scheduler installed"
+}

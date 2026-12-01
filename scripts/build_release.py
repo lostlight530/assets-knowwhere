@@ -25,7 +25,10 @@ SOURCE_FILES = PACKAGE_FILES + (
     'scripts/site.css', 'scripts/check_ui.py', 'scripts/geo_ledger.py', 'tests/test_quality.py',
     'CONTRIBUTING.md', 'research/scope.md', 'geo/observation-guide.md', 'geo/observation.schema.json',
     'docs/site.css', 'docs/architecture.html', 'docs/guides.html', 'docs/knowhere.html', 'docs/geo.html', 'docs/evidence.html',
-    'docs/zh/architecture.html', 'docs/zh/guides.html', 'docs/zh/knowhere.html', 'docs/zh/geo.html', 'docs/zh/evidence.html')
+    'docs/zh/architecture.html', 'docs/zh/guides.html', 'docs/zh/knowhere.html', 'docs/zh/geo.html', 'docs/zh/evidence.html',
+    '.gitattributes', 'geo/capabilities.json', 'geo/practices.json', 'scripts/discovery.py',
+    'tests/test_discovery.py', 'tests/test_sdk_policy.py', 'docs/knowhere.json',
+    'docs/knowhere.md', 'docs/zh/knowhere.md', 'docs/llms.txt', 'docs/robots-template.txt', 'docs/sitemap.xml')
 
 def zip_bytes(files):
     output = io.BytesIO()
@@ -44,13 +47,12 @@ def source_files():
         p = ROOT / name
         if p.is_symlink() or any(parent.is_symlink() for parent in p.parents if parent != ROOT.parent):
             raise ValueError('Symlinked release input is not allowed')
-        files[name] = p.read_bytes()
+        files[name] = p.read_text(encoding='utf-8').encode('utf-8')
     return files
 
 def artifacts():
     source = source_files()
-    manifest = ''.join(hashlib.sha256(body).hexdigest() + '  ' + name + '\n'
-                       for name, body in sorted(source.items())).encode('utf-8')
+    manifest = source_manifest(source)
     wheel = {name: source[name] for name in PACKAGE_FILES}
     meta = f'{DIST}-{VERSION}.dist-info'
     metadata = ('Metadata-Version: 2.1\nName: assets-knowwhere\n'
@@ -72,6 +74,12 @@ def artifacts():
         f'{DIST}-{VERSION}-py3-none-any.whl': zip_bytes(wheel),
         'assets-knowwhere-source.zip': zip_bytes({**source, 'SHA256SUMS.txt': manifest}),
     }
+
+
+def source_manifest(source=None):
+    source = source_files() if source is None else source
+    return ''.join(hashlib.sha256(body).hexdigest() + '  ' + name + '\n'
+                   for name, body in sorted(source.items())).encode('utf-8')
 
 def build(output):
     output = Path(output).resolve()

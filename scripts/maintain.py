@@ -4,6 +4,12 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+if __package__:
+    from .discovery import audit_site
+    from .build_release import source_manifest
+else:
+    from discovery import audit_site
+    from build_release import source_manifest
 ROOT=Path(__file__).resolve().parents[1]
 
 def files(root):
@@ -17,6 +23,8 @@ def main():
         gen=subprocess.run([sys.executable,str(ROOT/'scripts/build_site.py'),'--output',str(site)],cwd=ROOT,capture_output=True,text=True)
         if gen.returncode:print(gen.stderr,file=sys.stderr)
         match=gen.returncode==0 and files(site)==files(ROOT/'docs')
-        status={'local_tests':'PASS' if test.returncode==0 else 'FAILED','generated_site':'PASS' if match else 'FAILED','upstream':'NOT_CHECKED_BY_THIS_COMMAND','live_service':'NOT_EXECUTED','geo_observations':'NOT_EXECUTED_BY_THIS_COMMAND','release':'NOT_EXECUTED'}
-        print(json.dumps(status,indent=2));return 0 if test.returncode==0 and match else 1
+        discovery=audit_site(site) if gen.returncode==0 else {'status':'FAILED'}
+        manifest_ok=(ROOT/'SHA256SUMS.txt').read_bytes()==source_manifest()
+        status={'local_tests':'PASS' if test.returncode==0 else 'FAILED','generated_site':'PASS' if match else 'FAILED','machine_discovery':discovery['status'],'source_manifest':'PASS' if manifest_ok else 'FAILED','upstream':'NOT_CHECKED_BY_THIS_COMMAND','live_service':'NOT_EXECUTED','geo_observations':'NOT_EXECUTED_BY_THIS_COMMAND','growth_outcomes':'NOT_MEASURED','release':'NOT_EXECUTED'}
+        print(json.dumps(status,indent=2));return 0 if test.returncode==0 and match and discovery['status']=='PASS' and manifest_ok else 1
 if __name__=='__main__':sys.exit(main())

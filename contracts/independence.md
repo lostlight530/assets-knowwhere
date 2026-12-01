@@ -4,4 +4,4 @@ Model Atlas core and this adapter are separately owned, released and governed pr
 
 The sole interoperability boundary is the original explicitly selected two CSV files (`catalog/model_catalog.csv` and `catalog/source_audit.csv`), read-only, allowlisted projection when the operator requests export. This is a data contract, not code reuse or endorsement. No model cards, CSV data, model weights, logs or evidence from the core ship in this release. Review rights before any external sharing. No reverse projection or rewriting of core claims. Core version identity and adapter version identity remain distinct. The full core archive is used only for private compatibility testing, never packaged. Source identity is not runtime evidence; local replay is not Knowhere retrieval.
 
-中文：完整 Model Atlas 是独立科研软件，`assets-knowwhere` 是独立知识资产软件，Knowhere 互操作为可选能力。只允许显式读取原合同的两份 CSV；禁止复制、导入、运行或内嵌核心代码、前端、科研算法、训练流程及证据，不允许反向写入或将 GEO/Knowhere 依赖注入核心。两个产品不共享发布治理、身份或流量账本。适配器独立运行，数据互操作不等于代码复用或背书。
+中文：完整 Model Atlas 是独立科研软件，`assets-knowwhere` 是独立知识资产软件，Knowhere 互操作为可选能力；只允许显式读取原合同的两份 CSV；禁止复制、导入、运行或内嵌核心代码、前端、科研算法、训练流程及证据，不允许反向写入或将 GEO/Knowhere 依赖注入核心；两个产品不共享发布治理、身份或流量账本；适配器独立运行，数据互操作不等于代码复用或背书；
