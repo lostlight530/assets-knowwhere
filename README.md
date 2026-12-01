@@ -30,7 +30,7 @@ For the native store, `prepare` and `atlas prepare-native` are the only CLI oper
 |---|---|
 | Native runtime | SQLite, immutable revisions, generation CAS, lexical overlap, citation and audit |
 | Integration | Explicit local projection, scoped existing-document SDK query, separate remote evidence |
-| Atlas adapter | Selected two-CSV source projection and local interoperability |
+| Atlas adapter | Explicit two-CSV input, restricted projection, validated bundles, local replay and selected native preparation without activation |
 | GEO | Source-aligned capability facts, integration guidance and a daily adoption-improvement loop; six sentinel queries and a private observation ledger |
 | Machine interfaces | Pinned-source JSON catalog, bilingual Markdown, optional llms.txt index and offline artifact checks |
 | Portal | 12 generated bilingual pages, light/dark layout, own-site canonicals, language alternates, sitemap and origin-robots template |
@@ -39,10 +39,40 @@ For the native store, `prepare` and `atlas prepare-native` are the only CLI oper
 
 - **Portal:** [English](docs/index.html) · [中文](docs/zh/index.html)
 - **Contracts:** [Runtime](contracts/runtime.md) · [Independence](contracts/independence.md) · [Knowhere integration](contracts/knowhere-integration.md) · [Maintenance](contracts/maintenance.md)
-- **Research:** [Architecture](research/architecture.md) · [Scope](research/scope.md)
+- **Research:** [Architecture and scope](research/architecture.md)
 - **GEO:** [Contract](geo/contract.md) · [Observation guide](geo/observation-guide.md) · [Source registry](geo/sources.json)
 - **Bots and scripts:** [JSON](docs/knowhere.json) · [English Markdown](docs/knowhere.md) · [中文 Markdown](docs/zh/knowhere.md) · [Capability source](geo/capabilities.json) · [Public practice references](geo/practices.json)
 - **Quality:** [Evidence and limits](research/verification.md) · [Contributing](CONTRIBUTING.md) · [Agent guidance](AGENTS.md)
+
+The native runtime and Model Atlas adapter have separate active specifications: [native lifecycle and maintenance](contracts/runtime.md), and [adapter input, replay and independence](contracts/independence.md). Local asset revisions, Atlas release IDs and remote document IDs are distinct. Preparing data is not activation; local replay publication is not external publication. These modules can evolve independently without expanding Knowhere/GEO authority or importing Atlas core code.
+
+中文：内核与适配器是我们自主维护的两块能力；分别完善自身规范，保持身份、存储与职责独立；规范描述不等于新增实现或运行验收
+
+Our native knowledge materials, design analysis and adapter cases remain actively maintained beyond this merge, under the [living maintenance contract](contracts/maintenance.md#living-native-materials-and-adapter-cases--原生知识素材与适配器案例持续维护). They are not a frozen handoff, an embedded private corpus or authority to modify Atlas source data.
+
+中文：自身原生知识素材、分析与适配器案例持续维护，不因合并而封版；具体维护责任、案例状态和隐私边界统一见维护合同
+
+## Repository map / 全仓分类
+
+Files are classified by responsibility, not moved merely to make the tree look tidy. Each topic has one maintained contract; generated/public representations and immutable evidence are separate assets, not disposable duplicates.
+
+| Category / 分类 | Files and responsibility / 文件与职责 |
+|---|---|
+| Entry and collaboration / 入口与协作 | `README.md` navigation; `AGENTS.md` agent boundaries; `CONTRIBUTING.md` contributor workflow |
+| Four module contracts / 四模块契约 | `contracts/runtime.md` native; `contracts/independence.md` Atlas adapter; `contracts/knowhere-integration.md` remote interoperability; `geo/contract.md` GEO/portal |
+| Cross-module design / 跨模块设计 | `research/architecture.md` module map, scope and design rationale; `contracts/maintenance.md` maintenance ownership; `research/verification.md` evidence index and limits |
+| Native implementation / 原生实现 | `knowledge_assets/assets.py`, `records.py`, `asset_cli.py` |
+| Optional boundaries / 可选边界 | `knowledge_assets/bridge.py`, `atlas_cli.py` for Atlas; `composition.py`, `sdk.py` for Knowhere; `__init__.py`, `__main__.py` package entry points |
+| GEO source data / GEO 来源数据 | `geo/entities.json`, `sources.json`, `capabilities.json`, `practices.json`, `queries.json`; `observation.schema.json` and `observation-guide.md` operator format and steps |
+| Build and maintenance / 构建与维护 | `scripts/build_site.py`, `discovery.py`, `site.css` generate/check public content; `maintain.py`, `build_release.py`, `check_ui.py` verification/build utilities |
+| Observation tools / 观测工具 | `scripts/geo_ledger.py` private SQLite ledger; `observe.py` retained legacy JSONL compatibility, not a second interchangeable ledger |
+| Public output / 公开产物 | `docs/`: 12 bilingual HTML pages, CSS, two Markdown references, JSON catalog/registries, navigation index, sitemap and origin-robots template; regenerate rather than hand-edit |
+| Examples / 示例 | `examples/native_demo.py` local demo; `query_existing.py` explicit optional service example, not automatically executed |
+| Regression / 回归资料 | `tests/test_assets.py`, `test_records.py` native; `test_bridge.py`, `test_atlas_boundary.py` Atlas; `test_interfaces.py`, `test_merge.py` boundaries; `test_quality.py`, `test_discovery.py`, `test_sdk_policy.py`, `test_release.py` supporting checks |
+| Evidence / 证据 | `evidence/` scoped local, Atlas, upstream and machine-discovery receipts; `evidence/ui/` historical browser receipt and three supporting previews |
+| Packaging and repository controls / 打包与仓库控制 | `pyproject.toml`, `SHA256SUMS.txt`, `.gitattributes`, `.gitignore`, `.github/workflows/verify.yml` |
+
+中文：手写来源与生成副本分开，当前规范与历史证据分开；相同信息的发布格式不是垃圾，旧证据不冒充当前验收；不把缓存、安装包、私有账本或备份副本放入源码树
 
 ## Build and verify / 构建与验证
 
