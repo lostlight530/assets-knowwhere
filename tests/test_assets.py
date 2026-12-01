@@ -1,4 +1,5 @@
 from contextlib import closing
+import os
 import sqlite3
 import tempfile
 import unittest
@@ -52,6 +53,30 @@ class AssetTests(unittest.TestCase):
         with self.assertRaises(sqlite3.OperationalError):
             one_shot.head('n', 'a')
         self.assertFalse(initialized.exists())
+
+    def test_relative_store_path_survives_working_directory_change(self):
+        root = Path(self.tmp.name)
+        first, second = root/'first', root/'second'
+        first.mkdir(); second.mkdir()
+        other = AssetStore(second/'assets.sqlite')
+        other_revision = other.prepare('n', 'a', title='Other', text='other', source='urn:fixture:other')
+        other.activate('n', 'a', other_revision, expected_generation=0)
+        cwd = Path.cwd()
+        try:
+            os.chdir(first)
+            selected = AssetStore('assets.sqlite')
+            revision = selected.prepare('n', 'a', title='Selected', text='selected', source='urn:fixture:selected')
+            selected.activate('n', 'a', revision, expected_generation=0)
+            readonly = AssetStore('assets.sqlite', create=False)
+            writable = AssetStore('assets.sqlite', create=False, read_only=False)
+            os.chdir(second)
+            self.assertEqual(readonly.head('n', 'a')['revision'], revision)
+            self.assertEqual(selected.read('n', 'a', revision)['text'], 'selected')
+            writable.archive('n', 'a', expected_generation=1)
+            self.assertIsNone(selected.head('n', 'a')['revision'])
+            self.assertEqual(other.head('n', 'a')['revision'], other_revision)
+        finally:
+            os.chdir(cwd)
 
     def test_scope(self):
         for ns,asset in [('n','a'),('n','b'),('other','a')]:

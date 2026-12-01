@@ -52,7 +52,8 @@ class AssetStore:
             raise AssetError("read_only must be a boolean")
         if create and read_only:
             raise AssetError("Cannot create a read-only store")
-        self.path = str(Path(path))
+        # Bind the selected location once; later transactions must not depend on cwd.
+        self.path = str(Path(path).resolve())
         self.read_only = read_only
         self._create_if_missing = create
         if not create:
@@ -72,7 +73,7 @@ class AssetStore:
             target, uri = self.path, False
         else:
             mode = "ro" if self.read_only else "rw"
-            target, uri = Path(self.path).resolve().as_uri()+f"?mode={mode}", True
+            target, uri = Path(self.path).as_uri()+f"?mode={mode}", True
         db = sqlite3.connect(target, timeout=5, isolation_level=None, uri=uri)
         db.execute('PRAGMA foreign_keys=ON')
         try:
