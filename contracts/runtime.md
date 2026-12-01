@@ -58,9 +58,9 @@ Prepare stores a revision without changing the head. Activate selects an explici
 | `head`, `read`, `search`, `audit` | SQLite `mode=ro` | Existing database only / 只打开已有数据库 |
 | `activate`, `archive` | SQLite `mode=rw` | Existing database, no schema initialization / 不建库、不补建结构 |
 
-`AssetStore(path, create=False)` is read-only; `create=False, read_only=False` opens existing data writable. If omitted, `read_only` defaults to `not create`. Creation is limited to construction; later transactions require the file to exist.
+`AssetStore(path, create=False)` is read-only; `create=False, read_only=False` opens existing data writable. If omitted, `read_only` defaults to `not create`. Creation is limited to construction; later transactions require the file to exist. The selected path is resolved once at construction, so subsequent operations on the same store do not follow changes to the process working directory. This is path continuity under a trusted local filesystem, not protection against file replacement or filesystem attacks.
 
-中文：路径缺失是错误，不是空知识库；初始化许可不延续到后续事务，文件删除后不会被静默重建
+中文：路径缺失是错误，不是空知识库；初始化许可不延续到后续事务，文件删除后不会被静默重建；构造时固定数据库绝对路径，后续工作目录变化不会切换存储对象；这不是针对文件替换或不可信文件系统的安全隔离
 
 ## Read-only audit
 
