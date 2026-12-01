@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-12-01",
+  "scope": "Local machine-discovery change, not deployment or upstream runtime acceptance",
+  "tests": {"total": 51, "passed": 50, "skipped": 1, "skip_reason": "Windows symlink creation privilege unavailable"},
+  "browser": {
+    "status": "PASS",
+    "checks": 36,
+    "pages": 12,
+    "modes": ["1440x960 light", "375x812 light", "1440x960 dark"],
+    "method": "Isolated Chrome via existing Playwright CLI; local HTTP navigation with exact generated CSS; off-host requests blocked",
+    "assertions": ["HTTP 200", "no horizontal document overflow", "one main, h1 and current navigation item", "keyboard skip focus", "stylesheet loaded", "16 visible capability/pitfall articles on each reference page"],
+    "limits": "Not WCAG certification, live deployment, external links or origin crawler-policy acceptance; initial favicon request returned 404"
+  },
+  "release": {"status": "PASS", "method": "Two fresh external-directory builds; matching Wheel and source ZIP SHA-256; ZIP integrity, allowlist and Wheel RECORD checked by regression", "installed_sdk": "NOT_EXECUTED", "new_isolated_install": "NOT_EXECUTED"},
+  "review": {"method": "Independent read-only reviewer", "important_findings_addressed": ["source manifest refresh and maintenance guard", "static visible fact/source and registry audit", "trusted publisher base and official-destination rejection", "origin robots template boundary", "historical/current receipt separation"], "minor_findings_addressed": ["JSON alternate limited to equivalent reference pages", "two-sided comparison sources"]},
+  "live_service": "NOT_EXECUTED",
+  "geo_observations": "NOT_EXECUTED",
+  "growth_outcomes": "NOT_MEASURED",
+  "publication": "NOT_EXECUTED",
+  "scheduler": "NOT_INSTALLED"
+}

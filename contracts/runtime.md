@@ -21,11 +21,11 @@ A missing path is therefore an error, not an empty knowledge namespace. `AssetSt
 
 ## 数据库打开模式
 
-原生 CLI 只有 `prepare` 与 `atlas prepare-native` 两种初始化操作，可以创建缺失的 SQLite 数据库并初始化表结构。其他原生存储操作都要求数据库已存在：
+原生 CLI 只有 `prepare` 与 `atlas prepare-native` 两种初始化操作，可以创建缺失的 SQLite 数据库并初始化表结构；其他原生存储操作都要求数据库已存在：
 - `head`、`read`、`search`、`audit` 使用 SQLite `mode=ro` 打开
 - `activate`、`archive` 使用 SQLite `mode=rw` 打开，不创建数据库，也不初始化表结构
 
-路径不存在时应明确报错，而不是解释为空知识命名空间。`AssetStore(path, create=False)` 保持原有只读语义；`AssetStore(path, create=False, read_only=False)` 以读写模式打开已有数据库，但不初始化结构。省略 `read_only` 时，默认值为 `not create`。`create=True` 只在构造阶段初始化表结构，之后的事务都要求文件仍然存在，避免路径被删除后静默重建。
+路径不存在时应明确报错，而不是解释为空知识命名空间；`AssetStore(path, create=False)` 保持原有只读语义；`AssetStore(path, create=False, read_only=False)` 以读写模式打开已有数据库，但不初始化结构；省略 `read_only` 时，默认值为 `not create`；`create=True` 只在构造阶段初始化表结构，之后的事务都要求文件仍然存在，避免路径被删除后静默重建；
 
 ## Read-only audit
 

@@ -7,4 +7,4 @@
 
 Classification uses exact canonical registry URLs with conservative normalization (HTTPS, host case, trailing slash, GitHub path case, query/fragment ignored); no redirect resolution, subpage guessing or cross-domain equivalence. Raw URLs remain in evidence. Context-only entries never count. Legacy JSONL is separate; do not combine results. SQLite transaction integrity is not tamper-proof provenance; retain independent backups and source receipts. No observations have been performed in this delivery.
 
-中文：固定原始问题、上下文、批次与 UTC 日，原始回答和两份注册表快照一同入账。引用与排序分开，未知值不伪造成零，失败和阻断不进入成功分母。仅真实观测参与聚合；测试数据排除。不自动操作任何外部平台。
+中文：固定原始问题、上下文、批次与 UTC 日，原始回答和两份注册表快照一同入账；引用与排序分开，未知值不伪造成零，失败和阻断不进入成功分母；仅真实观测参与聚合；测试数据排除；不自动操作任何外部平台；

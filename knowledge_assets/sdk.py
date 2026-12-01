@@ -1,4 +1,8 @@
-"""Explicit, read-only query integration. No automatic login, upload or retry."""
+"""Explicit query-only integration, not a promise of zero remote side effects.
+
+No login/upload or wrapper retry. connect_explicit disables SDK retries;
+caller-supplied clients retain their caller-owned transport policy.
+"""
 from importlib.metadata import version
 import re
 from .assets import AssetError
@@ -37,4 +41,4 @@ def connect_explicit(api_key):
     if version("knowhere-python-sdk") != SDK_VERSION:
         raise AssetError("Unreviewed SDK version; update compatibility evidence first")
     from knowhere import Knowhere
-    return Knowhere(api_key=api_key, base_url="https://api.knowhereto.ai")
+    return Knowhere(api_key=api_key, base_url="https://api.knowhereto.ai", max_retries=0)

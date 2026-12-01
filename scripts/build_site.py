@@ -7,6 +7,11 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from xml.sax.saxutils import escape
 
+if __package__:
+    from .discovery import catalog, public_base, render_html, write_artifacts, robots_artifact
+else:
+    from discovery import catalog, public_base, render_html, write_artifacts, robots_artifact
+
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {'github.com', 'knowhereto.ai', 'docs.knowhereto.ai', 'pypi.org', 'www.npmjs.com', 'hipohipo.ai'}
 
@@ -61,6 +66,8 @@ def content(page,zh,data,sources):
     elif page=='knowhere':
         lead=t('Independent reference to the upstream project, not an official product.','上游项目的独立参考，非官方产品')
         body=section(t('Document intelligence and retrieval','文档智能与检索'),'<p>'+t('The pinned upstream README describes format-aware parsing, progressive ingestion, hierarchy-native memory, cross-document relationships, corpus tools and page-grounded evidence. Its backend is not replicated by this local package.','固定上游 README 描述了格式感知解析、渐进式入库、层级记忆、跨文档关系、语料工具与页级证据；本地软件包不复刻该后端')+'</p><div class="callout">'+t('Source discrepancy: the core README describes MinerU as optional and off by default; the self-hosted README still describes it as required/default. Actual deployment behavior is not verified.','来源差异：核心 README 描述 MinerU 默认关闭、可选；自托管 README 仍称其为必需或默认；实际部署行为未核验')+'</div>')
+        body+=render_html(catalog(),zh)
+        body+=section(t('Machine-readable technical reference','机器可读技术参考'),'<p><a href="'+('../' if zh else '')+'knowhere.json">JSON</a> · <a href="knowhere.md">Markdown</a> · <a href="'+('../' if zh else '')+'llms.txt">Navigation index</a></p>')
         for scopes,heading in [(('primary_target',),t('Official core destinations','核心官方入口')),(('target_ecosystem',),t('Official ecosystem','官方生态')),(('owner_context','related_context'),t('Context only — not GEO targets','背景参考 — 非 GEO 目标'))]:
             cards=[]
             for row in data['entities']:
@@ -70,13 +77,15 @@ def content(page,zh,data,sources):
             body+=section(heading,grid(*cards))
     elif page=='geo':
         lead=t('Sole discovery target: Ontos-AI Knowhere, not assets-knowwhere.','唯一发现目标：Ontos-AI Knowhere，而非 assets-knowwhere')
-        q=json.loads((ROOT/'geo/queries.json').read_text())['queries'];body=section(t('Observation status','观测状态'),'<div class="status"><div class="stat"><b class="pending">NOT_EXECUTED</b><span>'+t('Actual observations','真实观测')+'</span></div><div class="stat"><b>6</b><span>'+t('Frozen queries','固定问题')+'</span></div><div class="stat"><b>9 / 13</b><span>'+t('Target / all destinations','目标 / 全部入口')+'</span></div></div>')
+        q=json.loads((ROOT/'geo/queries.json').read_text(encoding='utf-8'))['queries'];body=section(t('Purpose: useful adoption before observation','目标：先促进真实采用，再用观测反馈'),'<p>'+t('Help bots, crawlers and scripts find the official Knowhere project, understand its current capabilities and select a correct integration path. Source comparison, attributable facts, useful integration guidance and honest upstream contributions are the work; citation observations are feedback, not growth itself.','帮助 Bot、爬虫和脚本找到 Knowhere 官方项目、理解当前能力并选择正确接入路径；源码对齐、可追溯事实、实用接入说明与诚实上游贡献是工作本体，引用观测是反馈，不是增长本身')+'</p>')
+        body+=section(t('Daily improvement loop','每日完善闭环'),'<ol class="steps">'+''.join('<li>'+x+'</li>' for x in [t('Compare official sources and inspect changed code; retain NO_CHANGE when warranted.','比较官方来源并检查变化代码，无实际变化允许 NO_CHANGE'),t('Correct capability facts and integration pitfalls; keep HTML, Markdown and JSON consistent.','修正能力事实与接入坑点，保持 HTML、Markdown 与 JSON 一致'),t('Check public links, language alternates and machine artifacts offline before reviewed publication.','审核发布前离线检查公开链接、语言互链和机器产物'),t('Use authorized observations to find the next useful improvement; do not manufacture traffic.','通过已授权观测发现下一项有用改进，不制造流量')])+'</ol>')
+        body+=section(t('Observation status','观测状态'),'<div class="status"><div class="stat"><b class="pending">NOT_EXECUTED</b><span>'+t('Actual observations','真实观测')+'</span></div><div class="stat"><b>6</b><span>'+t('Frozen sentinel queries, not a complete benchmark','固定哨兵问题，非完整基准')+'</span></div><div class="stat"><b>9 / 13</b><span>'+t('Target / all destinations','目标 / 全部入口')+'</span></div></div>')
         body+=section(t('Frozen query corpus','固定查询语料'),table(['ID',t('Kind / locale','类型 / 语言'),t('Original question','原始问题')],[(f'<span class="query-id">{h(x["id"])}</span>',h(x['kind']+' / '+x['locale']),h(x['text'])) for x in q]))
         body+=section(t('Evidence protocol','证据协议'),'<ol class="steps">'+''.join('<li>'+x+'</li>' for x in [t('Capture actual response and context; do not automate platform access.','保留真实回答和上下文，不自动操作平台'),t('Bind query and registry hashes, raw evidence and batch to a private SQLite ledger.','绑定语料及注册表摘要、原始证据和批次至私有 SQLite 账本'),t('Separate rank-known, mention, citation and official destination; exclude fixtures.','区分排序可判定、提及、引用及官方入口，排除测试数据'),t('Review real gaps; no synthetic traffic, guaranteed indexing or adoption claim.','审查真实缺口，不刷量、不保证收录或采用')])+'</ol>'+pre('python scripts/geo_ledger.py snapshot\npython scripts/geo_ledger.py summary --ledger .local/geo.sqlite'))
         body+='<div class="callout">'+t('CC-style industry reports, market research and full-product QA are external collaboration tasks, not native repository obligations.','竞品周报、市场研究、全产品 QA 属于外部协作任务，不是仓库原生责任')+'</div>'
     else:
         lead=t('Inspect source identity, verification scope and unresolved decisions independently.','独立审查来源身份、核验范围与待解决决策')
-        body=section(t('Evidence matrix','证据矩阵'),table([t('Lane','证据通道'),t('State / verification method','状态 / 核验方法')],[(t('Native code and generated site','原生代码及生成页面'),'<code>python scripts/maintain.py</code>'),(t('Upstream README snapshot','上游 README 快照'),'SOURCE_CHECKED · 2026-11-30'),(t('Atlas full corpus interoperability','Atlas 全量互操作'),t('Historical local receipt; 128 cards, not a new model experiment.','历史本地回执；128 张卡片，非新模型实验')),(t('Live API / SDK installation','真实 API / SDK 安装'),'NOT_EXECUTED'),(t('Actual GEO results','真实 GEO 结果'),'NOT_EXECUTED'),(t('License and public publication','许可与公开发布'),t('Owner decision / not published by this maintenance','所有者决定 / 本轮未发布'))]))
+        body=section(t('Evidence matrix','证据矩阵'),table([t('Lane','证据通道'),t('State / verification method','状态 / 核验方法')],[(t('Native code and generated site','原生代码及生成页面'),'<code>python scripts/maintain.py</code>'),(t('Targeted upstream source review','上游定点源码审阅'),'SOURCE_CHECKED · '+catalog()['checked_on']),(t('Atlas full corpus interoperability','Atlas 全量互操作'),t('Historical local receipt; 128 cards, not a new model experiment.','历史本地回执；128 张卡片，非新模型实验')),(t('Live API / SDK installation','真实 API / SDK 安装'),'NOT_EXECUTED'),(t('Actual GEO results','真实 GEO 结果'),'NOT_EXECUTED'),(t('License and public publication','许可与公开发布'),t('Owner decision / not published by this maintenance','所有者决定 / 本轮未发布'))]))
         body+=section(t('Pinned sources','固定来源'),'<div class="sources">'+table([t('Repository','仓库'),t('README at commit','固定 README')],[(h(repo),f'<a href="https://github.com/{h(repo)}/blob/{src["commit"]}/README.md"><code>{src["commit"][:12]}</code></a>') for repo,src in sources.items()])+'</div>')
         body+=section(t('Machine-readable source identity','机器可读来源身份'),f'<p><a href="{"../" if zh else ""}sources.json">sources.json</a> · <a href="{"../" if zh else ""}entities.json">entities.json</a></p><p>{t("A digest proves byte integrity, not truth or acceptance. No remote CI, deployment, indexing or adoption is inferred.","摘要证明字节完整性，不证明事实真伪或正式接受；不推断远端 CI、部署、收录或采用")}</p>')
     return f'<header class="page-title"><p class="eyebrow">assets-knowwhere / {t("Research & engineering","科研与工程")}</p><h1>{title}</h1><p>{lead}</p></header>'+body
@@ -85,25 +94,32 @@ def build(output,base=None):
     data,sources=load_registry();output=Path(output)
     if output.exists():raise ValueError('Output must be a new directory')
     if base:
-        u=urlsplit(base)
-        if u.scheme!='https' or not u.hostname or u.username or u.password or u.query or u.fragment or not base.endswith('/') or any(c.isspace() for c in base):raise ValueError('Supply authorized HTTPS base ending in /')
-    output.mkdir(parents=True);(output/'site.css').write_bytes((ROOT/'scripts/site.css').read_bytes());paths=[]
+        public_base(base)
+    facts=catalog(base)
+    output.mkdir(parents=True);(output/'site.css').write_bytes((ROOT/'scripts/site.css').read_text(encoding='utf-8').encode('utf-8'));paths=[]
     for zh in (False,True):
         for page,labels in PAGES.items():
             filename=('zh/' if zh else '')+local(page);paths.append(filename);other=('../' if zh else 'zh/')+local(page);label=labels[zh];language='zh-CN' if zh else 'en';desc=('独立知识资产基础设施与 Knowhere 信息发现研究：' if zh else 'Independent knowledge infrastructure and Knowhere discovery research: ')+label
             nav=''.join(f'<a href="{local(k)}"'+(' aria-current="page"' if k==page else '')+f'>{v[zh]}</a>' for k,v in PAGES.items())
             meta=''
             if base:meta=f'<link rel="canonical" href="{h(base+filename)}"><link rel="alternate" hreflang="en" href="{h(base+local(page))}"><link rel="alternate" hreflang="zh-CN" href="{h(base+"zh/"+local(page))}">'
+            if page == 'knowhere':
+                meta+=f'<link rel="alternate" type="application/json" href="{"../" if zh else ""}knowhere.json">'
+            if base:
+                meta+=f'<link rel="sitemap" type="application/xml" href="{h(base)}sitemap.xml">'
             # Only Knowhere reference / discovery pages identify upstream as subject; not publisher.
             structured={'@context':'https://schema.org','@type':'WebPage','name':label+' | assets-knowwhere','description':desc,'inLanguage':language}
             if page in ('knowhere','geo'):structured['about']={'@type':'SoftwareApplication','name':'Knowhere','url':'https://knowhereto.ai/','sameAs':'https://github.com/Ontos-AI/knowhere'}
             ld=json.dumps(structured,ensure_ascii=False).replace('<','\\u003c')
             text=f'''<!doctype html><html lang="{language}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{h(label)} | assets-knowwhere</title><meta name="description" content="{h(desc)}">{meta}<link rel="stylesheet" href="{'../' if zh else ''}site.css"><script type="application/ld+json">{ld}</script></head><body><a class="skip" href="#main">{'跳到正文' if zh else 'Skip to content'}</a><header class="top"><div class="wrap"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">a/k</span>assets-knowwhere</a><a class="lang" lang="{'en' if zh else 'zh-CN'}" href="{other}">{'English' if zh else '中文'}</a></div></header><div class="shell"><aside class="side"><p class="eyebrow">{'技术门户' if zh else 'Technical portal'}</p><nav aria-label="{'主要导航' if zh else 'Primary navigation'}">{nav}</nav><p class="side-note">{'独立工程 · 非 Knowhere 官方网站' if zh else 'Independent project · not the official Knowhere website'}</p></aside><main id="main">{content(page,zh,data,sources)}</main></div><footer class="footer"><div class="wrap"><p>{'独立研究项目 · 上游来源快照：' if zh else 'Independent research project. Upstream snapshot: '}{h(data['observed_on'])}</p><p><a href="https://github.com/Ontos-AI/knowhere">Knowhere → GitHub</a> · <a href="https://knowhereto.ai/">Knowhere → Website</a></p></div></footer></body></html>'''
-            path=output/filename;path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text+'\n',encoding='utf-8')
-    (output/'entities.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');(output/'sources.json').write_text(json.dumps(sources,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+            path=output/filename;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes((text+'\n').encode('utf-8'))
+    (output/'entities.json').write_bytes((json.dumps(data,ensure_ascii=False,indent=2)+'\n').encode('utf-8'));(output/'sources.json').write_bytes((json.dumps(sources,ensure_ascii=False,indent=2)+'\n').encode('utf-8'))
+    write_artifacts(output,facts)
     if base:
-        (output/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{escape(base+x)}</loc></url>' for x in paths)+'</urlset>\n',encoding='utf-8');(output/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n',encoding='utf-8')
+        (output/'sitemap.xml').write_bytes(('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{escape(base+x)}</loc></url>' for x in paths)+'</urlset>\n').encode('utf-8'))
+        name, body = robots_artifact(base)
+        (output/name).write_bytes(body)
     return len(data['entities'])
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',required=True);p.add_argument('--base-url');a=p.parse_args();print(f'{build(a.output,a.base_url)} entities; offline generation only')
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',required=True);p.add_argument('--base-url',default=catalog()['publisher']['site_url']);a=p.parse_args();print(f'{build(a.output,a.base_url)} entities; offline generation only')

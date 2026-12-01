@@ -1,7 +1,15 @@
 {
   "Ontos-AI/knowhere": {
     "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
-    "readme_blob": "2f4726d616e2c1c94951098154b7bba48ed50aa8"
+    "readme_blob": "2f4726d616e2c1c94951098154b7bba48ed50aa8",
+    "files": {
+      "README.md": "2f4726d616e2c1c94951098154b7bba48ed50aa8",
+      "docs/adr/0031-use-one-completion-notice-for-ingestion.md": "c7827fdec0a6d056045632d92c1a94c26a8f5e88",
+      "docs/retrieval-document-scope.md": "36775430c05cecc659f387f5924642f39a0de567",
+      "apps/api/app/mcp/retrieval_server.py": "be1ab322bccfca730fbf163803d4fab6a3a4d4d9",
+      "packages/shared-python/shared/services/jobs/lifecycle/scope_enrichments.py": "22d6e54f4cc862bc828a915e55e42a22653613fd",
+      "packages/shared-python/shared/models/schemas/page_memory_config.py": "fce3090dec98ab237d5a1d7e15a2df3980d5cb8c"
+    }
   },
   "Ontos-AI/knowhere-python-sdk": {
     "commit": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
@@ -9,16 +17,28 @@
     "files": {
       "pyproject.toml": "e7d99ada11a5b95334e5501ab1e2ce98c44e69e9",
       "src/knowhere/resources/jobs.py": "9682b1a0a8cebc94da4101ff99bb34227686464a",
-      "src/knowhere/resources/retrieval.py": "2ce427ed4448fe6805bb89d8d0004ff604f6bdd2"
+      "src/knowhere/resources/retrieval.py": "2ce427ed4448fe6805bb89d8d0004ff604f6bdd2",
+      "src/knowhere/_constants.py": "3aba78737818d33fde2daf181163510cb66d4d67",
+      "src/knowhere/types/retrieval.py": "b753791e0734bafc6d469f417bbc1c5c0cace05a"
     }
   },
   "Ontos-AI/knowhere-node-sdk": {
     "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
-    "readme_blob": "02ffcccb504cd8a604bdc5827238faee2b67f29b"
+    "readme_blob": "02ffcccb504cd8a604bdc5827238faee2b67f29b",
+    "files": {
+      "src/knowledge/knowledge.ts": "5b79ba430a30be8179a2cd205cef2c435d5685d6",
+      "src/types/retrieval.ts": "e2393b2c232e8b72dba1999c94568f791c4dcc68",
+      "src/storage/readable-parsed-document-snapshots.ts": "0a9ddd62e3fca6ec25870f6d6b2378ab91e66b20",
+      "src/storage/streamed-parsed-document-sync.ts": "a09d81ce65327986c11a3361a2047ed1d53d30c9",
+      "packages/mcp/src/index.ts": "445f2f3276e9ed4af2203b3ce3c4c64dc5762ea5"
+    }
   },
   "Ontos-AI/knowhere-self-hosted": {
     "commit": "eab72022c4352da3d021b2822c8a22b68a3adc32",
-    "readme_blob": "8873d669412c83c50558e233447f75e8350eb906"
+    "readme_blob": "8873d669412c83c50558e233447f75e8350eb906",
+    "files": {
+      ".github/workflows/publish-image.yml": "ae7c0829b0e53845d2b872ff57746684eece897a"
+    }
   },
   "Ontos-AI/hipohipo-plugins": {
     "commit": "9d203327dbf5771402904f658ae335dfc42417f1",
@@ -26,6 +46,9 @@
   },
   "Ontos-AI/knowhere-dashboard": {
     "commit": "0965574ef0159fc90367d37cbc504b35cbd980ae",
-    "readme_blob": "cdf2278242c98b7f4a4a922a30825c62004a48ef"
+    "readme_blob": "cdf2278242c98b7f4a4a922a30825c62004a48ef",
+    "files": {
+      "docs/adr/0001-site-ships-in-the-dashboard-application.md": "5e258f99a6551d3543ead5bc14223dc24dee7f0b"
+    }
   }
 }

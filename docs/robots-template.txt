@@ -1,0 +1,4 @@
+# TEMPLATE ONLY: deploy at the origin /robots.txt with owner review; not effective at this project path
+User-agent: *
+Allow: /
+Sitemap: https://lostlight530.github.io/assets-knowwhere/sitemap.xml

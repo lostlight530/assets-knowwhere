@@ -89,7 +89,12 @@ class BridgeTests(unittest.TestCase):
         source=self.atlas/"catalog/source_audit.csv"
         target=self.root/"ledger.csv"
         source.rename(target)
-        source.symlink_to(target)
+        try:
+            source.symlink_to(target)
+        except OSError as exc:
+            if getattr(exc, 'winerror', None) == 1314:
+                self.skipTest('Windows host does not grant symlink creation privilege')
+            raise
         with self.assertRaises(BridgeError): self.bundle()
 
     def test_tampered_next_release_never_publishes(self):
