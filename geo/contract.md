@@ -16,12 +16,12 @@ Primary: official repository, website and documentation. Target ecosystem: offic
 
 Keep six fixed bilingual queries and the dated upstream source snapshot. Record actual observations separately by query, engine, model, locale, region, mode, session freshness and date; preserve evidence hash. Mention, first recommendation, exact primary destination, target ecosystem destination, click and adoption are distinct. Rates use valid OBSERVED rows only; failures/blocks separate. Related links do not count. No traffic or adoption inference. No observation = NOT_EXECUTED. An offline fixture is not an observation.
 
-Static reference pages link directly to upstream, with independent authorship and pinned source links. No hidden promotion, synthetic traffic, forced redirects or unsupported claims. Source snapshot is not live service verification.
-
 ## Current registry and evidence protocol
 
 2026-11-30: 13 destinations = 3 primary + 6 ecosystem (including Dashboard) + 4 context-only. Six original query texts remain byte-identical. Registry scope changes must not retroactively alter observations.
 
-Use `scripts/geo_ledger.py` for new observations. It stores the exact query/registry snapshots, raw operator evidence, context and record in one private SQLite transaction. `snapshot` prints required digests; `append` verifies them and raw evidence; `readback` writes a new file; `summary` verifies stored evidence and separates batches, UTC days, query/registry hashes, engine/mode/model/region/locale/session. Explicit `kind=fixture` is excluded. Failed/blocked results contain null findings. `rank` is nullable; `recommendation_order_known` controls the first-rate denominator. Multiple HTTPS destinations have roles citation/recommendation/reference; only registry matches count, not arbitrary redirects/subpages. A citation hit is not a click or adoption. Observations are operator assertions with evidence, not automated truth extraction. Private ledger is excluded from source/public site. No actual observations supplied.
+[The operator guide](observation-guide.md) owns capture, append, readback, grouping and conservative URL classification steps; [the record schema](observation.schema.json) owns the public record format. Use `scripts/geo_ledger.py` for new private observations; exact snapshots, evidence and context are committed together. Fixtures are excluded and failed/blocked results do not enter observed-result denominators.
 
-The JSONL interface `observe.py` is separate from the SQLite ledger; do not merge statistics or reinterpret previously captured data using a different registry. No claim of crash-proof append for JSONL.
+中文：操作步骤只在指南维护；固定来源与问题、原始证据和上下文必须可回读；账本事务不等于来源不可伪造，私有观测不进入公开源码或站点；没有实际观测就保持 NOT_EXECUTED
+
+The legacy JSONL interface `scripts/observe.py` is retained for compatibility, not interchangeable with the SQLite ledger. Do not merge their statistics or reinterpret historical observations against a new registry; JSONL append is not claimed crash-proof.

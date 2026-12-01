@@ -23,7 +23,7 @@ SOURCE_FILES = PACKAGE_FILES + (
     'geo/sources.json', 'geo/contract.md', 'docs/index.html',
     'docs/zh/index.html', 'docs/entities.json', 'docs/sources.json',
     'scripts/site.css', 'scripts/check_ui.py', 'scripts/geo_ledger.py', 'tests/test_quality.py',
-    'CONTRIBUTING.md', 'research/scope.md', 'geo/observation-guide.md', 'geo/observation.schema.json',
+    'CONTRIBUTING.md', 'geo/observation-guide.md', 'geo/observation.schema.json',
     'docs/site.css', 'docs/architecture.html', 'docs/guides.html', 'docs/knowhere.html', 'docs/geo.html', 'docs/evidence.html',
     'docs/zh/architecture.html', 'docs/zh/guides.html', 'docs/zh/knowhere.html', 'docs/zh/geo.html', 'docs/zh/evidence.html',
     '.gitattributes', 'geo/capabilities.json', 'geo/practices.json', 'scripts/discovery.py',

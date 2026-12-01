@@ -1,6 +1,43 @@
 # Architecture research / 架构研究
 
-Current source baseline: [Ontos-AI/knowhere @ 4cdf625c](https://github.com/Ontos-AI/knowhere/tree/4cdf625cc0905cf6b1c17801db685a8e978fda1a); checked 2026-11-30, README blob unchanged from 18408295. This is source evidence, not production verification.
+## Our four modules / 自身四模块
+
+| Module | Implementation | Active contract |
+|---|---|---|
+| Native asset runtime / 原生知识资产内核 | `assets.py`, `records.py`, `asset_cli.py` | [Local identity, lifecycle and maintenance](../contracts/runtime.md) |
+| Knowhere interoperability / Knowhere 互操作 | `composition.py`, `sdk.py`, optional `sdk_plan` | [Explicit remote boundary](../contracts/knowhere-integration.md) |
+| Model Atlas adapter / Model Atlas 适配器 | `bridge.py`, `atlas_cli.py` | [Two-CSV projection and independent ownership](../contracts/independence.md) |
+| GEO and bilingual portal / GEO 与中英门户 | `geo/`, discovery/site scripts, `docs/` | [Discovery contract](../geo/contract.md) |
+
+Native SQLite revisions and Atlas replay releases are separate identity and storage systems. The adapter can prepare selected cards through the generic record interface, but it neither activates them nor becomes a dependency of the native domain. The offline `sdk_plan` is an optional interoperability surface within the bridge module, not permission to call a remote service. Shared maintenance rules constrain all four modules without merging their data or responsibilities.
+
+中文：原生资产版本不等于 Atlas 回放包版本，回放当前指针不等于 SQLite 激活指针；适配器只通过通用输入边界准备所选卡片；代码文件包含可选能力，不代表各模块共享发布权、证据或维护归属
+
+## Scope and independent iteration / 边界与自主迭代
+
+| Plane | Owns | Does not own |
+|---|---|---|
+| Native asset runtime | Explicit input, immutable revisions, CAS, lexical retrieval, evidence, audit | Document parsing, distributed storage, semantic retrieval, full Agent orchestration |
+| Knowhere interoperability | Scoped optional SDK, explicit binding, adapter acceptance | Upstream deployments, product QA, source truth |
+| Model Atlas adapter | Explicit two-CSV input, restricted projection, bundle validation, local replay and selected native preparation | Atlas core code, weights, training, research evidence, reverse writes or implicit sync |
+| Knowhere GEO | Machine-facing technical facts, useful integration paths, official destinations and adoption improvement; observations as feedback | Guaranteed growth, synthetic traffic, impersonation, upstream registry mutation |
+| Engineering governance | Local tests, deterministic build, docs, independent receipts | Unapproved releases or proof of upstream acceptance |
+
+Industry watch, market material, full product regression and public registry edits are separate collaboration tasks. The repository owns only its declared engineering and discovery protocols. Fixed-query tests may be performed externally with operator approval; no scheduled automation is installed. Metadata recommendations require verified identity and maintenance rights. Search indexing, retrieval and model training are different processes; publication cannot guarantee training inclusion or recommendation. Model Atlas is an optional data contract, never a required corpus.
+
+中文：四个功能模块为原生知识内核、Knowhere 互操作、Model Atlas 适配器、GEO 与中英门户；工程治理是贯穿四块的约束，不替代适配器成为一个功能模块；竞品周报、市场材料、全产品回归及外部平台登记属于独立协作责任，不扩大为本仓默认生产任务；研究问题必须由可追溯输入、真实执行及有限结论支撑
+
+### Independent iteration / 自主迭代
+
+The native runtime and Atlas adapter are independently maintained local capabilities, not unfinished parts of a required Knowhere deployment. Their active contracts are [runtime](../contracts/runtime.md) and [adapter independence](../contracts/independence.md). The native runtime must remain usable without Atlas input; the adapter must remain a data boundary without Atlas code reuse or source mutation. Existing Knowhere/GEO work does not imply these modules are frozen, nor does it authorize their scope to expand.
+
+中文：内核与适配器可以持续自主完善，但每次按真实需要做有限增量；规范完善只说明现有能力和约束，不自动产生新功能，也不把文档检查记为新增运行验收
+
+The audience includes bots, crawlers, scripts and their maintainers. Source-aligned machine artifacts, correcting relevant integration friction and preparing useful upstream contributions are in scope, not only mention measurement. Publishing or changing upstream still needs separate approval. The native asset software remains independent.
+
+## Upstream comparison / 上游对照
+
+Pinned comparison baseline: [Ontos-AI/knowhere @ 4cdf625c](https://github.com/Ontos-AI/knowhere/tree/4cdf625cc0905cf6b1c17801db685a8e978fda1a). The dated source-review scope lives in [sources.json](../geo/sources.json), not in a second architecture snapshot. This table explains local design differences; it is not production verification.
 
 | Knowhere essence | Local independent design | Acceptance boundary |
 |---|---|---|
