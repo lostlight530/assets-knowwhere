@@ -1,0 +1,16 @@
+{
+  "round": "2026-12-02",
+  "recorded_on": "2026-12-02",
+  "source": "SPDX License List",
+  "release": "3.26.0",
+  "release_date": "2024-12-30T00:00:00Z",
+  "source_url": "https://github.com/spdx/license-list-data/blob/8a04f0303d95c4f932210b118588c662665bd383/json/exceptions.json",
+  "git_commit": "8a04f0303d95c4f932210b118588c662665bd383",
+  "git_blob": "b6178f6ef9aeec3cf98d191f395243a4b0cb913b",
+  "retrieved_utf8_sha256": "0e087a8e8a525cc09239f1a839225f8183d052c8905730be7a1d73199f2339f8",
+  "input_type": "JSON",
+  "record_kind": "exception",
+  "array_key": "exceptions",
+  "identifier_field": "licenseExceptionId",
+  "scope": "Public source metadata research; not supported by the existing Model Atlas CSV adapter"
+}

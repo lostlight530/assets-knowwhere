@@ -1,0 +1,14 @@
+[
+  {
+    "asset_id": "skos-concept-label",
+    "title": "SKOS concept identity and multilingual labels / SKOS 概念与多语言标签",
+    "text": "SKOS distinguishes a concept identifier from its lexical labels. Preferred, alternative and hidden labels have distinct roles; a resource has at most one preferred label for a given language tag (S13–S14). Treat translated names and synonyms as descriptions of a concept rather than separate identities unless evidence establishes different concepts.\nSKOS 将概念身份与词汇标签分开；首选、替代和隐藏标签承担不同职责，同一资源每个语言标签至多有一个首选标签；翻译及同义名称不自动构成新的概念。",
+    "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
+  },
+  {
+    "asset_id": "skos-hierarchy-association",
+    "title": "SKOS direct hierarchy and association / SKOS 层级关系与关联",
+    "text": "SKOS distinguishes immediate broader/narrower links from inferred transitive ancestry and associative links. A related link cannot also be a broader-transitive link (S27). A hierarchy cycle is not automatically inconsistent with SKOS, though applications may prohibit it. This is knowledge-organization semantics, not a graph capability of the local store.\nSKOS 区分直接上下位、推导出的间接层级和关联关系；关联不能同时成立为传递上位关系；层级环本身不必然违反 SKOS，但应用可以另设约束；这是知识组织语义，不代表本地内核具备图推理功能。",
+    "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
+  }
+]
