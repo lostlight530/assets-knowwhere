@@ -34,7 +34,7 @@ def load_registry():
     return data, sources
 
 
-PAGES={'index':('Overview','概览'),'architecture':('Architecture','架构'),'guides':('Developer guide','开发指南'),'knowhere':('Knowhere reference','Knowhere 参考'),'geo':('GEO research','GEO 研究'),'evidence':('Evidence','证据与边界')}
+PAGES={'index':('Overview','概览'),'architecture':('Architecture','架构'),'guides':('Developer guide','开发指南'),'knowhere':('Knowhere reference','Knowhere 参考'),'geo':('GEO research','GEO 研究'),'intelligence':('Audience and competitive intelligence','产品受众与竞争情报'),'evidence':('Evidence','证据与边界')}
 
 def h(x): return html.escape(str(x),quote=True)
 def card(title,body,link=''): return f'<article class="card"><h3>{title}</h3><p>{body}</p>{link}</article>'
@@ -43,6 +43,146 @@ def grid(*items): return '<div class="grid">'+''.join(items)+'</div>'
 def table(headers,rows): return '<div class="table" tabindex="0" role="region" aria-label="'+h(headers[0])+'"><table><thead><tr>'+''.join('<th scope="col">'+h(x)+'</th>' for x in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+x+'</td>' for x in row)+'</tr>' for row in rows)+'</tbody></table></div>'
 def pre(s): return '<pre><code>'+h(s)+'</code></pre>'
 def local(page): return page+'.html'
+
+RESEARCH_COPY = {
+  "en": {
+    "all": [
+      [
+        "Independent project · not the official Knowhere website",
+        "Independent research · MIT"
+      ]
+    ],
+    "index": [
+      [
+        "Four research areas",
+        "Five research areas"
+      ],
+      [
+        "Two complementary paths for knowledge assets and a connected path for Knowhere discovery.",
+        "Independent knowledge assets and complementary technical, discovery and requirements research"
+      ],
+      [
+        "<h3>Knowhere discovery</h3>",
+        "<h3>Knowhere research</h3>"
+      ],
+      [
+        "Explore GEO <span aria-hidden=\"true\">→</span></span></a>",
+        "Explore GEO <span aria-hidden=\"true\">→</span></span></a><a class=\"area-card geo intelligence\" href=\"intelligence.html\"><span class=\"area-meta\"><span class=\"area-number\">05</span><span class=\"area-type\">Requirements engineering</span></span><h4>Audience &amp; competitive intelligence</h4><p>Study audience, preferences, user stories and technical alternatives through public source</p><span class=\"area-link\">Explore intelligence <span aria-hidden=\"true\">→</span></span></a>"
+      ]
+    ],
+    "architecture": [
+      [
+        "Verified technical findings support discovery; observations inform useful integration guidance.</p></article>",
+        "Verified technical findings support discovery; observations inform useful integration guidance.</p></article><article class=\"card\"><h3>05 Audience &amp; competitive intelligence</h3><p>Study audience, preferences, user stories and technical alternatives through public source</p><a href=\"intelligence.html\">Explore intelligence</a></article>"
+      ]
+    ],
+    "knowhere": [
+      [
+        "Independent reference to the upstream project, not an official product.",
+        "Knowhere architecture, interfaces and source research"
+      ],
+      [
+        "</main>",
+        "<section class=\"section\"><h2>December 2 technical update</h2><p>v1.2.75: lexical cleanup and settled uncertain lease recovery; source and test definitions reviewed · <a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/integration/2026-12-02.md\">Research record</a> · <a href=\"intelligence.html\">Explore intelligence</a></p></section></main>"
+      ]
+    ],
+    "geo": [
+      [
+        "Sole discovery target: Ontos-AI Knowhere, not assets-knowwhere.",
+        "Accurate discovery, understanding and adoption of Knowhere"
+      ],
+      [
+        "</main>",
+        "<section class=\"section\"><h2>Current GEO practice · December 2</h2><p>Useful original technical knowledge and accurate public references support discovery; Search Console impression share has a distinct property/query-group denominator</p><ul><li><a href=\"https://developers.google.com/search/blog/2026/12/the-ai-search-conversation\">Google AI search conversation</a></li><li><a href=\"https://developers.google.com/search/blog/2026/12/search-generative-ai-insights\">Generative AI insights</a></li><li><a href=\"intelligence.html\">Explore intelligence</a></li></ul></section></main>"
+      ]
+    ],
+    "evidence": [
+      [
+        "<td>Owner decision</td>",
+        "<td>MIT license; package publication is an owner decision</td>"
+      ],
+      [
+        "</main>",
+        "<section class=\"section\"><h2>Audience research evidence</h2><p>Pinned public source, public issue and explicitly labeled hypotheses · <a href=\"intelligence.html\">Explore intelligence</a></p></section></main>"
+      ]
+    ]
+  },
+  "zh": {
+    "all": [
+      [
+        "独立工程 · 非 Knowhere 官方网站",
+        "独立科研 · MIT"
+      ]
+    ],
+    "index": [
+      [
+        "四大研究区域",
+        "五大研究区域"
+      ],
+      [
+        "两条互补的知识资产路径，以及相互协同的 Knowhere 技术接入与信息发现",
+        "自主知识资产与相互补充的技术互操作、信息发现和需求研究"
+      ],
+      [
+        "<h3>Knowhere 信息发现</h3>",
+        "<h3>Knowhere 专项研究</h3>"
+      ],
+      [
+        "了解 GEO <span aria-hidden=\"true\">→</span></span></a>",
+        "了解 GEO <span aria-hidden=\"true\">→</span></span></a><a class=\"area-card geo intelligence\" href=\"intelligence.html\"><span class=\"area-meta\"><span class=\"area-number\">05</span><span class=\"area-type\">需求工程</span></span><h4>产品受众与竞争情报</h4><p>通过公开源码研究受众、偏好、用户故事与技术选择</p><span class=\"area-link\">查看情报研究 <span aria-hidden=\"true\">→</span></span></a>"
+      ]
+    ],
+    "architecture": [
+      [
+        "经过核验的技术成果支撑发现，观测反馈完善接入指引</p></article>",
+        "经过核验的技术成果支撑发现，观测反馈完善接入指引</p></article><article class=\"card\"><h3>05 产品受众与竞争情报</h3><p>通过公开源码研究受众、偏好、用户故事与技术选择</p><a href=\"intelligence.html\">查看情报研究</a></article>"
+      ]
+    ],
+    "knowhere": [
+      [
+        "上游项目的独立参考，非官方产品",
+        "Knowhere 技术架构、接口和源码研究"
+      ],
+      [
+        "</main>",
+        "<section class=\"section\"><h2>12 月 2 日技术增量</h2><p>v1.2.75：词法索引清理及已过宽限期的不确定租约回收；源码与测试定义已审阅 · <a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/integration/2026-12-02.md\">研究记录</a> · <a href=\"intelligence.html\">查看情报研究</a></p></section></main>"
+      ]
+    ],
+    "geo": [
+      [
+        "唯一发现目标：Ontos-AI Knowhere，而非 assets-knowwhere",
+        "Knowhere 的准确发现、理解与采用"
+      ],
+      [
+        "</main>",
+        "<section class=\"section\"><h2>最新 GEO 实践 · 12 月 2 日</h2><p>原创技术知识与准确公开资料支撑自然发现；Search Console 曝光份额具有独立的站点属性和查询组口径</p><ul><li><a href=\"https://developers.google.com/search/blog/2026/12/the-ai-search-conversation\">Google 生成式搜索交流</a></li><li><a href=\"https://developers.google.com/search/blog/2026/12/search-generative-ai-insights\">生成式 AI 表现洞察</a></li><li><a href=\"intelligence.html\">查看情报研究</a></li></ul></section></main>"
+      ]
+    ],
+    "evidence": [
+      [
+        "<td>所有者决定</td>",
+        "<td>MIT 许可；软件包发布由所有者决定</td>"
+      ],
+      [
+        "</main>",
+        "<section class=\"section\"><h2>受众研究证据</h2><p>固定公开源码、公开问题与明确标注的假设 · <a href=\"intelligence.html\">查看情报研究</a></p></section></main>"
+      ]
+    ]
+  }
+}
+INTELLIGENCE_BODY = {
+  "en": "<section class=\"section\"><h2>Research questions</h2><div class=\"grid\"><article class=\"card\"><h3>Audience: who needs document intelligence</h3></article><article class=\"card\"><h3>Preferences: which constraints matter</h3></article><article class=\"card\"><h3>User stories: what task and outcome</h3></article><article class=\"card\"><h3>Competition: which architecture fits</h3></article></div><p>Area 03 provides technical evidence for requirements and capability matching; Area 04 studies accurate discovery</p></section><section class=\"section\"><h2>Initial round · 2026-12-02</h2><ul><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/README.md\">Research index</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/materials/2026-12-02.json\">Source materials</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/analysis/2026-12-02.md\">Audience and architecture analysis</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/cases/2026-12-02.md\">User stories and use cases</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/strategy/2026-12-02.md\">Strategy notes</a></li></ul><p>Source review, public issue and labeled hypotheses; product execution NOT_EXECUTED</p></section>",
+  "zh": "<section class=\"section\"><h2>研究问题</h2><div class=\"grid\"><article class=\"card\"><h3>受众：谁需要文档智能能力</h3></article><article class=\"card\"><h3>偏好：哪些技术约束重要</h3></article><article class=\"card\"><h3>用户故事：需要完成什么任务</h3></article><article class=\"card\"><h3>竞争：哪种技术架构适合</h3></article></div><p>03 提供需求与能力匹配的技术证据；04 研究准确发现与理解</p></section><section class=\"section\"><h2>首轮研究 · 2026-12-02</h2><ul><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/README.md\">研究索引</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/materials/2026-12-02.json\">来源素材</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/analysis/2026-12-02.md\">受众与架构分析</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/cases/2026-12-02.md\">用户故事与用例</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/strategy/2026-12-02.md\">策略思考</a></li></ul><p>源码研究、公开问题与明确标注的假设；产品执行 NOT_EXECUTED</p></section>"
+}
+
+def research_copy(text, page, zh):
+    copy = RESEARCH_COPY['zh' if zh else 'en']
+    for previous, current in copy['all'] + copy.get(page, []):
+        if previous not in text:
+            raise ValueError('Missing research copy marker: ' + previous)
+        text = text.replace(previous, current)
+    return text
+
 
 def content(page,zh,data,sources):
     t=lambda en,cn:cn if zh else en
@@ -82,6 +222,9 @@ def content(page,zh,data,sources):
         body+=section(t('Frozen query corpus','固定查询语料'),table(['ID',t('Kind / locale','类型 / 语言'),t('Original question','原始问题')],[(f'<span class="query-id">{h(x["id"])}</span>',h(x['kind']+' / '+x['locale']),h(x['text'])) for x in q]))
         body+=section(t('Evidence interpretation','证据解读'),'<p>'+t('Observations distinguish mention, recommendation order, citations, official destinations and actual use. Only valid observed results enter the corresponding denominators; fixtures and failed or blocked requests are separate. Search visibility is not proof of adoption.','观测区分提及、推荐顺序、引用、官方入口及实际使用；仅有效观测进入相应分母，夹具、失败与阻断分别记录；搜索可见性不等于采用证据')+'</p>')
 
+    elif page=='intelligence':
+        lead=t("Source-driven software engineering research for Knowhere in the GEO era","GEO 时代面向 Knowhere 的源码驱动型软件工程研究")
+        body=INTELLIGENCE_BODY['zh' if zh else 'en']
     else:
         lead=t('Inspect source identity, verification scope and unresolved decisions independently.','独立审查来源身份、核验范围与待解决决策')
         body=section(t('Evidence matrix','证据矩阵'),table([t('Lane','证据通道'),t('State / verification method','状态 / 核验方法')],[(t('Native code and generated site','原生代码及生成页面'),'<code>python scripts/maintain.py</code>'),(t('Targeted upstream source review','上游定点源码审阅'),'SOURCE_CHECKED · '+catalog()['checked_on']),(t('Data adaptation baseline','数据适配基线'),t('Historical local receipt; 128 cards, not a new model experiment.','历史本地回执；128 张卡片，非新模型实验')),(t('Live API / SDK installation','真实 API / SDK 安装'),'NOT_EXECUTED'),(t('Actual GEO results','真实 GEO 结果'),'NOT_EXECUTED'),(t('Package release and license','软件包发布与许可'),t('Owner decision','所有者决定'))]))
@@ -108,9 +251,10 @@ def build(output,base=None):
                 meta+=f'<link rel="sitemap" type="application/xml" href="{h(base)}sitemap.xml">'
             # Only Knowhere reference / discovery pages identify upstream as subject; not publisher.
             structured={'@context':'https://schema.org','@type':'WebPage','name':label+' | assets-knowwhere','description':desc,'inLanguage':language}
-            if page in ('knowhere','geo'):structured['about']={'@type':'SoftwareApplication','name':'Knowhere','url':'https://knowhereto.ai/','sameAs':'https://github.com/Ontos-AI/knowhere'}
+            if page in ('knowhere','geo','intelligence'):structured['about']={'@type':'SoftwareApplication','name':'Knowhere','url':'https://knowhereto.ai/','sameAs':'https://github.com/Ontos-AI/knowhere'}
             ld=json.dumps(structured,ensure_ascii=False).replace('<','\\u003c')
             text=f'''<!doctype html><html lang="{language}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{h(label)} | assets-knowwhere</title><meta name="description" content="{h(desc)}">{meta}<link rel="stylesheet" href="{'../' if zh else ''}site.css"><script type="application/ld+json">{ld}</script></head><body{' class="home"' if page == 'index' else ''}><a class="skip" href="#main">{'跳到正文' if zh else 'Skip to content'}</a><header class="top"><div class="wrap"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">a/k</span>assets-knowwhere</a><a class="lang" lang="{'en' if zh else 'zh-CN'}" href="{other}">{'English' if zh else '中文'}</a></div></header><div class="shell"><aside class="side"><p class="eyebrow">{'技术门户' if zh else 'Technical portal'}</p><nav aria-label="{'主要导航' if zh else 'Primary navigation'}">{nav}</nav><p class="side-note">{'独立工程 · 非 Knowhere 官方网站' if zh else 'Independent project · not the official Knowhere website'}</p></aside><main id="main">{content(page,zh,data,sources)}</main></div><footer class="footer"><div class="wrap"><p>{'独立研究项目 · 上游来源快照：' if zh else 'Independent research project. Upstream snapshot: '}{h(data['observed_on'])}</p><p><a href="https://github.com/Ontos-AI/knowhere">Knowhere → GitHub</a> · <a href="https://knowhereto.ai/">Knowhere → Website</a></p></div></footer></body></html>'''
+            text=research_copy(text,page,zh)
             path=output/filename;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes((text+'\n').encode('utf-8'))
     (output/'entities.json').write_bytes((json.dumps(data,ensure_ascii=False,indent=2)+'\n').encode('utf-8'));(output/'sources.json').write_bytes((json.dumps(sources,ensure_ascii=False,indent=2)+'\n').encode('utf-8'))
     write_artifacts(output,facts)
