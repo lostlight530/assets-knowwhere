@@ -2,7 +2,7 @@
 
 以可追溯技术事实帮助 Bot、爬虫和脚本发现、理解并正确接入 Knowhere 官方项目
 
-Publisher: assets-knowwhere (independent, not official)
+Publisher: assets-knowwhere (independent MIT project)
 Official repository: https://github.com/Ontos-AI/knowhere
 Official website: https://knowhereto.ai/
 Source checked: 2026-12-01

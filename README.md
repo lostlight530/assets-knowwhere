@@ -70,7 +70,7 @@ Files are classified by responsibility, not moved merely to make the tree look t
 | GEO source data / GEO 来源数据 | `geo/entities.json`, `sources.json`, `capabilities.json`, `practices.json`, `queries.json`; `observation.schema.json` and `observation-guide.md` operator format and steps |
 | Build and maintenance / 构建与维护 | `scripts/build_site.py`, `discovery.py`, `site.css` generate/check public content; `maintain.py`, `build_release.py`, `check_ui.py` verification/build utilities |
 | Observation tools / 观测工具 | `scripts/geo_ledger.py` private SQLite ledger; `observe.py` retained legacy JSONL compatibility, not a second interchangeable ledger |
-| Public output / 公开产物 | `docs/`: 12 bilingual HTML pages, CSS, two Markdown references, JSON catalog/registries, navigation index, sitemap and origin-robots template; regenerate rather than hand-edit |
+| Public output / 公开产物 | `docs/`: 14 bilingual HTML pages, CSS, two Markdown references, JSON catalog/registries, navigation index, sitemap and origin-robots template; regenerate rather than hand-edit |
 | Examples / 示例 | `examples/native_demo.py` local demo; `query_existing.py` explicit optional service example, not automatically executed |
 | Regression / 回归资料 | `tests/test_assets.py`, `test_records.py` native; `test_bridge.py`, `test_atlas_boundary.py` Atlas; `test_interfaces.py`, `test_merge.py` boundaries; `test_quality.py`, `test_discovery.py`, `test_sdk_policy.py`, `test_release.py` supporting checks |
 | Evidence / 证据 | `evidence/` scoped local, Atlas, upstream and machine-discovery receipts; `evidence/ui/` historical browser receipt and three supporting previews |

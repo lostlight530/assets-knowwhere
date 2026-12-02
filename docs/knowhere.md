@@ -2,7 +2,7 @@
 
 Help bots, crawlers and scripts discover, understand and correctly integrate the official Knowhere project through attributable technical facts
 
-Publisher: assets-knowwhere (independent, not official)
+Publisher: assets-knowwhere (independent MIT project)
 Official repository: https://github.com/Ontos-AI/knowhere
 Official website: https://knowhereto.ai/
 Source checked: 2026-12-01
