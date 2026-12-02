@@ -54,3 +54,7 @@ Use the pinned [capability catalog](../geo/capabilities.json) and [source regist
 - Current Atlas projection is source identity only: no experiment report, checkpoint or execution log. Future measured summaries need independent evidence IDs, report digests, run dates, exact configurations and measured scope / 不混同来源检查与运行证据
 - Missing retrieval is not proof of absence; parsing is not successful training; local lexical replay is not remote retrieval benchmarking / 不扩大指标与结论
 - No automatic credentials, ingestion, publication or backend fallback. An actual external transfer requires rights, destination, permission and quota review / 外部动作不因存在计划或文档自动获准
+
+## Current technical increment / 当前技术增量
+
+[2026-12-02 source delta](../research/integration/2026-12-02.md) covers v1.2.75 lexical cleanup and lease recovery. Area 05 may reference these findings for requirements and lifecycle trade-offs.

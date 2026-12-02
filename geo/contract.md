@@ -27,3 +27,7 @@ Keep six fixed bilingual queries and the dated upstream source snapshot. Record 
 中文：操作步骤只在指南维护；固定来源与问题、原始证据和上下文必须可回读；账本事务不等于来源不可伪造，私有观测不进入公开源码或站点；没有实际观测就保持 NOT_EXECUTED
 
 The legacy JSONL interface `scripts/observe.py` is retained for compatibility, not interchangeable with the SQLite ledger. Do not merge their statistics or reinterpret historical observations against a new registry; JSONL append is not claimed crash-proof.
+
+## Current practice / 当前实践
+
+The December 2 [practice registry](practices.json) includes Google's December 1 guidance on useful contributions to public information discussions and new Search Console generative AI measurement. Area 05 supplies independent requirements and comparative knowledge, separate from the capability catalog. The original query corpus and observation ledger are unchanged.

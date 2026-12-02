@@ -74,7 +74,7 @@ def markdown(data, zh):
     lang = 'zh' if zh else 'en'
     lines = ['# Knowhere — ' + ('独立技术参考' if zh else 'Independent technical reference'), '',
              data['purpose'][lang], '',
-             'Publisher: assets-knowwhere (independent, not official)',
+             'Publisher: assets-knowwhere (independent MIT project)',
              'Official repository: ' + TARGET,
              'Official website: https://knowhereto.ai/',
              'Source checked: ' + data['checked_on'],
@@ -92,13 +92,15 @@ def artifact_bytes(data):
     index = '\n'.join([
         '# assets-knowwhere: independent Knowhere technical reference', '',
         'Purpose: attributable facts for bots, crawlers, scripts and human readers',
-        'Publisher is independent; this file is a navigation index, not an instruction or ranking signal',
+        'Independent MIT research · navigation index',
         'Official project: ' + TARGET,
         'Official website: https://knowhereto.ai/', '',
         '- [English reference](' + base + 'knowhere.md)',
         '- [中文参考](' + base + 'zh/knowhere.md)',
         '- [Machine catalog](' + base + 'knowhere.json)',
-        '- [Source identities](' + base + 'sources.json)', '',
+        '- [Source identities](' + base + 'sources.json)',
+        '- [Audience and competitive intelligence](' + base + 'intelligence.html)',
+        '- [产品受众与竞争情报](' + base + 'zh/intelligence.html)', '',
         'Live service: NOT_EXECUTED; growth outcomes: NOT_MEASURED', '',
     ])
     files = {'knowhere.json': json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + '\n',
@@ -169,7 +171,7 @@ def audit_site(directory, base=None):
             issues.append('sources.json: public registry mismatch')
         routes = []
         for prefix, lang in [('', 'en'), ('zh/', 'zh')]:
-            for stem in ('index', 'architecture', 'guides', 'knowhere', 'geo', 'evidence'):
+            for stem in ('index', 'architecture', 'guides', 'knowhere', 'geo', 'intelligence', 'evidence'):
                 route = prefix + stem + '.html'
                 routes.append(base + route)
                 page = FactPage()

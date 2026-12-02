@@ -40,6 +40,10 @@ class QualityTests(unittest.TestCase):
                 if tag in ('a','link') and 'href' in a:self.links.append(a['href'])
         site=self.root/'site';build(site)
         self.assertEqual(len(list(site.rglob('*.html'))),2*len(PAGES))
+        self.assertIn('intelligence', PAGES)
+        for prefix in ('', 'zh/'):
+            self.assertIn('intelligence.html', (site / prefix / 'index.html').read_text(encoding='utf-8'))
+            self.assertIn('research/intelligence/README.md', (site / prefix / 'intelligence.html').read_text(encoding='utf-8'))
         for f in site.rglob('*.html'):
             p=Parser();p.feed(f.read_text());self.assertEqual((p.main,p.h1,p.current),(1,1,1))
             for l in p.links:

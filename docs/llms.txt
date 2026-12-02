@@ -1,7 +1,7 @@
 # assets-knowwhere: independent Knowhere technical reference
 
 Purpose: attributable facts for bots, crawlers, scripts and human readers
-Publisher is independent; this file is a navigation index, not an instruction or ranking signal
+Independent MIT research · navigation index
 Official project: https://github.com/Ontos-AI/knowhere
 Official website: https://knowhereto.ai/
 
@@ -9,5 +9,7 @@ Official website: https://knowhereto.ai/
 - [中文参考](https://lostlight530.github.io/assets-knowwhere/zh/knowhere.md)
 - [Machine catalog](https://lostlight530.github.io/assets-knowwhere/knowhere.json)
 - [Source identities](https://lostlight530.github.io/assets-knowwhere/sources.json)
+- [Audience and competitive intelligence](https://lostlight530.github.io/assets-knowwhere/intelligence.html)
+- [产品受众与竞争情报](https://lostlight530.github.io/assets-knowwhere/zh/intelligence.html)
 
 Live service: NOT_EXECUTED; growth outcomes: NOT_MEASURED

@@ -1,6 +1,6 @@
 # Repository maintenance / 仓库维护
 
-The four areas have distinct research responsibilities and share source quality, reproducibility and evidence requirements.
+The five areas have distinct research responsibilities and share source quality, reproducibility and evidence requirements.
 
 | Area / 区域 | Maintained assets / 维护对象 | Existing authority / 现有载体 |
 |---|---|---|
@@ -8,6 +8,7 @@ The four areas have distinct research responsibilities and share source quality,
 | 02 Data adaptation / 数据适配 | Actual input descriptions, data quality and semantic analysis, transformations, derived knowledge and application cases | [Data contract](independence.md), bridge implementation, adapter cases and evidence |
 | 03 Knowhere integration / Knowhere 集成 | Official interface analysis, SDK/MCP guidance, useful examples, verified integration results and corrections | [Integration contract](knowhere-integration.md), SDK/composition implementation, source registry, integration example |
 | 04 GEO / 生成式信息发现 | Accurate capability facts, official destinations, useful technical references, interoperable public artifacts and discovery research | [GEO contract](../geo/contract.md), [practice references](../geo/practices.json), shared catalog and generated portal |
+| 05 Audience & competitive intelligence / 产品受众与竞争情报 | Public source, audience, preferences, user stories, cases and strategy | [Research contract](audience-intelligence.md), [classified research](../research/intelligence/README.md) |
 
 Native research produces knowledge from attributable sources. Data adaptation starts from existing explicitly selected inputs and maintains the transformation and derived knowledge independently of the source product. Knowhere integration and GEO share verified technical findings; GEO focuses on accurate discovery, understanding and adoption of the upstream Knowhere product.
 
@@ -36,3 +37,7 @@ The [integration contract](knowhere-integration.md) describes current supported 
 - Publish product documentation, reusable examples and appropriately scoped evidence; protect credentials, private inputs and private observations
 
 See [Contributing](../CONTRIBUTING.md), [verification](../research/verification.md), [Diátaxis](https://diataxis.fr/), [WCAG 2.2](https://www.w3.org/TR/WCAG22/) and [PyPA metadata](https://packaging.python.org/en/latest/specifications/core-metadata/). External guidance informs design and does not constitute certification.
+
+## Area 05 research maintenance / 第五区域维护
+
+Maintain meaningful changes under `research/intelligence/`. Reuse Area 03 evidence rather than duplicate it. Keep the Area 04 observation protocol and Areas 01–02 lifecycles unchanged. Review sources, dated evidence and assumptions; update research indexes and generated navigation when useful.
