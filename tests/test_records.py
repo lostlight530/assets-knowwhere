@@ -25,9 +25,13 @@ class RecordTests(unittest.TestCase):
             self.assertEqual(s.head('notes', 'guide')['generation'], 0)
 
     def test_public_native_materials_lifecycle(self):
-        source = Path(__file__).resolve().parents[1]/'research/native-materials.json'
-        before = source.read_bytes()
-        records = json.loads(before.decode('utf-8'))
+        root = Path(__file__).resolve().parents[1]/'research'
+        sources = [root/'native-materials.json', root/'native/materials/2026-12-01.json',
+                   root/'native/materials/2026-12-02.json']
+        before = {source: source.read_bytes() for source in sources}
+        records = []
+        for raw in before.values():
+            records.extend(json.loads(raw.decode('utf-8')))
         self.assertIsInstance(records, list)
         self.assertTrue(records)
         self.assertEqual(len(records), len({r['asset_id'] for r in records}))
@@ -52,4 +56,4 @@ class RecordTests(unittest.TestCase):
             self.assertEqual(store.audit(ns)['status'], 'PASS')
             self.assertEqual(store.audit(ns)['revisions'], len(records))
             self.assertEqual(store.audit(ns)['active'], 0)
-        self.assertEqual(source.read_bytes(), before)
+        self.assertEqual({source: source.read_bytes() for source in sources}, before)

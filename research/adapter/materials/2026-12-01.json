@@ -1,0 +1,16 @@
+{
+  "round": "2026-12-01",
+  "recorded_on": "2026-12-02",
+  "source": "SPDX License List",
+  "release": "3.26.0",
+  "release_date": "2024-12-30T00:00:00Z",
+  "source_url": "https://github.com/spdx/license-list-data/blob/8a04f0303d95c4f932210b118588c662665bd383/json/licenses.json",
+  "git_commit": "8a04f0303d95c4f932210b118588c662665bd383",
+  "git_blob": "541444700ed26549e651f85da5523b0037ba7ab7",
+  "retrieved_utf8_sha256": "1a220bf78a5e9de811e1f45efba0bdf0f72454ac05ef84c035e2dbb540496d80",
+  "input_type": "JSON",
+  "record_kind": "license",
+  "array_key": "licenses",
+  "identifier_field": "licenseId",
+  "scope": "Public source metadata research; not supported by the existing Model Atlas CSV adapter"
+}

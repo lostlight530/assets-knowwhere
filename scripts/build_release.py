@@ -15,6 +15,18 @@ PACKAGE_FILES = tuple('knowledge_assets/' + n for n in (
     'composition.py', 'sdk.py', 'records.py', 'bridge.py', 'atlas_cli.py'))
 SOURCE_FILES = PACKAGE_FILES + (
     'README.md', 'AGENTS.md', 'contracts/runtime.md', 'contracts/maintenance.md',
+    'research/adapter/analysis/2026-12-01.md',
+    'research/adapter/analysis/2026-12-02.md',
+    'research/adapter/cases/2026-12-01.md',
+    'research/adapter/cases/2026-12-02.md',
+    'research/adapter/materials/2026-12-01.json',
+    'research/adapter/materials/2026-12-02.json',
+    'research/native/analysis/2026-12-01.md',
+    'research/native/analysis/2026-12-02.md',
+    'research/native/cases/2026-12-01.md',
+    'research/native/cases/2026-12-02.md',
+    'research/native/materials/2026-12-01.json',
+    'research/native/materials/2026-12-02.json',
     'research/verification.md', 'research/native-materials.json', 'contracts/knowhere-integration.md', 'contracts/independence.md', 'research/architecture.md', '.github/workflows/verify.yml', 'pyproject.toml', '.gitignore',
     'scripts/build_site.py', 'scripts/maintain.py', 'scripts/observe.py',
     'scripts/build_release.py', 'examples/native_demo.py', 'examples/query_existing.py',

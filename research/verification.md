@@ -30,6 +30,15 @@ This index identifies material and executable case definitions; it does not reru
 
 中文：索引只定位已有示例、夹具和历史实测，不刷新运行状态；后续素材与案例持续维护，保留原始输入身份、失败和未知
 
+## New native and adapter research cases / 新增原生与适配研究案例
+
+| Round | 01 source-based case | 02 actual data case |
+|---|---|---|
+| 2026-12-01 | [Native case](native/cases/2026-12-01.md) · SOURCE_CHECKED | [SPDX projection](adapter/cases/2026-12-01.md) · LOCAL_VERIFIED (standalone analysis) |
+| 2026-12-02 | [Native case](native/cases/2026-12-02.md) · SOURCE_CHECKED | [SPDX projection](adapter/cases/2026-12-02.md) · LOCAL_VERIFIED (standalone analysis) |
+
+Both rounds were recorded on 2026-12-02. The native materials are also explicit inputs to the existing disposable-store regression. No SKOS reasoner, DCAT implementation, JSON adapter, persistent corpus or new model experiment is asserted. See the [classified research index](architecture.md#classified-research-increments--分类研究增量).
+
 ## Knowhere integration and GEO case index / Knowhere 集成与 GEO 案例索引
 
 | Case / 案例 | Existing source / 现有载体 | Evidence / 证据 |
