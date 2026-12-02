@@ -62,6 +62,40 @@ class BridgeTests(unittest.TestCase):
         with self.assertRaises(BridgeError):
             query(self.store,"other","Wide ResNet")
 
+    def test_label_only_change_preserves_text_identity(self):
+        from knowledge_assets.assets import AssetStore
+        from knowledge_assets.bridge import prepare_native
+
+        paths = [self.atlas/'catalog'/name for name in ('model_catalog.csv', 'source_audit.csv')]
+        before = [p.read_bytes() for p in paths]
+        first = self.bundle('v1')
+        second = self.bundle('v2', 'next')
+        self.assertNotEqual(first['release_id'], second['release_id'])
+        self.assertEqual(first['source_files'], second['source_files'])
+        self.assertEqual(first['documents'], second['documents'])
+        self.assertEqual((self.root/'bundle/MLDL-048.md').read_bytes(),
+                         (self.root/'next/MLDL-048.md').read_bytes())
+        native = AssetStore(self.root/'native.sqlite')
+        ns, entry = 'atlas', 'MLDL-048'
+        a = prepare_native(self.root/'bundle', native, ns, [entry])['documents'][0]
+        b = prepare_native(self.root/'next', native, ns, [entry])['documents'][0]
+        self.assertNotEqual(a['revision'], b['revision'])
+        self.assertEqual(a['document_sha256'], b['document_sha256'])
+        old = native.read(ns, entry, a['revision'])
+        new = native.read(ns, entry, b['revision'])
+        self.assertEqual(old['citation']['content_sha256'], new['citation']['content_sha256'])
+        self.assertNotEqual(old['source'], new['source'])
+        self.assertEqual(native.head(ns, entry)['generation'], 0)
+        native.activate(ns, entry, a['revision'], expected_generation=0)
+        native.activate(ns, entry, b['revision'], expected_generation=1)
+        self.assertEqual(native.read(ns, entry, a['revision']), old)
+        publish(self.root/'bundle', self.store, ns)
+        publish(self.root/'next', self.store, ns)
+        self.assertEqual(query(self.store, ns, 'Wide ResNet')[0]['release_id'], second['release_id'])
+        self.assertEqual(query(self.store, ns, 'Wide ResNet', first['release_id'])[0]['release_id'],
+                         first['release_id'])
+        self.assertEqual([p.read_bytes() for p in paths], before)
+
     def test_multiple_namespaces_remain_independent(self):
         a=self.bundle()
         publish(self.root/"bundle",self.store,"atlas-a")

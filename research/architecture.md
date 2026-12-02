@@ -35,6 +35,20 @@ The native runtime and Atlas adapter are independently maintained local capabili
 
 The audience includes bots, crawlers, scripts and their maintainers. Source-aligned machine artifacts, correcting relevant integration friction and preparing useful upstream contributions are in scope, not only mention measurement. Publishing or changing upstream still needs separate approval. The native asset software remains independent.
 
+## Native materials and adapter research / 原生素材与适配器研究
+
+The [public native records](native-materials.json) are a separate research corpus rather than a mirror of contracts or Model Atlas. Initial references were reviewed on 2026-12-02: [SQLite transactions](https://www.sqlite.org/lang_transaction.html), [backup facilities](https://www.sqlite.org/backup.html), [W3C PROV-DM](https://www.w3.org/TR/2013/REC-prov-dm-20130430/), [FAIR principles](https://www.gofair.foundation/fair-principles), [DataCite versioning](https://support.datacite.org/docs/versioning) and [path-continuity repair](https://github.com/lostlight530/assets-knowwhere/pull/5). These references inform design, not compliance or claims of backup support.
+
+| Research object | Design implication | Existing boundary |
+|---|---|---|
+| Resource, version and text identity | Track topic, full revision and text digest separately | Canonical body hash includes source; no global PID resolver |
+| Provenance | Distinguish input, transformation, derived object and responsibility | Source is asserted; separate evidence records verification scope |
+| Accessible, reusable knowledge | Identifiable records and explicit readback support reuse without mandatory disclosure | Namespace is not an ACL; no FAIR assessment |
+| Transactions and recovery | Separate snapshot semantics, cross-operation CAS and restoration | Local SQLite; no built-in backup/restore workflow |
+| Adapter transformation | Bundle identity can change when document bytes stay identical | Explicit entries and source URNs; no reverse writes |
+
+中文：原生素材独立于 Atlas 和合同正文；来源事实、设计推论与能力边界分开，引用规范不等于认证；适配器研究数据转换、身份和回放，不维护模型研究或源数据
+
 ## Upstream comparison / 上游对照
 
 Pinned comparison baseline: [Ontos-AI/knowhere @ 4cdf625c](https://github.com/Ontos-AI/knowhere/tree/4cdf625cc0905cf6b1c17801db685a8e978fda1a). The dated source-review scope lives in [sources.json](../geo/sources.json), not in a second architecture snapshot. This table explains local design differences; it is not production verification.

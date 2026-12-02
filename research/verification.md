@@ -20,11 +20,13 @@ The native store is single-host SQLite with lexical overlap retrieval. A digest 
 
 | Case / 案例 | Source and evidence / 来源与证据 | Interpretation / 结论边界 |
 |---|---|---|
+| Public native knowledge records / 公开原生知识素材 | [native-materials.json](native-materials.json), [test_records.py](../tests/test_records.py) | Original source-attributed synthesis; disposable-store regression checks preparation, idempotence, activation, scoped retrieval, archive and audit; not private inventory or a historical receipt |
 | Native lifecycle illustration / 原生生命周期示例 | [native_demo.py](../examples/native_demo.py); literal example text and a caller-selected local database | Illustrative preparation, activation, search and projection; not a private knowledge corpus or a new execution receipt |
 | Atlas adapter boundary fixtures / 适配器边界夹具 | [test_bridge.py](../tests/test_bridge.py), [test_atlas_boundary.py](../tests/test_atlas_boundary.py) | Synthetic CSV inputs covering deterministic projection, restricted fields, identities and failure paths; not real-source research verification |
+| Label-only version change / 仅标签变化的版本案例 | [test_bridge.py](../tests/test_bridge.py) | Synthetic one-card case: bundle identity and native source revision change while document and text digests stay equal; explicit activation and historical readback remain separate; not a model experiment |
 | Local Atlas interoperability / 本地 Atlas 互操作 | [atlas-local-recheck.json](../evidence/atlas-local-recheck.json) | Historical receipt records two input digests, 128 exported/prepared cards, idempotent preparation and historical readback; no input CSVs, cards or database shipped, no remote calls |
 
-This index identifies existing material; it does not rerun it or make it current. Maintain these cases under the [living maintenance contract](../contracts/maintenance.md#living-native-materials-and-adapter-cases--原生知识素材与适配器案例持续维护). A future case needs its own inputs, observation and limits before it can support an execution claim. Private material and concrete internal SOP remain outside the public case description.
+This index identifies material and executable case definitions; it does not rerun tests or refresh historical receipts. Current execution is established by the corresponding CI or local run at its actual source identity. Maintain these cases under the [living maintenance contract](../contracts/maintenance.md#living-native-materials-and-adapter-cases--原生知识素材与适配器案例持续维护). A future case needs its own inputs, observation and limits before it can support an execution claim. Private material and concrete internal SOP remain outside the public case description.
 
 中文：索引只定位已有示例、夹具和历史实测，不刷新运行状态；后续素材与案例持续维护，失败和未知保留，公开案例不携带私有正文或具体内部 SOP
 

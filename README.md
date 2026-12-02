@@ -5,7 +5,7 @@
 
 A local, standard-library Python runtime for immutable knowledge revisions, guarded activation, scoped lexical retrieval and historical citations. Optional Knowhere integration and an attributable technical discovery surface for bots, crawlers and scripts. The GEO goal is correct discovery and adoption of Knowhere; observation is feedback, not growth itself. Independent implementation, not an official Ontos-AI product.
 
-`assets-knowwhere` is the project, distribution and canonical CLI name; `knowledge_assets` is the Python import. `Knowhere` is the upstream product and the sole GEO target. Model Atlas is an optional read-only CSV adapter, not a required dataset or a second project.
+`assets-knowwhere` is the project, distribution and canonical CLI name; `knowledge_assets` is the Python import. `Knowhere` is the upstream product and the sole GEO target. Model Atlas is a separate research software product; only its optional read-only CSV adapter belongs here, and no Atlas dataset is required by the native runtime.
 
 ## Start / 快速开始
 
@@ -39,7 +39,7 @@ For the native store, `prepare` and `atlas prepare-native` are the only CLI oper
 
 - **Portal:** [English](docs/index.html) · [中文](docs/zh/index.html)
 - **Contracts:** [Runtime](contracts/runtime.md) · [Independence](contracts/independence.md) · [Knowhere integration](contracts/knowhere-integration.md) · [Maintenance](contracts/maintenance.md)
-- **Research:** [Architecture and scope](research/architecture.md)
+- **Research:** [Architecture and scope](research/architecture.md) · [Public native knowledge records](research/native-materials.json) · [Local case index](research/verification.md#native-and-adapter-case-index--原生与适配器案例索引)
 - **GEO:** [Contract](geo/contract.md) · [Observation guide](geo/observation-guide.md) · [Source registry](geo/sources.json)
 - **Bots and scripts:** [JSON](docs/knowhere.json) · [English Markdown](docs/knowhere.md) · [中文 Markdown](docs/zh/knowhere.md) · [Capability source](geo/capabilities.json) · [Public practice references](geo/practices.json)
 - **Quality:** [Evidence and limits](research/verification.md) · [Contributing](CONTRIBUTING.md) · [Agent guidance](AGENTS.md)
@@ -50,7 +50,9 @@ The native runtime and Model Atlas adapter have separate active specifications: 
 
 Our native knowledge materials, design analysis and adapter cases remain actively maintained beyond this merge, under the [living maintenance contract](contracts/maintenance.md#living-native-materials-and-adapter-cases--原生知识素材与适配器案例持续维护). They are not a frozen handoff, an embedded private corpus or authority to modify Atlas source data.
 
-中文：自身原生知识素材、分析与适配器案例持续维护，不因合并而封版；具体维护责任、案例状态和隐私边界统一见维护合同
+Public native records are independently authored research materials in the existing four-field record format, with primary sources and local design implications. They are separate from the historical 128-card Atlas projection. Regression exercises them in a disposable store; installation and normal operation do not ingest them. Adapter growth means transformation, compatibility and replay cases, not Atlas model counts.
+
+中文：公开原生知识采用现有四字段格式，独立于历史 128 卡基线；回归使用临时库，不自动导入真实知识库；适配器增长的是转换、兼容与回放案例，而非 Atlas 模型数量
 
 ## Repository map / 全仓分类
 
@@ -60,7 +62,7 @@ Files are classified by responsibility, not moved merely to make the tree look t
 |---|---|
 | Entry and collaboration / 入口与协作 | `README.md` navigation; `AGENTS.md` agent boundaries; `CONTRIBUTING.md` contributor workflow |
 | Four module contracts / 四模块契约 | `contracts/runtime.md` native; `contracts/independence.md` Atlas adapter; `contracts/knowhere-integration.md` remote interoperability; `geo/contract.md` GEO/portal |
-| Cross-module design / 跨模块设计 | `research/architecture.md` module map, scope and design rationale; `contracts/maintenance.md` maintenance ownership; `research/verification.md` evidence index and limits |
+| Cross-module design / 跨模块设计 | `research/architecture.md` module map, scope and design rationale; `contracts/maintenance.md` maintenance ownership; `research/verification.md` evidence index and limits; `research/native-materials.json` public native records |
 | Native implementation / 原生实现 | `knowledge_assets/assets.py`, `records.py`, `asset_cli.py` |
 | Optional boundaries / 可选边界 | `knowledge_assets/bridge.py`, `atlas_cli.py` for Atlas; `composition.py`, `sdk.py` for Knowhere; `__init__.py`, `__main__.py` package entry points |
 | GEO source data / GEO 来源数据 | `geo/entities.json`, `sources.json`, `capabilities.json`, `practices.json`, `queries.json`; `observation.schema.json` and `observation-guide.md` operator format and steps |
