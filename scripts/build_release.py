@@ -14,6 +14,14 @@ PACKAGE_FILES = tuple('knowledge_assets/' + n for n in (
     '__init__.py', '__main__.py', 'assets.py', 'asset_cli.py',
     'composition.py', 'sdk.py', 'records.py', 'bridge.py', 'atlas_cli.py'))
 SOURCE_FILES = PACKAGE_FILES + (
+    'LICENSE',
+    'contracts/audience-intelligence.md',
+    'research/integration/2026-12-02.md',
+    'research/intelligence/README.md',
+    'research/intelligence/materials/2026-12-02.json',
+    'research/intelligence/analysis/2026-12-02.md',
+    'research/intelligence/cases/2026-12-02.md',
+    'research/intelligence/strategy/2026-12-02.md',
     'README.md', 'AGENTS.md', 'contracts/runtime.md', 'contracts/maintenance.md',
     'research/adapter/analysis/2026-12-01.md',
     'research/adapter/analysis/2026-12-02.md',
@@ -71,8 +79,9 @@ def artifacts():
                 f'Version: {VERSION}\nSummary: Local versioned knowledge assets and explicit optional Knowhere integration\n'
                 'Requires-Python: >=3.10\nProvides-Extra: knowhere\n'
                 'Requires-Dist: knowhere-python-sdk==2.2.1; extra == "knowhere"\n'
-                'Description-Content-Type: text/markdown\n\n').encode() + source['README.md']
+                'License: MIT\nDescription-Content-Type: text/markdown\n\n').encode() + source['README.md']
     wheel[meta + '/METADATA'] = metadata
+    wheel[meta + '/LICENSE'] = source['LICENSE']
     wheel[meta + '/WHEEL'] = b'Wheel-Version: 1.0\nGenerator: stdlib-release-builder\nRoot-Is-Purelib: true\nTag: py3-none-any\n'
     wheel[meta + '/entry_points.txt'] = b'[console_scripts]\nassets-knowwhere = knowledge_assets.asset_cli:main\nknowhere-assets = knowledge_assets.asset_cli:main\n'
     record = io.StringIO(newline='')

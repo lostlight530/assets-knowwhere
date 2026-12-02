@@ -1,6 +1,6 @@
 # Architecture research / 架构研究
 
-## Our four modules / 自身四模块
+## Our five research areas / 五大研究区域
 
 | Area / 区域 | Implementation | Active contract |
 |---|---|---|
@@ -8,8 +8,9 @@
 | 02 Data adaptation / 数据适配 | `bridge.py`, `atlas_cli.py` | [Current two-CSV contract and independence](../contracts/independence.md) |
 | 03 Knowhere integration / Knowhere 集成 | `composition.py`, `sdk.py`, optional `sdk_plan` | [Explicit remote boundary](../contracts/knowhere-integration.md) |
 | 04 GEO and bilingual portal / GEO 与中英门户 | `geo/`, discovery/site scripts, `docs/` | [Discovery contract](../geo/contract.md) |
+| 05 Audience & competitive intelligence / 产品受众与竞争情报 | `research/intelligence/` | [Research contract](../contracts/audience-intelligence.md) |
 
-Native SQLite revisions and Atlas replay releases are separate identity and storage systems. The adapter can prepare selected cards through the generic record interface, but it neither activates them nor becomes a dependency of the native domain. The offline `sdk_plan` is an optional interoperability surface within the bridge module, not permission to call a remote service. Shared maintenance rules constrain all four modules without merging their data or responsibilities.
+Native SQLite revisions and Atlas replay releases are separate identity and storage systems. The adapter can prepare selected cards through the generic record interface, but it neither activates them nor becomes a dependency of the native domain. The offline `sdk_plan` is an optional interoperability surface within the bridge module, not permission to call a remote service. Shared maintenance rules constrain all five research areas without merging their data or responsibilities.
 
 中文：原生资产版本不等于 Atlas 回放包版本，回放当前指针不等于 SQLite 激活指针；适配器只通过通用输入边界准备所选卡片；代码文件包含可选能力，不代表各模块共享发布权、证据或维护归属
 
@@ -21,12 +22,13 @@ Native SQLite revisions and Atlas replay releases are separate identity and stor
 | Data adaptation / 数据适配 | Existing explicitly selected structured data, its schema and provenance | Data descriptions, transformation and quality analysis, derived knowledge, compatibility and application cases |
 | Knowhere integration / Knowhere 集成 | Official source, SDK and protocol interfaces, actual integration evidence | Technical analysis, examples, interoperability and documented solutions to adoption barriers |
 | Knowhere GEO / 生成式信息发现 | Verified capabilities, integration findings, official destinations and public discovery guidance | Useful technical references, machine-readable facts and evidence of discovery and adoption where available |
+| Audience & competitive intelligence / 产品受众与竞争情报 | Public source, public requirements and selected competitor implementations | Audience, preference, user stories, cases and strategic analysis |
 
 The first two areas are independent and complementary: native research produces knowledge; adaptation turns existing data into usable knowledge. The current implemented adapter accepts the explicit Model Atlas two-CSV contract. Additional formats require their own implementation and validation. The full Model Atlas product retains its source data, research and release governance.
 
 Integration and GEO are complementary: technical usability supplies material for discoverability, while observed gaps in discovery or understanding can identify integration needs. Knowhere is the sole GEO target. Search visibility, citations, actual use and ecosystem feedback are different outcomes; their relationship requires evidence rather than an assumed network effect.
 
-中文：01 从知识研究出发形成独立资产；02 从已有数据出发形成适配、派生知识及应用案例；当前双 CSV 接口不等于通用格式支持；03 提供 Knowhere 接入能力和真实技术材料，04 以 GEO 为主研究准确发现、理解、引用及采用；工程治理贯穿四块
+中文：01 从知识研究出发形成独立资产；02 从已有数据出发形成适配、派生知识及应用案例；当前双 CSV 接口不等于通用格式支持；03 提供 Knowhere 接入能力和真实技术材料，04 以 GEO 为主研究准确发现、理解、引用及采用；05 以技术证据支撑受众、需求与竞争情报；工程治理贯穿五块
 
 ## Native materials and adapter research / 原生素材与适配器研究
 
@@ -84,3 +86,7 @@ The [case index](verification.md) distinguishes independently authored material,
 `geo/capabilities.json` owns bilingual facts and pitfalls; `geo/sources.json` binds cited paths to commits and blobs. `scripts/discovery.py` renders the same facts to HTML, Markdown and JSON and checks public artifact consistency, static fact/source semantics and routes offline. CSS visibility and live acceptance are separate. The site generator adds the independent publisher's own canonicals, language alternates and sitemap. At a project subpath it supplies only `robots-template.txt`; effective policy belongs at the origin `/robots.txt` and requires owner review. Knowhere is the subject, not this site's publisher. Optional llms.txt is navigation, not an instruction channel or guaranteed search signal.
 
 Accurate capability descriptions, useful integration paths and discoverable official destinations are the public outputs of GEO. Native records, adapter releases, remote SDK responses and discovery observations retain separate evidence identities.
+
+## Requirements traceability / 需求追溯
+
+Area 05 studies actors, tasks, constraints, alternatives and required capabilities. Area 03 provides implementation and interface evidence; Area 04 studies accurate public discovery. This is a research relationship, not a runtime dependency. [Area 05 index](intelligence/README.md) · [December 2 source delta](integration/2026-12-02.md).

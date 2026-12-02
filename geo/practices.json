@@ -1,6 +1,6 @@
 {
   "schema": "knowhere-discovery-practices/v1",
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "authority": "Platform guidance and research references, not a universal GEO standard or growth receipt",
   "sources": [
     {
@@ -38,6 +38,18 @@
       "url": "https://arxiv.org/html/2607.14035v1",
       "kind": "RESEARCH_PREPRINT",
       "application": "Separate discovery, retrieval, citation and outcomes; use repetitions, controls and human validation; not platform policy"
+    },
+    {
+      "id": "google-ai-conversation",
+      "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "2026-12-01: useful original contributions to public information discussions, with ordinary search fundamentals"
+    },
+    {
+      "id": "google-ai-insights",
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "2026-12-01: impression share is property/query-group specific, distinct from adoption and product use; no property data collected"
     }
   ],
   "runtime": "No external platform operations, paid calls or scheduler installed"

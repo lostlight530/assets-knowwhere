@@ -1,0 +1,66 @@
+{
+  "recorded_on": "2026-12-02",
+  "area": "05",
+  "scope": "Selected public documentation and implementation excerpts",
+  "sources": [
+    {
+      "repo": "Ontos-AI/knowhere",
+      "commit": "8fccc9d363e5511769c4b9d110c9920dccadf69f",
+      "path": "README.md",
+      "blob": "2f4726d616e2c1c94951098154b7bba48ed50aa8",
+      "status": "DOCUMENTED",
+      "finding": "Document memory, progressive ingestion, hierarchy-aware retrieval",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/8fccc9d363e5511769c4b9d110c9920dccadf69f/README.md"
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "commit": "9ca9f90a49461d9d5a3759bde0c4871c80a04176",
+      "path": "internal/service/nlp/retrieval.go",
+      "blob": "8069513cf9bd2db24fb9570540ad192aa74d30f6",
+      "status": "SOURCE_CHECKED",
+      "finding": "RetrievalRequest exposes scope, embedding/rerank models and vector-only mode; inspected lines 1–150",
+      "url": "https://github.com/infiniflow/ragflow/blob/9ca9f90a49461d9d5a3759bde0c4871c80a04176/internal/service/nlp/retrieval.go"
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "commit": "a42ef86cf9a92406685607ace87eb953891b1d16",
+      "path": "mineru/doclib/locators.py",
+      "blob": "f287a3c80e2cb940701a3ea8edc917bbe5bf892b",
+      "status": "SOURCE_CHECKED",
+      "finding": "ContentCursor encodes document, tier, page, block and character",
+      "url": "https://github.com/opendatalab/MinerU/blob/a42ef86cf9a92406685607ace87eb953891b1d16/mineru/doclib/locators.py"
+    },
+    {
+      "repo": "Unstructured-IO/unstructured",
+      "commit": "10bfe4515fd5439dcbbebca4f17e6e8f52420fc9",
+      "path": "unstructured/partition/auto.py",
+      "blob": "8cf52298d4277ac7b7880a6e7df4f4b63ff1e6a5",
+      "status": "SOURCE_CHECKED",
+      "finding": "Automatic file-type detection and partition interface; selected excerpt",
+      "url": "https://github.com/Unstructured-IO/unstructured/blob/10bfe4515fd5439dcbbebca4f17e6e8f52420fc9/unstructured/partition/auto.py"
+    },
+    {
+      "repo": "Unstructured-IO/unstructured",
+      "commit": "10bfe4515fd5439dcbbebca4f17e6e8f52420fc9",
+      "path": "unstructured/chunking/basic.py",
+      "blob": "8cb9da99303d23557ea38d5d0965a6ed3a1f780a",
+      "status": "SOURCE_CHECKED",
+      "finding": "Sequential element chunking, length/overlap controls and optional original-element metadata; selected excerpt",
+      "url": "https://github.com/Unstructured-IO/unstructured/blob/10bfe4515fd5439dcbbebca4f17e6e8f52420fc9/unstructured/chunking/basic.py"
+    }
+  ],
+  "public_requirements": [
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/issues/418",
+      "kind": "PUBLIC_ENGINEERING_ISSUE",
+      "finding": "Historical report of mismatch between file-format admission and documented worker support"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/issues/418#issuecomment-7034245116",
+      "kind": "PUBLIC_STATIC_SOURCE_REVIEW",
+      "finding": "Later review records removal of JSON route and adapter at a distinct snapshot"
+    }
+  ],
+  "integration_delta": "../../integration/2026-12-02.md",
+  "live_product_execution": "NOT_EXECUTED"
+}

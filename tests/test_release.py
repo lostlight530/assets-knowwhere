@@ -36,6 +36,8 @@ class ReleaseTests(unittest.TestCase):
         with zipfile.ZipFile(io.BytesIO(outputs['assets_knowwhere-0.1.0-py3-none-any.whl'])) as z:
             metadata = z.read('assets_knowwhere-0.1.0.dist-info/METADATA').decode()
             self.assertIn('\nName: assets-knowwhere\n', metadata)
+            self.assertIn('\nLicense: MIT\n', metadata)
+            self.assertIn(b'MIT License', z.read('assets_knowwhere-0.1.0.dist-info/LICENSE'))
             entries = z.read('assets_knowwhere-0.1.0.dist-info/entry_points.txt').decode().splitlines()
             self.assertIn('assets-knowwhere = knowledge_assets.asset_cli:main', entries)
             self.assertIn('knowhere-assets = knowledge_assets.asset_cli:main', entries)

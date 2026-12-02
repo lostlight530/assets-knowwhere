@@ -1,6 +1,6 @@
 # Contributing / 贡献指引
 
-This independent project is not the official Knowhere product. Contributions may improve knowledge materials, data-adaptation analysis, integration examples, discovery references or software behavior. Start from a concrete contribution and its supporting evidence. Use the [repository map](README.md#repository-map--全仓分类), [agent boundaries](AGENTS.md) and [maintenance responsibilities](contracts/maintenance.md); module contracts own detailed requirements.
+Contributions to this MIT-licensed independent project may improve knowledge materials, data-adaptation analysis, integration examples, discovery references, audience and competitive research or software behavior. Start from a concrete contribution and its supporting evidence. Use the [repository map](README.md#repository-map--全仓分类), [agent boundaries](AGENTS.md) and [maintenance responsibilities](contracts/maintenance.md); module contracts own detailed requirements.
 
 - Documentation: edit the maintained source, merge repeated explanations, check local links and affected checksum entries. Do not invent new test receipts
 - Behavior: add meaningful positive/negative regression and run `python scripts/maintain.py`
