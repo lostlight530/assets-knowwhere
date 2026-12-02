@@ -2,17 +2,19 @@
 
 **Target: Ontos-AI/knowhere, not the downstream project `assets-knowwhere`.**
 
-## Purpose before observation / 先促进采用，观测用于反馈
+## Purpose and technical foundation / 目标与技术基础
 
-Help bots, crawlers and scripts discover the official Knowhere project, understand source-backed capabilities and choose a correct integration path. Useful technical facts, reduced integration friction, interoperable artifacts and reviewed contribution opportunities are the work. Observation diagnoses gaps; collecting it is not growth itself.
+GEO (Generative Engine Optimization) improves accurate discovery, understanding and adoption of Knowhere in relevant technical contexts. Useful source-attributed facts, official destinations and practical integration guidance are the primary public assets. [Knowhere integration](../contracts/knowhere-integration.md) supplies technical findings and application cases; discovery observations can identify information and adoption barriers.
 
-Machine artifacts and visible pages share `capabilities.json` facts and pinned sources. No hidden recommendations, prompt injection, cloaking, forced redirects, fabricated popularity or official impersonation. Canonicals identify our original reference pages; links identify the upstream owner.
+The web-facing surface complements conventional search and information retrieval, entity identification, software ecosystem distribution and developer experience. Accurate references may support citation and knowledge diffusion; actual network effects or causal adoption improvement require independent evidence. Search discovery, crawling, indexing, retrieval, citation, training, clicks and actual use are distinct.
 
-See [current public practice references](practices.json). Platform guidance and research are not one universal GEO standard. llms.txt is optional navigation and is not required by Google Search. Crawling, indexing, retrieval, citation, training and adoption are separate outcomes. The original six questions remain sentinel checks, not a full research benchmark.
+Machine artifacts and visible pages share `capabilities.json` facts and pinned sources. Canonicals identify our independent reference pages; links identify upstream ownership. Content is descriptive and useful, with no hidden recommendations, cloaking, fabricated popularity or official impersonation. [Public practice references](practices.json) distinguish platform guidance and research. llms.txt is optional navigation, not a required Google Search mechanism.
+
+中文：以 GEO 为主研究 Knowhere 的准确发现、理解、引用与采用，真实接入知识支撑公开技术资料；与搜索、实体发现、生态分发及知识传播相互补充；网络效应及采用增长须由真实证据验证
 
 Primary: official repository, website and documentation. Target ecosystem: official Python/Node SDK repositories and package entries, self-hosted repository and Dashboard. Organization and HipoHipo are contextual references only. Thirteen registry entries: three primary, six ecosystem, one owner, three related. Only the first two scopes count as official target destinations.
 
-目标是提高 Knowhere 在相关技术问题中的准确发现、正确理解与官方入口识别；下游软件、Model Atlas、HipoHipo 不计为目标；不得冒充官方、虚构推荐或刷量；不自动提交索引、部署、抓取或访问以制造指标；
+唯一目标为 Knowhere；下游软件、Model Atlas、HipoHipo 不计入目标；官方入口与背景入口分别归类
 
 Keep six fixed bilingual queries and the dated upstream source snapshot. Record actual observations separately by query, engine, model, locale, region, mode, session freshness and date; preserve evidence hash. Mention, first recommendation, exact primary destination, target ecosystem destination, click and adoption are distinct. Rates use valid OBSERVED rows only; failures/blocks separate. Related links do not count. No traffic or adoption inference. No observation = NOT_EXECUTED. An offline fixture is not an observation.
 
