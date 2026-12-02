@@ -46,6 +46,12 @@ Preparation is per-card, not one all-or-nothing batch: failure can leave earlier
 
 中文：准备入库与激活必须分开，原生内容版本与适配器发布包身份必须分开；批量准备中途失败不能假定零写入，也不能自动删除已经准备的版本
 
+## Increment identity / 增量身份
+
+A label-only change can produce a different bundle `release_id` without changing projected document bytes. Preparing that document in the same native namespace changes its source URN and full native revision; its text digest may stay identical. Count a new logical asset, changed text, changed release identity and changed source metadata separately. Retain historical references; do not count re-export or re-preparation as new model knowledge. See the fixture in [test_bridge.py](../tests/test_bridge.py) and [case index](../research/verification.md).
+
+中文：仅版本标签变化可改变回放包身份和原生来源 URN，从而改变完整版本摘要，但正文摘要可保持相同；逻辑资产、正文变化、来源变化及包身份分别统计；不把重复导出计为新增模型知识，保留历史引用
+
 ## Maintenance and recovery / 维护与恢复
 
 Keep approved input identities, validated bundles and retained local release directories according to the operator's retention policy; private source CSVs remain with their owner. No automatic upstream sync, reverse projection, history purge or retention schedule is implemented. If publication is interrupted, inspect the `.publish-lock`, retained releases and current pointer before deciding recovery; do not blindly remove a lock or invent an automatic repair guarantee.

@@ -1,0 +1,38 @@
+[
+  {
+    "asset_id": "data-version-identity",
+    "title": "Resource identity and version identity / 资源与版本身份",
+    "text": "DataCite distinguishes a resource from versioned instances and recommends relating major versions explicitly; minor changes can be represented by metadata updates. Here a logical asset, full revision and text digest answer different questions. A changed revision need not mean changed knowledge text. The native digest is not a DOI.\nDataCite 区分资源与版本实例，以显式关系关联主要版本；较小变化可更新元数据；本仓区分逻辑资产、不可变版本和正文摘要；本地摘要不是 DOI",
+    "source": "https://support.datacite.org/docs/versioning"
+  },
+  {
+    "asset_id": "fair-metadata",
+    "title": "FAIR metadata and controlled access / 可发现元数据与受控访问",
+    "text": "FAIR emphasizes identifiable, searchable metadata, reusable descriptions and documented provenance. Access may require authorization. Stable local identities and scoped citations support reuse without mandatory public disclosure. The native interface is not a globally resolved identifier or a FAIR assessment.\nFAIR 强调可标识、可检索元数据与来源记录，访问可以受授权约束；本地身份和引用支持复用，不要求公开私有正文；当前接口不是全球解析标识，也未完成 FAIR 评估",
+    "source": "https://www.gofair.foundation/fair-principles"
+  },
+  {
+    "asset_id": "provenance-entity-activity",
+    "title": "Provenance: entity, activity and responsibility / 溯源对象、活动与责任",
+    "text": "W3C PROV-DM distinguishes objects, transformation activities and agents bearing responsibility. For the adapter, the two CSV inputs, projection activity, and derived documents and manifest have different roles. Source assertions and digests do not authenticate authors or establish truth; evidence records the actual verification scope. This is a design interpretation, not PROV conformance.\nW3C PROV-DM 区分对象、转换活动与责任主体；双 CSV、投影过程、文档及清单承担不同角色；来源声明和摘要不证明作者身份或事实真实性；执行证据记录实际核验范围；这里只借鉴设计，不声称符合 PROV",
+    "source": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/"
+  },
+  {
+    "asset_id": "sqlite-backup-boundary",
+    "title": "SQLite consistent backup boundary / SQLite 一致性备份边界",
+    "text": "SQLite supplies an online backup API and VACUUM INTO for consistent copies. Uncoordinated file copying is not an established recovery policy. Restoration should be assessed independently; auditing the source is not proof of recoverability. AssetStore has no backup or restore command.\nSQLite 提供 Online Backup API 与 VACUUM INTO 以生成一致副本；未协调的文件复制不是可靠恢复策略；源库审计不证明可恢复，恢复验证应独立进行；当前 AssetStore 无备份或恢复命令",
+    "source": "https://www.sqlite.org/backup.html"
+  },
+  {
+    "asset_id": "sqlite-transaction-snapshot",
+    "title": "SQLite transaction snapshot and writer boundary / SQLite 事务快照与写入边界",
+    "text": "SQLite permits concurrent read transactions but one write transaction at a time; a read transaction retains its historical view until it ends. BEGIN IMMEDIATE attempts to start a write transaction up front and can encounter contention. Local search ranks and hydrates within one transaction, while separate read-then-activate operations still require generation CAS. No distributed transaction guarantee follows.\nSQLite 允许多个读事务，但同时仅有一个写事务；读事务结束前保持历史视图；BEGIN IMMEDIATE 提前尝试获得写事务，可能遇到竞争；本仓检索在同一事务中完成排序与正文核验，跨操作读后激活仍需代数 CAS；不构成分布式事务保证",
+    "source": "https://www.sqlite.org/lang_transaction.html"
+  },
+  {
+    "asset_id": "store-path-continuity",
+    "title": "Store path identity continuity / 存储路径身份连续性",
+    "text": "A relative SQLite path previously followed the process working directory when AssetStore reopened a connection. Two same-named disposable databases reproduced a wrong revision read. PR #5 fixed the selected absolute path at construction and tested initialized, read-only and writable handles. This addresses working-directory changes under a trusted local filesystem, not malicious file replacement.\n旧实现的相对路径随工作目录变化，临时同名数据库复现了错误版本读取；PR #5 在构造时固定绝对路径并覆盖初始化、只读、读写对象；仅解决可信本地文件系统中的工作目录变化，不提供恶意文件替换防护",
+    "source": "https://github.com/lostlight530/assets-knowwhere/pull/5"
+  }
+]

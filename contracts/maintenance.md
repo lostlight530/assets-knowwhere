@@ -49,14 +49,23 @@ Our own native knowledge materials, design analysis and adapter cases are living
 
 | Asset / 资产 | Maintained source and responsibility / 维护来源与责任 |
 |---|---|
-| Native material and design / 原生素材与设计 | Keep the runtime contract and architecture rationale aligned with actual implementation and operator-approved material; keep private asset bodies in their chosen store, not automatically in Git |
+| Native knowledge / 原生知识 | Maintain [public native records](../research/native-materials.json) as source-attributed knowledge in the existing record interface; keep private bodies in their chosen store, not automatically in Git |
+| Research and design / 研究与设计 | Maintain the architecture rationale and separate verified behavior, analysis and proposed capabilities; retain one authority for each contract |
 | Native example / 原生示例 | Maintain `examples/native_demo.py` as an illustrative local workflow, not a user corpus or proof of real business acceptance |
 | Adapter cases / 适配器案例 | Maintain the adapter contract and `tests/test_bridge.py` / `tests/test_atlas_boundary.py`; distinguish synthetic regression fixtures from the historical local Atlas case indexed in [verification](../research/verification.md#native-and-adapter-case-index--原生与适配器案例索引), and from any future illustrative examples or live-service results |
 | Case evidence / 案例证据 | Retain the actual input identity, transformation boundary, observed result, limitation and verification status for each claimed case; keep private inputs outside the source tree and link useful scoped receipts from the verification index |
 
 At each authorized maintenance round, review changed inputs, discovered failure modes, useful new cases and affected contracts together. Update the existing authoritative document instead of creating parallel summaries; retire obsolete guidance without erasing substantive failure evidence or immutable asset history. If nothing meaningful changes, record no new commit merely to appear active. A new behavior or executable case needs proportionate verification; prose clarification alone does not require a new test run. Proposed, fixture-only, locally executed and live-accepted cases must remain distinguishable.
 
-中文：我们自己的原生知识素材、分析与适配器案例长期维护、持续迭代，不因本轮合并而封版；每轮按真实输入、失败与需求更新现有来源，案例区分提案、测试夹具、本地实跑与真实服务验收；私有素材不自动进仓，Atlas 源数据仍由原产品维护，不自动同步、不反向写入、不为活跃度编造增量
+### Independent material growth / 自主素材增长
+
+The two local areas own separate material streams. Native knowledge and design analysis can evolve without a runtime change. Adapter growth means new or improved data-contract analysis, transformation cases, replay cases and scoped evidence, not additional model research owned by Atlas. The historical 128-card receipt is a compatibility baseline, not a current persistent inventory or an original native corpus. Neither stream depends on external project activity.
+
+Public records use the existing `asset_id`, `title`, `text`, `source` boundary; a stable logical ID denotes a topic. Keep original synthesis and attribution, distinguish source facts from local interpretation, and label unimplemented capabilities. A different representation is not a new topic. A source-only revision and changed text digest are distinct increments. Evidence counts only for actual observations within stated scope. These are public product semantics, not internal curation procedures or a daily quota.
+
+The public corpus is a source artifact, not an embedded database or automatic ingestion policy. Explicit test input is exercised in a temporary store. Private inventory, historical card count, repository material count, revisions, active heads and new evidence are separate measures; the runtime has no global inventory or time-series growth ledger. Ordinary knowledge updates need factual/source review and affected source checks; executable cases or behavior changes require proportionate regression. Preserve negative evidence and historical receipts; no empty directory, redundant maintenance diary or synthetic activity is required.
+
+中文：原生区域积累知识正文与设计分析，适配器独立积累数据合同、转换与回放案例；128 卡是历史互操作基线，不是原生原创语料或当前持久化总量；逻辑资产、正文变化、来源变化、激活状态与真实证据分别计量；公开素材不自动入库，不公开私有语料及内部筛选方法；无真实增量允许 NO_CHANGE
 
 ### Public documentation and private SOP / 公开文档与私有操作规程
 
@@ -64,6 +73,6 @@ Publish product interfaces, ownership, design rationale, licensed examples, limi
 
 中文：公开产品做什么、边界是什么、案例证明到哪一步；具体内部筛选加工方法、非公开评审细则、编排提示词与私有输入不随仓库发布；公开使用示例不等于内部 SOP，同一文件按内容判断，不按标题一刀切，也不借公开契约名义披露内部方法
 
-[Diátaxis](https://diataxis.fr/start-here/) separates tutorials, how-to guides, reference and explanation; [Write the Docs](https://www.writethedocs.org/guide/writing/docs-principles/) supports current, nearby and non-overlapping sources. [W3C PROV](https://www.w3.org/TR/prov-primer/) informs the distinction between an input entity, a transformation activity and responsibility. These are design references, not certifications, privacy classifications or claims that this software implements PROV.
+[Diátaxis](https://diataxis.fr/how-to-use-diataxis/) favors useful incremental documentation improvements rather than empty prescribed structures; [Write the Docs](https://www.writethedocs.org/guide/writing/docs-principles/) supports current, nearby and non-overlapping sources. [W3C PROV](https://www.w3.org/TR/prov-primer/) informs the distinction between an input entity, a transformation activity and responsibility. These are design references, not certifications, privacy classifications or claims that this software implements PROV.
 
 For code or generated-site changes, run `python scripts/maintain.py`, review affected generated pages, and build packages when needed into a fresh directory outside the repository. Documentation-only work follows the narrower review above and refreshes affected integrity entries without claiming a new execution receipt. Keep only current source, active contracts and useful verification receipts; no intermediate packages, logs or separate cleanup registers are required. Git history handles future source changes. Preserve actual observation data privately outside the source tree.
