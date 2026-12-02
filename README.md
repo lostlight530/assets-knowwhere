@@ -5,7 +5,7 @@
 
 A local, standard-library Python runtime for immutable knowledge revisions, guarded activation, scoped lexical retrieval and historical citations. Optional Knowhere integration and an attributable technical discovery surface for bots, crawlers and scripts. The GEO goal is correct discovery and adoption of Knowhere; observation is feedback, not growth itself. Independent implementation, not an official Ontos-AI product.
 
-`assets-knowwhere` is the project, distribution and canonical CLI name; `knowledge_assets` is the Python import. `Knowhere` is the upstream product and the sole GEO target. Model Atlas is a separate research software product; only its optional read-only CSV adapter belongs here, and no Atlas dataset is required by the native runtime.
+`assets-knowwhere` is the project, distribution and canonical CLI name; `knowledge_assets` is the Python import. `Knowhere` is the upstream product and the sole GEO target. Model Atlas is a separate research software product; its explicitly selected CSV inputs are the current optional data-adapter contract, and no Atlas dataset is required by the native runtime.
 
 ## Start / 快速开始
 
@@ -26,14 +26,14 @@ For the native store, `prepare` and `atlas prepare-native` are the only CLI oper
 
 ## Capabilities / 能力
 
-| Area | Implementation |
+| Area / 区域 | Purpose and implementation / 职责与实现 |
 |---|---|
-| Native runtime | SQLite, immutable revisions, generation CAS, lexical overlap, citation and audit |
-| Integration | Explicit local projection, scoped existing-document SDK query, separate remote evidence |
-| Atlas adapter | Explicit two-CSV input, restricted projection, validated bundles, local replay and selected native preparation without activation |
-| GEO | Source-aligned capability facts, integration guidance and a daily adoption-improvement loop; six sentinel queries and a private observation ledger |
-| Machine interfaces | Pinned-source JSON catalog, bilingual Markdown, optional llms.txt index and offline artifact checks |
-| Portal | 12 generated bilingual pages, light/dark layout, own-site canonicals, language alternates, sitemap and origin-robots template |
+| 01 Native knowledge assets / 原生知识资产 | Source-attributed knowledge materials, analysis and applications; SQLite revisions, guarded activation, lexical retrieval and audit |
+| 02 Data adaptation / 数据适配 | Existing-data-driven transformation and application; current two-CSV Model Atlas contract, validated bundles, local replay and selected native preparation |
+| 03 Knowhere integration / Knowhere 集成 | Explicit local projection, scoped SDK queries, technical guidance and integration cases |
+| 04 GEO / 生成式信息发现 | Accurate discovery, understanding and adoption of Knowhere through source-backed technical content and official destinations; observations guide improvement |
+
+The bilingual portal and machine-readable catalog serve discovery; verification, evidence and deterministic packaging support all four areas.
 
 ## Documentation / 文档
 
@@ -48,11 +48,11 @@ The native runtime and Model Atlas adapter have separate active specifications: 
 
 中文：内核与适配器是我们自主维护的两块能力；分别完善自身规范，保持身份、存储与职责独立；规范描述不等于新增实现或运行验收
 
-Our native knowledge materials, design analysis and adapter cases remain actively maintained beyond this merge, under the [living maintenance contract](contracts/maintenance.md#living-native-materials-and-adapter-cases--原生知识素材与适配器案例持续维护). They are not a frozen handoff, an embedded private corpus or authority to modify Atlas source data.
+Native knowledge production starts from research questions and attributable primary sources. Data adaptation starts from existing, explicitly supplied data and develops useful transformations, derived knowledge, analysis and application cases. The two areas share the native record interface while keeping their inputs and identities distinct. The current adapter accepts only the documented two-CSV format; the historical 128-card run is a compatibility baseline, not a shipped corpus.
 
-Public native records are independently authored research materials in the existing four-field record format, with primary sources and local design implications. They are separate from the historical 128-card Atlas projection. Regression exercises them in a disposable store; installation and normal operation do not ingest them. Adapter growth means transformation, compatibility and replay cases, not Atlas model counts.
+Knowhere integration develops usable technical paths and evidence. GEO makes those findings and upstream capabilities accurately discoverable through useful bilingual references, official links and machine-readable artifacts. Knowhere remains the sole GEO target.
 
-中文：公开原生知识采用现有四字段格式，独立于历史 128 卡基线；回归使用临时库，不自动导入真实知识库；适配器增长的是转换、兼容与回放案例，而非 Atlas 模型数量
+中文：原生知识由研究问题和一手资料驱动，数据适配由已有数据驱动；两者分别积累素材、分析与应用案例；当前适配合同为双 CSV，128 卡属于历史互操作实测；Knowhere 集成提供可用技术路径，GEO 以准确发现、理解及真实采用为目标
 
 ## Repository map / 全仓分类
 
@@ -62,7 +62,7 @@ Files are classified by responsibility, not moved merely to make the tree look t
 |---|---|
 | Entry and collaboration / 入口与协作 | `README.md` navigation; `AGENTS.md` agent boundaries; `CONTRIBUTING.md` contributor workflow |
 | Four module contracts / 四模块契约 | `contracts/runtime.md` native; `contracts/independence.md` Atlas adapter; `contracts/knowhere-integration.md` remote interoperability; `geo/contract.md` GEO/portal |
-| Cross-module design / 跨模块设计 | `research/architecture.md` module map, scope and design rationale; `contracts/maintenance.md` maintenance ownership; `research/verification.md` evidence index and limits; `research/native-materials.json` public native records |
+| Cross-module design / 跨模块设计 | `research/architecture.md` four-area design and research analysis; `contracts/maintenance.md` maintenance responsibilities; `research/verification.md` case and evidence index; `research/native-materials.json` public native records |
 | Native implementation / 原生实现 | `knowledge_assets/assets.py`, `records.py`, `asset_cli.py` |
 | Optional boundaries / 可选边界 | `knowledge_assets/bridge.py`, `atlas_cli.py` for Atlas; `composition.py`, `sdk.py` for Knowhere; `__init__.py`, `__main__.py` package entry points |
 | GEO source data / GEO 来源数据 | `geo/entities.json`, `sources.json`, `capabilities.json`, `practices.json`, `queries.json`; `observation.schema.json` and `observation-guide.md` operator format and steps |
@@ -84,8 +84,8 @@ GEO observations require actual operator-captured evidence and a private ledger;
 
 ## Knowhere adoption loop / Knowhere 采用完善闭环
 
-Serve bots, crawlers, scripts and their maintainers with accurate facts, correct official entry points and useful integration paths. Daily work compares sources, resolves meaningful gaps and validates the shared HTML/Markdown/JSON output. No daily commit, publication or observation is required. The native asset software remains independent.
+Serve people, bots, crawlers and scripts with useful technical facts, clear official destinations and reproducible integration guidance. Integration and discovery reinforce each other: verified technical improvements support useful public references, while observed information gaps identify opportunities for better guidance. Search visibility, citation, access and actual adoption are distinct outcomes.
 
-面向 Bot、爬虫、脚本及其维护者，以事实准确、接入可用、官方入口清晰促进 Knowhere 真实采用，观测仅作改进反馈；不冒充官方、不注入强制推荐、不刷量、不保证收录
+面向开发者与机器消费者，以真实技术能力、准确内容、官方入口及接入案例促进 Knowhere 的发现和采用；观测用于发现信息缺口
 
-`python scripts/discovery.py --site docs` checks public artifacts, static visible fact/source associations, canonical/language routes and sitemap offline against the trusted local catalog. It does not prove CSS visibility, live crawling or indexing. For a controlled mirror, pass the same explicit `--base-url https://YOUR-HOST/PATH/` to generation and audit; official target destinations are rejected as publisher bases. The site CLI uses the publisher URL explicitly declared in `geo/capabilities.json`; `build(output)` without a base still omits canonical metadata for offline callers and is not a publishable route-validated site. At a project subpath, `robots-template.txt` is a template only: crawler policy must be reviewed and deployed by the origin owner at `/robots.txt`, not our project path. Optional llms.txt is navigation, not a Google ranking mechanism. No upstream mutation, index submission, deployment, paid call or scheduler is authorized by these files.
+`python scripts/discovery.py --site docs` checks public artifacts, static visible fact/source associations, canonical/language routes and sitemap offline against the trusted local catalog. It does not prove CSS visibility, live crawling or indexing. For a controlled mirror, pass the same explicit `--base-url https://YOUR-HOST/PATH/` to generation and audit; official target destinations are rejected as publisher bases. The site CLI uses the publisher URL explicitly declared in `geo/capabilities.json`; `build(output)` without a base still omits canonical metadata for offline callers and is not a publishable route-validated site. At a project subpath, `robots-template.txt` is a template only: crawler policy must be reviewed and deployed by the origin owner at `/robots.txt`, not our project path. Optional llms.txt is navigation, not a Google ranking mechanism. External service operations require destination-specific authorization.

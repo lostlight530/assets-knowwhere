@@ -13,6 +13,10 @@
 
 ## Native ownership / 原生维护归属
 
+Native knowledge assets include source-attributed knowledge materials, subject analysis and practical applications, in addition to the lifecycle implementation. [Public records](../research/native-materials.json) provide the current material baseline and [verification](../research/verification.md) identifies existing cases. Independent knowledge production is research-question-driven; the runtime accepts the resulting explicit records regardless of subject. Data adaptation has its own input-driven contract.
+
+中文：原生资产包括独立知识素材、专题分析、应用案例及运行内核；研究问题驱动知识生产，原生接口接受明确记录，不限定知识主题；数据适配另有输入合同
+
 The implementation authority is [assets.py](../knowledge_assets/assets.py), with the explicit record boundary in [records.py](../knowledge_assets/records.py) and command handling in [asset_cli.py](../knowledge_assets/asset_cli.py). This module owns the local asset lifecycle, not the Atlas CSV schema, remote publication state or GEO evidence ledger. It runs without Atlas data, a Knowhere service, credentials or a model.
 
 本模块只维护本地资产生命周期，不拥有 Atlas 数据定义、远端发布状态或 GEO 证据账本；不依赖外部产品在线，也不因存在适配器而自动导入任何资料
@@ -46,7 +50,7 @@ Prepare stores a revision without changing the head. Activate selects an explici
 - A corrupt candidate is not activated; corrupt eligible active content makes search fail instead of falling back or silently omitting it. Audit reports the stored snapshot and does not repair it
 - Each native operation owns a transaction; a sequence of CLI commands is not one batch transaction. Do not claim end-to-end atomicity across modules
 - Keep the chosen database and the identifiers needed by callers for historical readback. Backups require an operator-managed SQLite-consistent method; copying a live file or deleting WAL/SHM is not a backup policy supplied by this module
-- No built-in revision purge, schema-migration workflow, backup/restore command or retention scheduler is promised. Such additions need a separate implementation decision; this document does not activate them
+- The current interface has no revision purge, schema-migration workflow, backup/restore command or retention scheduler
 
 中文：并发冲突先读现状再决策，损坏先报告而非静默修复；维护本模块不能替其他模块改发布指针或清除历史；备份、恢复、迁移和保留期限由操作者另行管理，不以文档描述冒充已有能力
 

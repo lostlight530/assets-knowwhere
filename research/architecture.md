@@ -2,42 +2,35 @@
 
 ## Our four modules / 自身四模块
 
-| Module | Implementation | Active contract |
+| Area / 区域 | Implementation | Active contract |
 |---|---|---|
-| Native asset runtime / 原生知识资产内核 | `assets.py`, `records.py`, `asset_cli.py` | [Local identity, lifecycle and maintenance](../contracts/runtime.md) |
-| Knowhere interoperability / Knowhere 互操作 | `composition.py`, `sdk.py`, optional `sdk_plan` | [Explicit remote boundary](../contracts/knowhere-integration.md) |
-| Model Atlas adapter / Model Atlas 适配器 | `bridge.py`, `atlas_cli.py` | [Two-CSV projection and independent ownership](../contracts/independence.md) |
-| GEO and bilingual portal / GEO 与中英门户 | `geo/`, discovery/site scripts, `docs/` | [Discovery contract](../geo/contract.md) |
+| 01 Native knowledge assets / 原生知识资产 | `assets.py`, `records.py`, `asset_cli.py` | [Local identity and lifecycle](../contracts/runtime.md) |
+| 02 Data adaptation / 数据适配 | `bridge.py`, `atlas_cli.py` | [Current two-CSV contract and independence](../contracts/independence.md) |
+| 03 Knowhere integration / Knowhere 集成 | `composition.py`, `sdk.py`, optional `sdk_plan` | [Explicit remote boundary](../contracts/knowhere-integration.md) |
+| 04 GEO and bilingual portal / GEO 与中英门户 | `geo/`, discovery/site scripts, `docs/` | [Discovery contract](../geo/contract.md) |
 
 Native SQLite revisions and Atlas replay releases are separate identity and storage systems. The adapter can prepare selected cards through the generic record interface, but it neither activates them nor becomes a dependency of the native domain. The offline `sdk_plan` is an optional interoperability surface within the bridge module, not permission to call a remote service. Shared maintenance rules constrain all four modules without merging their data or responsibilities.
 
 中文：原生资产版本不等于 Atlas 回放包版本，回放当前指针不等于 SQLite 激活指针；适配器只通过通用输入边界准备所选卡片；代码文件包含可选能力，不代表各模块共享发布权、证据或维护归属
 
-## Scope and independent iteration / 边界与自主迭代
+## Research responsibilities / 研究职责
 
-| Plane | Owns | Does not own |
+| Area | Research input | Maintained output |
 |---|---|---|
-| Native asset runtime | Explicit input, immutable revisions, CAS, lexical retrieval, evidence, audit | Document parsing, distributed storage, semantic retrieval, full Agent orchestration |
-| Knowhere interoperability | Scoped optional SDK, explicit binding, adapter acceptance | Upstream deployments, product QA, source truth |
-| Model Atlas adapter | Explicit two-CSV input, restricted projection, bundle validation, local replay and selected native preparation | Atlas core code, weights, training, research evidence, reverse writes or implicit sync |
-| Knowhere GEO | Machine-facing technical facts, useful integration paths, official destinations and adoption improvement; observations as feedback | Guaranteed growth, synthetic traffic, impersonation, upstream registry mutation |
-| Engineering governance | Local tests, deterministic build, docs, independent receipts | Unapproved releases or proof of upstream acceptance |
+| Native knowledge assets / 原生知识资产 | Research questions; attributable standards, papers, official documentation and actual experiments | Independent knowledge records, subject analysis and applications supported by the native runtime |
+| Data adaptation / 数据适配 | Existing explicitly selected structured data, its schema and provenance | Data descriptions, transformation and quality analysis, derived knowledge, compatibility and application cases |
+| Knowhere integration / Knowhere 集成 | Official source, SDK and protocol interfaces, actual integration evidence | Technical analysis, examples, interoperability and documented solutions to adoption barriers |
+| Knowhere GEO / 生成式信息发现 | Verified capabilities, integration findings, official destinations and public discovery guidance | Useful technical references, machine-readable facts and evidence of discovery and adoption where available |
 
-Industry watch, market material, full product regression and public registry edits are separate collaboration tasks. The repository owns only its declared engineering and discovery protocols. Fixed-query tests may be performed externally with operator approval; no scheduled automation is installed. Metadata recommendations require verified identity and maintenance rights. Search indexing, retrieval and model training are different processes; publication cannot guarantee training inclusion or recommendation. Model Atlas is an optional data contract, never a required corpus.
+The first two areas are independent and complementary: native research produces knowledge; adaptation turns existing data into usable knowledge. The current implemented adapter accepts the explicit Model Atlas two-CSV contract. Additional formats require their own implementation and validation. The full Model Atlas product retains its source data, research and release governance.
 
-中文：四个功能模块为原生知识内核、Knowhere 互操作、Model Atlas 适配器、GEO 与中英门户；工程治理是贯穿四块的约束，不替代适配器成为一个功能模块；竞品周报、市场材料、全产品回归及外部平台登记属于独立协作责任，不扩大为本仓默认生产任务；研究问题必须由可追溯输入、真实执行及有限结论支撑
+Integration and GEO are complementary: technical usability supplies material for discoverability, while observed gaps in discovery or understanding can identify integration needs. Knowhere is the sole GEO target. Search visibility, citations, actual use and ecosystem feedback are different outcomes; their relationship requires evidence rather than an assumed network effect.
 
-### Independent iteration / 自主迭代
-
-The native runtime and Atlas adapter are independently maintained local capabilities, not unfinished parts of a required Knowhere deployment. Their active contracts are [runtime](../contracts/runtime.md) and [adapter independence](../contracts/independence.md). The native runtime must remain usable without Atlas input; the adapter must remain a data boundary without Atlas code reuse or source mutation. Existing Knowhere/GEO work does not imply these modules are frozen, nor does it authorize their scope to expand.
-
-中文：内核与适配器可以持续自主完善，但每次按真实需要做有限增量；规范完善只说明现有能力和约束，不自动产生新功能，也不把文档检查记为新增运行验收
-
-The audience includes bots, crawlers, scripts and their maintainers. Source-aligned machine artifacts, correcting relevant integration friction and preparing useful upstream contributions are in scope, not only mention measurement. Publishing or changing upstream still needs separate approval. The native asset software remains independent.
+中文：01 从知识研究出发形成独立资产；02 从已有数据出发形成适配、派生知识及应用案例；当前双 CSV 接口不等于通用格式支持；03 提供 Knowhere 接入能力和真实技术材料，04 以 GEO 为主研究准确发现、理解、引用及采用；工程治理贯穿四块
 
 ## Native materials and adapter research / 原生素材与适配器研究
 
-The [public native records](native-materials.json) are a separate research corpus rather than a mirror of contracts or Model Atlas. Initial references were reviewed on 2026-12-02: [SQLite transactions](https://www.sqlite.org/lang_transaction.html), [backup facilities](https://www.sqlite.org/backup.html), [W3C PROV-DM](https://www.w3.org/TR/2013/REC-prov-dm-20130430/), [FAIR principles](https://www.gofair.foundation/fair-principles), [DataCite versioning](https://support.datacite.org/docs/versioning) and [path-continuity repair](https://github.com/lostlight530/assets-knowwhere/pull/5). These references inform design, not compliance or claims of backup support.
+The [public native records](native-materials.json) are a separate research corpus rather than a mirror of contracts or Model Atlas. The six existing records cite: [SQLite transactions](https://www.sqlite.org/lang_transaction.html), [backup facilities](https://www.sqlite.org/backup.html), [W3C PROV-DM](https://www.w3.org/TR/2013/REC-prov-dm-20130430/), [FAIR principles](https://www.gofair.foundation/fair-principles), [DataCite versioning](https://support.datacite.org/docs/versioning) and [path-continuity repair](https://github.com/lostlight530/assets-knowwhere/pull/5). These references inform design, not compliance or claims of backup support.
 
 | Research object | Design implication | Existing boundary |
 |---|---|---|
@@ -47,7 +40,7 @@ The [public native records](native-materials.json) are a separate research corpu
 | Transactions and recovery | Separate snapshot semantics, cross-operation CAS and restoration | Local SQLite; no built-in backup/restore workflow |
 | Adapter transformation | Bundle identity can change when document bytes stay identical | Explicit entries and source URNs; no reverse writes |
 
-中文：原生素材独立于 Atlas 和合同正文；来源事实、设计推论与能力边界分开，引用规范不等于认证；适配器研究数据转换、身份和回放，不维护模型研究或源数据
+中文：原生素材独立于 Atlas 和合同正文；研究可扩展至知识表示、组织、检索、溯源及应用；适配器从实际输入研究结构、语义、转换和派生知识，完整 Atlas 自行维护其原始科研数据
 
 ## Upstream comparison / 上游对照
 
@@ -68,22 +61,12 @@ Pinned comparison baseline: [Ontos-AI/knowhere @ 4cdf625c](https://github.com/On
 
 The `assets-knowwhere` architecture is asset-centric, not a replica of Knowhere's document-centric cloud backend. It is a separately developed downstream system; it can run alone, compose with authorized Knowhere services, and contribute bounded changes via upstream review. Source licenses and trademarks remain separate. No official status or acceptance is claimed.
 
-## Transfer without shared assets / 方法论反哺
+## Research and evidence / 研究与证据
 
-Other independent projects may learn from these **questions** without sharing implementation, evidence or release governance:
-- Can generated output, prepared output, searchable output and independently accepted output be distinguished?
-- Can a reader resolve a historical conclusion to exactly the evidence revision it used?
-- Can a failed successor leave the previous accepted state available?
-- Can a task execute with narrowly scoped capabilities rather than silently broadening context?
-- Can an independent backend be unavailable without corrupting the authoritative source?
-- Can humans, agents, scripts and crawlers consume consistent public facts without cross-project promotion?
-
-科研借鉴仅限公开问题、失败模式与独立设计验证；不引入其他仓库身份、DOI、流量、科研证据或核心 Model Atlas 代码；各仓自己决定是否、如何独立实现；
-
-Current implementation includes: read-only namespace integrity audit and a private transactional GEO ledger, intentionally outside the native runtime. The core and self-hosted README descriptions of MinerU default requirements differ; deployment not tested. See geo/sources.json.
+The [case index](verification.md) distinguishes independently authored material, executable examples, synthetic fixtures and historical source-based experiments. The read-only integrity audit belongs to the native store; the private GEO observation ledger belongs to discovery research. The conflicting MinerU descriptions in upstream deployment documentation are recorded in the source registry.
 
 ## Machine-facing adoption surface / 面向机器的采用入口
 
 `geo/capabilities.json` owns bilingual facts and pitfalls; `geo/sources.json` binds cited paths to commits and blobs. `scripts/discovery.py` renders the same facts to HTML, Markdown and JSON and checks public artifact consistency, static fact/source semantics and routes offline. CSS visibility and live acceptance are separate. The site generator adds the independent publisher's own canonicals, language alternates and sitemap. At a project subpath it supplies only `robots-template.txt`; effective policy belongs at the origin `/robots.txt` and requires owner review. Knowhere is the subject, not this site's publisher. Optional llms.txt is navigation, not an instruction channel or guaranteed search signal.
 
-Daily work improves actual Knowhere adoption through accurate capabilities and reduced integration friction. Native data, remote SDK responses, public technical facts and private observation evidence stay separate. No external publication, indexing submission, paid call or scheduler is installed by this change.
+Accurate capability descriptions, useful integration paths and discoverable official destinations are the public outputs of GEO. Native records, adapter releases, remote SDK responses and discovery observations retain separate evidence identities.

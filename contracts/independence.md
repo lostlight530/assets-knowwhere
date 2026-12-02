@@ -1,16 +1,20 @@
-# Product independence / 双产品隔离合同
+# Data adaptation and product independence / 数据适配与产品独立
 
-Model Atlas core and this adapter are separately owned, released and governed products. The optional adapter is part of `assets-knowwhere` and is not Model Atlas core code. Never copy, import, vendor, execute or link core code, frontend, research methods implementation, training routines, experimental evidence, personal assets, workflows or release governance into this repository. Never make the core depend on the adapter, Knowhere or GEO, or write back to the core. No shared package or Git submodule. No implicit sync or discovery of core inputs. Core is not a runtime requirement for installing or using standalone discovery / SDK helpers.
+Model Atlas and `assets-knowwhere` are independently maintained products. The adapter belongs to `assets-knowwhere`. The implemented interoperability contract reads two explicitly selected files, `catalog/model_catalog.csv` and `catalog/source_audit.csv`, and projects only the documented fields. It requires neither the Model Atlas executable nor its frontend, training code or research environment. Input ownership, release identity and research evidence remain with the source product; the adapter owns its transformation and derived artifacts. It does not write to the source or implicitly synchronize it.
 
-The sole interoperability boundary is the original explicitly selected two CSV files (`catalog/model_catalog.csv` and `catalog/source_audit.csv`), read-only, allowlisted projection when the operator requests export. This is a data contract, not code reuse or endorsement. No model cards, CSV data, model weights, logs or evidence from the core ship in this release. Review rights before any external sharing. No reverse projection or rewriting of core claims. Core version identity and adapter version identity remain distinct. The full core archive is used only for private compatibility testing, never packaged. Source identity is not runtime evidence; local replay is not Knowhere retrieval.
-
-中文：完整 Model Atlas 是独立科研软件，`assets-knowwhere` 是独立知识资产软件，Knowhere 互操作为可选能力；只允许显式读取原合同的两份 CSV；禁止复制、导入、运行或内嵌核心代码、前端、科研算法、训练流程及证据，不允许反向写入或将 GEO/Knowhere 依赖注入核心；两个产品不共享发布治理、身份或流量账本；适配器独立运行，数据互操作不等于代码复用或背书；
+中文：完整 Model Atlas 独立维护；本仓适配器通过明确的双 CSV 输入实现数据互操作，独立管理转换、派生资产及回放；原始科研数据、源码、实验和发布治理归属来源产品
 
 ## Adapter ownership / 适配器维护归属
 
 The adapter implementation is [bridge.py](../knowledge_assets/bridge.py), with commands in [atlas_cli.py](../knowledge_assets/atlas_cli.py). We maintain its input contract, restricted projection, release-bundle validation and local replay. Model Atlas maintains its own source data, research claims and release decisions. The adapter does not need the Atlas executable, frontend or Python packages.
 
-本仓维护的是适配器，不是 Atlas 本体；适配器输出由本仓负责解释，但不能反向改写来源数据、继承来源的科研结论，或代替来源决定是否发布
+本仓维护数据适配及其派生知识，不负责 Atlas 本体的源码、训练或原始数据维护
+
+## Input-driven research / 输入驱动研究
+
+Unlike native knowledge production, adapter research begins with existing data. Its materials describe actual input structure, semantics and provenance; its analysis examines alignment, quality, transformation and useful derived knowledge; its cases demonstrate conversion, retrieval, versioned replay and application. The historical 128-card case is the current real-data compatibility baseline, not a delivered or persistent corpus. Other existing datasets can inform research, but this implementation accepts only its documented two-CSV format until a new contract is implemented and validated.
+
+中文：从已有数据出发，围绕结构、语义、质量、来源、转换、派生知识与应用形成素材和案例；128 卡属于历史真实数据验证，当前接口不声称支持其他格式
 
 ## Explicit input and projection / 显式输入与投影
 

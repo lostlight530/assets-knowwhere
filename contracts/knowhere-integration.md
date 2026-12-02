@@ -2,9 +2,11 @@
 
 **Status / 状态:** source/documentation-based mapping and prior local replay; real service acceptance NOT_EXECUTED / 源码与文档映射、本地历史回放，不代表真实服务验收
 
-Model Atlas remains authoritative for its own source and experiment records. Our [native store](runtime.md) and [Atlas adapter](independence.md) retain their own contracts. Knowhere is an optional remote retrieval projection, not their execution runner or release authority.
+This area develops useful interoperability with the upstream Knowhere product: interface analysis, technical guidance, explicit composition and reproducible integration examples. The [native runtime](runtime.md) and [data adapter](independence.md) retain their own identities and lifecycles. Knowhere is an optional remote retrieval projection.
 
-中文：此合同只负责可选远端边界，不重复定义原生生命周期或双 CSV 投影，不代替 Atlas 或 Knowhere 判断发布成功
+Verified integration findings can support [GEO technical references](../geo/contract.md); discovery feedback can identify unclear documentation or adoption barriers. Official source evidence, local/mock tests and actual service execution remain distinct.
+
+中文：本区域围绕 Knowhere 真实接口、接入分析及应用案例维护互操作能力；技术研究成果支撑 GEO，信息发现反馈帮助识别接入障碍；原生资产及数据适配保持独立
 
 ## Existing-document query / 已有文档查询
 
@@ -48,7 +50,7 @@ Use the pinned [capability catalog](../geo/capabilities.json) and [source regist
 ## Evidence and execution gate / 证据与执行边界
 
 - Prior offline replay establishes only its recorded export/citation/version scope. See [verification](../research/verification.md); no real SDK/service acceptance is inferred / 历史本地结果不扩为远端验收
-- A separately authorized pilot should use two approved cards in a dedicated namespace and retain actual SDK/target configuration, receipts, query evidence, nonmatching results and prior-release readback / 真实试点另行授权并留存实际结果
+- Live acceptance requires an authorized service, actual configuration, scoped inputs, receipts and query evidence / 真实验收以授权服务、实际配置、输入、回执及查询证据为准
 - Current Atlas projection is source identity only: no experiment report, checkpoint or execution log. Future measured summaries need independent evidence IDs, report digests, run dates, exact configurations and measured scope / 不混同来源检查与运行证据
 - Missing retrieval is not proof of absence; parsing is not successful training; local lexical replay is not remote retrieval benchmarking / 不扩大指标与结论
 - No automatic credentials, ingestion, publication or backend fallback. An actual external transfer requires rights, destination, permission and quota review / 外部动作不因存在计划或文档自动获准
