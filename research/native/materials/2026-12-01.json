@@ -2,13 +2,49 @@
   {
     "asset_id": "skos-concept-label",
     "title": "SKOS concept identity and multilingual labels / SKOS 概念与多语言标签",
-    "text": "SKOS distinguishes a concept identifier from its lexical labels. Preferred, alternative and hidden labels have distinct roles; a resource has at most one preferred label for a given language tag (S13–S14). Treat translated names and synonyms as descriptions of a concept rather than separate identities unless evidence establishes different concepts.\nSKOS 将概念身份与词汇标签分开；首选、替代和隐藏标签承担不同职责，同一资源每个语言标签至多有一个首选标签；翻译及同义名称不自动构成新的概念。",
+    "text": "SKOS distinguishes a concept identifier from its lexical labels. Preferred, alternative and hidden labels have distinct roles; a resource has at most one preferred label for a given language tag (S13–S14). Treat translated names and synonyms as descriptions of a concept rather than separate identities unless evidence establishes different concepts.\nSKOS 将概念身份与词汇标签分开；首选、替代和隐藏标签承担不同职责，同一资源每个语言标签至多有一个首选标签；翻译及同义名称不自动构成新的概念",
     "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
   },
   {
     "asset_id": "skos-hierarchy-association",
     "title": "SKOS direct hierarchy and association / SKOS 层级关系与关联",
-    "text": "SKOS distinguishes immediate broader/narrower links from inferred transitive ancestry and associative links. A related link cannot also be a broader-transitive link (S27). A hierarchy cycle is not automatically inconsistent with SKOS, though applications may prohibit it. This is knowledge-organization semantics, not a graph capability of the local store.\nSKOS 区分直接上下位、推导出的间接层级和关联关系；关联不能同时成立为传递上位关系；层级环本身不必然违反 SKOS，但应用可以另设约束；这是知识组织语义，不代表本地内核具备图推理功能。",
+    "text": "SKOS distinguishes immediate broader/narrower links from inferred transitive ancestry and associative links. A related link cannot also be a broader-transitive link (S27). A hierarchy cycle is not automatically inconsistent with SKOS, though applications may prohibit it. This is knowledge-organization semantics, not a graph capability of the local store.\nSKOS 区分直接上下位、推导出的间接层级和关联关系；关联不能同时成立为传递上位关系；层级环本身不必然违反 SKOS，但应用可以另设约束；这是知识组织语义，不代表本地内核具备图推理功能",
+    "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
+  },
+  {
+    "asset_id": "skos-preferred-label",
+    "title": "SKOS preferred labels and language / 首选标签与语言",
+    "text": "SKOS S14 constrains preferred labels by language tag rather than imposing one label across all languages. A terminology editor should preserve the language tag and distinguish a translation from a change of concept identity.\n中文：按语言标签约束首选标签，中文与英文名称可以指向同一概念，不能用名称字符串代替概念标识",
+    "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
+  },
+  {
+    "asset_id": "skos-label-role",
+    "title": "SKOS lexical label roles / 词汇标签职责",
+    "text": "SKOS preferred, alternative and hidden label properties are disjoint in S13. Hidden labels can support discovery without being displayed as the preferred name; label roles must be retained in an exchange format.\n中文：首选、替代和隐藏标签不能混成一个无类型字段，检索入口与规范展示名称具有不同职责",
+    "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
+  },
+  {
+    "asset_id": "skos-inverse",
+    "title": "SKOS inverse hierarchical relations / 上下位逆关系",
+    "text": "SKOS broader and narrower are inverse properties. An asserted broader link can imply the corresponding narrower link, but that is not evidence of two independently authored relationships.\n中文：上下位逆关系可通过语义推导获得，来源层应区分原始断言与推导结果，避免重复计数",
+    "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
+  },
+  {
+    "asset_id": "skos-transitive",
+    "title": "SKOS transitive hierarchy / 传递层级",
+    "text": "SKOS broaderTransitive expresses hierarchical reachability; broader itself is not defined as transitive. A direct parent list cannot be substituted by all reachable ancestors.\n中文：直接父级与可达祖先分开，导航界面、分类编辑和跨级查询需要不同关系口径",
+    "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
+  },
+  {
+    "asset_id": "skos-mapping",
+    "title": "SKOS mappings across schemes / 概念体系映射",
+    "text": "SKOS distinguishes exactMatch, closeMatch, broadMatch, narrowMatch and relatedMatch. A cross-scheme mapping records a semantic relationship; it does not require merging identifiers or claiming that two source vocabularies are identical.\n中文：跨词表映射应保存双方身份、映射类型与来源，不把近似匹配直接升级为同一知识资产",
+    "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
+  },
+  {
+    "asset_id": "skos-collections",
+    "title": "SKOS collections and concepts / 集合与概念",
+    "text": "SKOS Collection groups concepts for presentation or organization, while Concept represents a unit of thought. A collection membership relationship is not a broader/narrower assertion.\n中文：集合用于组织概念，成员关系不等同于层级关系，不能将一个界面分组误解释为知识本体的父节点",
     "source": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/"
   }
 ]

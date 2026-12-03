@@ -2,13 +2,49 @@
   {
     "asset_id": "dcat-dataset-distribution",
     "title": "DCAT dataset and distribution / DCAT 数据集与分发形式",
-    "text": "DCAT 3 distinguishes a dataset from a specific representation of it. CSV and JSON can represent one dataset without being equivalent in bytes or fidelity; accessURL and downloadURL describe different access semantics. Count datasets separately from available representations and retain representation-level metadata.\nDCAT 3 区分数据集与具体分发形式；CSV 和 JSON 可能承载同一数据集，却不必字节相同或信息完全等价；访问地址和直接下载地址语义不同；数据集与分发形式分别计量。",
+    "text": "DCAT 3 distinguishes a dataset from a specific representation of it. CSV and JSON can represent one dataset without being equivalent in bytes or fidelity; accessURL and downloadURL describe different access semantics. Count datasets separately from available representations and retain representation-level metadata.\nDCAT 3 区分数据集与具体分发形式；CSV 和 JSON 可能承载同一数据集，却不必字节相同或信息完全等价；访问地址和直接下载地址语义不同；数据集与分发形式分别计量",
     "source": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/"
   },
   {
     "asset_id": "dcat-series-version",
     "title": "DCAT dataset series and version chains / DCAT 数据集序列与版本链",
-    "text": "DCAT 3 represents separately published, related datasets with DatasetSeries and inSeries. A member dataset can have its own version chain and current version. A new period in a series and a correction to an existing member have different meanings; neither should be conflated with a new file representation.\nDCAT 3 以 DatasetSeries 和 inSeries 表达独立发布但相关的数据集；成员还可拥有自己的版本链与当前版本；新时段成员、既有成员修订与新增文件分发形式是不同增量。",
+    "text": "DCAT 3 represents separately published, related datasets with DatasetSeries and inSeries. A member dataset can have its own version chain and current version. A new period in a series and a correction to an existing member have different meanings; neither should be conflated with a new file representation.\nDCAT 3 以 DatasetSeries 和 inSeries 表达独立发布但相关的数据集；成员还可拥有自己的版本链与当前版本；新时段成员、既有成员修订与新增文件分发形式是不同增量",
+    "source": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/"
+  },
+  {
+    "asset_id": "dcat-catalog-record",
+    "title": "DCAT catalog record identity / 目录记录身份",
+    "text": "DCAT CatalogRecord represents a record about a resource and its catalog registration. The record can carry its own dates; changing catalog metadata does not alone establish a new dataset.\n中文：目录登记记录与资源本体分别标识，目录修订不能直接解释为底层数据变化",
+    "source": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/"
+  },
+  {
+    "asset_id": "dcat-distribution-access",
+    "title": "DCAT distribution access semantics / 分发访问语义",
+    "text": "DCAT accessURL provides an access location, while downloadURL identifies a direct downloadable representation. A catalog link can lead to a service or landing page rather than a downloadable file.\n中文：访问地址、下载地址和实际取得的文件应分别记录，不能仅凭 URL 判断下载行为",
+    "source": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/"
+  },
+  {
+    "asset_id": "dcat-service",
+    "title": "DCAT data service / 数据服务",
+    "text": "DCAT DataService describes operations making data available. A service endpoint and a dataset distribution describe related but different resources; a service interface is not itself the dataset content.\n中文：数据服务提供访问能力，服务身份与其所提供的数据、分发文件及接口版本不能混算",
+    "source": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/"
+  },
+  {
+    "asset_id": "dcat-series-membership",
+    "title": "DCAT series membership / 系列成员身份",
+    "text": "DCAT DatasetSeries groups separately published datasets through membership. The series describes a sequence or grouping rather than replacing each member's own identity.\n中文：持续观测系列、每日或年度成员分别计量，系列新增成员不等于修改旧成员",
+    "source": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/"
+  },
+  {
+    "asset_id": "dcat-version-history",
+    "title": "DCAT version history / 版本链与当前版本",
+    "text": "DCAT 3 provides version relationships and a current-version relation. A current pointer is a claim about a version lineage; old versions may remain accessible for reproducibility.\n中文：当前版本指针与历史版本身份分离，修订旧数据时不能覆盖历史证据",
+    "source": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/"
+  },
+  {
+    "asset_id": "dcat-representation-digest",
+    "title": "DCAT representation integrity / 分发完整性",
+    "text": "DCAT 3 includes checksum-related description for distributions. A checksum refers to the representation checked; it does not establish semantic equivalence of different formats or truth of the source data.\n中文：文件摘要核验的是分发字节，不是数据真实性，也不证明 CSV 与 JSON 完全等价",
     "source": "https://www.w3.org/TR/2024/REC-vocab-dcat-3-20240822/"
   }
 ]
