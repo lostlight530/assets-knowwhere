@@ -36,7 +36,7 @@ Separate a source/document readback from a fresh execution: a prior CI success i
 
 Repository traffic, internal maintenance/CI activity, GEO observations, integration acceptance and actual adoption are separate evidence lanes. Preserve platform traffic aggregates and observation windows as raw observations. Exclude known owner-controlled development and maintenance activity from external-activity attribution; if the aggregate cannot be independently decomposed, do not subtract estimates or label it verified external net traffic. Do not count unique cloner observations as identified people or use downstream traffic as evidence of upstream Knowhere discovery or adoption. No private traffic ledger or raw observation evidence is published by this maintenance contract.
 
-中文：每轮记录实际核验时间、源码身份、五区审阅范围、问题与证据；轮次标签不等于执行日期。只读不自动授权科研增量、数据库写入、外部服务调用或发布；经授权只在原权威位置纠正确认的维护文档问题，不改写五区资产、固定来源及历史回执。既有 CI 成功只属于原提交及运行；未执行、未知、受阻分别记录。仓库原始流量、自有维护、GEO 观测、真实接入及采用独立分账；已知自有活动不归为外部活动，无法拆分聚合值时不估算扣减、不宣称外部净流量，不将下游流量当作上游采用证据。无实质变化不提交。
+中文：每轮记录实际核验时间、源码身份、五区审阅范围、问题与证据；轮次标签不等于执行日期；只读不自动授权科研增量、数据库写入、外部服务调用或发布；经授权只在原权威位置纠正确认的维护文档问题，不改写五区资产、固定来源及历史回执；既有 CI 成功只属于原提交及运行；未执行、未知、受阻分别记录；仓库原始流量、自有维护、GEO 观测、真实接入及采用独立分账；已知自有活动不归为外部活动，无法拆分聚合值时不估算扣减、不宣称外部净流量，不将下游流量当作上游采用证据；无实质变化不提交
 
 ## Verification and contribution / 核验与贡献
 
@@ -51,3 +51,7 @@ See [Contributing](../CONTRIBUTING.md), [verification](../research/verification.
 ## Area 05 research maintenance / 第五区域维护
 
 Maintain meaningful changes under `research/intelligence/`. Reuse Area 03 evidence rather than duplicate it. Keep the Area 04 observation protocol and Areas 01–02 lifecycles unchanged. Review sources, dated evidence and assumptions; update research indexes and generated navigation when useful.
+
+Chinese prose in maintained research, documentation and generated public pages uses line breaks or semicolons instead of Chinese full stops; preserve verbatim historical evidence and source identities.
+
+中文：维护中的科研内容、文档与公开生成页面不使用中文句号，采用换行、分号等组织表达；原始历史执行证据和固定来源身份保持不变
