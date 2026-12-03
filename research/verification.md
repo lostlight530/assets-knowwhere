@@ -36,7 +36,7 @@ This index identifies material and executable case definitions; it does not reru
 |---|---|---|
 | 2026-12-01 | [Native case](native/cases/2026-12-01.md) · SOURCE_CHECKED | [SPDX projection](adapter/cases/2026-12-01.md) · LOCAL_VERIFIED (standalone analysis) |
 | 2026-12-02 | [Native case](native/cases/2026-12-02.md) · SOURCE_CHECKED | [SPDX projection](adapter/cases/2026-12-02.md) · LOCAL_VERIFIED (standalone analysis) |
-| 2026-12-03 | [DQV case](native/cases/2026-12-03.md) · SOURCE_CHECKED | — |
+| 2026-12-03 | [DQV case](native/cases/2026-12-03.md) · SOURCE_CHECKED | [Conditional SPDX flag audit](adapter/cases/2026-12-03.md) · LOCAL_VERIFIED (standalone calculation) |
 
 The first two rounds were recorded on 2026-12-02; the December 3 source review is separate. The native materials are also explicit inputs to the existing disposable-store regression. No SKOS reasoner, DCAT implementation, JSON adapter, persistent corpus or new model experiment is asserted. See the [classified research index](architecture.md#classified-research-increments--分类研究增量).
 

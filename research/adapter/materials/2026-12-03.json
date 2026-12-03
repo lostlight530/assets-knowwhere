@@ -1,0 +1,19 @@
+{
+  "round": "2026-12-03",
+  "recorded_on": "2026-12-03",
+  "source": "SPDX License List 3.26.0",
+  "git_commit": "8a04f0303d95c4f932210b118588c662665bd383",
+  "inputs": [
+    {
+      "path": "json/licenses.json",
+      "blob": "541444700ed26549e651f85da5523b0037ba7ab7",
+      "sha256": "1a220bf78a5e9de811e1f45efba0bdf0f72454ac05ef84c035e2dbb540496d80"
+    },
+    {
+      "path": "json/exceptions.json",
+      "blob": "b6178f6ef9aeec3cf98d191f395243a4b0cb913b",
+      "sha256": "0e087a8e8a525cc09239f1a839225f8183d052c8905730be7a1d73199f2339f8"
+    }
+  ],
+  "scope": "Same pinned source as earlier rounds; new cross-field completeness analysis, not new data acquisition or implemented JSON adapter"
+}
