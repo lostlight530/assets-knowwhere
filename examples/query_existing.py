@@ -1,4 +1,4 @@
-"""Explicit interactive example; may consume Knowhere quota. No writes."""
+"""Explicit interactive query; may consume quota, record activity or queue enrichment. No explicit upload command."""
 import argparse
 from getpass import getpass
 from knowledge_assets.sdk import connect_explicit, query_existing
