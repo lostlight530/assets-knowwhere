@@ -12,5 +12,27 @@
   "record_kind": "exception",
   "array_key": "exceptions",
   "identifier_field": "licenseExceptionId",
-  "scope": "Public source metadata research; not supported by the existing Model Atlas CSV adapter"
+  "scope": "Public source metadata research; not supported by the existing Model Atlas CSV adapter",
+  "expansion": {
+    "written_on": "2026-12-03",
+    "research_question": "How to preserve exception identity and avoid importing license-only semantics into an exception catalog",
+    "unit": "One SPDX license exception identifier in the pinned exception catalog",
+    "identity_fields": [
+      "record_kind",
+      "licenseExceptionId",
+      "source_commit"
+    ],
+    "semantic_fields": [
+      "name",
+      "isDeprecatedLicenseId",
+      "reference"
+    ],
+    "distinctions": [
+      "exception versus standalone license",
+      "source field absence versus false",
+      "exception identifier versus license expression",
+      "catalog metadata versus applicability of an exception"
+    ],
+    "evidence_scope": "Original standalone projection, expanded interpretation only; no full license expression parser or legal analysis"
+  }
 }
