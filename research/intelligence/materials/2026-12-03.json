@@ -159,6 +159,32 @@
         "reviewed_on": "2026-12-03"
       }
     ],
-    "limits": "No live product execution, survey, benchmark, legal conclusion, adoption or GEO observation. Other report claims, volatile statistics and exact commercial details remain leads."
+    "limits": "No live product execution, survey, benchmark, legal conclusion, adoption or GEO observation. Selected published commercial terms reviewed separately; actual costs and other volatile claims remain unverified.",
+    "commercial_sources": [
+      {
+        "url": "https://docs.knowhereto.ai/pricing",
+        "reviewed_on": "2026-12-03",
+        "status": "DOCUMENTED",
+        "finding": "Published job billing is USD 0.015 per billable unit; document formats have different units; separate system and job-creation limits by lifetime successful payments; charged processing failures refunded according to docs."
+      },
+      {
+        "url": "https://pageindex.ai/pricing",
+        "reviewed_on": "2026-12-03",
+        "status": "DOCUMENTED",
+        "finding": "Published product-specific rates for outline, page search, extraction and managed documents; agent uses caller LLM; current pricing page must not be conflated with older plan descriptions."
+      },
+      {
+        "url": "https://pageindex.ai/docs/api-reference/extract",
+        "reviewed_on": "2026-12-03",
+        "status": "DOCUMENTED",
+        "finding": "Extraction tiers USD 0.03, 0.05, 0.10 per extracted page; credit hold then charge at completion; failed/cancelled jobs not charged as documented."
+      },
+      {
+        "url": "https://developers.llamaindex.ai/llamaparse/general/pricing/",
+        "reviewed_on": "2026-12-03",
+        "status": "DOCUMENTED",
+        "finding": "Credit-based processing varies by operation, mode and caching; audio and storage have different units; extract-only rates distinguish prior parsing."
+      }
+    ]
   }
 }

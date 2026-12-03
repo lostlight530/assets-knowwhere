@@ -54,6 +54,12 @@ How can an independent technical reference make an open-source document-intellig
 
 The question is especially important for software whose official sources are distributed across a main repository, a documentation site, SDK repositories, package indexes and deployment components. A result containing a similar product name is not necessarily a result identifying the intended project.
 
+### December 3 review of the December 1 information architecture
+
+Retrospective interpretation, written 2026-12-03: distinguish three identities in every discovery answer: the upstream product, the independent publisher and the specific evidence object. A competitor is a contextual research entity, not an additional GEO target. A reader who only needs a converter should be able to reach that conclusion without entering the upstream product funnel.
+
+Example: a question about a PDF locator should find the interface and version supporting the claim, rather than infer persistent corpus memory from a locator field. A task about repeated retrieval should find the lifecycle and evidence references. These are navigation designs, not extra fixed queries or new observations.
+
 ### Entity and destination boundaries
 
 | Research object | Maintained role | Reason for distinction |
@@ -180,6 +186,12 @@ The existing Google practice entries emphasize useful, original technical inform
 | Google generative AI insights | Property-specific and query-group-specific measurements | No account data collected |
 
 The original practice registry is the authority for source URLs and recorded review context. The research preprint is retained as a research reference, not represented as a mandatory technical standard.
+
+### December 3 review of the December 2 content strategy
+
+Retrospective interpretation, written 2026-12-03: a decision-oriented reference should contribute a new verified fact, a useful distinction, a well-supported judgment or a clearly labeled design. A repeated product name is not an information increment. A useful comparison identifies equivalent tasks, input/output units, deployment conditions and unknowns. A useful public price comparison identifies the charged operation, billing unit, source date and excluded costs rather than imply overall savings.
+
+Current platform guidance, rechecked December 3: [Google AI features](https://developers.google.com/search/docs/appearance/ai-features) describes ordinary Search fundamentals rather than a special AI schema; [Google AI-generated content guidance](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) stresses value and originality rather than scaled low-value production. These are platform-specific guidance, not measured ranking outcomes and not newly attributed to December 2.
 
 ### Useful information versus repeated claims
 
@@ -366,6 +378,10 @@ A platform-specific preference for specified training uses does not automaticall
 #### Case E — upstream versus downstream configuration
 
 An independent publisher can only act within its own authorized web property. Upstream Knowhere pages have their own owners, origins and platform settings. A local template is not evidence of any upstream configuration.
+
+### December 3 control and evidence application
+
+A machine-readable index, a readable article and a versioned source serve distinct functions. Keep the catalog's source-checked product claims strict; link independently reviewed industry and commercial context instead of promoting a derived interpretation to official fact. For billing research, direct users to the [official pricing documentation](https://docs.knowhereto.ai/pricing) and the dated [Area 05 comparison](../research/intelligence/analysis/2026-12-03.md). Prices are changeable and not part of the immutable technical catalog. The independent portal neither claims eligibility for a particular engine nor changes origin access controls.
 
 ### Practical research synthesis
 

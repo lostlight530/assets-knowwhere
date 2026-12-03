@@ -81,5 +81,11 @@
       "No new source or external execution claimed",
       "Do not interpret an unavailable field or feature in the selected excerpt as absent from the full product"
     ]
+  },
+  "quality_revision": {
+    "written_on": "2026-12-03",
+    "method": "Reorganize existing dated evidence by product task and comparison layer; retain original sources, actor hypotheses and case identities",
+    "later_research": "2026-12-03.json",
+    "new_historical_sources": false
   }
 }
