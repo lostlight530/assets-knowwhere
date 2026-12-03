@@ -15,5 +15,23 @@
       "sha256": "0e087a8e8a525cc09239f1a839225f8183d052c8905730be7a1d73199f2339f8"
     }
   ],
-  "scope": "Same pinned source as earlier rounds; new cross-field completeness analysis, not new data acquisition or implemented JSON adapter"
+  "scope": "Same pinned source as earlier rounds; new cross-field completeness analysis, not new data acquisition or implemented JSON adapter",
+  "expansion": {
+    "written_on": "2026-12-03",
+    "research_question": "How record class and deprecation condition observed Boolean field coverage",
+    "unit": "One previously retrieved license or exception metadata record",
+    "grouping_fields": [
+      "record_kind",
+      "isDeprecatedLicenseId"
+    ],
+    "measures": [
+      "row_count",
+      "true_count",
+      "false_count",
+      "missing_count",
+      "field_coverage"
+    ],
+    "denominator": "All records within the specified kind/deprecation group; applicability must be stated separately",
+    "evidence_scope": "Arithmetic and interpretation of the already executed cross-tab; no new acquisition or repeated projection volume"
+  }
 }

@@ -12,5 +12,30 @@
   "record_kind": "license",
   "array_key": "licenses",
   "identifier_field": "licenseId",
-  "scope": "Public source metadata research; not supported by the existing Model Atlas CSV adapter"
+  "scope": "Public source metadata research; not supported by the existing Model Atlas CSV adapter",
+  "expansion": {
+    "written_on": "2026-12-03",
+    "research_question": "How to preserve identity and tri-state approval metadata while adapting a public license catalog",
+    "unit": "One SPDX license identifier in the pinned license-list release",
+    "identity_fields": [
+      "record_kind",
+      "licenseId",
+      "source_commit"
+    ],
+    "semantic_fields": [
+      "name",
+      "isDeprecatedLicenseId",
+      "reference",
+      "isOsiApproved",
+      "isFsfLibre"
+    ],
+    "distinctions": [
+      "license metadata versus license text",
+      "identifier versus display name",
+      "deprecation versus approval",
+      "missing versus explicit false",
+      "derived output versus persistent knowledge asset"
+    ],
+    "evidence_scope": "Original standalone projection, expanded interpretation only; no additional input source or execution claimed"
+  }
 }

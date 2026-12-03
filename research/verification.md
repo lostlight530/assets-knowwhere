@@ -74,3 +74,5 @@ Historical receipts and pinned catalog retain their identities.
 [December 3 GEO control-scope review](../geo/contract.md#december-3-control-scope-review--12-月-3-日控制范围研究) · DOCUMENTED; platform configuration and actual observations NOT_EXECUTED.
 
 [December 3 audience and competitive research](intelligence/analysis/2026-12-03.md) · targeted source review, source-derived use case and labeled preference hypothesis; live execution NOT_EXECUTED.
+
+The adapter case expansions dated 2026-12-03 interpret the previously recorded real inputs and calculations; additional ratios are arithmetic derived from the recorded counts, not fresh executions. Record-kind and denominator distinctions remain explicit.
