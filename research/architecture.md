@@ -53,9 +53,9 @@ The original six records remain in [native-materials.json](native-materials.json
 |---|---|---|
 | 2026-12-01 | [Materials](native/materials/2026-12-01.json) · [Analysis](native/analysis/2026-12-01.md) · [Case](native/cases/2026-12-01.md) | [Input descriptor](adapter/materials/2026-12-01.json) · [Analysis](adapter/analysis/2026-12-01.md) · [Case](adapter/cases/2026-12-01.md) |
 | 2026-12-02 | [Materials](native/materials/2026-12-02.json) · [Analysis](native/analysis/2026-12-02.md) · [Case](native/cases/2026-12-02.md) | [Input descriptor](adapter/materials/2026-12-02.json) · [Analysis](adapter/analysis/2026-12-02.md) · [Case](adapter/cases/2026-12-02.md) |
-| 2026-12-03 | [Materials](native/materials/2026-12-03.json) · [Analysis](native/analysis/2026-12-03.md) · [Case](native/cases/2026-12-03.md) | — |
+| 2026-12-03 | [Materials](native/materials/2026-12-03.json) · [Analysis](native/analysis/2026-12-03.md) · [Case](native/cases/2026-12-03.md) | [Input descriptor](adapter/materials/2026-12-03.json) · [Analysis](adapter/analysis/2026-12-03.md) · [Case](adapter/cases/2026-12-03.md) |
 
-Native growth: six additional independent source-attributed records, with three analyses and three source-based worked cases. Adapter growth: two actual input descriptors, two semantic analyses and two standalone metadata projection cases. SPDX source record counts describe inputs and temporary projection outputs, not persisted knowledge assets or new supported formats. The current two-CSV adapter, original six records and historical 128-card receipt remain unchanged.
+Native growth: six additional independent source-attributed records, with three analyses and three source-based worked cases. Adapter growth: two original input descriptors and standalone projections, plus a third round reusing both pinned inputs for conditional flag analysis. Three analyses and three cases; no additional source release or persisted corpus. SPDX source record counts describe inputs and temporary projection outputs, not persisted knowledge assets or new supported formats. The current two-CSV adapter, original six records and historical 128-card receipt remain unchanged.
 
 中文：01 和 02 的新增素材、分析、案例按类型独立存放；前两轮均在 12 月 2 日实际核验，12 月 3 日另行核验；原有资料不迁移、不重复统计。02 的新数据样本用于独立适配研究，不扩展当前双 CSV 软件接口。
 
