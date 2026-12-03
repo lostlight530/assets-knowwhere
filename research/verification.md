@@ -66,3 +66,7 @@ The later 2026-12-01 read-only HEAD check found Knowhere at [911faff3](https://g
 | 05 | [Audience and comparative research](intelligence/README.md) | Selected source review, public issue and labeled hypotheses; live execution NOT_EXECUTED |
 
 Historical receipts and pinned catalog retain their identities.
+
+## December 3 targeted integration review / 12 月 3 日接入研究
+
+[Scope and serialization](integration/2026-12-03.md) · SOURCE_CHECKED; live acceptance NOT_EXECUTED.

@@ -58,3 +58,5 @@ Use the pinned [capability catalog](../geo/capabilities.json) and [source regist
 ## Current technical increment / 当前技术增量
 
 [2026-12-02 source delta](../research/integration/2026-12-02.md) covers v1.2.75 lexical cleanup and lease recovery. Area 05 may reference these findings for requirements and lifecycle trade-offs.
+
+[2026-12-03 scope and serialization review](../research/integration/2026-12-03.md) distinguishes omitted, empty and explicit scope; the local wrapper intentionally requires a nonempty allowlist. The review does not change the API or claim service acceptance.
