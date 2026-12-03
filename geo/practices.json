@@ -7,56 +7,69 @@
       "id": "google-ai",
       "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
       "kind": "FIRST_PARTY_GUIDANCE",
-      "application": "Original useful facts, crawlable structure; no special AI schema or llms.txt requirement for Google Search"
+      "application": "Original useful facts, crawlable structure; no special AI schema or llms.txt requirement for Google Search",
+      "research_interpretation": "Research scope: original task-specific technical information, source identity and accessible ordinary web structure; neither content length nor publication is a measured ranking outcome."
     },
     {
       "id": "google-languages",
       "url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
       "kind": "FIRST_PARTY_GUIDANCE",
-      "application": "Reciprocal absolute language alternates; preserve translated content identity"
+      "application": "Reciprocal absolute language alternates; preserve translated content identity",
+      "research_interpretation": "Research scope: declared equivalence of localized pages, not independent findings or observed language coverage."
     },
     {
       "id": "bing-guidance",
       "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a",
       "kind": "FIRST_PARTY_GUIDANCE",
-      "application": "Canonical URLs, meaningful freshness, accurate entities; no link schemes or prompt injection"
+      "application": "Canonical URLs, meaningful freshness, accurate entities; no link schemes or prompt injection",
+      "research_interpretation": "Research scope: canonical identity and accurate, useful public content; not a guarantee of retrieval or citation."
     },
     {
       "id": "bing-measurement",
       "url": "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/",
       "kind": "FIRST_PARTY_GUIDANCE",
-      "application": "Citation aggregates do not establish ranking, authority or causal traffic improvement"
+      "application": "Citation aggregates do not establish ranking, authority or causal traffic improvement",
+      "research_interpretation": "Research scope: property-specific platform citation analytics are not fixed-query observation denominators, actual clicks or adoption."
     },
     {
       "id": "openai-crawlers",
       "url": "https://platform.openai.com/docs/bots",
       "kind": "FIRST_PARTY_GUIDANCE",
-      "application": "Search crawling and training preferences are independent; allowing access does not prove indexing or use"
+      "application": "Search crawling and training preferences are independent; allowing access does not prove indexing or use",
+      "research_interpretation": "Research scope: distinguish documented processing purposes and effective access policy from actual observed retrieval or training."
     },
     {
       "id": "geo-survey",
       "url": "https://arxiv.org/html/2607.14035v1",
       "kind": "RESEARCH_PREPRINT",
-      "application": "Separate discovery, retrieval, citation and outcomes; use repetitions, controls and human validation; not platform policy"
+      "application": "Separate discovery, retrieval, citation and outcomes; use repetitions, controls and human validation; not platform policy",
+      "research_interpretation": "Research reference only; retain separate observation units and limitations, without treating a preprint as platform requirements."
     },
     {
       "id": "google-ai-conversation",
       "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
       "kind": "FIRST_PARTY_GUIDANCE",
-      "application": "2026-12-01: useful original contributions to public information discussions, with ordinary search fundamentals"
+      "application": "2026-12-01: useful original contributions to public information discussions, with ordinary search fundamentals",
+      "research_interpretation": "Research scope: substantive source-backed public technical contributions, not repetition, fabricated popularity or campaign execution."
     },
     {
       "id": "google-ai-insights",
       "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
       "kind": "FIRST_PARTY_GUIDANCE",
-      "application": "2026-12-01: impression share is property/query-group specific, distinct from adoption and product use; no property data collected"
+      "application": "2026-12-01: impression share is property/query-group specific, distinct from adoption and product use; no property data collected",
+      "research_interpretation": "Research scope: property and query-group-specific analytics, distinct from GitHub Traffic and independent engine observations."
     },
     {
       "id": "google-gen-ai-controls",
       "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
       "kind": "FIRST_PARTY_GUIDANCE",
-      "application": "Reviewed 2026-12-03; page updated 2026-11-24 UTC. Search generative grounding control, Google-Extended and page-level index/preview controls have distinct scopes. No configuration or outcome asserted."
+      "application": "Reviewed 2026-12-03; page updated 2026-11-24 UTC. Search generative grounding control, Google-Extended and page-level index/preview controls have distinct scopes. No configuration or outcome asserted.",
+      "research_interpretation": "Research scope: Search generative content controls, other specified AI uses, ordinary index/preview controls and observed outcomes remain distinct; announced future control is not verified current support."
     }
   ],
-  "runtime": "No external platform operations, paid calls or scheduler installed"
+  "runtime": "No external platform operations, paid calls or scheduler installed",
+  "expansion": {
+    "written_on": "2026-12-03",
+    "scope": "Expanded interpretation of existing December 1–3 material; source review dates and URLs retained. No new sources, live observations or platform operation asserted."
+  }
 }

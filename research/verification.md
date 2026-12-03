@@ -196,3 +196,5 @@ Historical receipts and pinned catalog retain their identities.
 [December 3 audience and competitive research](intelligence/analysis/2026-12-03.md) · targeted source review, source-derived use case and labeled preference hypothesis; live execution NOT_EXECUTED.
 
 The adapter case expansions dated 2026-12-03 interpret the previously recorded real inputs and calculations; additional ratios are arithmetic derived from the recorded counts, not fresh executions. Record-kind and denominator distinctions remain explicit.
+
+The December 1–3 GEO research interpretations are expanded in [the existing GEO contract](../geo/contract.md). These are source-based research notes, not new observation requirements or live evidence. Existing source identities, queries and the private ledger are unchanged.
