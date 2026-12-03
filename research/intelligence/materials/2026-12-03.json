@@ -1,7 +1,7 @@
 {
   "recorded_on": "2026-12-03",
   "area": "05",
-  "scope": "Task-specific document-selection semantics; targeted readback, not whole-product comparison",
+  "scope": "External product, industry and competitive intelligence: original selection-semantics review plus December 3 documented alternatives, product positioning, public issue signals, commercial terms and independent UX/DX/AX, selection and strategy",
   "sources": [
     {
       "repo": "Ontos-AI/knowhere",
@@ -186,5 +186,23 @@
         "finding": "Credit-based processing varies by operation, mode and caching; audio and storage have different units; extract-only rates distinguish prior parsing."
       }
     ]
+  },
+  "original_scope": "Task-specific document-selection semantics; targeted readback, not whole-product comparison",
+  "reuse_review": {
+    "written_on": "2026-12-03",
+    "basis": "Original pinned scope study and existing same-day external_review; no additional source acquisition in this quality revision",
+    "decision_outputs": [
+      "Task-matched competitor selection and falsification conditions",
+      "Six dated public signal objects with evidence limits",
+      "Operation-specific published cost model and arithmetic scenarios",
+      "UC02–UC07 independent acceptance designs and decision priorities"
+    ],
+    "source_use": [
+      "Use pinned Git commit/blob for source claims",
+      "Use review date and URL for dynamic official pages; exact historical page bytes were not archived",
+      "Treat open and closed issues as dated public reports, not verified defect status",
+      "Do not infer actual adoption, paid cost, current customer prevalence or product superiority"
+    ],
+    "review_status": "Editorial synthesis of already recorded evidence"
   }
 }

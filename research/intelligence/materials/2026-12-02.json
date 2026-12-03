@@ -87,5 +87,20 @@
     "method": "Reorganize existing dated evidence by product task and comparison layer; retain original sources, actor hypotheses and case identities",
     "later_research": "2026-12-03.json",
     "new_historical_sources": false
+  },
+  "reuse_review": {
+    "written_on": "2026-12-03",
+    "basis": "Existing December 2 pinned sources and public issue #418; no backdated new research",
+    "decision_questions": [
+      "Does the task require conversion, structural locators, retrieval or persistent evidence navigation?",
+      "Which capability is evidenced by the selected layer?",
+      "What must be verified before treating a candidate requirement as current behavior?"
+    ],
+    "decision_outputs": [
+      "Task/layer comparison",
+      "S01–S04 and UC01 acceptance design",
+      "Product decision and minimum sufficient architecture"
+    ],
+    "claim_boundary": "Historical reports, source-derived interpretations and candidate preferences remain distinct"
   }
 }

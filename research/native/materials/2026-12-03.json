@@ -2,49 +2,49 @@
   {
     "asset_id": "dqv-metric-measurement",
     "title": "DQV metric and measurement / 数据质量度量与观测",
-    "text": "W3C DQV separates an abstract quality dimension, a concrete metric and a measurement against a named dataset or distribution. A metric definition and expected type make values interpretable; they do not establish universal fitness for purpose. 中文：质量维度、度量方法与实际观测分离；观测必须绑定对象及度量，数值不是通用质量结论",
+    "text": "W3C DQV separates an abstract quality dimension, a concrete metric and a measurement against a named dataset or distribution. A metric definition and expected type make values interpretable; they do not establish universal fitness for purpose. 中文：质量维度、度量方法与实际观测分离；观测必须绑定对象及度量，数值不是通用质量结论\nApplication guidance (independent interpretation, 2026-12-03): Before comparing ratios, identify the metric, eligible population and measured version; if any differ, state the comparison limit.\n应用借鉴（独立分析，2026-12-03）：比较比率前明确指标、适用总体和实测版本；不一致时说明可比性边界",
     "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
   },
   {
     "asset_id": "dqv-quality-provenance",
     "title": "DQV measurement provenance / 质量观测溯源",
-    "text": "DQV section 6 distinguishes provenance of a quality-metadata collection from provenance of an individual measurement. Record the responsible checker, activity, input and time at the appropriate granularity. A stored digest authenticates neither the checker nor the asserted observation. 中文：质量元数据集合与单项观测可分别溯源；记录执行者、活动、输入与时间，不把摘要当作真实性证明",
+    "text": "DQV section 6 distinguishes provenance of a quality-metadata collection from provenance of an individual measurement. Record the responsible checker, activity, input and time at the appropriate granularity. A stored digest authenticates neither the checker nor the asserted observation. 中文：质量元数据集合与单项观测可分别溯源；记录执行者、活动、输入与时间，不把摘要当作真实性证明\nApplication guidance (independent interpretation, 2026-12-03): Keep a per-measurement record when checkers or inputs differ; collection-level provenance alone may conceal a mixed evidence set.\n应用借鉴（独立分析，2026-12-03）：检查者或输入不同时保留单项测量记录；集合级溯源可能掩盖混合证据",
     "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
   },
   {
     "asset_id": "dqv-dimension-category",
     "title": "DQV quality dimensions and categories / 质量维度与类别",
-    "text": "DQV organizes quality concepts through categories and dimensions, with concrete metrics linked to dimensions. A quality concern is not a measurement value until a method and measured resource are identified.\n中文：质量分类和维度提供研究框架，只有明确指标、数据对象及结果后才形成可解释的观测",
+    "text": "DQV organizes quality concepts through categories and dimensions, with concrete metrics linked to dimensions. A quality concern is not a measurement value until a method and measured resource are identified.\n中文：质量分类和维度提供研究框架，只有明确指标、数据对象及结果后才形成可解释的观测\nApplication guidance (independent interpretation, 2026-12-03): Translate a concern such as freshness into an explicit metric and threshold appropriate to the task before requesting a quality score.\n应用借鉴（独立分析，2026-12-03）：先把新鲜度等关注点转化为适用任务的明确指标与阈值，再讨论质量分数",
     "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
   },
   {
     "asset_id": "dqv-expected-type",
     "title": "DQV metric expected datatype / 度量预期类型",
-    "text": "DQV allows a metric to describe its expected datatype. A Boolean availability check and a numeric completeness ratio are not interchangeable values, even when they refer to the same distribution.\n中文：布尔型可获得性与数值型完整性不能直接相加或比较，指标值需要类型和解释规则",
+    "text": "DQV allows a metric to describe its expected datatype. A Boolean availability check and a numeric completeness ratio are not interchangeable values, even when they refer to the same distribution.\n中文：布尔型可获得性与数值型完整性不能直接相加或比较，指标值需要类型和解释规则\nApplication guidance (independent interpretation, 2026-12-03): Reject or separately handle a Boolean supplied for a ratio metric; retain the measurement unit instead of coercing unlike values into one score.\n应用借鉴（独立分析，2026-12-03）：比率指标收到布尔值时拒绝或单独处理；保留单位，不强行合成分数",
     "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
   },
   {
     "asset_id": "dqv-computed-resource",
     "title": "DQV measured resource / 测量对象身份",
-    "text": "A DQV quality measurement identifies what the measurement was computed on. A measurement on a distribution must not be silently transferred to all distributions of a dataset.\n中文：质量测量绑定具体资源，分发文件的观测不能直接归为整个系列或其他版本的质量",
+    "text": "A DQV quality measurement identifies what the measurement was computed on. A measurement on a distribution must not be silently transferred to all distributions of a dataset.\n中文：质量测量绑定具体资源，分发文件的观测不能直接归为整个系列或其他版本的质量\nApplication guidance (independent interpretation, 2026-12-03): If a new distribution is published, link existing measurements to the earlier distribution and schedule a new check where needed.\n应用借鉴（独立分析，2026-12-03）：新分发发布后保留旧测量对旧分发的关联，并按需开展新核验",
     "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
   },
   {
     "asset_id": "dqv-quality-annotation",
     "title": "DQV quality annotations / 质量标注",
-    "text": "DQV provides quality annotations as well as measurements. Qualitative feedback and a computed numeric metric can complement one another but have different evidence and interpretation requirements.\n中文：定性反馈与定量计算分别保留，用户评论不是统计值，计算结果也不替代使用情境",
+    "text": "DQV provides quality annotations as well as measurements. Qualitative feedback and a computed numeric metric can complement one another but have different evidence and interpretation requirements.\n中文：定性反馈与定量计算分别保留，用户评论不是统计值，计算结果也不替代使用情境\nApplication guidance (independent interpretation, 2026-12-03): Associate feedback with its source and affected task; use it to formulate a measurable question without converting a comment into a fabricated rating.\n应用借鉴（独立分析，2026-12-03）：反馈关联来源和受影响任务；可转化为可测问题，不把评论伪造为评分",
     "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
   },
   {
     "asset_id": "dqv-policy",
     "title": "DQV quality policy / 质量政策",
-    "text": "DQV can describe quality policies. A policy or target states what should hold, while a measurement records an asserted result; declaring a policy does not establish compliance.\n中文：质量目标与实际结果独立记录，存在质量合同不意味着数据已经通过验收",
+    "text": "DQV can describe quality policies. A policy or target states what should hold, while a measurement records an asserted result; declaring a policy does not establish compliance.\n中文：质量目标与实际结果独立记录，存在质量合同不意味着数据已经通过验收\nApplication guidance (independent interpretation, 2026-12-03): Compare a policy target with a separately recorded observation; if no valid observation exists, classify compliance as unknown rather than pass.\n应用借鉴（独立分析，2026-12-03）：政策目标与单独的观测结果比较；无有效观测时合规状态未知而非通过",
     "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
   },
   {
     "asset_id": "dqv-fitness",
     "title": "DQV fitness for purpose / 任务适用性",
-    "text": "DQV treats quality information as supporting judgments of fitness for purpose rather than assigning one universal definition of good data. Different users may need different quality dimensions and thresholds.\n中文：数据适用性与具体任务有关，同一份数据可能满足历史统计而不满足实时监测，不能用单一总分替代判断",
+    "text": "DQV treats quality information as supporting judgments of fitness for purpose rather than assigning one universal definition of good data. Different users may need different quality dimensions and thresholds.\n中文：数据适用性与具体任务有关，同一份数据可能满足历史统计而不满足实时监测，不能用单一总分替代判断\nApplication guidance (independent interpretation, 2026-12-03): State whether the intended consumer prioritizes freshness, coverage or reproducibility and retain separate criteria rather than a universal score.\n应用借鉴（独立分析，2026-12-03）：说明使用者重视新鲜度、覆盖还是复现，保留独立标准，不设通用总分",
     "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
   }
 ]

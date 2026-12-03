@@ -162,6 +162,14 @@ This distinction matters for incident analysis. A user-facing failure such as an
 
 No output, traceback, permission failure count or deployment performance result was observed in this review.
 
+#### Reusable diagnosis card — December 3 editorial review
+
+For the December 1 source delta, a future authorized maintainer should distinguish two diagnostic tracks: (1) effective worker identity, requested cleanup action, actual response and confirmation of resource state; (2) invocation mode, import search path, loaded module origin and package version. Record evidence separately even when both failures appear in the same deployment.
+
+A proposed review card includes `source_revision, deployed_revision, component, expected_contract, observed_evidence, failure_class, unknowns, local_adapter_impact`. If only a source patch is available, leave deployed revision and observed runtime behavior unknown. Do not infer that a downstream local adapter needs a code change without an affected interface or a reproduced incompatibility.
+
+中文：12 月 1 日既有研究增加可复用诊断卡，权限与导入问题分别验证；保留历史研究位置及证据状态，未执行部署
+
 #### Relevance to Knowhere integration
 
 The change provides technical knowledge for self-hosted operators and developers integrating long-running document services. It highlights why a supported deployment is more than a list of containers: service identities, required actions, import boundaries and cleanup behavior must align.
@@ -193,10 +201,29 @@ Historical receipts and pinned catalog retain their identities.
 
 [December 3 GEO control-scope review](../geo/contract.md#december-3-control-scope-review--12-月-3-日控制范围研究) · DOCUMENTED; platform configuration and actual observations NOT_EXECUTED.
 
-[December 3 audience and competitive research](intelligence/analysis/2026-12-03.md) · targeted source review, source-derived use case and labeled preference hypothesis; live execution NOT_EXECUTED.
+[December 3 external product intelligence](intelligence/analysis/2026-12-03.md) · original targeted source study plus documented competitor and official product sources, six distinct public issue signals, published commercial terms, independent UX/DX/AX designs and task-based evaluation proposals; live execution NOT_EXECUTED.
 
 The adapter case expansions dated 2026-12-03 interpret the previously recorded real inputs and calculations; additional ratios are arithmetic derived from the recorded counts, not fresh executions. Record-kind and denominator distinctions remain explicit.
 
 The December 1–3 GEO research interpretations are expanded in [the existing GEO contract](../geo/contract.md). These are source-based research notes, not new observation requirements or live evidence. Existing source identities, queries and the private ledger are unchanged.
 
-The December 2–3 Area 05 expansions deepen the original four-product comparison, public issue and scope-semantics studies without introducing new user or market evidence. Original story and use-case identities are retained; live product execution remains NOT_EXECUTED.
+The initial December 2–3 Area 05 expansions deepened the original four-product comparison, public issue and scope-semantics studies without introducing new user or market evidence. The later December 3 external-review revision added separately dated competitor sources, six public issue objects and published commercial terms; the current round includes S01–S05 and UC01–UC07. The new public information is not a representative user survey, actual market share, paid billing or live product acceptance. Original story and use-case identities remain traceable; live product execution remains NOT_EXECUTED.
+
+## Research usefulness revision — December 3 / 科研内容借鉴性修订
+
+This editorial revision is based on existing research, not a rerun of all external sources or previous experiments. The pre-revision source identity is [f3a59b7](https://github.com/lostlight530/assets-knowwhere/tree/f3a59b7bea3c2f189556c2e852dd85a34aeee95f/research). Preserve actual review and execution dates in the original records.
+
+| Research asset | Improvement available to a reader | Evidence boundary |
+|---|---|---|
+| 01 native records and cases | Practical interpretation for each of 30 existing logical records; SKOS/DCAT/DQV decision aids and synthetic examples | Record text revised, IDs and sources retained; no new semantic engine or real data experiment |
+| 02 adapter research | Typed lookup, applicability rules, exact arithmetic reconciliation and denominator selection | Existing 680 + 77 source records and prior projection identities unchanged; no new intake or JSON adapter |
+| 03 integration | Diagnosis and caller-intent decision cards, with December 1 research retained in this index | Existing pinned source evidence only; no remote SDK or deployment acceptance |
+| 04 cross-index | Refer to existing discovery contract and dated guidance | No GEO protocol change or observation |
+| 05 intelligence | Task-matched shortlist, product acceptance proposals, cost walkthrough and counterevidence | Existing source records and historical rounds; no actual user trial, benchmark or adoption |
+| Shared research navigation | Direct question-to-source routes, current scope and evidence boundaries | Navigation itself does not refresh a verification receipt |
+
+For future review, distinguish the following outcomes: SOURCE_CHECKED verifies a named source and inspected scope; DOCUMENTED records a published statement; PUBLIC_ISSUE records a report; a previously executed projection supports its recorded input and result; synthetic scenarios and arithmetic derived from recorded counts support reasoning only. These are not mutually substitutable.
+
+The public native record format is unchanged. Text enrichment produces changed content and thus may produce new native revision identities if prepared; it does not activate records or alter any private store. The historical Git baseline and receipts remain preserved. The repository's existing offline CI can establish only the scope exercised by its actual run, not independent external source truth or product results.
+
+中文：此次修订目标是可复用知识、实际判断方法与可核对证据；32 个既有研究文件原位完善，不新增科研轮次、不重写历史回执、不改变五区工程合同；实际 CI 结果以本次提交对应运行记录为准
