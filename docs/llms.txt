@@ -11,5 +11,7 @@ Official website: https://knowhereto.ai/
 - [Source identities](https://lostlight530.github.io/assets-knowwhere/sources.json)
 - [Audience and competitive intelligence](https://lostlight530.github.io/assets-knowwhere/intelligence.html)
 - [产品受众与竞争情报](https://lostlight530.github.io/assets-knowwhere/zh/intelligence.html)
+- [Research index: industry, competitive and independent UX/DX/AX analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/README.md)
+Independent analysis is separate from source-checked product facts; optional navigation is not evidence of indexing or adoption.
 
 Live service: NOT_EXECUTED; growth outcomes: NOT_MEASURED

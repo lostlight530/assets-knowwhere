@@ -10,6 +10,8 @@ Live service: NOT_EXECUTED; growth outcomes: NOT_MEASURED
 
 Canonical reference: https://lostlight530.github.io/assets-knowwhere/knowhere.html
 
+Independent industry, competitive and UX/DX/AX analysis (separate from source-checked capability facts): https://lostlight530.github.io/assets-knowwhere/intelligence.html
+
 ## document-memory
 
 Structured document memory, hierarchy, source pages and linked evidence; not a model-training framework

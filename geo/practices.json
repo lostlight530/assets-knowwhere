@@ -65,11 +65,30 @@
       "kind": "FIRST_PARTY_GUIDANCE",
       "application": "Reviewed 2026-12-03; page updated 2026-11-24 UTC. Search generative grounding control, Google-Extended and page-level index/preview controls have distinct scopes. No configuration or outcome asserted.",
       "research_interpretation": "Research scope: Search generative content controls, other specified AI uses, ordinary index/preview controls and observed outcomes remain distinct; announced future control is not verified current support."
+    },
+    {
+      "id": "google-ai-features-review",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reviewed 2026-12-03: ordinary Search requirements and useful content apply to AI features; no special schema requirement.",
+      "research_interpretation": "Keep human-readable and machine navigation useful, not a claimed AI ranking mechanism."
+    },
+    {
+      "id": "google-generated-content-review",
+      "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reviewed 2026-12-03: originality, usefulness and quality matter; scaled low-value generated content can violate search policy.",
+      "research_interpretation": "Information increments and independent insight outrank line quotas; no indexing or traffic claim."
     }
   ],
   "runtime": "No external platform operations, paid calls or scheduler installed",
   "expansion": {
     "written_on": "2026-12-03",
     "scope": "Expanded interpretation of existing December 1–3 material; source review dates and URLs retained. No new sources, live observations or platform operation asserted."
+  },
+  "external_review": {
+    "written_on": "2026-12-03",
+    "scope": "Retrospective interpretation of December 1–3 GEO research; two newly reviewed guidance sources are dated December 3 only",
+    "observations": "NOT_EXECUTED"
   }
 }

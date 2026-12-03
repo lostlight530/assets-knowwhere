@@ -7,6 +7,12 @@ A local, standard-library Python runtime for immutable knowledge revisions, guar
 
 `assets-knowwhere` is the project, distribution and canonical CLI name; `knowledge_assets` is the Python import. `Knowhere` is the upstream product and the sole GEO target. Model Atlas is a separate research software product; its explicitly selected CSV inputs are the current optional data-adapter contract, and no Atlas dataset is required by the native runtime.
 
+## Research navigation / 研究导航
+
+Areas 01–03 retain autonomous knowledge, data and interoperability governance; Areas 04–05 focus on external product value for Knowhere without official affiliation or delegated authority. For independent inquiry, read the relevant area rather than every contract. For industry context, alternatives, public demand signals, independent UX/DX/AX and strategy, start with [Area 05](research/intelligence/README.md); for discoverable product knowledge use [Area 04](geo/contract.md) and the [bilingual intelligence portal](docs/intelligence.html). The sole GEO target remains Ontos-AI/knowhere.
+
+中文：01—03 自主治理不变；04—05 面向 Knowhere 产品价值；外部读者和 Bot 可按需获取公开资料，独立研究行业、竞争、受众及体验，不代表官方或正式合作
+
 ## Start / 快速开始
 
 Python 3.10+; no third-party dependency for the native runtime.
@@ -31,8 +37,8 @@ For the native store, `prepare` and `atlas prepare-native` are the only CLI oper
 | 01 Native knowledge assets / 原生知识资产 | Source-attributed knowledge materials, analysis and applications; SQLite revisions, guarded activation, lexical retrieval and audit |
 | 02 Data adaptation / 数据适配 | Existing-data-driven transformation and application; current two-CSV Model Atlas contract, validated bundles, local replay and selected native preparation |
 | 03 Knowhere integration / Knowhere 集成 | Explicit local projection, scoped SDK queries, technical guidance and integration cases |
-| 04 GEO / 生成式信息发现 | Accurate discovery, understanding and adoption of Knowhere through source-backed technical content and official destinations; observations guide improvement |
-| 05 Audience & competitive intelligence / 产品受众与竞争情报 | Source-driven audience, preference, user story and competitive research; requirements–capability matching and strategy |
+| 04 GEO / 生成式信息发现 | Accurate discovery of Knowhere through technical facts, industry context, fair comparisons, independent insights and official destinations; observations guide improvement |
+| 05 Audience & competitive intelligence / 产品受众与竞争情报 | External product, industry and competitive intelligence; public demand signals, independent UX/DX/AX, task selection, opportunities and strategy |
 
 The bilingual portal and machine-readable catalog serve discovery; verification, evidence and deterministic packaging support all five areas.
 
@@ -52,7 +58,7 @@ The native runtime and Model Atlas adapter have separate active specifications: 
 
 Native knowledge production starts from research questions and attributable primary sources. Data adaptation starts from existing, explicitly supplied data and develops useful transformations, derived knowledge, analysis and application cases. The two areas share the native record interface while keeping their inputs and identities distinct. The current adapter accepts only the documented two-CSV format; the historical 128-card run is a compatibility baseline, not a shipped corpus.
 
-Knowhere integration develops usable technical paths and evidence. GEO makes those findings and upstream capabilities accurately discoverable through useful bilingual references, official links and machine-readable artifacts. Knowhere remains the sole GEO target. Area 05 uses Area 03 evidence for source-driven requirements and comparative research; Areas 01 and 02 remain independent.
+Knowhere integration develops usable technical paths and evidence. GEO makes those findings and upstream capabilities accurately discoverable through useful bilingual references, official links and machine-readable artifacts. Knowhere remains the sole GEO target. Area 05 independently studies the external product environment and may use Area 03 evidence without directing its engineering. Area 04 makes suitable findings discoverable while separating independent analysis from product facts.
 
 中文：原生知识由研究问题和一手资料驱动，数据适配由已有数据驱动；两者分别积累素材、分析与应用案例；当前适配合同为双 CSV，128 卡属于历史互操作实测；Knowhere 集成提供可用技术路径，GEO 以准确发现、理解及真实采用为目标
 
@@ -88,7 +94,7 @@ GEO observations require actual operator-captured evidence and a private ledger;
 
 Serve people, bots, crawlers and scripts with useful technical facts, clear official destinations and reproducible integration guidance. Integration and discovery reinforce each other: verified technical improvements support useful public references, while observed information gaps identify opportunities for better guidance. Search visibility, citation, access and actual adoption are distinct outcomes.
 
-面向开发者与机器消费者，以真实技术能力、准确内容、官方入口及接入案例促进 Knowhere 的发现和采用；观测用于发现信息缺口
+面向人、开发者及机器消费者，以真实技术能力、行业知识、竞争对照、独立体验观点及官方入口促进 Knowhere 的准确发现和理解；观测用于发现信息缺口
 
 `python scripts/discovery.py --site docs` checks public artifacts, static visible fact/source associations, canonical/language routes and sitemap offline against the trusted local catalog. It does not prove CSS visibility, live crawling or indexing. For a controlled mirror, pass the same explicit `--base-url https://YOUR-HOST/PATH/` to generation and audit; official target destinations are rejected as publisher bases. The site CLI uses the publisher URL explicitly declared in `geo/capabilities.json`; `build(output)` without a base still omits canonical metadata for offline callers and is not a publishable route-validated site. At a project subpath, `robots-template.txt` is a template only: crawler policy must be reviewed and deployed by the origin owner at `/robots.txt`, not our project path. Optional llms.txt is navigation, not a Google ranking mechanism. External service operations require destination-specific authorization.
 
