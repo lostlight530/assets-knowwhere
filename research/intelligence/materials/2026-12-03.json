@@ -44,5 +44,121 @@
       "No new external product execution or user research",
       "No newly implemented cross-product adapter"
     ]
+  },
+  "external_review": {
+    "reviewed_on": "2026-12-03",
+    "input": "Three user-supplied external Bot reports, treated as leads only",
+    "scope": "Areas 04–05 only",
+    "new_public_sources": [
+      {
+        "repo": "VectifyAI/PageIndex",
+        "commit": "01e1ef370cc7441ae6a4ee7fdc22b672a0005dd6",
+        "path": "README.md",
+        "blob": "cfcb16cb588e8050d20c9e88c4edfbf11a5fe861",
+        "status": "DOCUMENTED",
+        "finding": "Lines 33–38, 48–51, 113–158: per-document tree reasoning, local/cloud modes and cloud region citations",
+        "url": "https://github.com/VectifyAI/PageIndex/blob/01e1ef370cc7441ae6a4ee7fdc22b672a0005dd6/README.md",
+        "reviewed_on": "2026-12-03"
+      },
+      {
+        "repo": "docling-project/docling",
+        "commit": "24b03bbd75eedc45e1213310b076401fe5dd40dd",
+        "path": "README.md",
+        "blob": "9eb5780e933f3ff23319b542d00e0fe46f8b7a45",
+        "status": "DOCUMENTED",
+        "finding": "Lines 36–45, 152–155: structured conversion, local processing, MCP; code/model licenses separate",
+        "url": "https://github.com/docling-project/docling/blob/24b03bbd75eedc45e1213310b076401fe5dd40dd/README.md",
+        "reviewed_on": "2026-12-03"
+      },
+      {
+        "repo": "Ontos-AI/knowhere",
+        "commit": "8fccc9d363e5511769c4b9d110c9920dccadf69f",
+        "path": "README.md",
+        "blob": "2f4726d616e2c1c94951098154b7bba48ed50aa8",
+        "status": "DOCUMENTED",
+        "finding": "Lines 40–44, 75–105, 125–148, 164–166: memory, corpus tools, cross-document relationships, internal benchmark claims",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/8fccc9d363e5511769c4b9d110c9920dccadf69f/README.md",
+        "reviewed_on": "2026-12-03"
+      },
+      {
+        "repo": "Ontos-AI/knowhere",
+        "commit": "8fccc9d363e5511769c4b9d110c9920dccadf69f",
+        "path": "docs/adr/0031-use-one-completion-notice-for-ingestion.md",
+        "blob": "c7827fdec0a6d056045632d92c1a94c26a8f5e88",
+        "status": "DOCUMENTED",
+        "finding": "Lines 26–29, 46–79: one initial success, baseline and on-demand unit enrichment",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/8fccc9d363e5511769c4b9d110c9920dccadf69f/docs/adr/0031-use-one-completion-notice-for-ingestion.md",
+        "reviewed_on": "2026-12-03"
+      },
+      {
+        "url": "https://knowhereto.ai/",
+        "status": "DOCUMENTED",
+        "reviewed_on": "2026-12-03",
+        "finding": "Homepage emphasizes source-linked structured context for agents"
+      },
+      {
+        "url": "https://docs.knowhereto.ai/",
+        "status": "DOCUMENTED",
+        "reviewed_on": "2026-12-03",
+        "finding": "API introduction describes chunking service and async parsing workflow"
+      }
+    ],
+    "public_signals": [
+      {
+        "id": 96,
+        "created_on": "2026-05-19",
+        "state_at_review": "open",
+        "finding": "Reporter requests evidence and stop/failure signals",
+        "url": "https://github.com/Ontos-AI/knowhere/issues/96",
+        "status": "PUBLIC_ISSUE",
+        "reviewed_on": "2026-12-03"
+      },
+      {
+        "id": 418,
+        "created_on": "2026-09-14",
+        "state_at_review": "open",
+        "finding": "Historical JSON admission/default versus parser mismatch report",
+        "url": "https://github.com/Ontos-AI/knowhere/issues/418",
+        "status": "PUBLIC_ISSUE",
+        "reviewed_on": "2026-12-03"
+      },
+      {
+        "id": 440,
+        "created_on": "2026-09-26",
+        "state_at_review": "open",
+        "finding": "Local environment loading/defaults report",
+        "url": "https://github.com/Ontos-AI/knowhere/issues/440",
+        "status": "PUBLIC_ISSUE",
+        "reviewed_on": "2026-12-03"
+      },
+      {
+        "id": 460,
+        "created_on": "2026-10-11",
+        "state_at_review": "open",
+        "finding": "Opt-in corpus and web MCP composition proposal",
+        "url": "https://github.com/Ontos-AI/knowhere/issues/460",
+        "status": "PUBLIC_ISSUE",
+        "reviewed_on": "2026-12-03"
+      },
+      {
+        "id": 333,
+        "created_on": "2026-08-25",
+        "state_at_review": "open",
+        "finding": "Historical documentation link and format drift report",
+        "url": "https://github.com/Ontos-AI/knowhere/issues/333",
+        "status": "PUBLIC_ISSUE",
+        "reviewed_on": "2026-12-03"
+      },
+      {
+        "id": 255,
+        "created_on": "2026-08-11",
+        "state_at_review": "closed",
+        "finding": "Public complaint about unsolicited outreach",
+        "url": "https://github.com/Ontos-AI/knowhere/issues/255",
+        "status": "PUBLIC_ISSUE",
+        "reviewed_on": "2026-12-03"
+      }
+    ],
+    "limits": "No live product execution, survey, benchmark, legal conclusion, adoption or GEO observation. Other report claims, volatile statistics and exact commercial details remain leads."
   }
 }

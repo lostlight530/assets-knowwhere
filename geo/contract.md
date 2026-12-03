@@ -4,6 +4,10 @@
 
 ## Purpose and technical foundation / 目标与技术基础
 
+Area 04 serves Knowhere's external product discovery. Humans, developers, agents, crawlers and generative retrieval systems need accurate identity, capabilities, industry context, alternatives, fit/non-fit and attributable independent UX/DX/AX analysis. [Area 05](../research/intelligence/README.md) provides independent product research, not prescribed recommendations. Area 03's adapter governance remains autonomous. Keep source-checked capabilities in the existing catalog; link separately to industry evidence and independent analysis, including cases where another solution is a better fit.
+
+中文：公开技术、行业、竞争、场景与独立体验知识，面向真实信息需求；产品事实与独立判断分开；前三个区域自主，固定六问和目的地口径不变
+
 GEO (Generative Engine Optimization) improves accurate discovery, understanding and adoption of Knowhere in relevant technical contexts. Useful source-attributed facts, official destinations and practical integration guidance are the primary public assets. [Knowhere integration](../contracts/knowhere-integration.md) supplies technical findings and application cases; discovery observations can identify information and adoption barriers.
 
 The web-facing surface complements conventional search and information retrieval, entity identification, software ecosystem distribution and developer experience. Accurate references may support citation and knowledge diffusion; actual network effects or causal adoption improvement require independent evidence. Search discovery, crawling, indexing, retrieval, citation, training, clicks and actual use are distinct.
@@ -380,3 +384,20 @@ These are research conclusions from the existing practice sources, not new gover
 This expansion provides technical interpretation of content controls and the limits of their use as evidence in GEO research. Actual engine observations, origin policy inspection, property analytics, citation effectiveness and adoption remain NOT_EXECUTED or NOT_MEASURED in this round.
 
 中文：本日重点是将访问控制、索引、生成式回答依据、引用、训练和采用讲清楚，既不把允许访问解释为已被使用，也不把训练控制等同于搜索控制，所有研究结论沿用已核验来源，不修改实际平台设置或制造外部效果数据
+
+## December 3 external-review revision / 12 月 3 日外部评审修订
+
+Three supplied Bot reviews are research inputs, not GEO observations. Area 05 rechecked selected primary sources in its [December 3 materials](../research/intelligence/materials/2026-12-03.json).
+
+| Information need | Public answer and source route |
+|---|---|
+| Identify Knowhere | Official repository, website and API documentation; independent publisher identity |
+| Select structured retrieval | Explain hierarchy and navigation; compare documented PageIndex and Knowhere |
+| Select local conversion | Explain Docling and other component alternatives; no automatic corpus recommendation |
+| Understand developer barriers | Link dated reports, distinguish reported from reproduced behavior |
+| Explore product design | Clearly label independent UX/DX/AX concepts and evidence |
+| Verify claims | Direct readers to primary sources and dated analysis |
+
+Expose relevant knowledge through visible pages and machine navigation without mixing opinions into the strict capability catalog. The [intelligence index](../research/intelligence/README.md) links sources, analysis, cases and strategy. Competitor links are contextual research, not official target destinations. Exploratory information tasks are outside the six fixed query study; no observation, indexing or adoption is inferred.
+
+中文：扩展真实任务的公开知识覆盖；行业资料与独立观点单独标注，原 GEO 统计协议不变；三方评审不计入 GEO 观测
