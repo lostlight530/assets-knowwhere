@@ -1,0 +1,29 @@
+{
+  "recorded_on": "2026-12-03",
+  "area": "05",
+  "scope": "Task-specific document-selection semantics; targeted readback, not whole-product comparison",
+  "sources": [
+    {
+      "repo": "Ontos-AI/knowhere",
+      "commit": "8fccc9d363e5511769c4b9d110c9920dccadf69f",
+      "path": "docs/retrieval-document-scope.md",
+      "blob": "36775430c05cecc659f387f5924642f39a0de567",
+      "status": "DOCUMENTED",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/8fccc9d363e5511769c4b9d110c9920dccadf69f/docs/retrieval-document-scope.md",
+      "finding": "Omitted/null, empty and explicit allowlists have distinct documented meanings; exclusions win."
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "commit": "9ca9f90a49461d9d5a3759bde0c4871c80a04176",
+      "path": "internal/service/nlp/retrieval.go",
+      "blob": "8069513cf9bd2db24fb9570540ad192aa74d30f6",
+      "lines": "65–193",
+      "status": "SOURCE_CHECKED",
+      "url": "https://github.com/infiniflow/ragflow/blob/9ca9f90a49461d9d5a3759bde0c4871c80a04176/internal/service/nlp/retrieval.go#L65-L193",
+      "finding": "SplitRetrievalDocIDs treats an empty request as selected dataset products alongside readable documents; retrieval invokes permission resolution under specified conditions."
+    }
+  ],
+  "integration_delta": "../../integration/2026-12-03.md",
+  "audience_status": "HYPOTHESIS",
+  "live_product_execution": "NOT_EXECUTED"
+}
