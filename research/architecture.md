@@ -32,6 +32,23 @@ Integration and GEO are complementary: technical usability supplies material for
 
 中文：01 从知识研究出发形成独立资产；02 从已有数据出发形成适配、派生知识及应用案例；当前双 CSV 接口不等于通用格式支持；03 提供 Knowhere 接入能力和真实技术材料，04 以 GEO 为主研究产品与行业知识的准确发现、理解、引用及采用；05 独立研究行业、竞争、产品、公开需求和 UX/DX/AX 及策略；工程治理贯穿五块
 
+## Research navigation by practical question / 按实际问题复用
+
+This index helps an external reader choose the relevant research layer without treating the five areas as an execution pipeline.
+
+| Reader question | Primary route | Reusable result |
+|---|---|---|
+| How should concepts, labels and semantic relationships be organized? | [SKOS](native/analysis/2026-12-01.md) · [cases](native/cases/2026-12-01.md) | Terminology decision aid and editorial examples |
+| How should dataset members, versions and distributions be counted? | [DCAT](native/analysis/2026-12-02.md) · [cases](native/cases/2026-12-02.md) | Event classification and reproducible input identity |
+| How can quality results be interpreted? | [DQV](native/analysis/2026-12-03.md) · [cases](native/cases/2026-12-03.md) | Metric specification, eligibility and policy decisions |
+| How should real structured records be transformed and reconciled? | [License](adapter/analysis/2026-12-01.md), [exception](adapter/analysis/2026-12-02.md), [conditional audit](adapter/cases/2026-12-03.md) | Typed lookup, tri-state semantics and named denominators |
+| How should a downstream integration interpret an upstream change? | [December 1](verification.md#december-1-deployment-and-dependency-analysis--12-月-1-日部署与依赖分析) · [December 2](integration/2026-12-02.md) · [December 3](integration/2026-12-03.md) | Compatibility impact, failure diagnosis and scope decisions |
+| How should Knowhere information be discovered or evaluated? | [Area 04](../geo/contract.md) · [Area 05](intelligence/README.md) | Attributed discovery knowledge and independent product decisions |
+
+Area 01 supplies reusable concepts, Area 02 real data analyses and Area 03 independent interoperability research; the reader may use any of them without adopting Knowhere. Areas 04–05 pursue external product information value. For each route consult its material source and evidence scope before using a result.
+
+中文：将独立知识、数据研究、技术适配及外部产品研究按实际问题导航，研究成果可以独立借鉴；前三个区域不因产品判断改变治理权
+
 ## Native materials and adapter research / 原生素材与适配器研究
 
 The [public native records](native-materials.json) are a separate research corpus rather than a mirror of contracts or Model Atlas. The six existing records cite: [SQLite transactions](https://www.sqlite.org/lang_transaction.html), [backup facilities](https://www.sqlite.org/backup.html), [W3C PROV-DM](https://www.w3.org/TR/2013/REC-prov-dm-20130430/), [FAIR principles](https://www.gofair.foundation/fair-principles), [DataCite versioning](https://support.datacite.org/docs/versioning) and [path-continuity repair](https://github.com/lostlight530/assets-knowwhere/pull/5). These references inform design, not compliance or claims of backup support.
@@ -57,9 +74,13 @@ The original six records remain in [native-materials.json](native-materials.json
 | 2026-12-02 | [Materials](native/materials/2026-12-02.json) · [Analysis](native/analysis/2026-12-02.md) · [Case](native/cases/2026-12-02.md) | [Input descriptor](adapter/materials/2026-12-02.json) · [Analysis](adapter/analysis/2026-12-02.md) · [Case](adapter/cases/2026-12-02.md) |
 | 2026-12-03 | [Materials](native/materials/2026-12-03.json) · [Analysis](native/analysis/2026-12-03.md) · [Case](native/cases/2026-12-03.md) | [Input descriptor](adapter/materials/2026-12-03.json) · [Analysis](adapter/analysis/2026-12-03.md) · [Case](adapter/cases/2026-12-03.md) |
 
-Native growth: 24 additional independent source-attributed records (eight per dated round), with three expanded analyses and three expanded source-based application studies. The expansion was written on 2026-12-03; the original round and actual review dates are retained. Adapter growth: two original input descriptors and standalone projections, plus a third round reusing both pinned inputs for conditional flag analysis. Three expanded analyses and three expanded application cases, with explicit field semantics, denominator comparisons and reproducibility limits; no additional source release or persisted corpus. SPDX source record counts describe inputs and temporary projection outputs, not persisted knowledge assets or new supported formats. The current two-CSV adapter, original six records and historical 128-card receipt remain unchanged.
+Native growth: 24 additional independent source-attributed records (eight per dated round), with three expanded analyses and three expanded source-based application studies. The expansion was written on 2026-12-03; the original round and actual review dates are retained. Adapter growth: two original input descriptors and standalone projections, plus a third round reusing both pinned inputs for conditional flag analysis. Three expanded analyses and three expanded application cases, with explicit field semantics, denominator comparisons and reproducibility limits; no additional source release or persisted corpus. SPDX source record counts describe inputs and temporary projection outputs, not persisted knowledge assets or new supported formats. The current two-CSV adapter and historical 128-card receipt remain unchanged. The original six and 24 later knowledge records retain their logical IDs, titles and sources; the December 3 research-usefulness revision enriches their text with independent application guidance, so revised content must not be mistaken for the original revision bytes.
 
 中文：01 和 02 的新增素材、分析、案例按类型独立存放；前两轮均在 12 月 2 日实际核验，12 月 3 日另行核验；原有资料不迁移、不重复统计；02 的新数据样本用于独立适配研究，不扩展当前双 CSV 软件接口
+
+The December 3 quality revision adds task-specific application guidance, worked conceptual cases and decision references across existing research files. It changes maintained research text, not the native schema, adapter format, public SDK contract or historical receipts. There are still 30 public native logical records, two fixed SPDX source inputs and two Area 05 research rounds. New hypothetical examples are not additional measured data or source acquisitions. See [verification](verification.md) for evidence distinctions.
+
+中文：本次完善增加可借鉴方法与明确标注的案例，保留原有知识 ID、输入来源和研究轮次；记录文本变化产生内容修订，不意味着新增逻辑资产、实际入库或历史执行
 
 ## Upstream comparison / 上游对照
 
