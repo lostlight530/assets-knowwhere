@@ -70,3 +70,5 @@ Historical receipts and pinned catalog retain their identities.
 ## December 3 targeted integration review / 12 月 3 日接入研究
 
 [Scope and serialization](integration/2026-12-03.md) · SOURCE_CHECKED; live acceptance NOT_EXECUTED.
+
+[December 3 GEO control-scope review](../geo/contract.md#december-3-control-scope-review--12-月-3-日控制范围研究) · DOCUMENTED; platform configuration and actual observations NOT_EXECUTED.
