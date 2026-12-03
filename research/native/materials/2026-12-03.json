@@ -1,0 +1,14 @@
+[
+  {
+    "asset_id": "dqv-metric-measurement",
+    "title": "DQV metric and measurement / 数据质量度量与观测",
+    "text": "W3C DQV separates an abstract quality dimension, a concrete metric and a measurement against a named dataset or distribution. A metric definition and expected type make values interpretable; they do not establish universal fitness for purpose. 中文：质量维度、度量方法与实际观测分离；观测必须绑定对象及度量，数值不是通用质量结论。",
+    "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
+  },
+  {
+    "asset_id": "dqv-quality-provenance",
+    "title": "DQV measurement provenance / 质量观测溯源",
+    "text": "DQV section 6 distinguishes provenance of a quality-metadata collection from provenance of an individual measurement. Record the responsible checker, activity, input and time at the appropriate granularity. A stored digest authenticates neither the checker nor the asserted observation. 中文：质量元数据集合与单项观测可分别溯源；记录执行者、活动、输入与时间，不把摘要当作真实性证明。",
+    "source": "https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/"
+  }
+]
