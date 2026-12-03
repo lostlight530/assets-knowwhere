@@ -198,3 +198,5 @@ Historical receipts and pinned catalog retain their identities.
 The adapter case expansions dated 2026-12-03 interpret the previously recorded real inputs and calculations; additional ratios are arithmetic derived from the recorded counts, not fresh executions. Record-kind and denominator distinctions remain explicit.
 
 The December 1–3 GEO research interpretations are expanded in [the existing GEO contract](../geo/contract.md). These are source-based research notes, not new observation requirements or live evidence. Existing source identities, queries and the private ledger are unchanged.
+
+The December 2–3 Area 05 expansions deepen the original four-product comparison, public issue and scope-semantics studies without introducing new user or market evidence. Original story and use-case identities are retained; live product execution remains NOT_EXECUTED.

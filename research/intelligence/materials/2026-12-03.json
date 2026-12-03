@@ -25,5 +25,24 @@
   ],
   "integration_delta": "../../integration/2026-12-03.md",
   "audience_status": "HYPOTHESIS",
-  "live_product_execution": "NOT_EXECUTED"
+  "live_product_execution": "NOT_EXECUTED",
+  "expansion": {
+    "written_on": "2026-12-03",
+    "research_question": "How to preserve document-selection intent when a developer integrates heterogeneous retrieval interfaces",
+    "method": "Expand the original pinned Knowhere documented API and RAGFlow selected internal service comparison; use Area 03 source analysis as linked evidence",
+    "comparison_units": [
+      "Documented public API selection semantics",
+      "Selected internal retrieval service helper",
+      "Caller-side intent representation",
+      "Evidence and authorization boundaries"
+    ],
+    "audience_evidence": "Candidate Agent/RAG integrators; preference remains HYPOTHESIS",
+    "case_evidence": "S05 and UC02 are source-derived analytical cases, not actual user reports or live tests",
+    "limits": [
+      "Do not treat the internal Go helper as the public RAGFlow API",
+      "Do not infer a security defect or whole-product behavior",
+      "No new external product execution or user research",
+      "No newly implemented cross-product adapter"
+    ]
+  }
 }

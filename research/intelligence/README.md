@@ -14,3 +14,5 @@ Read Knowhere's product design and upstream sources first, then use this researc
 中文：从产品理念、任务与真实技术能力出发，结合公开证据独立思考；持续积累有效信息；03 技术研究为需求分析提供证据，04 维持既有发现研究
 
 Research status is recorded per item; source review and actual use remain separate.
+
+The two existing rounds were substantively expanded on 2026-12-03 in their original files. No standalone December 1 Area 05 round existed; none is retrospectively invented. Source review, public engineering evidence, inferred preferences, hypothetical stories and actual use retain distinct meanings.

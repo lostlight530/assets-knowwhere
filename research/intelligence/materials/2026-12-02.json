@@ -62,5 +62,24 @@
     }
   ],
   "integration_delta": "../../integration/2026-12-02.md",
-  "live_product_execution": "NOT_EXECUTED"
+  "live_product_execution": "NOT_EXECUTED",
+  "expansion": {
+    "written_on": "2026-12-03",
+    "research_question": "Which document-intelligence tasks, component boundaries and public engineering signals support useful audience hypotheses and comparative product decisions",
+    "method": "Interpret the already pinned selected upstream documents and source paths; distinguish documented capabilities, implementation excerpts, public issue evidence and inferred requirements",
+    "comparison_units": [
+      "Knowhere document memory and retrieval",
+      "RAGFlow retrieval component",
+      "MinerU document locators",
+      "Unstructured partition and chunking"
+    ],
+    "audience_evidence": "Task-based candidate segments only; no interviews, actual customer identities, survey or observed preference added",
+    "case_evidence": "Existing public engineering issue #418 and Area 03 lifecycle source delta are evidence; S01/S04 and UC01 remain analytical designs",
+    "limits": [
+      "Not a complete product or performance comparison",
+      "No inferred market share or actual adoption",
+      "No new source or external execution claimed",
+      "Do not interpret an unavailable field or feature in the selected excerpt as absent from the full product"
+    ]
+  }
 }
