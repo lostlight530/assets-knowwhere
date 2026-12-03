@@ -57,6 +57,126 @@ The later 2026-12-01 read-only HEAD check found Knowhere at [911faff3](https://g
 
 中文：后续主仓差异已读，不把部署侧修复推断为我们内核或适配器的新能力；固定来源快照与后续差异分别表达，不将旧快照称为持续最新，也不借源码差异声称现场故障已验证
 
+### December 1 deployment and dependency analysis / 12 月 1 日部署与依赖分析
+
+Expanded on 2026-12-03 from the already recorded December 1 source delta. The original review remains SOURCE_CHECKED; neither deployment was executed nor an incident reproduced.
+
+#### Research object and scope
+
+The [fixed comparison](https://github.com/Ontos-AI/knowhere/compare/4cdf625cc0905cf6b1c17801db685a8e978fda1a...911faff317f66d6ad43d3431b2f4134581e16254) records four commits and eight changed paths. The relevant observed changes concern worker authorization for OpenSearch scroll cleanup and the operator module name.
+
+These changes belong to the upstream deployment and maintenance boundary, not the downstream native asset store. The analysis asks which contracts must agree before a deployment can reliably execute, clean up and recover from its own operations.
+
+| Evidence object | Observed fact | Claim not established |
+|---|---|---|
+| Upstream comparison | Four commits including two merges, eight changed paths | Four independent incidents |
+| Worker authorization | Scroll-clear permission granted | Every deployed account has this permission |
+| Module rename | operator.py changed to native_operator.py | Every startup path previously failed |
+| Five other repository heads | Matched the then-recorded identities | No later changes anywhere in the ecosystem |
+| Fixed capability catalog | Preserved earlier source identities | Complete latest upstream runtime acceptance |
+
+#### OpenSearch interaction lifecycle
+
+Search operations and cleanup operations are different responsibilities. A client that can initiate an operation may still lack permission to release associated resources.
+
+For a worker identity, the effective authorization needs to cover the operations the worker actually performs. The source change indicates a missing or newly required scroll-clear permission in the recorded deployment configuration. It does not independently establish the frequency, duration or operational impact of failures in a live cluster.
+
+A scroll-related lifecycle can be understood as several logical steps: establish the context, consume result batches, terminate or complete the task, and release context resources. This is a general operational model used to interpret the source delta; it is not a captured trace of Knowhere's production execution.
+
+| Step | Required evidence in a real acceptance |
+|---|---|
+| Start operation | Request identity, worker identity and accepted response |
+| Consume results | Results or failure linked to the same operation |
+| End operation | Successful completion, cancellation or explicit failure |
+| Attempt cleanup | Actual action and authorization result |
+| Confirm cleanup | Independent evidence that the context was released or expired |
+| Report outcome | Distinguish search completion and cleanup completion |
+
+Successful result retrieval does not prove resource reclamation. A cleanup failure does not necessarily invalidate results already returned. A deployment report should retain both outcomes rather than collapse them into one success flag.
+
+#### Permission scope and least privilege
+
+The reviewed change is specific to worker scroll-clear authorization. The engineering lesson is to align permissions with required lifecycle actions rather than granting a broad administrator role to avoid authorization failures.
+
+An integration guide should specify which identity executes which operation, which component grants access, how configuration is applied and how failure is reported. It should not ask users to bypass authorization or expand a role beyond documented requirements.
+
+A source configuration change may require a corresponding deployment update. Existing installations, custom roles or differing image versions may not automatically inherit a new permission definition. Without an actual deployment snapshot, their effective privileges remain unknown.
+
+For an authorized deployment acceptance, a maintainer could compare the reviewed configuration, the deployed identity and the effective role, then execute a bounded read and cleanup workflow. This is a proposed test design, not a completed test or advice to modify an unowned service.
+
+#### Python import identity
+
+The second observed change renames an upstream deployment helper from operator.py to native_operator.py to avoid shadowing the Python standard-library operator module.
+
+Python module resolution depends on its configured import search path. A local module with a standard-library name can be resolved in situations where a dependency intended to import the standard-library module. The exact consequence depends on invocation mode, path order, packaging and module loading state.
+
+The source rename reduces one potential identity collision. It is not sufficient evidence that every distribution, entry point or environment is unaffected by import errors.
+
+| Layer | Relevant identity |
+|---|---|
+| File system | Helper path in the deployment tree |
+| Import system | Module name selected by Python |
+| Standard library | Intended operator module |
+| Deployment entry point | Invocation and import-path environment |
+| Installed artifact | Actual file names and package layout |
+| Runtime evidence | Loaded module identity and traceback if applicable |
+
+A path rename should be understood together with references that import or execute the helper. A complete acceptance would check those references and use the packaged deployment entry point, not merely import a file from an unrelated working directory.
+
+#### Two separate failure models
+
+The authorization change and import-name change address different classes of risk.
+
+| Failure model | Permission mismatch | Import identity collision |
+|---|---|---|
+| Layer | Remote service authorization | Local language runtime |
+| Trigger | Worker requests an action outside granted scope | Import resolves unintended module |
+| Possible symptom | Rejected cleanup | Import failure or unexpected module behavior |
+| Evidence needed | Operation response and effective role | Module origin and traceback |
+| Corrective domain | Deployment role configuration | Module naming and packaging |
+| Actual field reproduction | NOT_EXECUTED | NOT_EXECUTED |
+
+This distinction matters for incident analysis. A user-facing failure such as an incomplete job may have multiple causes. Matching a symptom to a recent patch without runtime evidence is not sufficient to attribute the incident.
+
+#### Practical integration guidance
+
+- Identify the exact upstream revision and deployment component before describing a fix
+- Keep worker identity, end-user identity and administrative identity separate
+- Include cleanup actions in the documented lifecycle rather than treating them as optional
+- Check that an authorization failure remains visible and attributable
+- Maintain explicit module names that do not collide with dependencies or the standard library
+- Verify entry points in their intended packaging and invocation environment
+- Reproduce an actual incident only with appropriate access and a bounded environment
+- Preserve source review and deployment acceptance as different evidence states
+
+#### Proposed acceptance matrix
+
+| Scenario | Expected observation to check | Status |
+|---|---|---|
+| Worker role includes required cleanup action | Authorized cleanup result | NOT_EXECUTED |
+| Worker lacks required cleanup action | Explicit authorization failure | NOT_EXECUTED |
+| Search completes but cleanup fails | Separate search and cleanup outcomes | NOT_EXECUTED |
+| Helper imported under intended deployment entry point | Expected module origin | NOT_EXECUTED |
+| Standard-library operator imported in same environment | Standard-library identity, not helper | NOT_EXECUTED |
+| Updated deployment artifact installed | Correct references to renamed helper | NOT_EXECUTED |
+
+No output, traceback, permission failure count or deployment performance result was observed in this review.
+
+#### Relevance to Knowhere integration
+
+The change provides technical knowledge for self-hosted operators and developers integrating long-running document services. It highlights why a supported deployment is more than a list of containers: service identities, required actions, import boundaries and cleanup behavior must align.
+
+The downstream assets-knowwhere runtime uses a different local storage mechanism. No OpenSearch permission or deployment module changes were made here. A source review of upstream infrastructure does not imply parity between the two systems.
+
+#### 中文技术结论
+
+12 月 1 日的真实增量包含两个不同层面的修复，OpenSearch 权限涉及工作身份是否能够执行完整的资源生命周期，模块命名涉及 Python 运行时的导入身份与依赖解析
+
+检索结果已返回不等于清理成功，代码中存在权限定义也不等于现有部署已经使用该定义；模块更名降低同名遮蔽风险，但不能据此断言所有部署入口已经通过验证
+
+本轮扩充把变更路径、故障机制、接口责任、诊断证据及未来验收问题完整展开，保留原比较范围与日期，不虚构现场故障或测试结果
+
+
 ## December 2 research increment / 12 月 2 日研究增量
 
 | Area | Record | Status |
