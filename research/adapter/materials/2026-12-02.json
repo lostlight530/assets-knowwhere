@@ -34,5 +34,19 @@
       "catalog metadata versus applicability of an exception"
     ],
     "evidence_scope": "Original standalone projection, expanded interpretation only; no full license expression parser or legal analysis"
+  },
+  "reuse_review": {
+    "written_on": "2026-12-03",
+    "question": "How should a shared projection distinguish license metadata from exception metadata?",
+    "output": "Typed lookup with separate source identifier spaces and explicit field applicability",
+    "review_checks": [
+      "Require licenseExceptionId for exception records",
+      "Do not treat structural absence of approval fields as rejection",
+      "Keep deprecation independent of record kind",
+      "Return unresolved or typed candidates when kind is not known"
+    ],
+    "recorded_basis": "77 exception records; 76 not deprecated, 1 deprecated; no OSI or FSF values supplied",
+    "not_claimed": "No license-expression interpreter, new source version or legal applicability result",
+    "status": "SOURCE_DERIVED_APPLICATION_GUIDANCE"
   }
 }

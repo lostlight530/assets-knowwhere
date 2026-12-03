@@ -33,5 +33,19 @@
     ],
     "denominator": "All records within the specified kind/deprecation group; applicability must be stated separately",
     "evidence_scope": "Arithmetic and interpretation of the already executed cross-tab; no new acquisition or repeated projection volume"
+  },
+  "reuse_review": {
+    "written_on": "2026-12-03",
+    "question": "Which denominator answers a field-coverage question and which describes the combined catalog?",
+    "output": "Reconciled true/false/missing counts by record kind and lifecycle with named denominators",
+    "review_checks": [
+      "Verify group totals reconcile to 680 license and 77 exception records",
+      "Check true + false + missing = row count",
+      "Keep field presence distinct from explicit true among known values",
+      "Report applicability uncertainty and zero denominators explicitly"
+    ],
+    "recorded_basis": "Same two pinned inputs; FSF present 147 of 680 licenses, 147 of 757 combined records; no new acquisition",
+    "not_claimed": "No causal inference, new persisted inventory or rerun in this editorial revision",
+    "status": "SOURCE_DERIVED_APPLICATION_GUIDANCE"
   }
 }

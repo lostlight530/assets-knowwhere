@@ -37,5 +37,19 @@
       "derived output versus persistent knowledge asset"
     ],
     "evidence_scope": "Original standalone projection, expanded interpretation only; no additional input source or execution claimed"
+  },
+  "reuse_review": {
+    "written_on": "2026-12-03",
+    "question": "How can a consumer distinguish unknown catalog metadata from an explicit Boolean and preserve a traceable lookup?",
+    "output": "Kind-qualified exact-ID lookup, selected metadata, source release and tri-state flags",
+    "review_checks": [
+      "Validate required identifier/name and explicit deprecation type before projection",
+      "Keep missing optional flag null; distinguish false from missing",
+      "Compare source digest and projected digest separately",
+      "Use exact identifier for joins; retain deprecated entries for historical lookup"
+    ],
+    "recorded_basis": "680 license records; 648 not deprecated, 32 deprecated; 533 missing FSF values",
+    "not_claimed": "No general JSON importer, project compliance determination or new execution",
+    "status": "SOURCE_DERIVED_APPLICATION_GUIDANCE"
   }
 }
