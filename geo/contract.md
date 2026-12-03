@@ -31,3 +31,11 @@ The legacy JSONL interface `scripts/observe.py` is retained for compatibility, n
 ## Current practice / 当前实践
 
 The December 2 [practice registry](practices.json) includes Google's December 1 guidance on useful contributions to public information discussions and new Search Console generative AI measurement. Area 05 supplies independent requirements and comparative knowledge, separate from the capability catalog. The original query corpus and observation ledger are unchanged.
+
+## December 3 control-scope review / 12 月 3 日控制范围研究
+
+Source: [Google generative AI content controls](https://developers.google.com/search/docs/fundamentals/gen-ai-controls), last updated 2026-11-24 UTC; reviewed 2026-12-03. Search generative AI grounding/display has a Search Console setting; Google-Extended addresses specified non-Search uses/training and is not a Search ranking signal; noindex and preview controls have separate page-level effects. Discovery, crawling, indexing, grounding and training must not be inferred from one another. The early-2027 shared training-preference signal is a stated future plan, not current verified support.
+
+No property setting, origin robots file or page-level restriction was changed. The project subpath cannot establish origin policy. No live indexing, citation, traffic attribution or adoption measurement was made. Fixed queries and private observation ledger remain unchanged.
+
+中文：Google 生成式搜索展示控制、Google-Extended、索引与摘要控制分别解释；不把允许访问推定为收录、引用或训练。此次只阅读官方指导，不变更站点配置或生成实际观测数据。

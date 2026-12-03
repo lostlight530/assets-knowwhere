@@ -1,6 +1,6 @@
 {
   "schema": "knowhere-discovery-practices/v1",
-  "reviewed_on": "2026-12-02",
+  "reviewed_on": "2026-12-03",
   "authority": "Platform guidance and research references, not a universal GEO standard or growth receipt",
   "sources": [
     {
@@ -50,6 +50,12 @@
       "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
       "kind": "FIRST_PARTY_GUIDANCE",
       "application": "2026-12-01: impression share is property/query-group specific, distinct from adoption and product use; no property data collected"
+    },
+    {
+      "id": "google-gen-ai-controls",
+      "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reviewed 2026-12-03; page updated 2026-11-24 UTC. Search generative grounding control, Google-Extended and page-level index/preview controls have distinct scopes. No configuration or outcome asserted."
     }
   ],
   "runtime": "No external platform operations, paid calls or scheduler installed"
