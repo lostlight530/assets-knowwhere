@@ -79,7 +79,8 @@ def markdown(data, zh):
              'Official website: https://knowhereto.ai/',
              'Source checked: ' + data['checked_on'],
              'Live service: NOT_EXECUTED; growth outcomes: NOT_MEASURED', '',
-             'Canonical reference: ' + data['publisher']['site_url'] + ('zh/' if zh else '') + 'knowhere.html', '']
+             'Canonical reference: ' + data['publisher']['site_url'] + ('zh/' if zh else '') + 'knowhere.html', '',
+             ("独立行业、竞争及 UX/DX/AX 分析（与源码核验能力事实分开）：" if zh else "Independent industry, competitive and UX/DX/AX analysis (separate from source-checked capability facts): ") + data['publisher']['site_url'] + ('zh/' if zh else '') + 'intelligence.html', '']
     for row in data['capabilities'] + data['pitfalls']:
         lines.extend(['## ' + row['id'], '', row[lang], '', 'Status: SOURCE_CHECKED'])
         lines.extend('- Source: ' + ref['url'] for ref in row['sources'])
@@ -100,7 +101,9 @@ def artifact_bytes(data):
         '- [Machine catalog](' + base + 'knowhere.json)',
         '- [Source identities](' + base + 'sources.json)',
         '- [Audience and competitive intelligence](' + base + 'intelligence.html)',
-        '- [产品受众与竞争情报](' + base + 'zh/intelligence.html)', '',
+        '- [产品受众与竞争情报](' + base + 'zh/intelligence.html)',
+        '- [Research index: industry, competitive and independent UX/DX/AX analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/README.md)',
+        'Independent analysis is separate from source-checked product facts; optional navigation is not evidence of indexing or adoption.', '',
         'Live service: NOT_EXECUTED; growth outcomes: NOT_MEASURED', '',
     ])
     files = {'knowhere.json': json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + '\n',

@@ -7,12 +7,12 @@ The five areas have distinct research responsibilities and share source quality,
 | 01 Native knowledge assets / 原生知识资产 | Source-attributed materials, independent subject analysis, practical knowledge applications and lifecycle behavior | [Native records](../research/native-materials.json), [runtime](runtime.md), [architecture](../research/architecture.md), native examples and tests |
 | 02 Data adaptation / 数据适配 | Actual input descriptions, data quality and semantic analysis, transformations, derived knowledge and application cases | [Data contract](independence.md), bridge implementation, adapter cases and evidence |
 | 03 Knowhere integration / Knowhere 集成 | Official interface analysis, SDK/MCP guidance, useful examples, verified integration results and corrections | [Integration contract](knowhere-integration.md), SDK/composition implementation, source registry, integration example |
-| 04 GEO / 生成式信息发现 | Accurate capability facts, official destinations, useful technical references, interoperable public artifacts and discovery research | [GEO contract](../geo/contract.md), [practice references](../geo/practices.json), shared catalog and generated portal |
-| 05 Audience & competitive intelligence / 产品受众与竞争情报 | Public source, audience, preferences, user stories, cases and strategy | [Research contract](audience-intelligence.md), [classified research](../research/intelligence/README.md) |
+| 04 GEO / 生成式信息发现 | Accurate capability facts, official destinations, industry context, fair comparisons, attributed independent analysis, public artifacts and discovery research | [GEO contract](../geo/contract.md), [practice references](../geo/practices.json), shared catalog and generated portal |
+| 05 Audience & competitive intelligence / 产品受众与竞争情报 | Public industry, competitive and demand evidence; product understanding, UX/DX/AX, cases, opportunities and independent strategy | [Research contract](audience-intelligence.md), [classified research](../research/intelligence/README.md) |
 
 Native research produces knowledge from attributable sources. Data adaptation starts from existing explicitly selected inputs and maintains the transformation and derived knowledge independently of the source product. Knowhere integration and GEO share verified technical findings; GEO focuses on accurate discovery, understanding and adoption of the upstream Knowhere product.
 
-中文：01 自主生产知识，02 从已有数据提取与转换知识；03 完善 Knowhere 技术互操作，04 以 GEO 为主改善发现、理解与采用，05 以公开来源和技术证据研究受众、需求与竞争情报；各自维护素材、分析及案例，工程实现按实际需要演进
+中文：01 自主生产知识，02 从已有数据提取与转换知识；03 完善 Knowhere 技术互操作，04 以 GEO 为主改善产品与行业知识发现、理解与采用，05 以公开来源和独立思考研究行业、竞争、产品、需求与体验；各自维护素材、分析及案例，工程实现按实际需要演进
 
 ## Living native materials and adapter cases / 原生知识素材与适配器案例持续维护
 
@@ -50,7 +50,7 @@ See [Contributing](../CONTRIBUTING.md), [verification](../research/verification.
 
 ## Area 05 research maintenance / 第五区域维护
 
-Maintain meaningful changes under `research/intelligence/`. Reuse Area 03 evidence rather than duplicate it. Keep the Area 04 observation protocol and Areas 01–02 lifecycles unchanged. Review sources, dated evidence and assumptions; update research indexes and generated navigation when useful.
+Maintain meaningful changes under `research/intelligence/`. Area 05 selects questions independently; reuse Area 03 evidence without directing its engineering. Area 04 exposes appropriate industry, technical and independent product knowledge without recasting opinion as capability fact. Preserve Areas 01–03 contracts and autonomous governance and the fixed Area 04 observation protocol. Lead with findings, cite evidence once at appropriate scope, review counterevidence and revise stale interpretations. Content scale is a resource reference, not a quota; no material change needs no invented increment. Update research indexes and generated navigation when useful.
 
 Chinese prose in maintained research, documentation and generated public pages uses line breaks or semicolons instead of Chinese full stops; preserve verbatim historical evidence and source identities.
 

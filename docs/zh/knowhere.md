@@ -10,6 +10,8 @@ Live service: NOT_EXECUTED; growth outcomes: NOT_MEASURED
 
 Canonical reference: https://lostlight530.github.io/assets-knowwhere/zh/knowhere.html
 
+独立行业、竞争及 UX/DX/AX 分析（与源码核验能力事实分开）：https://lostlight530.github.io/assets-knowwhere/zh/intelligence.html
+
 ## document-memory
 
 结构化文档记忆、层级、来源页与关联证据，不是模型训练框架
