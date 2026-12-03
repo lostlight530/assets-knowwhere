@@ -7,6 +7,7 @@ Source-driven software engineering research for Knowhere in the GEO era
 | Round / 轮次 | Materials / 素材 | Analysis / 分析 | Cases / 案例 | Strategy / 策略 |
 |---|---|---|---|---|
 | 2026-12-02 | [Sources](materials/2026-12-02.json) | [Comparison and audience](analysis/2026-12-02.md) | [Stories and use cases](cases/2026-12-02.md) | [Strategy](strategy/2026-12-02.md) |
+| 2026-12-03 | [Sources](materials/2026-12-03.json) | [Selection semantics](analysis/2026-12-03.md) | [Stories and use cases](cases/2026-12-03.md) | [Strategy](strategy/2026-12-03.md) |
 
 Read Knowhere's product design and upstream sources first, then use this research to compare evidence and develop independent judgments.
 
