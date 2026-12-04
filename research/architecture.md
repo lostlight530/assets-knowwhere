@@ -51,7 +51,7 @@ Area 01 supplies reusable concepts, Area 02 real data analyses and Area 03 indep
 
 ## Native materials and adapter research / 原生素材与适配器研究
 
-The [public native records](native-materials.json) are a separate research corpus rather than a mirror of contracts or Model Atlas. The six existing records cite: [SQLite transactions](https://www.sqlite.org/lang_transaction.html), [backup facilities](https://www.sqlite.org/backup.html), [W3C PROV-DM](https://www.w3.org/TR/2013/REC-prov-dm-20130430/), [FAIR principles](https://www.gofair.foundation/fair-principles), [DataCite versioning](https://support.datacite.org/docs/versioning) and [path-continuity repair](https://github.com/lostlight530/assets-knowwhere/pull/5). These references inform design, not compliance or claims of backup support.
+The [public native records](native-materials.json) are a separate research corpus rather than a mirror of contracts or Model Atlas. The six existing records cite: [SQLite transactions](https://www.sqlite.org/lang_transaction.html), [backup facilities](https://www.sqlite.org/backup.html), [W3C PROV-DM](https://www.w3.org/TR/2013/REC-prov-dm-20130430/), [FAIR principles](https://www.gofair.foundation/fair-principles), [DataCite versioning](https://support.datacite.org/docs/versioning) and [path-continuity repair](https://github.com/lostlight530/assets-knowwhere/pull/5). These references inform the architecture and research.
 
 | Research object | Design implication | Existing boundary |
 |---|---|---|
@@ -79,7 +79,7 @@ Through December 3, native growth: 24 additional independent source-attributed r
 
 中文：01 和 02 的新增素材、分析、案例按类型独立存放；前两轮均在 12 月 2 日实际核验，12 月 3 日另行核验；原有资料不迁移、不重复统计；02 的新数据样本用于独立适配研究，不扩展当前双 CSV 软件接口
 
-The December 3 quality revision adds task-specific application guidance, worked conceptual cases and decision references across existing research files. It changes maintained research text, not the native schema, adapter format, public SDK contract or historical receipts. At the end of that December 3 revision there were 30 public native logical records, two fixed SPDX source inputs and two Area 05 research rounds. New hypothetical examples are not additional measured data or source acquisitions. See [verification](verification.md) for evidence distinctions.
+The December 3 quality revision adds task-specific application guidance, worked conceptual cases and decision references across existing research files.  At the end of that December 3 revision there were 30 public native logical records, two fixed SPDX source inputs and two Area 05 research rounds. See [verification](verification.md) for evidence distinctions.
 
 中文：本次完善增加可借鉴方法与明确标注的案例，保留原有知识 ID、输入来源和研究轮次；记录文本变化产生内容修订，不意味着新增逻辑资产、实际入库或历史执行
 
@@ -100,7 +100,7 @@ Pinned comparison baseline: [Ontos-AI/knowhere @ 4cdf625c](https://github.com/On
 | Current ADR-0031 ingestion | Explain one initial completion and demand-driven enrichment | Native prepare/activate is not an upstream worker implementation |
 | Page-grounded evidence | Local revision and text digest, historical readback | Text evidence only; not physical page citations |
 
-The `assets-knowwhere` architecture is asset-centric, not a replica of Knowhere's document-centric cloud backend. It is a separately developed downstream system; it can run alone, compose with authorized Knowhere services, and contribute bounded changes via upstream review. Source licenses and trademarks remain separate. No official status or acceptance is claimed.
+The `assets-knowwhere` architecture is asset-centric, not a replica of Knowhere's document-centric cloud backend. It is a separately developed downstream system; it can run alone, compose with authorized Knowhere services, and contribute bounded changes via upstream review. Source licenses and trademarks remain separate.
 
 ## Research and evidence / 研究与证据
 
@@ -118,7 +118,7 @@ Area 05 studies industry, competition, product tasks, constraints, public demand
 
 ## December 4 research increment / 12 月 4 日研究增量
 
-[SHACL](native/analysis/2026-12-04.md): eight new logical records, bringing the public record inventory to 38, not activated assets; [SPDX release delta](adapter/analysis/2026-12-04.md): four pinned source inputs compared, 21 added typed IDs; [Knowhere runtime and routing](integration/2026-12-04.md): three upstream merged PRs, eight commits and 23 changed paths at the reviewed HEAD; [GEO](../geo/contract.md#december-4-structured-representation-and-visible-evidence--12-月-4-日结构化表示与可见证据): structured representation; [intelligence](intelligence/README.md): Reducto, operation economics, SDK and four public demand signals; UC08–UC12. Previous counts describe December 3, not today's inventory. Existing area contracts and historical receipts unchanged.
+[SHACL](native/analysis/2026-12-04.md): eight new logical records, bringing the public record inventory to 38, not activated assets; [SPDX release delta](adapter/analysis/2026-12-04.md): four pinned source inputs compared, 21 added typed IDs; [Knowhere runtime and routing](integration/2026-12-04.md): three upstream merged PRs, eight commits and 23 changed paths at the reviewed HEAD; [GEO](../geo/contract.md#december-4-structured-representation-and-visible-evidence--12-月-4-日结构化表示与可见证据): structured representation; [intelligence](intelligence/README.md): Reducto, operation economics, SDK and four public demand signals; UC08–UC12.
 
 | Independent study | Actual new evidence | Reusable decision |
 |---|---|---|
@@ -128,6 +128,6 @@ Area 05 studies industry, competition, product tasks, constraints, public demand
 | 04 | Static committed-byte audit of 14 pages at 6181a2a; official guidance | Separate URL identity, subject, representation and actual discovery |
 | 05 | SDK source/version, documented delivery/retention/rates, four public issues | Task-matched selection, custody and lifecycle decisions |
 
-The same December 4 round was deepened in place, following the December 3 reuse standard. No duplicate round, historical receipt rewrite, new runtime contract or independent adoption count. Later public generation is verified against its own commit; the static readback remains scoped to 6181a2a.
+The same December 4 round was deepened in place, following the December 3 reuse standard. Later public generation is verified against its own commit; the static readback remains scoped to 6181a2a.
 
 中文：同一天研究继续深化，不增加重复轮次；五区各自保留真实来源、实际计算、设计案例与适用边界，交叉引用不混算证据

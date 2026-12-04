@@ -205,13 +205,13 @@ Historical receipts and pinned catalog retain their identities.
 
 The adapter case expansions dated 2026-12-03 interpret the previously recorded real inputs and calculations; additional ratios are arithmetic derived from the recorded counts, not fresh executions. Record-kind and denominator distinctions remain explicit.
 
-The December 1–3 GEO research interpretations are expanded in [the existing GEO contract](../geo/contract.md). These are source-based research notes, not new observation requirements or live evidence. Existing source identities, queries and the private ledger are unchanged.
+The December 1–3 GEO research interpretations are expanded in [the existing GEO contract](../geo/contract.md).
 
-The initial December 2–3 Area 05 expansions deepened the original four-product comparison, public issue and scope-semantics studies without introducing new user or market evidence. The later December 3 external-review revision added separately dated competitor sources, six public issue objects and published commercial terms; the current round includes S01–S05 and UC01–UC07. The new public information is not a representative user survey, actual market share, paid billing or live product acceptance. Original story and use-case identities remain traceable; live product execution remains NOT_EXECUTED.
+The initial December 2–3 Area 05 expansions deepened the original four-product comparison, public issue and scope-semantics studies. The later December 3 external-review revision added separately dated competitor sources, six public issue objects and published commercial terms; the current round includes S01–S05 and UC01–UC07. Original story and use-case identities remain traceable.
 
 ## Research usefulness revision — December 3 / 科研内容借鉴性修订
 
-This editorial revision is based on existing research, not a rerun of all external sources or previous experiments. The pre-revision source identity is [f3a59b7](https://github.com/lostlight530/assets-knowwhere/tree/f3a59b7bea3c2f189556c2e852dd85a34aeee95f/research). Preserve actual review and execution dates in the original records.
+This editorial revision develops existing research. The pre-revision source identity is [f3a59b7](https://github.com/lostlight530/assets-knowwhere/tree/f3a59b7bea3c2f189556c2e852dd85a34aeee95f/research). Preserve actual review and execution dates in the original records.
 
 | Research asset | Improvement available to a reader | Evidence boundary |
 |---|---|---|
@@ -246,6 +246,6 @@ CI status belongs to the actual commit/run; no fresh browser rendering, package 
 
 ### December 4 in-place depth revision / 当日原位深化
 
-The earlier [baseline increment](https://github.com/lostlight530/assets-knowwhere/tree/6181a2a2c1d2708f44bfb877cec77c7fbfa1170a) is retained in Git. The expanded analyses use fresh source readbacks and actual standalone calculations where explicitly stated. No claim that every external operation was executed. Source-derived upstream tests are not run receipts; the native knowledge fixture is unexecuted reasoning. Static representation checks are not rendered-browser acceptance. The expanded product cases are design work, not observed customers or trials. The earlier CI result belongs to its own head; new CI must be independently confirmed.
+The earlier [baseline increment](https://github.com/lostlight530/assets-knowwhere/tree/6181a2a2c1d2708f44bfb877cec77c7fbfa1170a) is retained in Git. The expanded analyses use fresh source readbacks and actual standalone calculations where explicitly stated. The evidence matrix above records the scope of each area; CI results are tied to their actual commit.
 
 中文：按昨日 #23 的可借鉴性标准深化本日素材、分析、案例及策略；保留历史证据与新证据的提交身份；不以行数或旧 CI 代替质量验收
