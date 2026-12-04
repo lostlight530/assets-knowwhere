@@ -1,6 +1,6 @@
 {
   "schema": "knowhere-discovery-practices/v1",
-  "reviewed_on": "2026-12-03",
+  "reviewed_on": "2026-12-04",
   "authority": "Platform guidance and research references, not a universal GEO standard or growth receipt",
   "sources": [
     {
@@ -79,6 +79,13 @@
       "kind": "FIRST_PARTY_GUIDANCE",
       "application": "Reviewed 2026-12-03: originality, usefulness and quality matter; scaled low-value generated content can violate search policy.",
       "research_interpretation": "Information increments and independent insight outrank line quotas; no indexing or traffic claim."
+    },
+    {
+      "id": "google-structured-data-visible",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reviewed 2026-12-04; page updated 2026-07-10 UTC. Structured data for rich results must represent visible content; eligibility is not guaranteed display.",
+      "research_interpretation": "Preserve independent publisher and upstream subject identities, avoid unsupported ratings or capability claims, distinguish machine representation and observed discovery."
     }
   ],
   "runtime": "No external platform operations, paid calls or scheduler installed",

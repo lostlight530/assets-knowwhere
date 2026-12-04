@@ -1,0 +1,83 @@
+{
+  "round": "2026-12-04",
+  "recorded_on": "2026-12-04",
+  "source": "SPDX License List fixed-release comparison",
+  "method": "GitHub connector retrieved four pinned JSON files; JavaScript exact-ID joins by record kind and field comparisons using JSON.stringify, including absent vs explicit false; no raw corpus persisted",
+  "inputs": [
+    {
+      "version": "3.26.0",
+      "release_date": "2024-12-30T00:00:00Z",
+      "commit": "8a04f0303d95c4f932210b118588c662665bd383",
+      "licenses_blob": "541444700ed26549e651f85da5523b0037ba7ab7",
+      "exceptions_blob": "b6178f6ef9aeec3cf98d191f395243a4b0cb913b"
+    },
+    {
+      "version": "3.27.0",
+      "release_date": "2025-07-01T00:00:00Z",
+      "commit": "d46e94e2c78ceede1cfc63cfa0396472d2798d4c",
+      "licenses_blob": "8970ea00c761a7bd7c9f63a6a9572b2d09b8d930",
+      "exceptions_blob": "db8d7dcdfe1ea80bde2ca868b924dbb1abbb98f8"
+    }
+  ],
+  "results": {
+    "license": {
+      "old": 680,
+      "new": 699,
+      "common": 680,
+      "added": [
+        "Artistic-dist",
+        "Aspell-RU",
+        "BSD-2-Clause-pkgconf-disclaimer",
+        "CryptoSwift",
+        "DocBook-DTD",
+        "FSFULLRSD",
+        "FSL-1.1-ALv2",
+        "FSL-1.1-MIT",
+        "Game-Programming-Gems",
+        "HDF5",
+        "jove",
+        "libpng-1.6.35",
+        "man2html",
+        "ngrep",
+        "NTIA-PD",
+        "SOFA",
+        "SUL-1.0",
+        "Unlicense-libtelnet",
+        "Unlicense-libwhirlpool"
+      ],
+      "removed": [],
+      "shared_field_changes": {
+        "name": 0,
+        "isDeprecatedLicenseId": 0,
+        "isOsiApproved": 0,
+        "isFsfLibre": 0,
+        "referenceNumber": 679,
+        "reference": 0,
+        "detailsUrl": 0,
+        "seeAlso": 7
+      }
+    },
+    "exception": {
+      "old": 77,
+      "new": 79,
+      "common": 77,
+      "added": [
+        "Digia-Qt-LGPL-exception-1.1",
+        "polyparse-exception"
+      ],
+      "removed": [],
+      "shared_field_changes": {
+        "name": 0,
+        "isDeprecatedLicenseId": 0,
+        "isOsiApproved": 0,
+        "isFsfLibre": 0,
+        "referenceNumber": 77,
+        "reference": 0,
+        "detailsUrl": 0,
+        "seeAlso": 1
+      }
+    }
+  },
+  "status": "LOCAL_VERIFIED (standalone connector-returned data calculation)",
+  "limits": "No license text comparison, no legal conclusion, no latest-release assertion, no JSON adapter implementation"
+}

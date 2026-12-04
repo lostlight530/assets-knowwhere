@@ -1,0 +1,50 @@
+[
+  {
+    "asset_id": "shacl-data-shapes",
+    "title": "SHACL data and shapes graphs / 数据图与形状图",
+    "text": "Validate a specified data graph against a separately identified shapes graph; changing either can change the result. Store both input identities and the validation engine version. 中文：数据图与约束图分别标识；任一变化都可能改变验证结果，保存双输入与执行器版本",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-target-focus",
+    "title": "SHACL target and focus node / 目标与焦点节点",
+    "text": "Targets determine which nodes are selected for validation; the focus node identifies the object being checked. An unselected node is not a passed node. 中文：目标决定核验总体，焦点节点标识受检对象；未选中不等于通过",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-cardinality",
+    "title": "SHACL cardinality / 基数约束",
+    "text": "Minimum and maximum counts constrain the number of value nodes reached by the specified path. Presence and datatype are separate checks. 中文：最小与最大基数针对路径所得值节点；存在性和类型约束分开",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-datatype",
+    "title": "SHACL datatype / 数据类型",
+    "text": "Datatype constraints evaluate RDF literal datatype, not just an apparent display format. Validate before coercion or retain original and transformed identities. 中文：类型约束不等于展示字符串；转换前核验或保留原值及转换身份",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-closed-shape",
+    "title": "SHACL closed shapes / 封闭形状",
+    "text": "A closed shape restricts permitted properties subject to its declared exceptions; an open shape does not imply that arbitrary fields are useful. 中文：封闭形状限制允许的属性及例外；开放形状不表示所有字段均有业务价值",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-report",
+    "title": "SHACL report and result / 报告与单项结果",
+    "text": "A validation report contains an overall conformance value and individual results. Preserve focus node, source constraint and path when available instead of retaining only a Boolean. 中文：总体结论与单项问题分开，保留焦点、来源约束及适用路径",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-severity",
+    "title": "SHACL severity / 结果严重性",
+    "text": "Severity is a result classification; under the 2017 recommendation conformance means no validation results, not simply no severe results. Application acceptance may be a separate policy. 中文：2017 推荐规范中无验证结果才符合；严重性与业务放行策略不可混同",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-validation-boundary",
+    "title": "SHACL validation boundary / 约束验证边界",
+    "text": "Conformance is relative to the chosen shapes and graph, not proof of external truth, provenance authenticity or fitness for every task. 中文：符合性绑定约束和数据，不证明外部事实、来源真实性或全部用途适用性",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  }
+]

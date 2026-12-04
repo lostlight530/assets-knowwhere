@@ -1,0 +1,30 @@
+{
+  "recorded_on": "2026-12-04",
+  "area": "05",
+  "scope": "Public first-party Reducto documentation and pinned Knowhere routing source; independent analysis",
+  "sources": [
+    {
+      "url": "https://docs.reducto.ai/parse/overview",
+      "status": "DOCUMENTED",
+      "finding": "Parse returns layout-aware chunks; default change to r-1 announced for December 7, not yet effective on review date"
+    },
+    {
+      "url": "https://docs.reducto.ai/extract/overview",
+      "status": "DOCUMENTED",
+      "finding": "Schema-directed extraction is a separate product operation"
+    },
+    {
+      "url": "https://docs.reducto.ai/reference/credit-usage",
+      "status": "DOCUMENTED",
+      "finding": "Per-product list rates effective September 1, 2026; contract rates can differ; r-1 mini does not support spreadsheets"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/blob/361ea068903a29ab90599b048b2ed693b692c1bc/apps/worker/app/services/document_agent/coordinator.py",
+      "status": "SOURCE_CHECKED",
+      "finding": "Conditional structural page screening; see Area 03"
+    }
+  ],
+  "audience_status": "HYPOTHESIS",
+  "live_product_execution": "NOT_EXECUTED",
+  "growth_outcomes": "NOT_MEASURED"
+}

@@ -417,3 +417,19 @@ Three supplied Bot reviews are research inputs, not GEO observations. Area 05 re
 Expose relevant knowledge through visible pages and machine navigation without mixing opinions into the strict capability catalog. The [intelligence index](../research/intelligence/README.md) links sources, analysis, cases and strategy. Competitor links are contextual research, not official target destinations. Exploratory information tasks are outside the six fixed query study; no observation, indexing or adoption is inferred.
 
 中文：扩展真实任务的公开知识覆盖；行业资料与独立观点单独标注，原 GEO 统计协议不变；三方评审不计入 GEO 观测
+
+## December 4 structured representation and visible evidence / 12 月 4 日结构化表示与可见证据
+
+Reviewed 2026-12-04: [Google structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) (page updated 2026-07-10 UTC). Rich-result eligibility is not ranking, AI citation or adoption. Markup must represent human-visible content and use applicable types; do not add unsupported ratings, official affiliation or product capabilities. Our JSON catalog is a machine reference, not a requirement for search eligibility.
+
+| Editorial case | Review decision |
+|---|---|
+| Knowhere subject identity vs independent publisher | Preserve both roles; never label this portal official |
+| New source-backed technical finding | Expose dated source and limitation in visible bilingual content before any markup change |
+| Independent product comparison | Attribute the interpretation; do not encode opinion as product fact |
+| Unobserved adoption or review score | Omit rather than invent |
+| Valid markup | Static consistency is not rich-result or AI citation acceptance |
+
+The public source-backed finding today is the [conditional page-screening study](../research/integration/2026-12-04.md), with a clear source-only scope; [product intelligence](../research/intelligence/analysis/2026-12-04.md) supplies separately attributed context. No change to frozen queries, observation schema, registry identities, origin robots or platform configuration. Actual observations NOT_EXECUTED; growth NOT_MEASURED.
+
+中文：结构化表示服务准确理解，而非专用排名机制；人可见正文、机器可读信息与来源一致；独立发布者不能冒充官方；今天新增来源指导和可借鉴审阅规则，不制造评价、引用或采用结果
