@@ -1,7 +1,7 @@
 {
   "recorded_on": "2026-12-04",
   "area": "05",
-  "scope": "Public first-party Reducto documentation and pinned Knowhere routing source; independent analysis",
+  "scope": "External product/industry/competitive study: parsing, extraction, result custody, SDK versioning, public demand, economics and independent UX/DX/AX decisions",
   "sources": [
     {
       "url": "https://docs.reducto.ai/parse/overview",
@@ -22,9 +22,108 @@
       "url": "https://github.com/Ontos-AI/knowhere/blob/361ea068903a29ab90599b048b2ed693b692c1bc/apps/worker/app/services/document_agent/coordinator.py",
       "status": "SOURCE_CHECKED",
       "finding": "Conditional structural page screening; see Area 03"
+    },
+    {
+      "url": "https://docs.reducto.ai/parse/response-format",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "Full/URL results, job identity, temporary delivery URLs, chunk content vs embed, block geometry and original page. Result URL re-signing and expiry are not durable evidence custody."
+    },
+    {
+      "url": "https://docs.reducto.ai/workflows/deletion",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "On-demand API deletion is tier- and object-scoped; accepted, pending and tombstoned states distinct; uploads, persisted artifacts, child jobs and externally hosted files separate."
+    },
+    {
+      "url": "https://docs.knowhereto.ai/pricing",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "USD 0.015 per billable page; PDF physical page, spreadsheet 1000 visible nonempty cells, media duration; documented refund after initial parsing/indexing failure; rate and file limits separate."
+    },
+    {
+      "url": "https://docs.knowhereto.ai/concepts/result-delivery",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "Completed jobs deliver ZIP with structured outputs and result_url, expiry and checksum fields; documentation snapshot does not prove current deployment."
+    },
+    {
+      "repo": "reductoai/reducto-python-sdk",
+      "commit": "5dc45c19ae5ff224c2a8847fe99926a05823f92a",
+      "path": "CHANGELOG.md",
+      "blob": "39420f6d99d880354823c300f986ca803b3973b1",
+      "url": "https://github.com/reductoai/reducto-python-sdk/blob/5dc45c19ae5ff224c2a8847fe99926a05823f92a/CHANGELOG.md",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "0.27.0 workload identity federation and async custom auth fix; 0.26.0 r-1-mini and SageMaker provider subset; no actual installation or authentication."
+    },
+    {
+      "repo": "reductoai/reducto-python-sdk",
+      "commit": "5dc45c19ae5ff224c2a8847fe99926a05823f92a",
+      "path": "src/reducto/types/shared/parse_response.py",
+      "blob": "403086a7b5951477911055c41c6e726d58874e67",
+      "url": "https://github.com/reductoai/reducto-python-sdk/blob/5dc45c19ae5ff224c2a8847fe99926a05823f92a/src/reducto/types/shared/parse_response.py",
+      "reviewed_on": "2026-12-04",
+      "status": "SOURCE_CHECKED",
+      "finding": "Inspected typed full/URL union, chunks, bounding boxes, job_id and optional pdf_url; client shape not backend guarantee."
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/commit/78dd49a32e56b4fe2ee653ddafa792299a415c18",
+      "reviewed_on": "2026-12-04",
+      "status": "SOURCE_CHECKED",
+      "finding": "Area 03 expanded source delta covers runtime diagnostics and conditional page screening; no production acceptance."
     }
   ],
   "audience_status": "HYPOTHESIS",
   "live_product_execution": "NOT_EXECUTED",
-  "growth_outcomes": "NOT_MEASURED"
+  "growth_outcomes": "NOT_MEASURED",
+  "public_demand_signals": [
+    {
+      "url": "https://github.com/reductoai/reducto-python-sdk/issues/74",
+      "created_at": "2025-10-29T19:38:00Z",
+      "updated_at": "2025-10-29T19:39:44Z",
+      "state_at_review": "open",
+      "status": "PUBLIC_ISSUE",
+      "finding": "Reported highres OCR option rejected by API on SDK 0.13.0 although Studio accepted it; historical discrepancy, not reproduced today.",
+      "comments": 1
+    },
+    {
+      "url": "https://github.com/reductoai/reducto-python-sdk/issues/79",
+      "created_at": "2026-01-29T19:26:45Z",
+      "updated_at": "2026-01-29T19:26:45Z",
+      "state_at_review": "open",
+      "status": "PUBLIC_ISSUE",
+      "finding": "Question about recognizing handwritten vertical marks in forms; source text inspected, attachment not processed.",
+      "comments": 0
+    },
+    {
+      "url": "https://github.com/reductoai/reducto-python-sdk/issues/62",
+      "created_at": "2025-06-10T14:14:37Z",
+      "updated_at": "2025-06-26T21:49:26Z",
+      "state_at_review": "open",
+      "status": "PUBLIC_ISSUE",
+      "finding": "Request for Pydantic structured input/output rather than manual schema construction; not proof current SDK lacks every typed capability.",
+      "comments": 1
+    },
+    {
+      "url": "https://github.com/reductoai/reducto-python-sdk/issues/60",
+      "created_at": "2025-04-16T11:57:31Z",
+      "updated_at": "2025-04-16T11:57:31Z",
+      "state_at_review": "open",
+      "status": "PUBLIC_ISSUE",
+      "finding": "Request to export public types instead of internal imports and type suppressions; dated report, not current defect confirmation.",
+      "comments": 0
+    }
+  ],
+  "expansion": {
+    "written_on": "2026-12-04",
+    "scope": "Source recheck and new primary sources, public issue objects, matched-task product and lifecycle analysis; no representative survey, service execution or product ranking",
+    "derived_cases": [
+      "UC08–UC09 expanded",
+      "UC10 custody and expiry",
+      "UC11 versioned integration",
+      "UC12 deletion completion"
+    ],
+    "counterevidence": "An extraction-only tool or local parser may be the better fit. Current API must be tested before historic issues are treated as current failures."
+  }
 }
