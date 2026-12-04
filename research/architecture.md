@@ -118,4 +118,16 @@ Area 05 studies industry, competition, product tasks, constraints, public demand
 
 ## December 4 research increment / 12 月 4 日研究增量
 
-[SHACL](native/analysis/2026-12-04.md): eight new logical records, bringing the public record inventory to 38, not activated assets; [SPDX release delta](adapter/analysis/2026-12-04.md): four pinned source inputs compared, 21 added typed IDs; [Knowhere routing](integration/2026-12-04.md): focused source review; [GEO](../geo/contract.md#december-4-structured-representation-and-visible-evidence--12-月-4-日结构化表示与可见证据): structured representation; [intelligence](intelligence/README.md): Reducto and operation economics. Previous counts describe December 3, not today's inventory. Existing area contracts and historical receipts unchanged.
+[SHACL](native/analysis/2026-12-04.md): eight new logical records, bringing the public record inventory to 38, not activated assets; [SPDX release delta](adapter/analysis/2026-12-04.md): four pinned source inputs compared, 21 added typed IDs; [Knowhere runtime and routing](integration/2026-12-04.md): three upstream merged PRs, eight commits and 23 changed paths at the reviewed HEAD; [GEO](../geo/contract.md#december-4-structured-representation-and-visible-evidence--12-月-4-日结构化表示与可见证据): structured representation; [intelligence](intelligence/README.md): Reducto, operation economics, SDK and four public demand signals; UC08–UC12. Previous counts describe December 3, not today's inventory. Existing area contracts and historical receipts unchanged.
+
+| Independent study | Actual new evidence | Reusable decision |
+|---|---|---|
+| 01 | Eight source-attributed SHACL records, expanded analysis and original teaching fixture | Separate constraint results, coverage, correction and policy acceptance |
+| 02 | Four pinned SPDX input files; 21 added IDs; actual 756/757 wrong matches in the numeric-key counterfactual | Typed identity and denominator-sensitive reconciliation |
+| 03 | Three merged PRs at 78dd49a; runtime and route diff, inspected test definitions | Separate ownership, scheduling, compute and evidence completeness |
+| 04 | Static committed-byte audit of 14 pages at 6181a2a; official guidance | Separate URL identity, subject, representation and actual discovery |
+| 05 | SDK source/version, documented delivery/retention/rates, four public issues | Task-matched selection, custody and lifecycle decisions |
+
+The same December 4 round was deepened in place, following the December 3 reuse standard. No duplicate round, historical receipt rewrite, new runtime contract or independent adoption count. Later public generation is verified against its own commit; the static readback remains scoped to 6181a2a.
+
+中文：同一天研究继续深化，不增加重复轮次；五区各自保留真实来源、实际计算、设计案例与适用边界，交叉引用不混算证据
