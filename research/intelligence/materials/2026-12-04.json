@@ -72,6 +72,42 @@
       "reviewed_on": "2026-12-04",
       "status": "SOURCE_CHECKED",
       "finding": "Area 03 expanded source delta covers runtime diagnostics and conditional page screening; no production acceptance."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/analyze-document-response?view=doc-intel-4.0.0",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "Top-level content spans, page-region units, layout and region semantics"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/rest/api/aiservices/document-models/analyze-document?view=rest-aiservices-v4.0+%282024-11-30%29",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "REST 2024-11-30 stringIndexType modes"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/layout?view=doc-intel-4.0.0",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "Figure outputs and caption/footnote boundaries"
+    },
+    {
+      "url": "https://docs.reducto.ai/configs/parse/citations",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "Code-point offsets including markup, normalized bbox, original_page, merged cell coordinates, OCR add-on and incompatibilities"
+    },
+    {
+      "url": "https://docs.reducto.ai/configs/extract/citations",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "Field citations and source context"
+    },
+    {
+      "url": "https://docs.knowhereto.ai/api-reference/retrieval-query",
+      "reviewed_on": "2026-12-04",
+      "status": "DOCUMENTED",
+      "finding": "Ranked results, referenced chunks, source paths, nullable URLs and trace"
     }
   ],
   "audience_status": "HYPOTHESIS",
@@ -125,5 +161,211 @@
       "UC12 deletion completion"
     ],
     "counterevidence": "An extraction-only tool or local parser may be the better fit. Current API must be tested before historic issues are treated as current failures."
+  },
+  "depth_review": {
+    "executed_on": "2026-12-04",
+    "scope": "Independent synthetic consumer transformation assertions; no vendor service calls",
+    "fixture_results": [
+      {
+        "id": "F01",
+        "input": "code point length",
+        "expected": 5,
+        "actual": 5
+      },
+      {
+        "id": "F02",
+        "input": "UTF16 length",
+        "expected": 6,
+        "actual": 6
+      },
+      {
+        "id": "F03",
+        "input": "code-point [1,2)",
+        "expected": "😀",
+        "actual": "😀"
+      },
+      {
+        "id": "F04",
+        "input": "UTF16 [1,3)",
+        "expected": "😀",
+        "actual": "😀"
+      },
+      {
+        "id": "F05",
+        "input": "code-point [2,4)",
+        "expected": "é",
+        "actual": "é"
+      },
+      {
+        "id": "F06",
+        "input": "UTF16 [3,5)",
+        "expected": "é",
+        "actual": "é"
+      },
+      {
+        "id": "F07",
+        "input": "raw block [4,11)",
+        "expected": "S&amp;P",
+        "actual": "S&amp;P"
+      },
+      {
+        "id": "F08",
+        "input": "decoded HTML entity",
+        "expected": "S&P",
+        "actual": "S&P"
+      },
+      {
+        "id": "F09",
+        "input": "UTF16 misread of code-point span",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "F10",
+        "input": "NFC changes offset length",
+        "expected": 4,
+        "actual": 4
+      },
+      {
+        "id": "F11",
+        "input": "8×8 page polygon",
+        "expected": [
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.75,
+            0.25
+          ],
+          [
+            0.75,
+            0.75
+          ],
+          [
+            0.25,
+            0.75
+          ]
+        ],
+        "actual": [
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.75,
+            0.25
+          ],
+          [
+            0.75,
+            0.75
+          ],
+          [
+            0.25,
+            0.75
+          ]
+        ]
+      },
+      {
+        "id": "F12",
+        "input": "800×800 pixel equivalent",
+        "expected": [
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.75,
+            0.25
+          ],
+          [
+            0.75,
+            0.75
+          ],
+          [
+            0.25,
+            0.75
+          ]
+        ],
+        "actual": [
+          [
+            0.25,
+            0.25
+          ],
+          [
+            0.75,
+            0.25
+          ],
+          [
+            0.75,
+            0.75
+          ],
+          [
+            0.25,
+            0.75
+          ]
+        ]
+      },
+      {
+        "id": "F13",
+        "input": "invalid dimensions",
+        "expected": null,
+        "actual": null
+      },
+      {
+        "id": "F14",
+        "input": "out-of-page polygon",
+        "expected": null,
+        "actual": null
+      },
+      {
+        "id": "F15",
+        "input": "different polygon same bbox",
+        "expected": [
+          0.25,
+          0.25,
+          0.5,
+          0.5
+        ],
+        "actual": [
+          0.25,
+          0.25,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "F16",
+        "input": "rectangle area",
+        "expected": 16,
+        "actual": 16
+      },
+      {
+        "id": "F17",
+        "input": "diamond area",
+        "expected": 8,
+        "actual": 8
+      },
+      {
+        "id": "F18",
+        "input": "subset [3,5,9] response page 2",
+        "expected": 5,
+        "actual": 5
+      },
+      {
+        "id": "F19",
+        "input": "merged cell rows [1,2] cols [0,1]",
+        "expected": 4,
+        "actual": 4
+      },
+      {
+        "id": "F20",
+        "input": "missing bbox",
+        "expected": null,
+        "actual": null
+      }
+    ],
+    "passed": 20,
+    "total": 20
   }
 }
