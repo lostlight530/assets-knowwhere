@@ -417,3 +417,66 @@ Three supplied Bot reviews are research inputs, not GEO observations. Area 05 re
 Expose relevant knowledge through visible pages and machine navigation without mixing opinions into the strict capability catalog. The [intelligence index](../research/intelligence/README.md) links sources, analysis, cases and strategy. Competitor links are contextual research, not official target destinations. Exploratory information tasks are outside the six fixed query study; no observation, indexing or adoption is inferred.
 
 中文：扩展真实任务的公开知识覆盖；行业资料与独立观点单独标注，原 GEO 统计协议不变；三方评审不计入 GEO 观测
+
+## December 4 structured representation and visible evidence / 12 月 4 日结构化表示与可见证据
+
+Reviewed 2026-12-04: [Google structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) (page updated 2026-07-10 UTC). Rich-result eligibility is not ranking, AI citation or adoption. Markup must represent human-visible content and use applicable types; do not add unsupported ratings, official affiliation or product capabilities. Our JSON catalog is a machine reference, not a requirement for search eligibility.
+
+| Editorial case | Review decision |
+|---|---|
+| Knowhere subject identity vs independent publisher | Preserve both roles; never label this portal official |
+| New source-backed technical finding | Expose dated source and limitation in visible bilingual content before any markup change |
+| Independent product comparison | Attribute the interpretation; do not encode opinion as product fact |
+| Unobserved adoption or review score | Omit rather than invent |
+| Valid markup | Static consistency is not rich-result or AI citation acceptance |
+
+The public source-backed finding today is the [conditional page-screening study](../research/integration/2026-12-04.md), with a clear source-only scope; [product intelligence](../research/intelligence/analysis/2026-12-04.md) supplies separately attributed context. No change to frozen queries, observation schema, registry identities, origin robots or platform configuration. Actual observations NOT_EXECUTED; growth NOT_MEASURED.
+
+中文：结构化表示服务准确理解，而非专用排名机制；人可见正文、机器可读信息与来源一致；独立发布者不能冒充官方；今天新增来源指导和可借鉴审阅规则，不制造评价、引用或采用结果
+
+### Information architecture as a retrieval problem / 信息架构作为检索问题
+Source recheck on 2026-12-04: [Google canonical guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls), [localized versions](https://developers.google.com/search/docs/specialty/international/localized-versions), and [structured data policy](https://developers.google.com/search/docs/appearance/structured-data/sd-policies). The first two address URL identity and language alternatives; the third addresses rich-result representation, not a universal GEO ranking contract.
+
+A reader searching for a technical answer needs both the correct entity and a useful evidence unit. The publisher's canonical identifies its own page, not the subject's official domain. A language alternate denotes a corresponding version, not a second independent source. A dated source note links to its reviewed commit, not an assumption that the public cloud is running that commit.
+
+| Layer | What the publisher controls | What remains outside its control |
+|---|---|---|
+| Entity resolution | Distinguish Knowhere and assets-knowwhere, link official destinations | Engine entity linking |
+| Content | Useful, attributed, task-specific answers with limitations | Retrieval and recommendation |
+| URL identity | Self-canonical, reciprocal language alternatives, sitemap | Chosen canonical and index state |
+| Machine representation | Consistent facts and scope, JSON/Markdown navigation | Parser adoption or rich-result eligibility |
+| Evidence | Pinned source, observed dates, independently interpreted cases | Actual citation and use |
+
+### Actual static representation audit
+Inspected committed bytes at [6181a2a](https://github.com/lostlight530/assets-knowwhere/tree/6181a2a2c1d2708f44bfb877cec77c7fbfa1170a/docs) during this round. JavaScript extracted link attributes and parsed JSON-LD in all 14 HTML files (seven page types, two languages). For each file the expected canonical URL and both absolute language alternatives were compared; the JSON-LD WebPage type and subject URL were checked. The six Knowhere reference, GEO and intelligence pages have the upstream subject; the other eight omit it. All 14 met those checked predicates. See the [sitemap](https://github.com/lostlight530/assets-knowwhere/blob/6181a2a2c1d2708f44bfb877cec77c7fbfa1170a/docs/sitemap.xml), [navigation](https://github.com/lostlight530/assets-knowwhere/blob/6181a2a2c1d2708f44bfb877cec77c7fbfa1170a/docs/llms.txt) and [robots template](https://github.com/lostlight530/assets-knowwhere/blob/6181a2a2c1d2708f44bfb877cec77c7fbfa1170a/docs/robots-template.txt) for separately inspected declared outputs.
+
+| Static check | Scope | Actual result |
+|---|---|---|
+| Self-canonical and two language destinations | 14 HTML files | 14/14 |
+| JSON-LD WebPage and correct subject presence | 14 HTML files | 14/14 |
+| Upstream subject on designated pages | 6 pages | 6/6 |
+| No upstream subject on unrelated pages | 8 pages | 8/8 |
+| Sitemap declaration | Committed XML | 14 listed URLs |
+| Robots | Committed template | Explicit template, not origin policy |
+
+This is LOCAL_VERIFIED static readback, not rendered DOM, crawler fetch, indexing or the six-query observational protocol. It does not establish every markup property matches all body content, that all external links resolve, or that Google has accepted any URL. Scope of checked predicates is intentionally narrower than rich-result certification.
+
+### Independent content-to-task research
+| Reader task | Useful public information | Attribution and boundary |
+|---|---|---|
+| Identify the product | Official repository/site and independent publisher distinction | Registry, no affiliation |
+| Diagnose delayed processing | Distinguish queue, CPU, worker scheduling and lease stages | [Pinned technical study](../research/integration/2026-12-04.md), source only |
+| Understand PDF structure | Explain document-level screen gate and page-level short-circuit | #605/#606, not exhaustive asset counts |
+| Choose extraction vs evidence retrieval | Match output and recurring use, compare operation units | [Independent product study](../research/intelligence/analysis/2026-12-04.md), no trial |
+| Review charges | Link current vendor rate card and dated assumptions | Not universal pricing or actual billing |
+
+These task paths add distinct explanatory knowledge rather than repeat product keywords. The source registry's existing capability snapshot remains unchanged; dated studies have distinct review identities. Do not add new official capability claims to the strict catalog solely because a source diff was read.
+
+### Reusable evaluation and counterevidence
+A future investigator may examine whether a returned answer names the correct product, distinguishes its publisher, links an authoritative destination, cites evidence supporting a specific claim, and marks unsupported capability. These are suggested qualitative review questions, not new mandatory sentinel fields or an executed study. A citation to an independent study may be appropriate for interpretation but not a substitute for the upstream documentation on product behavior.
+
+For a technical comparison, an answer that cites the correct site but calls the indexing work-unit ceiling a PDF page limit fails factual adequacy. An answer that correctly describes conditional screening while implying every image has been inspected fails scope adequacy. An answer that recommends an alternative for a one-time extraction can be useful even if Knowhere is not selected. Preserve these counterexamples rather than optimize toward mentions.
+
+Do not conflate the static 14-page denominator, the six frozen query questions, individual actual responses, Search Console property analytics, clicks and independently verified adoption. A static source improvement can be deployed only after owner acceptance; any later live measurement must establish actual engine/time/configuration and raw evidence. Actual GEO observations NOT_EXECUTED; growth NOT_MEASURED; no external outreach or settings changed.
+
+中文：今天将表示一致性深化为 URL 身份、实体、任务信息、机器表示及证据五层；实际读取 14 个页面检查 canonical、语言替代与主体声明，限定静态核验结果；新增技术诊断及产品选型的发现路径与反例，不修改固定六问，不宣称真实搜索效果

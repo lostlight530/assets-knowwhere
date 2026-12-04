@@ -1,6 +1,6 @@
 {
   "schema": "knowhere-discovery-practices/v1",
-  "reviewed_on": "2026-12-03",
+  "reviewed_on": "2026-12-04",
   "authority": "Platform guidance and research references, not a universal GEO standard or growth receipt",
   "sources": [
     {
@@ -79,6 +79,20 @@
       "kind": "FIRST_PARTY_GUIDANCE",
       "application": "Reviewed 2026-12-03: originality, usefulness and quality matter; scaled low-value generated content can violate search policy.",
       "research_interpretation": "Information increments and independent insight outrank line quotas; no indexing or traffic claim."
+    },
+    {
+      "id": "google-structured-data-visible",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reviewed 2026-12-04; page updated 2026-07-10 UTC. Structured data for rich results must represent visible content; eligibility is not guaranteed display.",
+      "research_interpretation": "Preserve independent publisher and upstream subject identities, avoid unsupported ratings or capability claims, distinguish machine representation and observed discovery."
+    },
+    {
+      "id": "google-canonical-review-2026-12-04",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Rechecked 2026-12-04; canonical and language-alternate signals have different roles; page updated 2026-07-10 UTC.",
+      "research_interpretation": "Separate independent publisher URL identity from upstream subject identity and actual engine-selected canonical."
     }
   ],
   "runtime": "No external platform operations, paid calls or scheduler installed",
@@ -90,5 +104,28 @@
     "written_on": "2026-12-03",
     "scope": "Retrospective interpretation of December 1–3 GEO research; two newly reviewed guidance sources are dated December 3 only",
     "observations": "NOT_EXECUTED"
+  },
+  "december_4_static_audit": {
+    "reviewed_on": "2026-12-04",
+    "ref": "6181a2a2c1d2708f44bfb877cec77c7fbfa1170a",
+    "status": "LOCAL_VERIFIED",
+    "method": "Read 14 committed HTML files through connector, extract rel link attributes, parse JSON-LD, compare expected canonical/alternate and subject predicates; inspect sitemap, llms.txt and robots template.",
+    "html_count": 14,
+    "canonical_and_alternates_pass": 14,
+    "webpage_and_subject_pass": 14,
+    "subject_present": 6,
+    "subject_absent": 8,
+    "sitemap_declared_urls": 14,
+    "source_blobs": {
+      "sitemap": "b696b0f8d2d1cbb1de4414df8beb179a7a8a88e5",
+      "llms": "5f725f93844486c820572a0d515c230b6738484d",
+      "robots_template": "c457aca8cf38ba65911b3e4eb5b6aeedf25097d4"
+    },
+    "rechecked_guidance": [
+      "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    ],
+    "limits": "Static committed bytes only, no browser rendering, live crawl, index acceptance, actual GEO or growth; no change to fixed queries."
   }
 }

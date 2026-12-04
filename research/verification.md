@@ -227,3 +227,25 @@ For future review, distinguish the following outcomes: SOURCE_CHECKED verifies a
 The public native record format is unchanged. Text enrichment produces changed content and thus may produce new native revision identities if prepared; it does not activate records or alter any private store. The historical Git baseline and receipts remain preserved. The repository's existing offline CI can establish only the scope exercised by its actual run, not independent external source truth or product results.
 
 中文：此次修订目标是可复用知识、实际判断方法与可核对证据；32 个既有研究文件原位完善，不新增科研轮次、不重写历史回执、不改变五区工程合同；实际 CI 结果以本次提交对应运行记录为准
+
+## December 4 evidence increment / 12 月 4 日证据增量
+
+Baseline: [1d0eeff9](https://github.com/lostlight530/assets-knowwhere/tree/1d0eeff9bead0c874d3b006ff1ae48effba41500); actual source review and standalone calculation on 2026-12-04.
+
+| Area | New research | Status and limit |
+|---|---|---|
+| 01 | [SHACL](native/analysis/2026-12-04.md), eight records, constraint architecture and teaching fixture | SOURCE_CHECKED; expected results derived, no RDF validation engine run |
+| 02 | [SPDX fixed-release delta](adapter/cases/2026-12-04.md) | LOCAL_VERIFIED: four pinned inputs, 21 additions, 756/757 wrong matches by numeric key, field/denominator and ordering checks; no JSON adapter |
+| 03 | [Upstream routing](integration/2026-12-04.md) | SOURCE_CHECKED #603/#605/#606 at 78dd49a; eight commits, 23 changed paths; upstream tests/live NOT_EXECUTED |
+| 04 | [Visible and structured representation](../geo/contract.md) | SOURCE_CHECKED guidance; LOCAL_VERIFIED static 14-page readback at 6181a2a; actual GEO NOT_EXECUTED |
+| 05 | [Reducto and operation economics](intelligence/analysis/2026-12-04.md) | DOCUMENTED, SDK SOURCE_CHECKED, four PUBLIC_ISSUE objects and UC08–UC12 designs; live product execution NOT_EXECUTED |
+
+CI status belongs to the actual commit/run; no fresh browser rendering, package publication, upstream mutation or adoption is asserted.
+
+中文：本轮为五区新增研究而非历史回执重写；真实数据计算、来源阅读、设计推演与外部验收独立分账
+
+### December 4 in-place depth revision / 当日原位深化
+
+The earlier [baseline increment](https://github.com/lostlight530/assets-knowwhere/tree/6181a2a2c1d2708f44bfb877cec77c7fbfa1170a) is retained in Git. The expanded analyses use fresh source readbacks and actual standalone calculations where explicitly stated. No claim that every external operation was executed. Source-derived upstream tests are not run receipts; the native knowledge fixture is unexecuted reasoning. Static representation checks are not rendered-browser acceptance. The expanded product cases are design work, not observed customers or trials. The earlier CI result belongs to its own head; new CI must be independently confirmed.
+
+中文：按昨日 #23 的可借鉴性标准深化本日素材、分析、案例及策略；保留历史证据与新证据的提交身份；不以行数或旧 CI 代替质量验收

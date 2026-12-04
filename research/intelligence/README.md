@@ -2,9 +2,11 @@
 
 **External product, industry and competitive intelligence for Knowhere** — independent product research for the team, developers, prospective users and agents.
 
-[Research contract](../../contracts/audience-intelligence.md) · [Area 03 evidence](../integration/2026-12-03.md) · [Area 04 discovery](../../geo/contract.md) · [Official product](https://github.com/Ontos-AI/knowhere)
+[Research contract](../../contracts/audience-intelligence.md) · [Area 03 evidence](../integration/2026-12-04.md) · [Area 04 discovery](../../geo/contract.md) · [Official product](https://github.com/Ontos-AI/knowhere)
 
-## Current findings / 当前研究要点 · 2026-12-03
+## Current findings / 当前研究要点 · 2026-12-04
+
+[December 4 decision brief](analysis/2026-12-04.md) · [Sources](materials/2026-12-04.json) · [Cases](cases/2026-12-04.md) · [Strategy](strategy/2026-12-04.md): Reducto operation-specific alternatives and pricing, future default change distinguished from current state, mixed-media evidence readiness design. Earlier findings below remain dated December 3.
 
 | Finding | Decision relevance |
 |---|---|
@@ -22,11 +24,11 @@
 
 | Decision | Start here | What the material can support |
 |---|---|---|
-| Select a document tool | [Task and layer comparison](analysis/2026-12-02.md) · [Current alternatives](analysis/2026-12-03.md) | Shortlist by required operation and evidence lifecycle; keep non-fit visible |
-| Assess product experience | [UC03–UC05](cases/2026-12-03.md) | Independent readiness, reference resolution and cross-tool provenance designs |
-| Estimate adoption cost | [Commercial intelligence](analysis/2026-12-03.md#commercial-intelligence--商业情报--2026-12-03) · UC07 | Published billing units, planned job cost and unknown recurring costs |
-| Decide what to investigate next | [Strategy](strategy/2026-12-03.md) | Candidate priorities, counterevidence and evidence required to change a judgment |
-| Verify a claim | [December 2](materials/2026-12-02.json) · [December 3](materials/2026-12-03.json) | Pinned source or dated public page, claim type and review limitations |
+| Select a document tool | [Task and layer comparison](analysis/2026-12-02.md) · [Earlier alternatives](analysis/2026-12-03.md) · [Operation economics](analysis/2026-12-04.md) | Shortlist by required operation and evidence lifecycle; keep non-fit visible |
+| Assess product experience | [UC03–UC05](cases/2026-12-03.md) · [UC09–UC12](cases/2026-12-04.md) | Independent readiness, reference resolution and cross-tool provenance designs |
+| Estimate adoption cost | [Commercial intelligence](analysis/2026-12-03.md#commercial-intelligence--商业情报--2026-12-03) · UC07 · [UC08](cases/2026-12-04.md) | Published billing units, planned job cost and unknown recurring costs |
+| Decide what to investigate next | [Strategy](strategy/2026-12-04.md) | Candidate priorities, counterevidence and evidence required to change a judgment |
+| Verify a claim | [December 2](materials/2026-12-02.json) · [December 3](materials/2026-12-03.json) · [December 4](materials/2026-12-04.json) | Pinned source or dated public page, claim type and review limitations |
 
 Read the analysis for a decision, materials for its evidence and cases for a possible acceptance procedure. A new reader or Bot may use the sources to reach a different supported conclusion. These are not prescribed product recommendations or official roadmap decisions.
 
@@ -38,7 +40,14 @@ Read the analysis for a decision, materials for its evidence and cases for a pos
 |---|---|---|---|---|
 | 2026-12-02 | [Sources](materials/2026-12-02.json) | [Comparison and audience](analysis/2026-12-02.md) | [Stories and use cases](cases/2026-12-02.md) | [Strategy](strategy/2026-12-02.md) |
 | 2026-12-03 | [Sources](materials/2026-12-03.json) | [Scope and product intelligence](analysis/2026-12-03.md) | [Selection and UX/DX/AX](cases/2026-12-03.md) | [Decision reference](strategy/2026-12-03.md) |
+| 2026-12-04 | [Sources](materials/2026-12-04.json) | [Operation economics](analysis/2026-12-04.md) | [UC08–UC12](cases/2026-12-04.md) | [Strategy](strategy/2026-12-04.md) |
 
 The two original rounds were expanded on December 3. A later same-day revision used three supplied external Bot reviews as research leads and rechecked selected primary sources. No December 1 Area 05 round existed. The December 2 materials, analysis, cases and strategy were revised in place on December 3 using their original evidence, and new commercial sources were recorded only in the December 3 round. Issue reports are not reproduced defects or representative statistics; live service and growth outcomes remain unmeasured.
 
 中文：先读当前判断，再按需读取四类资料；从行业、竞争、公开需求和产品理念出发，独立思考体验和策略；前三个区域自主治理不变
+
+### December 4 independent decision update
+
+[Current analysis](analysis/2026-12-04.md) and [source inventory](materials/2026-12-04.json) extend the Reducto study to typed full/URL results, SDK version continuity, retention and deletion scope, published operating rates and four selected public issue objects. [UC08–UC12](cases/2026-12-04.md) cover task economics, mixed-media readiness, evidence custody, versioned integration and deletion-state decisions. [Strategy](strategy/2026-12-04.md) prioritizes matched-task acceptance and counterevidence. Earlier findings retain their original review dates. No user trial, paid operation, defect reproduction, outreach or growth observation.
+
+中文：补足产品、开发者及 Agent 的独立决策路径；公开问题只作需求线索，方案与真实验收分开
