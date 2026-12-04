@@ -249,3 +249,17 @@ CI status belongs to the actual commit/run; no fresh browser rendering, package 
 The earlier [baseline increment](https://github.com/lostlight530/assets-knowwhere/tree/6181a2a2c1d2708f44bfb877cec77c7fbfa1170a) is retained in Git. The expanded analyses use fresh source readbacks and actual standalone calculations where explicitly stated. The evidence matrix above records the scope of each area; CI results are tied to their actual commit.
 
 中文：按昨日 #23 的可借鉴性标准深化本日素材、分析、案例及策略；保留历史证据与新证据的提交身份；不以行数或旧 CI 代替质量验收
+
+### December 4 strict round — new execution and source evidence
+
+Baseline [86234b1](https://github.com/lostlight530/assets-knowwhere/tree/86234b1905d06bde7f0e2e190c7cc26c8920eda4).
+
+| Area | Evidence location | Verified increment |
+|---|---|---|
+| 01 | [Analysis](native/analysis/2026-12-04.md) · [cases](native/cases/2026-12-04.md) | 32/32 RDFLib assertions on a synthetic graph; 8 additional records, 46 total; not full SHACL engine certification |
+| 02 | [Analysis](adapter/analysis/2026-12-04.md) · [cases](adapter/cases/2026-12-04.md) | 6 pinned JSON inputs; 33 + 15 added typed IDs, no removed IDs; numeric-key errors 774/778, 809/811 and 776/778 for the recorded intervals |
+| 03 | [Integration](integration/2026-12-04.md) | 11-page synthetic PDF measurement; candidate #607 failure and #608 success recorded from separate upstream CI runs; neither candidate treated as merged at review |
+| 04 | [GEO contract](../geo/contract.md) | Committed HTML at 57ec3e1, 402 anchors, 14 reachable pages, 32 matched card/source checks; no actual search-engine exposure measurement |
+| 05 | [Analysis](intelligence/analysis/2026-12-04.md) · [case ledger](intelligence/cases/2026-12-04.md) | Six primary documentation entries; three evidence interfaces; 20/20 synthetic consumer assertions, UC13–UC16; no vendor calls |
+
+The five research increments are independently attributed. Source material, generated site duplicates and checksum updates do not contribute to the substantive research line counts. Final repository CI is established only by the corresponding GitHub Actions run.

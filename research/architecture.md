@@ -131,3 +131,17 @@ Area 05 studies industry, competition, product tasks, constraints, public demand
 The same December 4 round was deepened in place, following the December 3 reuse standard. Later public generation is verified against its own commit; the static readback remains scoped to 6181a2a.
 
 中文：同一天研究继续深化，不增加重复轮次；五区各自保留真实来源、实际计算、设计案例与适用边界，交叉引用不混算证据
+
+### December 4 strict five-area deepening
+
+Baseline: PR #25, 86234b1. Same-day research was deepened without adding duplicate rounds. Current public native inventory: 46 logical records, of which 16 belong to December 4; no activation implied.
+
+| Area | Incremental evidence | Reusable decision |
+|---|---|---|
+| 01 | Eight additional SHACL records; 34-triple fixture; 32 RDFLib assertions passed | Constraint semantics, path and qualified-count checks |
+| 02 | Six pinned release JSON inputs, 778 → 811 → 826 typed IDs, 48 additions and no removals since 3.27.0 | Exact typed joins and separate reference-number identity |
+| 03 | Candidate #607/#608 diffs and actual CI readbacks; independent 11-page PyMuPDF fixture | Coverage union versus additive estimate, visible text versus OCR, cancellation budgets |
+| 04 | 402 anchor occurrences over 14 committed pages; 98 directed page edges; 32 capability-card source checks | Navigation, source resolution and accurate discovery prerequisites |
+| 05 | Three documented evidence interfaces, UC13–UC16 and 20 executed synthetic assertions | Source offsets, geometry, original page mapping and evidence custody |
+
+See the dated analyses and [verification index](verification.md) for exact input, scope and counterexamples. The new results do not replace earlier historical receipts.
