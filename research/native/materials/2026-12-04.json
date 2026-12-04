@@ -2,49 +2,49 @@
   {
     "asset_id": "shacl-data-shapes",
     "title": "SHACL data and shapes graphs / 数据图与形状图",
-    "text": "Validate a specified data graph against a separately identified shapes graph; changing either can change the result. Store both input identities and the validation engine version. 中文：数据图与约束图分别标识；任一变化都可能改变验证结果，保存双输入与执行器版本",
+    "text": "Validate a specified data graph against a separately identified shapes graph; changing either can change the result. Store both input identities and the validation engine version. 中文：数据图与约束图分别标识；任一变化都可能改变验证结果，保存双输入与执行器版本\n\nApplication (§3.1–3.4): resolve imports before identifying the effective shapes graph; preserve exact input and dependencies without modifying either graph during validation. A changed import or repaired data is a different effective input. 中文：保存实际约束依赖与数据版本，修复后生成新报告",
     "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
   },
   {
     "asset_id": "shacl-target-focus",
     "title": "SHACL target and focus node / 目标与焦点节点",
-    "text": "Targets determine which nodes are selected for validation; the focus node identifies the object being checked. An unselected node is not a passed node. 中文：目标决定核验总体，焦点节点标识受检对象；未选中不等于通过",
+    "text": "Targets determine which nodes are selected for validation; the focus node identifies the object being checked. An unselected node is not a passed node. 中文：目标决定核验总体，焦点节点标识受检对象；未选中不等于通过\n\nApplication (§2.1.3): explicit nodes, class targets and subjects/objects-of targets select different populations. Separate expected resources, distinct selected nodes and shape-node evaluations; empty selection does not establish coverage. 中文：受检节点、预期节点与约束评价次数独立",
     "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
   },
   {
     "asset_id": "shacl-cardinality",
     "title": "SHACL cardinality / 基数约束",
-    "text": "Minimum and maximum counts constrain the number of value nodes reached by the specified path. Presence and datatype are separate checks. 中文：最小与最大基数针对路径所得值节点；存在性和类型约束分开",
+    "text": "Minimum and maximum counts constrain the number of value nodes reached by the specified path. Presence and datatype are separate checks. 中文：最小与最大基数针对路径所得值节点；存在性和类型约束分开\n\nApplication (§3.7, §4.2): count reached value nodes, not serialized rows; duplicate identical RDF triples do not add values. A maximum count alone cannot enforce presence. 中文：路径和值节点决定基数，最大约束不能代替存在约束",
     "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
   },
   {
     "asset_id": "shacl-datatype",
     "title": "SHACL datatype / 数据类型",
-    "text": "Datatype constraints evaluate RDF literal datatype, not just an apparent display format. Validate before coercion or retain original and transformed identities. 中文：类型约束不等于展示字符串；转换前核验或保留原值及转换身份",
+    "text": "Datatype constraints evaluate RDF literal datatype, not just an apparent display format. Validate before coercion or retain original and transformed identities. 中文：类型约束不等于展示字符串；转换前核验或保留原值及转换身份\n\nApplication (§4.1.2): check literal type and lexical validity, not appearance alone. An IRI is not a literal; normalization may hide an original intake failure unless both inputs are retained. 中文：保留原始值及转换活动，避免类型修复掩盖缺陷",
     "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
   },
   {
     "asset_id": "shacl-closed-shape",
     "title": "SHACL closed shapes / 封闭形状",
-    "text": "A closed shape restricts permitted properties subject to its declared exceptions; an open shape does not imply that arbitrary fields are useful. 中文：封闭形状限制允许的属性及例外；开放形状不表示所有字段均有业务价值",
+    "text": "A closed shape restricts permitted properties subject to its declared exceptions; an open shape does not imply that arbitrary fields are useful. 中文：封闭形状限制允许的属性及例外；开放形状不表示所有字段均有业务价值\n\nApplication (§4.8.1): check predicates against permitted paths and ignored properties; requiredness is a separate constraint. Prefer separately identified exchange and collection profiles to silent deletion of extensions. 中文：封闭与必填不同，扩展配置独立",
     "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
   },
   {
     "asset_id": "shacl-report",
     "title": "SHACL report and result / 报告与单项结果",
-    "text": "A validation report contains an overall conformance value and individual results. Preserve focus node, source constraint and path when available instead of retaining only a Boolean. 中文：总体结论与单项问题分开，保留焦点、来源约束及适用路径",
+    "text": "A validation report contains an overall conformance value and individual results. Preserve focus node, source constraint and path when available instead of retaining only a Boolean. 中文：总体结论与单项问题分开，保留焦点、来源约束及适用路径\n\nApplication (§3.4–3.6): record source shape, focus node, constraint component, path and value where applicable. A negative report is different from processor failure; no report cannot be treated as zero results. 中文：保留失败证据，不将执行失败转为通过",
     "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
   },
   {
     "asset_id": "shacl-severity",
     "title": "SHACL severity / 结果严重性",
-    "text": "Severity is a result classification; under the 2017 recommendation conformance means no validation results, not simply no severe results. Application acceptance may be a separate policy. 中文：2017 推荐规范中无验证结果才符合；严重性与业务放行策略不可混同",
+    "text": "Severity is a result classification; under the 2017 recommendation conformance means no validation results, not simply no severe results. Application acceptance may be a separate policy. 中文：2017 推荐规范中无验证结果才符合；严重性与业务放行策略不可混同\n\nApplication (§2.1.4, §3.6.1.1): Info, Warning and Violation classify results; a consuming policy may permit warnings without altering the normative report. 中文：业务例外放行与规范符合性分别保存",
     "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
   },
   {
     "asset_id": "shacl-validation-boundary",
     "title": "SHACL validation boundary / 约束验证边界",
-    "text": "Conformance is relative to the chosen shapes and graph, not proof of external truth, provenance authenticity or fitness for every task. 中文：符合性绑定约束和数据，不证明外部事实、来源真实性或全部用途适用性",
+    "text": "Conformance is relative to the chosen shapes and graph, not proof of external truth, provenance authenticity or fitness for every task. 中文：符合性绑定约束和数据，不证明外部事实、来源真实性或全部用途适用性\n\nApplication (§3.4): unsupported recursion, ill-formed shapes and execution failure require explicit unknown/failure states. A valid result cannot prove asserted provenance true or cover resources outside the target. 中文：递归和异常执行需独立标注，事实真实性另行核验",
     "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
   }
 ]

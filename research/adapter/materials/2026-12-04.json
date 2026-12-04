@@ -84,5 +84,200 @@
   },
   "status": "LOCAL_VERIFIED (standalone connector-returned data calculation)",
   "limits": "No license text comparison, no legal conclusion, no latest-release assertion, no JSON adapter implementation",
-  "identity_note": "SHA-256 is of connector-returned UTF-8 text; Git blob identity is separately recorded. Old digests reconcile to December 1–3 receipts."
+  "identity_note": "SHA-256 is of connector-returned UTF-8 text; Git blob identity is separately recorded. Old digests reconcile to December 1–3 receipts.",
+  "expanded_calculation": {
+    "executed_on": "2026-12-04",
+    "method": "Fresh four-file connector read; exact typed IDs, Boolean presence/type counts, referenceNumber counterfactual join, order-sensitive link array comparison and reverse-input sorted JSON equality. JavaScript calculation; no installed adapter.",
+    "license": {
+      "old": {
+        "deprecated": {
+          "true": 32,
+          "false": 648,
+          "missing": 0,
+          "other": 0
+        },
+        "osi": {
+          "true": 145,
+          "false": 535,
+          "missing": 0,
+          "other": 0
+        },
+        "fsf": {
+          "true": 127,
+          "false": 20,
+          "missing": 533,
+          "other": 0
+        }
+      },
+      "new": {
+        "deprecated": {
+          "true": 32,
+          "false": 667,
+          "missing": 0,
+          "other": 0
+        },
+        "osi": {
+          "true": 145,
+          "false": 554,
+          "missing": 0,
+          "other": 0
+        },
+        "fsf": {
+          "true": 127,
+          "false": 20,
+          "missing": 552,
+          "other": 0
+        }
+      },
+      "added": {
+        "deprecated": {
+          "true": 0,
+          "false": 19,
+          "missing": 0,
+          "other": 0
+        },
+        "osi": {
+          "true": 0,
+          "false": 19,
+          "missing": 0,
+          "other": 0
+        },
+        "fsf": {
+          "true": 0,
+          "false": 0,
+          "missing": 19,
+          "other": 0
+        }
+      },
+      "reference_join": {
+        "old_unique": 680,
+        "new_unique": 699,
+        "matched": 680,
+        "wrong": 679,
+        "examples": [
+          [
+            502,
+            "0BSD",
+            "LGPL-3.0-or-later"
+          ],
+          [
+            490,
+            "3D-Slicer-1.0",
+            "Ruby"
+          ]
+        ]
+      },
+      "seeAlso_changed_ids": [
+        "Apache-2.0",
+        "EPL-2.0",
+        "GPL-2.0-only",
+        "GPL-2.0-or-later",
+        "magaz",
+        "MIT",
+        "MIT-open-group"
+      ],
+      "reverse_order_equal": true
+    },
+    "exception": {
+      "old": {
+        "deprecated": {
+          "true": 1,
+          "false": 76,
+          "missing": 0,
+          "other": 0
+        },
+        "osi": {
+          "true": 0,
+          "false": 0,
+          "missing": 77,
+          "other": 0
+        },
+        "fsf": {
+          "true": 0,
+          "false": 0,
+          "missing": 77,
+          "other": 0
+        }
+      },
+      "new": {
+        "deprecated": {
+          "true": 1,
+          "false": 78,
+          "missing": 0,
+          "other": 0
+        },
+        "osi": {
+          "true": 0,
+          "false": 0,
+          "missing": 79,
+          "other": 0
+        },
+        "fsf": {
+          "true": 0,
+          "false": 0,
+          "missing": 79,
+          "other": 0
+        }
+      },
+      "added": {
+        "deprecated": {
+          "true": 0,
+          "false": 2,
+          "missing": 0,
+          "other": 0
+        },
+        "osi": {
+          "true": 0,
+          "false": 0,
+          "missing": 2,
+          "other": 0
+        },
+        "fsf": {
+          "true": 0,
+          "false": 0,
+          "missing": 2,
+          "other": 0
+        }
+      },
+      "reference_join": {
+        "old_unique": 77,
+        "new_unique": 79,
+        "matched": 77,
+        "wrong": 77,
+        "examples": [
+          [
+            54,
+            "389-exception",
+            "polyparse-exception"
+          ],
+          [
+            25,
+            "Asterisk-exception",
+            "GCC-exception-3.1"
+          ]
+        ]
+      },
+      "seeAlso_changed_ids": [
+        "cryptsetup-OpenSSL-exception"
+      ],
+      "reverse_order_equal": true
+    },
+    "link_delta_examples": [
+      {
+        "id": "Apache-2.0",
+        "added": [
+          "https://opensource.org/license/apache-2-0"
+        ],
+        "removed": []
+      },
+      {
+        "id": "MIT-open-group",
+        "added": [],
+        "removed": [
+          "https://gitlab.freedesktop.org/xorg/app/xvinfo/-/blob/master/COPYING"
+        ]
+      }
+    ],
+    "scope": "No license text or destination availability checked; metadata analysis only. Reverse equality is sorted JSON string comparison, not an implemented transform digest."
+  }
 }
