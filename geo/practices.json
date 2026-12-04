@@ -93,6 +93,20 @@
       "kind": "FIRST_PARTY_GUIDANCE",
       "application": "Rechecked 2026-12-04; canonical and language-alternate signals have different roles; page updated 2026-07-10 UTC.",
       "research_interpretation": "Separate independent publisher URL identity from upstream subject identity and actual engine-selected canonical."
+    },
+    {
+      "id": "google-ai-doc-consolidation-2026-12-02",
+      "url": "https://developers.google.com/search/updates",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reviewed 2026-12-04: December 2 update consolidates former AI features page into AI optimization guide; December 1 reporting update covers clicks, CTR and property/query-group measures.",
+      "research_interpretation": "Preserve historical source identity; use current guide for current platform claims; no property measurements collected."
+    },
+    {
+      "id": "google-crawlable-link-practice",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Ordinary a href links and descriptive anchor text facilitate discovery and navigation.",
+      "research_interpretation": "Static link graph and source association checks test publisher representation, not actual crawling, indexing or citations."
     }
   ],
   "runtime": "No external platform operations, paid calls or scheduler installed",
