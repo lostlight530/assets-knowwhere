@@ -279,5 +279,4798 @@
       }
     ],
     "scope": "No license text or destination availability checked; metadata analysis only. Reverse equality is sorted JSON string comparison, not an implemented transform digest."
+  },
+  "later_same_day_release_study": {
+    "recorded_on": "2026-12-04",
+    "method": "Fresh connector reads of six pinned UTF-8 JSON inputs; standalone JavaScript typed exact ID joins, version-local numeric counterfactual, field presence and value changes, transition counts, deterministic ordering and reconciliation assertions.",
+    "inputs": [
+      {
+        "version": "3.27.0",
+        "commit": "d46e94e2c78ceede1cfc63cfa0396472d2798d4c",
+        "files": {
+          "license": {
+            "path": "json/licenses.json",
+            "blob": "8970ea00c761a7bd7c9f63a6a9572b2d09b8d930",
+            "sha256": "157789ba91984aecba5c67b84168dbbd41a235b910a7569aa64bf42a88b24290",
+            "count": 699,
+            "releaseDate": "2025-07-01T00:00:00Z"
+          },
+          "exception": {
+            "path": "json/exceptions.json",
+            "blob": "db8d7dcdfe1ea80bde2ca868b924dbb1abbb98f8",
+            "sha256": "650f497016c3a979ec4062067625aedfc10211220abb3b587ca1fb05a22c34eb",
+            "count": 79,
+            "releaseDate": "2025-07-01T00:00:00Z"
+          }
+        }
+      },
+      {
+        "version": "3.28.0",
+        "commit": "c4a7237ec8f4654e867546f9f409749300f1bf4c",
+        "files": {
+          "license": {
+            "path": "json/licenses.json",
+            "blob": "4b7c3d5537191f08dc9771cb0ec5f59fe9c3f9ff",
+            "sha256": "f728c534d8bd1044fc515a2ddb2292be99559021d830bfa3281be0bcd36302ee",
+            "count": 727,
+            "releaseDate": "2026-02-20T00:00:00Z"
+          },
+          "exception": {
+            "path": "json/exceptions.json",
+            "blob": "9d361aeb406b9a2f490b99806aebdcbc3f3d84be",
+            "sha256": "bd145bb558f44432fcd6f0d7e956ed0124dff72af7641a7cfcb1b557dc390a5b",
+            "count": 84,
+            "releaseDate": "2026-02-20T00:00:00Z"
+          }
+        }
+      },
+      {
+        "version": "3.29.0",
+        "commit": "31ba1a50e5397e00a304dbadc76531740e89ee48",
+        "files": {
+          "license": {
+            "path": "json/licenses.json",
+            "blob": "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+            "sha256": "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+            "count": 740,
+            "releaseDate": "2026-09-16T00:00:00Z"
+          },
+          "exception": {
+            "path": "json/exceptions.json",
+            "blob": "ff15183baf7105f9b5747539950018bec7e43ada",
+            "sha256": "59ee7c150de521d635cbf9367b8cf543b8da6781ea3ac1c073d305524f84ada2",
+            "count": 86,
+            "releaseDate": "2026-09-16T00:00:00Z"
+          }
+        }
+      }
+    ],
+    "comparisons": [
+      {
+        "from": "3.27.0",
+        "to": "3.28.0",
+        "kind": "license",
+        "old": 699,
+        "new": 727,
+        "shared": 699,
+        "added": [
+          {
+            "id": "Advanced-Cryptics-Dictionary",
+            "name": "Advanced Cryptics Dictionary License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 511
+          },
+          {
+            "id": "ALGLIB-Documentation",
+            "name": "ALGLIB Documentation License",
+            "deprecated": "false",
+            "osi": "true",
+            "fsf": "missing",
+            "number": 91
+          },
+          {
+            "id": "BOLA-1.1",
+            "name": "Buena Onda License Agreement v1.1",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 606
+          },
+          {
+            "id": "BSD-3-Clause-Tso",
+            "name": "BSD 3-Clause Tso variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 650
+          },
+          {
+            "id": "BSD-Mark-Modifications",
+            "name": "BSD Mark Modifications License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 128
+          },
+          {
+            "id": "Buddy",
+            "name": "Buddy License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 355
+          },
+          {
+            "id": "CAPEC-tou",
+            "name": "Common Attack    Pattern Enumeration and Classification License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 621
+          },
+          {
+            "id": "ESA-PL-permissive-2.4",
+            "name": "European Space Agency Public License – v2.4 – Permissive (Type 3)",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 435
+          },
+          {
+            "id": "ESA-PL-strong-copyleft-2.4",
+            "name": "European Space Agency Public License (ESA-PL) - V2.4 - Strong Copyleft (Type 1)",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 493
+          },
+          {
+            "id": "ESA-PL-weak-copyleft-2.4",
+            "name": "European Space Agency Public License – v2.4 – Weak Copyleft (Type 2)",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 309
+          },
+          {
+            "id": "HPND-sell-variant-critical-systems",
+            "name": "HPND - sell variant with safety critical systems clause",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 685
+          },
+          {
+            "id": "HPND-SMC",
+            "name": "Historical Permission Notice and Disclaimer - SMC variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 480
+          },
+          {
+            "id": "hyphen-bulgarian",
+            "name": "hyphen-bulgarian License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 465
+          },
+          {
+            "id": "ISO-permission",
+            "name": "ISO permission notice",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 302
+          },
+          {
+            "id": "MIT-STK",
+            "name": "MIT-STK License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 296
+          },
+          {
+            "id": "MMPL-1.0.1",
+            "name": "Minecraft Mod Public License v1.0.1",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 388
+          },
+          {
+            "id": "NIST-PD-TNT",
+            "name": "NIST    Public Domain Notice TNT variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 105
+          },
+          {
+            "id": "OpenMDW-1.0",
+            "name": "OpenMDW License Agreement v1.0",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 689
+          },
+          {
+            "id": "OSC-1.0",
+            "name": "OSC License 1.0",
+            "deprecated": "false",
+            "osi": "true",
+            "fsf": "missing",
+            "number": 365
+          },
+          {
+            "id": "OSSP",
+            "name": "OSSP License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 292
+          },
+          {
+            "id": "ParaType-Free-Font-1.3",
+            "name": "ParaType Free Font Licensing Agreement v1.3",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 625
+          },
+          {
+            "id": "SGMLUG-PM",
+            "name": "SGMLUG Parser Materials License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 641
+          },
+          {
+            "id": "TekHVC",
+            "name": "TekHVC License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 548
+          },
+          {
+            "id": "UnRAR",
+            "name": "UnRAR License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 307
+          },
+          {
+            "id": "Vixie-Cron",
+            "name": "Vixie Cron License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 518
+          },
+          {
+            "id": "WordNet",
+            "name": "WordNet License",
+            "deprecated": "false",
+            "osi": "true",
+            "fsf": "missing",
+            "number": 314
+          },
+          {
+            "id": "WTFNMFPL",
+            "name": "Do What The F*ck You Want To But It's Not My Fault Public License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 568
+          },
+          {
+            "id": "X11-no-permit-persons",
+            "name": "X11 no permit persons clause",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 258
+          }
+        ],
+        "removed": [],
+        "numeric": {
+          "matched": 699,
+          "wrong": 697,
+          "correct": 2,
+          "unmatched": 0
+        },
+        "changed": {
+          "name": {
+            "count": 0,
+            "examples": []
+          },
+          "isDeprecatedLicenseId": {
+            "count": 0,
+            "examples": []
+          },
+          "isOsiApproved": {
+            "count": 1,
+            "examples": [
+              {
+                "id": "BSD-3-Clause-Open-MPI",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          },
+          "isFsfLibre": {
+            "count": 0,
+            "examples": []
+          },
+          "referenceNumber": {
+            "count": 697,
+            "examples": [
+              {
+                "id": "0BSD",
+                "old": 316,
+                "new": 422,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "3D-Slicer-1.0",
+                "old": 61,
+                "new": 134,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AAL",
+                "old": 424,
+                "new": 94,
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          },
+          "reference": {
+            "count": 0,
+            "examples": []
+          },
+          "detailsUrl": {
+            "count": 0,
+            "examples": []
+          },
+          "seeAlso": {
+            "count": 7,
+            "examples": [
+              {
+                "id": "BSD-4-Clause",
+                "old": [
+                  "http://directory.fsf.org/wiki/License:BSD_4Clause"
+                ],
+                "new": [
+                  "http://directory.fsf.org/wiki/License:BSD_4Clause",
+                  "https://github.com/jsommers/pytricia/blob/master/patricia.c#L33-L67"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "IJG",
+                "old": [
+                  "http://dev.w3.org/cvsweb/Amaya/libjpeg/Attic/README?rev=1.2"
+                ],
+                "new": [
+                  "http://dev.w3.org/cvsweb/Amaya/libjpeg/Attic/README?rev=1.2",
+                  "https://github.com/vstroebel/jpeg-encoder/blob/main/src/fdct.rs#L1-L72",
+                  "https://github.com/libjpeg-turbo/libjpeg-turbo/blob/main/README.ijg#L117-L161"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1-only",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LiLiQ-P-1.1",
+                "old": [
+                  "https://forge.gouv.qc.ca/licence/fr/liliq-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-P-1.1"
+                ],
+                "new": [
+                  "https://forge.gouv.qc.ca/licence/fr/liliq-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-P-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-p/"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LiLiQ-R-1.1",
+                "old": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-liliq-r-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-R-1.1"
+                ],
+                "new": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-liliq-r-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-R-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-p"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LiLiQ-Rplus-1.1",
+                "old": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-forte-liliq-r-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-Rplus-1.1"
+                ],
+                "new": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-forte-liliq-r-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-Rplus-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-r+/"
+                ],
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          }
+        },
+        "transitions": {
+          "isDeprecatedLicenseId": {
+            "false→false": 667,
+            "true→true": 32
+          },
+          "isOsiApproved": {
+            "true→true": 145,
+            "false→false": 553,
+            "false→true": 1
+          },
+          "isFsfLibre": {
+            "missing→missing": 552,
+            "true→true": 127,
+            "false→false": 20
+          }
+        },
+        "orderStable": true
+      },
+      {
+        "from": "3.27.0",
+        "to": "3.28.0",
+        "kind": "exception",
+        "old": 79,
+        "new": 84,
+        "shared": 79,
+        "added": [
+          {
+            "id": "Classpath-exception-2.0-short",
+            "name": "Classpath exception 2.0 - short",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 52
+          },
+          {
+            "id": "kvirc-openssl-exception",
+            "name": "kvirc OpenSSL Exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 34
+          },
+          {
+            "id": "rsync-linking-exception",
+            "name": "rsync Linking Exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 33
+          },
+          {
+            "id": "Simple-Library-Usage-exception",
+            "name": "Simple Library Usage Exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 8
+          },
+          {
+            "id": "sqlitestudio-OpenSSL-exception",
+            "name": "sqlitestudio OpenSSL exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 12
+          }
+        ],
+        "removed": [],
+        "numeric": {
+          "matched": 79,
+          "wrong": 77,
+          "correct": 2,
+          "unmatched": 0
+        },
+        "changed": {
+          "name": {
+            "count": 0,
+            "examples": []
+          },
+          "isDeprecatedLicenseId": {
+            "count": 0,
+            "examples": []
+          },
+          "isOsiApproved": {
+            "count": 0,
+            "examples": []
+          },
+          "isFsfLibre": {
+            "count": 0,
+            "examples": []
+          },
+          "referenceNumber": {
+            "count": 77,
+            "examples": [
+              {
+                "id": "389-exception",
+                "old": 36,
+                "new": 49,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Asterisk-exception",
+                "old": 16,
+                "new": 3,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Asterisk-linking-protocols-exception",
+                "old": 22,
+                "new": 4,
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          },
+          "reference": {
+            "count": 0,
+            "examples": []
+          },
+          "detailsUrl": {
+            "count": 0,
+            "examples": []
+          },
+          "seeAlso": {
+            "count": 2,
+            "examples": [
+              {
+                "id": "GNU-compiler-exception",
+                "old": [
+                  "https://sourceware.org/git?p=binutils-gdb.git;a=blob;f=libiberty/unlink-if-ordinary.c;h=e49f2f2f67bfdb10d6b2bd579b0e01cad0fd708e;hb=HEAD#l19"
+                ],
+                "new": [
+                  "https://sourceware.org/git?p=binutils-gdb.git;a=blob;f=libiberty/unlink-if-ordinary.c;h=e49f2f2f67bfdb10d6b2bd579b0e01cad0fd708e;hb=HEAD#l19",
+                  "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/powerpc/lib/crtsavres.S?h=v6.16-rc6#n34"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LLVM-exception",
+                "old": [
+                  "http://llvm.org/foundation/relicensing/LICENSE.txt"
+                ],
+                "new": [
+                  "http://llvm.org/foundation/relicensing/LICENSE.txt",
+                  "https://web.archive.org/web/20240423023852/https://foundation.llvm.org/relicensing/LICENSE.txt"
+                ],
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          }
+        },
+        "transitions": {
+          "isDeprecatedLicenseId": {
+            "false→false": 78,
+            "true→true": 1
+          },
+          "isOsiApproved": {
+            "missing→missing": 79
+          },
+          "isFsfLibre": {
+            "missing→missing": 79
+          }
+        },
+        "orderStable": true
+      },
+      {
+        "from": "3.28.0",
+        "to": "3.29.0",
+        "kind": "license",
+        "old": 727,
+        "new": 740,
+        "shared": 727,
+        "added": [
+          {
+            "id": "atc-game",
+            "name": "atc Game License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 390
+          },
+          {
+            "id": "Brian-Gladman-3-Clause-no-conversion",
+            "name": "Brian Gladman 3-Clause License (no conversion clause)",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 42
+          },
+          {
+            "id": "BSD-2-Clause-pos-unchanged",
+            "name": "BSD 2-Clause - position unchanged variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 60
+          },
+          {
+            "id": "BSD-3-Clause-OpenWebUI",
+            "name": "BSD 3-Clause - OpenWebUI variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 435
+          },
+          {
+            "id": "BSD-ask-to-endorse",
+            "name": "BSD - ask to endorse",
+            "deprecated": "false",
+            "osi": "true",
+            "fsf": "missing",
+            "number": 676
+          },
+          {
+            "id": "BSD-Source-alt-GPL",
+            "name": "BSD Source Code Attribution - GPL alternative",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 690
+          },
+          {
+            "id": "BSD-Source-Code-no-disclaimer",
+            "name": "BSD Source Code Attribution - no disclaimer",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 627
+          },
+          {
+            "id": "Bugroff",
+            "name": "Bugroff License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 482
+          },
+          {
+            "id": "CC-BY-NC-3.0-IGO",
+            "name": "Creative Commons Attribution Non Commercial 3.0 IGO",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 484
+          },
+          {
+            "id": "FDK-MPEG-H",
+            "name": "Fraunhofer FDK MPEG-H Software",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 509
+          },
+          {
+            "id": "Hippocratic-3.0-core",
+            "name": "Hippocratic License 3.0",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 252
+          },
+          {
+            "id": "Informatica",
+            "name": "Informatica License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 647
+          },
+          {
+            "id": "MVT-1.1",
+            "name": "MVT License 1.1",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 35
+          }
+        ],
+        "removed": [],
+        "numeric": {
+          "matched": 727,
+          "wrong": 726,
+          "correct": 1,
+          "unmatched": 0
+        },
+        "changed": {
+          "name": {
+            "count": 0,
+            "examples": []
+          },
+          "isDeprecatedLicenseId": {
+            "count": 0,
+            "examples": []
+          },
+          "isOsiApproved": {
+            "count": 4,
+            "examples": [
+              {
+                "id": "CDDL-1.1",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CNRI-Python-GPL-Compatible",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "curl",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Python-2.0.1",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          },
+          "isFsfLibre": {
+            "count": 0,
+            "examples": []
+          },
+          "referenceNumber": {
+            "count": 726,
+            "examples": [
+              {
+                "id": "0BSD",
+                "old": 422,
+                "new": 547,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "3D-Slicer-1.0",
+                "old": 134,
+                "new": 622,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AAL",
+                "old": 94,
+                "new": 149,
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          },
+          "reference": {
+            "count": 0,
+            "examples": []
+          },
+          "detailsUrl": {
+            "count": 0,
+            "examples": []
+          },
+          "seeAlso": {
+            "count": 118,
+            "examples": [
+              {
+                "id": "0BSD",
+                "old": [
+                  "http://landley.net/toybox/license.html",
+                  "https://opensource.org/licenses/0BSD"
+                ],
+                "new": [
+                  "http://landley.net/toybox/license.html",
+                  "https://opensource.org/license/0BSD"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AAL",
+                "old": [
+                  "https://opensource.org/licenses/attribution"
+                ],
+                "new": [
+                  "https://opensource.org/license/AAL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AFL-2.1",
+                "old": [
+                  "http://opensource.linux-mirror.org/licenses/afl-2.1.txt"
+                ],
+                "new": [
+                  "http://opensource.linux-mirror.org/licenses/afl-2.1.txt",
+                  "https://web.archive.org/web/20061013013632/http://opensource.linux-mirror.org/licenses/afl-2.1.txt",
+                  "https://gitlab.freedesktop.org/dbus/dbus/-/blob/789d97ad53044f94351a958e785c2923643b346a/COPYING#L11-207"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AFL-3.0",
+                "old": [
+                  "http://www.rosenlaw.com/AFL3.0.htm",
+                  "https://opensource.org/licenses/afl-3.0"
+                ],
+                "new": [
+                  "http://www.rosenlaw.com/AFL3.0.htm",
+                  "https://opensource.org/license/AFL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AGPL-3.0",
+                "old": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/licenses/AGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/license/AGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AGPL-3.0-only",
+                "old": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/licenses/AGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/license/AGPL-3.0-only"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AGPL-3.0-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/licenses/AGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/license/AGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Apache-1.1",
+                "old": [
+                  "http://apache.org/licenses/LICENSE-1.1",
+                  "https://opensource.org/licenses/Apache-1.1"
+                ],
+                "new": [
+                  "http://apache.org/licenses/LICENSE-1.1",
+                  "https://opensource.org/license/apache-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Apache-2.0",
+                "old": [
+                  "https://www.apache.org/licenses/LICENSE-2.0",
+                  "https://opensource.org/licenses/Apache-2.0",
+                  "https://opensource.org/license/apache-2-0"
+                ],
+                "new": [
+                  "https://www.apache.org/licenses/LICENSE-2.0",
+                  "https://opensource.org/license/apache-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "APL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/APL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/APL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Artistic-1.0",
+                "old": [
+                  "https://opensource.org/licenses/Artistic-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Artistic-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Artistic-1.0-cl8",
+                "old": [
+                  "https://opensource.org/licenses/Artistic-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Artistic-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Artistic-2.0",
+                "old": [
+                  "http://www.perlfoundation.org/artistic_license_2_0",
+                  "https://www.perlfoundation.org/artistic-license-20.html",
+                  "https://opensource.org/licenses/artistic-license-2.0"
+                ],
+                "new": [
+                  "http://www.perlfoundation.org/artistic_license_2_0",
+                  "https://www.perlfoundation.org/artistic-license-20.html",
+                  "https://opensource.org/license/Artistic-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "BSD-2-Clause",
+                "old": [
+                  "https://opensource.org/licenses/BSD-2-Clause"
+                ],
+                "new": [
+                  "https://opensource.org/license/BSD-2-Clause"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "BSD-2-Clause-Patent",
+                "old": [
+                  "https://opensource.org/licenses/BSDplusPatent"
+                ],
+                "new": [
+                  "https://opensource.org/license/BSD-2-Clause-Patent"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "BSD-3-Clause",
+                "old": [
+                  "https://opensource.org/licenses/BSD-3-Clause",
+                  "https://www.eclipse.org/org/documents/edl-v10.php"
+                ],
+                "new": [
+                  "https://opensource.org/license/BSD-3-Clause",
+                  "https://www.eclipse.org/org/documents/edl-v10.php"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "BSL-1.0",
+                "old": [
+                  "http://www.boost.org/LICENSE_1_0.txt",
+                  "https://opensource.org/licenses/BSL-1.0"
+                ],
+                "new": [
+                  "http://www.boost.org/LICENSE_1_0.txt",
+                  "https://opensource.org/license/BSL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CAL-1.0",
+                "old": [
+                  "http://cryptographicautonomylicense.com/license-text.html",
+                  "https://opensource.org/licenses/CAL-1.0"
+                ],
+                "new": [
+                  "http://cryptographicautonomylicense.com/license-text.html",
+                  "https://opensource.org/license/CAL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CAL-1.0-Combined-Work-Exception",
+                "old": [
+                  "http://cryptographicautonomylicense.com/license-text.html",
+                  "https://opensource.org/licenses/CAL-1.0"
+                ],
+                "new": [
+                  "http://cryptographicautonomylicense.com/license-text.html",
+                  "https://opensource.org/license/CAL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CATOSL-1.1",
+                "old": [
+                  "https://opensource.org/licenses/CATOSL-1.1"
+                ],
+                "new": [
+                  "https://opensource.org/license/CATOSL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CDDL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/cddl1"
+                ],
+                "new": [
+                  "https://opensource.org/license/CDDL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CNRI-Python",
+                "old": [
+                  "https://opensource.org/licenses/CNRI-Python"
+                ],
+                "new": [
+                  "https://opensource.org/license/CNRI-Python"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CNRI-Python-GPL-Compatible",
+                "old": [
+                  "http://www.python.org/download/releases/1.6.1/download_win/"
+                ],
+                "new": [
+                  "http://www.python.org/download/releases/1.6.1/download_win/",
+                  "https://opensource.org/license/CNRI-Python-GPL-Compatible"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CPAL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/CPAL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/CPAL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/CPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/CPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CUA-OPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/CUA-OPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/CUA-OPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "curl",
+                "old": [
+                  "https://github.com/bagder/curl/blob/master/COPYING"
+                ],
+                "new": [
+                  "https://github.com/bagder/curl/blob/master/COPYING",
+                  "https://opensource.org/license/curl"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "ECL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/ECL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/ECL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "ECL-2.0",
+                "old": [
+                  "https://opensource.org/licenses/ECL-2.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/ECL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EFL-1.0",
+                "old": [
+                  "http://www.eiffel-nice.org/license/forum.txt",
+                  "https://opensource.org/licenses/EFL-1.0"
+                ],
+                "new": [
+                  "http://www.eiffel-nice.org/license/forum.txt",
+                  "https://opensource.org/license/EFL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EFL-2.0",
+                "old": [
+                  "http://www.eiffel-nice.org/license/eiffel-forum-license-2.html",
+                  "https://opensource.org/licenses/EFL-2.0"
+                ],
+                "new": [
+                  "http://www.eiffel-nice.org/license/eiffel-forum-license-2.html",
+                  "https://opensource.org/license/EFL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Entessa",
+                "old": [
+                  "https://opensource.org/licenses/Entessa"
+                ],
+                "new": [
+                  "https://opensource.org/license/Entessa"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EPL-1.0",
+                "old": [
+                  "http://www.eclipse.org/legal/epl-v10.html",
+                  "https://opensource.org/licenses/EPL-1.0"
+                ],
+                "new": [
+                  "http://www.eclipse.org/legal/epl-v10.html",
+                  "https://opensource.org/license/EPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EPL-2.0",
+                "old": [
+                  "https://www.eclipse.org/legal/epl-2.0",
+                  "https://www.opensource.org/licenses/EPL-2.0",
+                  "https://www.eclipse.org/legal/epl-v20.html",
+                  "https://projects.eclipse.org/license/epl-2.0"
+                ],
+                "new": [
+                  "https://www.eclipse.org/legal/epl-2.0",
+                  "https://www.opensource.org/license/EPL-2.0",
+                  "https://www.eclipse.org/legal/epl-v20.html",
+                  "https://projects.eclipse.org/license/epl-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EUDatagrid",
+                "old": [
+                  "http://eu-datagrid.web.cern.ch/eu-datagrid/license.html",
+                  "https://opensource.org/licenses/EUDatagrid"
+                ],
+                "new": [
+                  "http://eu-datagrid.web.cern.ch/eu-datagrid/license.html",
+                  "https://opensource.org/license/EUDatagrid"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EUPL-1.1",
+                "old": [
+                  "https://joinup.ec.europa.eu/software/page/eupl/licence-eupl",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/eupl1.1.-licence-en_0.pdf",
+                  "https://opensource.org/licenses/EUPL-1.1"
+                ],
+                "new": [
+                  "https://joinup.ec.europa.eu/software/page/eupl/licence-eupl",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/eupl1.1.-licence-en_0.pdf",
+                  "https://opensource.org/license/EUPL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EUPL-1.2",
+                "old": [
+                  "https://joinup.ec.europa.eu/page/eupl-text-11-12",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/eupl_v1.2_en.pdf",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/2020-03/EUPL-1.2%20EN.txt",
+                  "https://joinup.ec.europa.eu/sites/default/files/inline-files/EUPL%20v1_2%20EN(1).txt",
+                  "http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017D0863",
+                  "https://opensource.org/licenses/EUPL-1.2"
+                ],
+                "new": [
+                  "https://joinup.ec.europa.eu/page/eupl-text-11-12",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/eupl_v1.2_en.pdf",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/2020-03/EUPL-1.2%20EN.txt",
+                  "https://joinup.ec.europa.eu/sites/default/files/inline-files/EUPL%20v1_2%20EN(1).txt",
+                  "http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017D0863",
+                  "https://opensource.org/license/EUPL-1.2",
+                  "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/EUPL%20v1_2%20EN(1).txt"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Fair",
+                "old": [
+                  "https://web.archive.org/web/20150926120323/http://fairlicense.org/",
+                  "https://opensource.org/licenses/Fair"
+                ],
+                "new": [
+                  "https://web.archive.org/web/20150926120323/http://fairlicense.org/",
+                  "https://opensource.org/license/Fair"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Frameworx-1.0",
+                "old": [
+                  "https://opensource.org/licenses/Frameworx-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Frameworx-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-2.0",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-2.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/license/GPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-2.0+",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-2.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/license/GPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-2.0-only",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt",
+                  "https://opensource.org/licenses/GPL-2.0",
+                  "https://github.com/openjdk/jdk/blob/6162e2c5213c5dd7c1127fd9616b543efa898962/LICENSE"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt",
+                  "https://opensource.org/license/GPL-2.0-only",
+                  "https://github.com/openjdk/jdk/blob/6162e2c5213c5dd7c1127fd9616b543efa898962/LICENSE"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-2.0-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-2.0",
+                  "https://github.com/openjdk/jdk/blob/6162e2c5213c5dd7c1127fd9616b543efa898962/LICENSE"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/license/GPL-2.0",
+                  "https://github.com/openjdk/jdk/blob/6162e2c5213c5dd7c1127fd9616b543efa898962/LICENSE"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-3.0",
+                "old": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/license/GPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-3.0+",
+                "old": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/license/GPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-3.0-only",
+                "old": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/license/GPL-3.0-only"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-3.0-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/license/GPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "HPND",
+                "old": [
+                  "https://opensource.org/licenses/HPND",
+                  "http://lists.opensource.org/pipermail/license-discuss_lists.opensource.org/2002-November/006304.html"
+                ],
+                "new": [
+                  "https://opensource.org/license/HPND",
+                  "http://lists.opensource.org/pipermail/license-discuss_lists.opensource.org/2002-November/006304.html"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Intel",
+                "old": [
+                  "https://opensource.org/licenses/Intel"
+                ],
+                "new": [
+                  "https://opensource.org/license/Intel"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "IPA",
+                "old": [
+                  "https://opensource.org/licenses/IPA"
+                ],
+                "new": [
+                  "https://opensource.org/license/IPA"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "IPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/IPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/IPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "ISC",
+                "old": [
+                  "https://www.isc.org/licenses/",
+                  "https://www.isc.org/downloads/software-support-policy/isc-license/",
+                  "https://opensource.org/licenses/ISC"
+                ],
+                "new": [
+                  "https://www.isc.org/licenses/",
+                  "https://www.isc.org/downloads/software-support-policy/isc-license/",
+                  "https://opensource.org/license/ISC"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/license/LGPL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1+",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/license/LGPL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1-only",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html",
+                  "https://opensource.org/license/LGPL-2.1-only"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html",
+                  "https://opensource.org/license/LGPL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-3.0",
+                "old": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/licenses/LGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/license/LGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-3.0+",
+                "old": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/licenses/LGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/license/LGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-3.0-only",
+                "old": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/licenses/LGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/license/LGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-3.0-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/licenses/LGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/license/LGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LiLiQ-P-1.1",
+                "old": [
+                  "https://forge.gouv.qc.ca/licence/fr/liliq-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-P-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-p/"
+                ],
+                "new": [
+                  "https://forge.gouv.qc.ca/licence/fr/liliq-v1-1/",
+                  "http://opensource.org/license/LiLiQ-P-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-p/"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LiLiQ-R-1.1",
+                "old": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-liliq-r-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-R-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-p"
+                ],
+                "new": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-liliq-r-v1-1/",
+                  "http://opensource.org/license/LiLiQ-R-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-p"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LiLiQ-Rplus-1.1",
+                "old": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-forte-liliq-r-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-Rplus-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-r+/"
+                ],
+                "new": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-forte-liliq-r-v1-1/",
+                  "http://opensource.org/license/LiLiQ-Rplus-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-r+/"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/LPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/LPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LPL-1.02",
+                "old": [
+                  "http://plan9.bell-labs.com/plan9/license.html",
+                  "https://opensource.org/licenses/LPL-1.02"
+                ],
+                "new": [
+                  "http://plan9.bell-labs.com/plan9/license.html",
+                  "https://opensource.org/license/LPL-1.02"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LPPL-1.3c",
+                "old": [
+                  "http://www.latex-project.org/lppl/lppl-1-3c.txt",
+                  "https://opensource.org/licenses/LPPL-1.3c"
+                ],
+                "new": [
+                  "http://www.latex-project.org/lppl/LPPL-1.3c.txt",
+                  "https://opensource.org/license/LPPL-1.3c"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MirOS",
+                "old": [
+                  "https://opensource.org/licenses/MirOS"
+                ],
+                "new": [
+                  "https://opensource.org/license/MirOS"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MIT",
+                "old": [
+                  "https://opensource.org/license/mit/",
+                  "http://opensource.org/licenses/MIT"
+                ],
+                "new": [
+                  "https://opensource.org/license/MIT",
+                  "https://gitlab.freedesktop.org/xorg/xserver/-/blob/dd5c2595a42d3ff0c4f18d9b53d1f6c3fd934fd4/COPYING#L365-389"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Motosoto",
+                "old": [
+                  "https://opensource.org/licenses/Motosoto"
+                ],
+                "new": [
+                  "https://opensource.org/license/Motosoto"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MPL-1.0",
+                "old": [
+                  "http://www.mozilla.org/MPL/MPL-1.0.html",
+                  "https://opensource.org/licenses/MPL-1.0"
+                ],
+                "new": [
+                  "http://www.mozilla.org/MPL/MPL-1.0.html",
+                  "https://opensource.org/license/MPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MPL-1.1",
+                "old": [
+                  "http://www.mozilla.org/MPL/MPL-1.1.html",
+                  "https://opensource.org/licenses/MPL-1.1"
+                ],
+                "new": [
+                  "http://www.mozilla.org/MPL/MPL-1.1.html",
+                  "https://opensource.org/license/MPL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MPL-2.0",
+                "old": [
+                  "https://www.mozilla.org/MPL/2.0/",
+                  "https://opensource.org/licenses/MPL-2.0"
+                ],
+                "new": [
+                  "https://www.mozilla.org/MPL/2.0/",
+                  "https://opensource.org/license/MPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MPL-2.0-no-copyleft-exception",
+                "old": [
+                  "https://www.mozilla.org/MPL/2.0/",
+                  "https://opensource.org/licenses/MPL-2.0"
+                ],
+                "new": [
+                  "https://www.mozilla.org/MPL/2.0/",
+                  "https://opensource.org/license/MPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MS-PL",
+                "old": [
+                  "http://www.microsoft.com/opensource/licenses.mspx",
+                  "https://opensource.org/licenses/MS-PL"
+                ],
+                "new": [
+                  "http://www.microsoft.com/opensource/licenses.mspx",
+                  "https://opensource.org/license/MS-PL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MS-RL",
+                "old": [
+                  "http://www.microsoft.com/opensource/licenses.mspx",
+                  "https://opensource.org/licenses/MS-RL"
+                ],
+                "new": [
+                  "http://www.microsoft.com/opensource/licenses.mspx",
+                  "https://opensource.org/license/MS-RL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Multics",
+                "old": [
+                  "https://opensource.org/licenses/Multics"
+                ],
+                "new": [
+                  "https://opensource.org/license/Multics"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NASA-1.3",
+                "old": [
+                  "http://ti.arc.nasa.gov/opensource/nosa/",
+                  "https://opensource.org/licenses/NASA-1.3"
+                ],
+                "new": [
+                  "http://ti.arc.nasa.gov/opensource/nosa/",
+                  "https://opensource.org/license/NASA-1.3"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Naumen",
+                "old": [
+                  "https://opensource.org/licenses/Naumen"
+                ],
+                "new": [
+                  "https://opensource.org/license/Naumen"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NCSA",
+                "old": [
+                  "http://otm.illinois.edu/uiuc_openSource",
+                  "https://opensource.org/licenses/NCSA"
+                ],
+                "new": [
+                  "http://otm.illinois.edu/uiuc_openSource",
+                  "https://opensource.org/license/NCSA"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NGPL",
+                "old": [
+                  "https://opensource.org/licenses/NGPL"
+                ],
+                "new": [
+                  "https://opensource.org/license/NGPL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NIST-Software",
+                "old": [
+                  "https://github.com/open-quantum-safe/liboqs/blob/40b01fdbb270f8614fde30e65d30e9da18c02393/src/common/rand/rand_nist.c#L1-L15"
+                ],
+                "new": [
+                  "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+                  "https://github.com/open-quantum-safe/liboqs/blob/40b01fdbb270f8614fde30e65d30e9da18c02393/src/common/rand/rand_nist.c#L1-L15"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Nokia",
+                "old": [
+                  "https://opensource.org/licenses/nokia"
+                ],
+                "new": [
+                  "https://opensource.org/license/Nokia"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NPOSL-3.0",
+                "old": [
+                  "https://opensource.org/licenses/NOSL3.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/NPOSL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NTP",
+                "old": [
+                  "https://opensource.org/licenses/NTP"
+                ],
+                "new": [
+                  "https://opensource.org/license/NTP"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OCLC-2.0",
+                "old": [
+                  "http://www.oclc.org/research/activities/software/license/v2final.htm",
+                  "https://opensource.org/licenses/OCLC-2.0"
+                ],
+                "new": [
+                  "http://www.oclc.org/research/activities/software/license/v2final.htm",
+                  "https://opensource.org/license/OCLC-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OFL-1.1",
+                "old": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/licenses/OFL-1.1"
+                ],
+                "new": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/license/OFL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OFL-1.1-no-RFN",
+                "old": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/licenses/OFL-1.1"
+                ],
+                "new": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/license/OFL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OFL-1.1-RFN",
+                "old": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/licenses/OFL-1.1"
+                ],
+                "new": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/license/OFL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OGTSL",
+                "old": [
+                  "http://www.opengroup.org/testing/downloads/The_Open_Group_TSL.txt",
+                  "https://opensource.org/licenses/OGTSL"
+                ],
+                "new": [
+                  "http://www.opengroup.org/testing/downloads/The_Open_Group_TSL.txt",
+                  "https://opensource.org/license/OGTSL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OLFL-1.3",
+                "old": [
+                  "https://openlogisticsfoundation.org/licenses/",
+                  "https://opensource.org/license/olfl-1-3/"
+                ],
+                "new": [
+                  "https://openlogisticsfoundation.org/licenses/",
+                  "https://opensource.org/license/OLFL-1.3"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OSC-1.0",
+                "old": [
+                  "https://opensource.org/license/osc-license-1-0"
+                ],
+                "new": [
+                  "https://opensource.org/license/OSC-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OSET-PL-2.1",
+                "old": [
+                  "http://www.osetfoundation.org/public-license",
+                  "https://opensource.org/licenses/OPL-2.1"
+                ],
+                "new": [
+                  "http://www.osetfoundation.org/public-license",
+                  "https://opensource.org/license/OSET-PL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OSL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/OSL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/OSL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OSL-2.1",
+                "old": [
+                  "http://web.archive.org/web/20050212003940/http://www.rosenlaw.com/osl21.htm",
+                  "https://opensource.org/licenses/OSL-2.1"
+                ],
+                "new": [
+                  "http://web.archive.org/web/20050212003940/http://www.rosenlaw.com/osl21.htm",
+                  "https://opensource.org/license/OSL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OSL-3.0",
+                "old": [
+                  "https://web.archive.org/web/20120101081418/http://rosenlaw.com:80/OSL3.0.htm",
+                  "https://opensource.org/licenses/OSL-3.0"
+                ],
+                "new": [
+                  "https://web.archive.org/web/20120101081418/http://rosenlaw.com:80/OSL3.0.htm",
+                  "https://opensource.org/license/OSL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "PHP-3.0",
+                "old": [
+                  "http://www.php.net/license/3_0.txt",
+                  "https://opensource.org/licenses/PHP-3.0"
+                ],
+                "new": [
+                  "http://www.php.net/license/3_0.txt",
+                  "https://opensource.org/license/PHP-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "PostgreSQL",
+                "old": [
+                  "http://www.postgresql.org/about/licence",
+                  "https://opensource.org/licenses/PostgreSQL"
+                ],
+                "new": [
+                  "http://www.postgresql.org/about/licence",
+                  "https://opensource.org/license/PostgreSQL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "PSF-2.0",
+                "old": [
+                  "https://opensource.org/licenses/Python-2.0",
+                  "https://matplotlib.org/stable/project/license.html"
+                ],
+                "new": [
+                  "https://opensource.org/license/PSF-2-0",
+                  "https://matplotlib.org/stable/project/license.html"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Python-2.0",
+                "old": [
+                  "https://opensource.org/licenses/Python-2.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Python-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Python-2.0.1",
+                "old": [
+                  "https://www.python.org/download/releases/2.0.1/license/",
+                  "https://docs.python.org/3/license.html",
+                  "https://github.com/python/cpython/blob/main/LICENSE"
+                ],
+                "new": [
+                  "https://www.python.org/download/releases/2.0.1/license/",
+                  "https://docs.python.org/3/license.html",
+                  "https://github.com/python/cpython/blob/main/LICENSE",
+                  "https://opensource.org/license/Python-2.0.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "QPL-1.0",
+                "old": [
+                  "http://doc.qt.nokia.com/3.3/license.html",
+                  "https://opensource.org/licenses/QPL-1.0",
+                  "https://doc.qt.io/archives/3.3/license.html"
+                ],
+                "new": [
+                  "http://doc.qt.nokia.com/3.3/license.html",
+                  "https://opensource.org/license/QPL-1.0",
+                  "https://doc.qt.io/archives/3.3/license.html"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "RPL-1.1",
+                "old": [
+                  "https://opensource.org/licenses/RPL-1.1"
+                ],
+                "new": [
+                  "https://opensource.org/license/RPL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "RPL-1.5",
+                "old": [
+                  "https://opensource.org/licenses/RPL-1.5"
+                ],
+                "new": [
+                  "https://opensource.org/license/RPL-1.5"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "RPSL-1.0",
+                "old": [
+                  "https://helixcommunity.org/content/rpsl",
+                  "https://opensource.org/licenses/RPSL-1.0"
+                ],
+                "new": [
+                  "https://helixcommunity.org/content/rpsl",
+                  "https://opensource.org/license/RPSL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "RSCPL",
+                "old": [
+                  "http://wayback.archive.org/web/20060715140826/http://www.risource.org/RPL/RPL-1.0A.shtml",
+                  "https://opensource.org/licenses/RSCPL"
+                ],
+                "new": [
+                  "http://wayback.archive.org/web/20060715140826/http://www.risource.org/RPL/RPL-1.0A.shtml",
+                  "https://opensource.org/license/RSCPL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "SimPL-2.0",
+                "old": [
+                  "https://opensource.org/licenses/SimPL-2.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/SiMPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "SISSL",
+                "old": [
+                  "http://www.openoffice.org/licenses/sissl_license.html",
+                  "https://opensource.org/licenses/SISSL"
+                ],
+                "new": [
+                  "http://www.openoffice.org/licenses/sissl_license.html",
+                  "https://opensource.org/license/SISSL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Sleepycat",
+                "old": [
+                  "https://opensource.org/licenses/Sleepycat"
+                ],
+                "new": [
+                  "https://opensource.org/license/Sleepycat"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "SPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/SPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/SPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "UCL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/UCL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/UCL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "UPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/UPL"
+                ],
+                "new": [
+                  "https://opensource.org/license/UPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "VSL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/VSL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/VSL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "W3C",
+                "old": [
+                  "http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231.html",
+                  "https://opensource.org/licenses/W3C"
+                ],
+                "new": [
+                  "http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231.html",
+                  "https://opensource.org/license/W3C"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Watcom-1.0",
+                "old": [
+                  "https://opensource.org/licenses/Watcom-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Watcom-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "wxWindows",
+                "old": [
+                  "https://opensource.org/licenses/WXwindows"
+                ],
+                "new": [
+                  "https://opensource.org/license/wxWindows"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Xnet",
+                "old": [
+                  "https://opensource.org/licenses/Xnet"
+                ],
+                "new": [
+                  "https://opensource.org/license/Xnet"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Zlib",
+                "old": [
+                  "http://www.zlib.net/zlib_license.html",
+                  "https://opensource.org/licenses/Zlib"
+                ],
+                "new": [
+                  "http://www.zlib.net/zlib_license.html",
+                  "https://opensource.org/license/Zlib"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "ZPL-2.0",
+                "old": [
+                  "http://old.zope.org/Resources/License/ZPL-2.0",
+                  "https://opensource.org/licenses/ZPL-2.0"
+                ],
+                "new": [
+                  "http://old.zope.org/Resources/License/ZPL-2.0",
+                  "https://opensource.org/license/ZPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          }
+        },
+        "transitions": {
+          "isDeprecatedLicenseId": {
+            "false→false": 695,
+            "true→true": 32
+          },
+          "isOsiApproved": {
+            "true→true": 149,
+            "false→false": 574,
+            "false→true": 4
+          },
+          "isFsfLibre": {
+            "missing→missing": 580,
+            "true→true": 127,
+            "false→false": 20
+          }
+        },
+        "orderStable": true
+      },
+      {
+        "from": "3.28.0",
+        "to": "3.29.0",
+        "kind": "exception",
+        "old": 84,
+        "new": 86,
+        "shared": 84,
+        "added": [
+          {
+            "id": "Google-Patent-WebM",
+            "name": "Google Additional IP Rights Grant (Patents) - WebM",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 70
+          },
+          {
+            "id": "Spelling-Provider-LGPL-exception",
+            "name": "Spelling Provider LGPL exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 30
+          }
+        ],
+        "removed": [],
+        "numeric": {
+          "matched": 84,
+          "wrong": 83,
+          "correct": 1,
+          "unmatched": 0
+        },
+        "changed": {
+          "name": {
+            "count": 0,
+            "examples": []
+          },
+          "isDeprecatedLicenseId": {
+            "count": 0,
+            "examples": []
+          },
+          "isOsiApproved": {
+            "count": 0,
+            "examples": []
+          },
+          "isFsfLibre": {
+            "count": 0,
+            "examples": []
+          },
+          "referenceNumber": {
+            "count": 83,
+            "examples": [
+              {
+                "id": "389-exception",
+                "old": 49,
+                "new": 72,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Asterisk-exception",
+                "old": 3,
+                "new": 18,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Asterisk-linking-protocols-exception",
+                "old": 4,
+                "new": 25,
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          },
+          "reference": {
+            "count": 0,
+            "examples": []
+          },
+          "detailsUrl": {
+            "count": 0,
+            "examples": []
+          },
+          "seeAlso": {
+            "count": 1,
+            "examples": [
+              {
+                "id": "WxWindows-exception-3.1",
+                "old": [
+                  "http://www.opensource.org/licenses/WXwindows"
+                ],
+                "new": [
+                  "http://www.opensource.org/license/WXwindows"
+                ],
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          }
+        },
+        "transitions": {
+          "isDeprecatedLicenseId": {
+            "false→false": 83,
+            "true→true": 1
+          },
+          "isOsiApproved": {
+            "missing→missing": 84
+          },
+          "isFsfLibre": {
+            "missing→missing": 84
+          }
+        },
+        "orderStable": true
+      },
+      {
+        "from": "3.27.0",
+        "to": "3.29.0",
+        "kind": "license",
+        "old": 699,
+        "new": 740,
+        "shared": 699,
+        "added": [
+          {
+            "id": "Advanced-Cryptics-Dictionary",
+            "name": "Advanced Cryptics Dictionary License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 4
+          },
+          {
+            "id": "ALGLIB-Documentation",
+            "name": "ALGLIB Documentation License",
+            "deprecated": "false",
+            "osi": "true",
+            "fsf": "missing",
+            "number": 472
+          },
+          {
+            "id": "atc-game",
+            "name": "atc Game License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 390
+          },
+          {
+            "id": "BOLA-1.1",
+            "name": "Buena Onda License Agreement v1.1",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 156
+          },
+          {
+            "id": "Brian-Gladman-3-Clause-no-conversion",
+            "name": "Brian Gladman 3-Clause License (no conversion clause)",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 42
+          },
+          {
+            "id": "BSD-2-Clause-pos-unchanged",
+            "name": "BSD 2-Clause - position unchanged variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 60
+          },
+          {
+            "id": "BSD-3-Clause-OpenWebUI",
+            "name": "BSD 3-Clause - OpenWebUI variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 435
+          },
+          {
+            "id": "BSD-3-Clause-Tso",
+            "name": "BSD 3-Clause Tso variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 155
+          },
+          {
+            "id": "BSD-ask-to-endorse",
+            "name": "BSD - ask to endorse",
+            "deprecated": "false",
+            "osi": "true",
+            "fsf": "missing",
+            "number": 676
+          },
+          {
+            "id": "BSD-Mark-Modifications",
+            "name": "BSD Mark Modifications License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 247
+          },
+          {
+            "id": "BSD-Source-alt-GPL",
+            "name": "BSD Source Code Attribution - GPL alternative",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 690
+          },
+          {
+            "id": "BSD-Source-Code-no-disclaimer",
+            "name": "BSD Source Code Attribution - no disclaimer",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 627
+          },
+          {
+            "id": "Buddy",
+            "name": "Buddy License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 444
+          },
+          {
+            "id": "Bugroff",
+            "name": "Bugroff License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 482
+          },
+          {
+            "id": "CAPEC-tou",
+            "name": "Common Attack    Pattern Enumeration and Classification License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 353
+          },
+          {
+            "id": "CC-BY-NC-3.0-IGO",
+            "name": "Creative Commons Attribution Non Commercial 3.0 IGO",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 484
+          },
+          {
+            "id": "ESA-PL-permissive-2.4",
+            "name": "European Space Agency Public License – v2.4 – Permissive (Type 3)",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 585
+          },
+          {
+            "id": "ESA-PL-strong-copyleft-2.4",
+            "name": "European Space Agency Public License (ESA-PL) - V2.4 - Strong Copyleft (Type 1)",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 222
+          },
+          {
+            "id": "ESA-PL-weak-copyleft-2.4",
+            "name": "European Space Agency Public License – v2.4 – Weak Copyleft (Type 2)",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 607
+          },
+          {
+            "id": "FDK-MPEG-H",
+            "name": "Fraunhofer FDK MPEG-H Software",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 509
+          },
+          {
+            "id": "Hippocratic-3.0-core",
+            "name": "Hippocratic License 3.0",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 252
+          },
+          {
+            "id": "HPND-sell-variant-critical-systems",
+            "name": "HPND - sell variant with safety critical systems clause",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 603
+          },
+          {
+            "id": "HPND-SMC",
+            "name": "Historical Permission Notice and Disclaimer - SMC variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 343
+          },
+          {
+            "id": "hyphen-bulgarian",
+            "name": "hyphen-bulgarian License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 65
+          },
+          {
+            "id": "Informatica",
+            "name": "Informatica License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 647
+          },
+          {
+            "id": "ISO-permission",
+            "name": "ISO permission notice",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 64
+          },
+          {
+            "id": "MIT-STK",
+            "name": "MIT-STK License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 492
+          },
+          {
+            "id": "MMPL-1.0.1",
+            "name": "Minecraft Mod Public License v1.0.1",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 694
+          },
+          {
+            "id": "MVT-1.1",
+            "name": "MVT License 1.1",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 35
+          },
+          {
+            "id": "NIST-PD-TNT",
+            "name": "NIST    Public Domain Notice TNT variant",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 243
+          },
+          {
+            "id": "OpenMDW-1.0",
+            "name": "OpenMDW License Agreement v1.0",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 621
+          },
+          {
+            "id": "OSC-1.0",
+            "name": "OSC License 1.0",
+            "deprecated": "false",
+            "osi": "true",
+            "fsf": "missing",
+            "number": 549
+          },
+          {
+            "id": "OSSP",
+            "name": "OSSP License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 317
+          },
+          {
+            "id": "ParaType-Free-Font-1.3",
+            "name": "ParaType Free Font Licensing Agreement v1.3",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 716
+          },
+          {
+            "id": "SGMLUG-PM",
+            "name": "SGMLUG Parser Materials License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 62
+          },
+          {
+            "id": "TekHVC",
+            "name": "TekHVC License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 342
+          },
+          {
+            "id": "UnRAR",
+            "name": "UnRAR License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 347
+          },
+          {
+            "id": "Vixie-Cron",
+            "name": "Vixie Cron License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 290
+          },
+          {
+            "id": "WordNet",
+            "name": "WordNet License",
+            "deprecated": "false",
+            "osi": "true",
+            "fsf": "missing",
+            "number": 424
+          },
+          {
+            "id": "WTFNMFPL",
+            "name": "Do What The F*ck You Want To But It's Not My Fault Public License",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 370
+          },
+          {
+            "id": "X11-no-permit-persons",
+            "name": "X11 no permit persons clause",
+            "deprecated": "false",
+            "osi": "false",
+            "fsf": "missing",
+            "number": 669
+          }
+        ],
+        "removed": [],
+        "numeric": {
+          "matched": 699,
+          "wrong": 699,
+          "correct": 0,
+          "unmatched": 0
+        },
+        "changed": {
+          "name": {
+            "count": 0,
+            "examples": []
+          },
+          "isDeprecatedLicenseId": {
+            "count": 0,
+            "examples": []
+          },
+          "isOsiApproved": {
+            "count": 5,
+            "examples": [
+              {
+                "id": "BSD-3-Clause-Open-MPI",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CDDL-1.1",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CNRI-Python-GPL-Compatible",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "curl",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Python-2.0.1",
+                "old": false,
+                "new": true,
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          },
+          "isFsfLibre": {
+            "count": 0,
+            "examples": []
+          },
+          "referenceNumber": {
+            "count": 699,
+            "examples": [
+              {
+                "id": "0BSD",
+                "old": 316,
+                "new": 547,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "3D-Slicer-1.0",
+                "old": 61,
+                "new": 622,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AAL",
+                "old": 424,
+                "new": 149,
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          },
+          "reference": {
+            "count": 0,
+            "examples": []
+          },
+          "detailsUrl": {
+            "count": 0,
+            "examples": []
+          },
+          "seeAlso": {
+            "count": 119,
+            "examples": [
+              {
+                "id": "0BSD",
+                "old": [
+                  "http://landley.net/toybox/license.html",
+                  "https://opensource.org/licenses/0BSD"
+                ],
+                "new": [
+                  "http://landley.net/toybox/license.html",
+                  "https://opensource.org/license/0BSD"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AAL",
+                "old": [
+                  "https://opensource.org/licenses/attribution"
+                ],
+                "new": [
+                  "https://opensource.org/license/AAL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AFL-2.1",
+                "old": [
+                  "http://opensource.linux-mirror.org/licenses/afl-2.1.txt"
+                ],
+                "new": [
+                  "http://opensource.linux-mirror.org/licenses/afl-2.1.txt",
+                  "https://web.archive.org/web/20061013013632/http://opensource.linux-mirror.org/licenses/afl-2.1.txt",
+                  "https://gitlab.freedesktop.org/dbus/dbus/-/blob/789d97ad53044f94351a958e785c2923643b346a/COPYING#L11-207"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AFL-3.0",
+                "old": [
+                  "http://www.rosenlaw.com/AFL3.0.htm",
+                  "https://opensource.org/licenses/afl-3.0"
+                ],
+                "new": [
+                  "http://www.rosenlaw.com/AFL3.0.htm",
+                  "https://opensource.org/license/AFL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AGPL-3.0",
+                "old": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/licenses/AGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/license/AGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AGPL-3.0-only",
+                "old": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/licenses/AGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/license/AGPL-3.0-only"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "AGPL-3.0-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/licenses/AGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/agpl.txt",
+                  "https://opensource.org/license/AGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Apache-1.1",
+                "old": [
+                  "http://apache.org/licenses/LICENSE-1.1",
+                  "https://opensource.org/licenses/Apache-1.1"
+                ],
+                "new": [
+                  "http://apache.org/licenses/LICENSE-1.1",
+                  "https://opensource.org/license/apache-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Apache-2.0",
+                "old": [
+                  "https://www.apache.org/licenses/LICENSE-2.0",
+                  "https://opensource.org/licenses/Apache-2.0",
+                  "https://opensource.org/license/apache-2-0"
+                ],
+                "new": [
+                  "https://www.apache.org/licenses/LICENSE-2.0",
+                  "https://opensource.org/license/apache-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "APL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/APL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/APL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Artistic-1.0",
+                "old": [
+                  "https://opensource.org/licenses/Artistic-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Artistic-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Artistic-1.0-cl8",
+                "old": [
+                  "https://opensource.org/licenses/Artistic-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Artistic-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Artistic-2.0",
+                "old": [
+                  "http://www.perlfoundation.org/artistic_license_2_0",
+                  "https://www.perlfoundation.org/artistic-license-20.html",
+                  "https://opensource.org/licenses/artistic-license-2.0"
+                ],
+                "new": [
+                  "http://www.perlfoundation.org/artistic_license_2_0",
+                  "https://www.perlfoundation.org/artistic-license-20.html",
+                  "https://opensource.org/license/Artistic-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "BSD-2-Clause",
+                "old": [
+                  "https://opensource.org/licenses/BSD-2-Clause"
+                ],
+                "new": [
+                  "https://opensource.org/license/BSD-2-Clause"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "BSD-2-Clause-Patent",
+                "old": [
+                  "https://opensource.org/licenses/BSDplusPatent"
+                ],
+                "new": [
+                  "https://opensource.org/license/BSD-2-Clause-Patent"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "BSD-3-Clause",
+                "old": [
+                  "https://opensource.org/licenses/BSD-3-Clause",
+                  "https://www.eclipse.org/org/documents/edl-v10.php"
+                ],
+                "new": [
+                  "https://opensource.org/license/BSD-3-Clause",
+                  "https://www.eclipse.org/org/documents/edl-v10.php"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "BSD-4-Clause",
+                "old": [
+                  "http://directory.fsf.org/wiki/License:BSD_4Clause"
+                ],
+                "new": [
+                  "http://directory.fsf.org/wiki/License:BSD_4Clause",
+                  "https://github.com/jsommers/pytricia/blob/master/patricia.c#L33-L67"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "BSL-1.0",
+                "old": [
+                  "http://www.boost.org/LICENSE_1_0.txt",
+                  "https://opensource.org/licenses/BSL-1.0"
+                ],
+                "new": [
+                  "http://www.boost.org/LICENSE_1_0.txt",
+                  "https://opensource.org/license/BSL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CAL-1.0",
+                "old": [
+                  "http://cryptographicautonomylicense.com/license-text.html",
+                  "https://opensource.org/licenses/CAL-1.0"
+                ],
+                "new": [
+                  "http://cryptographicautonomylicense.com/license-text.html",
+                  "https://opensource.org/license/CAL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CAL-1.0-Combined-Work-Exception",
+                "old": [
+                  "http://cryptographicautonomylicense.com/license-text.html",
+                  "https://opensource.org/licenses/CAL-1.0"
+                ],
+                "new": [
+                  "http://cryptographicautonomylicense.com/license-text.html",
+                  "https://opensource.org/license/CAL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CATOSL-1.1",
+                "old": [
+                  "https://opensource.org/licenses/CATOSL-1.1"
+                ],
+                "new": [
+                  "https://opensource.org/license/CATOSL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CDDL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/cddl1"
+                ],
+                "new": [
+                  "https://opensource.org/license/CDDL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CNRI-Python",
+                "old": [
+                  "https://opensource.org/licenses/CNRI-Python"
+                ],
+                "new": [
+                  "https://opensource.org/license/CNRI-Python"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CNRI-Python-GPL-Compatible",
+                "old": [
+                  "http://www.python.org/download/releases/1.6.1/download_win/"
+                ],
+                "new": [
+                  "http://www.python.org/download/releases/1.6.1/download_win/",
+                  "https://opensource.org/license/CNRI-Python-GPL-Compatible"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CPAL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/CPAL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/CPAL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/CPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/CPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "CUA-OPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/CUA-OPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/CUA-OPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "curl",
+                "old": [
+                  "https://github.com/bagder/curl/blob/master/COPYING"
+                ],
+                "new": [
+                  "https://github.com/bagder/curl/blob/master/COPYING",
+                  "https://opensource.org/license/curl"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "ECL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/ECL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/ECL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "ECL-2.0",
+                "old": [
+                  "https://opensource.org/licenses/ECL-2.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/ECL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EFL-1.0",
+                "old": [
+                  "http://www.eiffel-nice.org/license/forum.txt",
+                  "https://opensource.org/licenses/EFL-1.0"
+                ],
+                "new": [
+                  "http://www.eiffel-nice.org/license/forum.txt",
+                  "https://opensource.org/license/EFL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EFL-2.0",
+                "old": [
+                  "http://www.eiffel-nice.org/license/eiffel-forum-license-2.html",
+                  "https://opensource.org/licenses/EFL-2.0"
+                ],
+                "new": [
+                  "http://www.eiffel-nice.org/license/eiffel-forum-license-2.html",
+                  "https://opensource.org/license/EFL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Entessa",
+                "old": [
+                  "https://opensource.org/licenses/Entessa"
+                ],
+                "new": [
+                  "https://opensource.org/license/Entessa"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EPL-1.0",
+                "old": [
+                  "http://www.eclipse.org/legal/epl-v10.html",
+                  "https://opensource.org/licenses/EPL-1.0"
+                ],
+                "new": [
+                  "http://www.eclipse.org/legal/epl-v10.html",
+                  "https://opensource.org/license/EPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EPL-2.0",
+                "old": [
+                  "https://www.eclipse.org/legal/epl-2.0",
+                  "https://www.opensource.org/licenses/EPL-2.0",
+                  "https://www.eclipse.org/legal/epl-v20.html",
+                  "https://projects.eclipse.org/license/epl-2.0"
+                ],
+                "new": [
+                  "https://www.eclipse.org/legal/epl-2.0",
+                  "https://www.opensource.org/license/EPL-2.0",
+                  "https://www.eclipse.org/legal/epl-v20.html",
+                  "https://projects.eclipse.org/license/epl-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EUDatagrid",
+                "old": [
+                  "http://eu-datagrid.web.cern.ch/eu-datagrid/license.html",
+                  "https://opensource.org/licenses/EUDatagrid"
+                ],
+                "new": [
+                  "http://eu-datagrid.web.cern.ch/eu-datagrid/license.html",
+                  "https://opensource.org/license/EUDatagrid"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EUPL-1.1",
+                "old": [
+                  "https://joinup.ec.europa.eu/software/page/eupl/licence-eupl",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/eupl1.1.-licence-en_0.pdf",
+                  "https://opensource.org/licenses/EUPL-1.1"
+                ],
+                "new": [
+                  "https://joinup.ec.europa.eu/software/page/eupl/licence-eupl",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/eupl1.1.-licence-en_0.pdf",
+                  "https://opensource.org/license/EUPL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "EUPL-1.2",
+                "old": [
+                  "https://joinup.ec.europa.eu/page/eupl-text-11-12",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/eupl_v1.2_en.pdf",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/2020-03/EUPL-1.2%20EN.txt",
+                  "https://joinup.ec.europa.eu/sites/default/files/inline-files/EUPL%20v1_2%20EN(1).txt",
+                  "http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017D0863",
+                  "https://opensource.org/licenses/EUPL-1.2"
+                ],
+                "new": [
+                  "https://joinup.ec.europa.eu/page/eupl-text-11-12",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/eupl_v1.2_en.pdf",
+                  "https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/2020-03/EUPL-1.2%20EN.txt",
+                  "https://joinup.ec.europa.eu/sites/default/files/inline-files/EUPL%20v1_2%20EN(1).txt",
+                  "http://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017D0863",
+                  "https://opensource.org/license/EUPL-1.2",
+                  "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/EUPL%20v1_2%20EN(1).txt"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Fair",
+                "old": [
+                  "https://web.archive.org/web/20150926120323/http://fairlicense.org/",
+                  "https://opensource.org/licenses/Fair"
+                ],
+                "new": [
+                  "https://web.archive.org/web/20150926120323/http://fairlicense.org/",
+                  "https://opensource.org/license/Fair"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Frameworx-1.0",
+                "old": [
+                  "https://opensource.org/licenses/Frameworx-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Frameworx-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-2.0",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-2.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/license/GPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-2.0+",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-2.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/license/GPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-2.0-only",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt",
+                  "https://opensource.org/licenses/GPL-2.0",
+                  "https://github.com/openjdk/jdk/blob/6162e2c5213c5dd7c1127fd9616b543efa898962/LICENSE"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt",
+                  "https://opensource.org/license/GPL-2.0-only",
+                  "https://github.com/openjdk/jdk/blob/6162e2c5213c5dd7c1127fd9616b543efa898962/LICENSE"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-2.0-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-2.0",
+                  "https://github.com/openjdk/jdk/blob/6162e2c5213c5dd7c1127fd9616b543efa898962/LICENSE"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html",
+                  "https://opensource.org/license/GPL-2.0",
+                  "https://github.com/openjdk/jdk/blob/6162e2c5213c5dd7c1127fd9616b543efa898962/LICENSE"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-3.0",
+                "old": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/license/GPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-3.0+",
+                "old": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/license/GPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-3.0-only",
+                "old": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/license/GPL-3.0-only"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "GPL-3.0-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/licenses/GPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/gpl-3.0-standalone.html",
+                  "https://opensource.org/license/GPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "HPND",
+                "old": [
+                  "https://opensource.org/licenses/HPND",
+                  "http://lists.opensource.org/pipermail/license-discuss_lists.opensource.org/2002-November/006304.html"
+                ],
+                "new": [
+                  "https://opensource.org/license/HPND",
+                  "http://lists.opensource.org/pipermail/license-discuss_lists.opensource.org/2002-November/006304.html"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "IJG",
+                "old": [
+                  "http://dev.w3.org/cvsweb/Amaya/libjpeg/Attic/README?rev=1.2"
+                ],
+                "new": [
+                  "http://dev.w3.org/cvsweb/Amaya/libjpeg/Attic/README?rev=1.2",
+                  "https://github.com/vstroebel/jpeg-encoder/blob/main/src/fdct.rs#L1-L72",
+                  "https://github.com/libjpeg-turbo/libjpeg-turbo/blob/main/README.ijg#L117-L161"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Intel",
+                "old": [
+                  "https://opensource.org/licenses/Intel"
+                ],
+                "new": [
+                  "https://opensource.org/license/Intel"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "IPA",
+                "old": [
+                  "https://opensource.org/licenses/IPA"
+                ],
+                "new": [
+                  "https://opensource.org/license/IPA"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "IPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/IPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/IPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "ISC",
+                "old": [
+                  "https://www.isc.org/licenses/",
+                  "https://www.isc.org/downloads/software-support-policy/isc-license/",
+                  "https://opensource.org/licenses/ISC"
+                ],
+                "new": [
+                  "https://www.isc.org/licenses/",
+                  "https://www.isc.org/downloads/software-support-policy/isc-license/",
+                  "https://opensource.org/license/ISC"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/license/LGPL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1+",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/license/LGPL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1-only",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html",
+                  "https://opensource.org/license/LGPL-2.1-only"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-2.1-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://opensource.org/licenses/LGPL-2.1"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html",
+                  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html",
+                  "https://opensource.org/license/LGPL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-3.0",
+                "old": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/licenses/LGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/license/LGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-3.0+",
+                "old": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/licenses/LGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/license/LGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-3.0-only",
+                "old": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/licenses/LGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/license/LGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LGPL-3.0-or-later",
+                "old": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/licenses/LGPL-3.0"
+                ],
+                "new": [
+                  "https://www.gnu.org/licenses/lgpl-3.0-standalone.html",
+                  "https://www.gnu.org/licenses/lgpl+gpl-3.0.txt",
+                  "https://opensource.org/license/LGPL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LiLiQ-P-1.1",
+                "old": [
+                  "https://forge.gouv.qc.ca/licence/fr/liliq-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-P-1.1"
+                ],
+                "new": [
+                  "https://forge.gouv.qc.ca/licence/fr/liliq-v1-1/",
+                  "http://opensource.org/license/LiLiQ-P-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-p/"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LiLiQ-R-1.1",
+                "old": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-liliq-r-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-R-1.1"
+                ],
+                "new": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-liliq-r-v1-1/",
+                  "http://opensource.org/license/LiLiQ-R-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-p"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LiLiQ-Rplus-1.1",
+                "old": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-forte-liliq-r-v1-1/",
+                  "http://opensource.org/licenses/LiLiQ-Rplus-1.1"
+                ],
+                "new": [
+                  "https://www.forge.gouv.qc.ca/participez/licence-logicielle/licence-libre-du-quebec-liliq-en-francais/licence-libre-du-quebec-reciprocite-forte-liliq-r-v1-1/",
+                  "http://opensource.org/license/LiLiQ-Rplus-1.1",
+                  "https://forge.gouv.qc.ca/licence/liliq-r+/"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/LPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/LPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LPL-1.02",
+                "old": [
+                  "http://plan9.bell-labs.com/plan9/license.html",
+                  "https://opensource.org/licenses/LPL-1.02"
+                ],
+                "new": [
+                  "http://plan9.bell-labs.com/plan9/license.html",
+                  "https://opensource.org/license/LPL-1.02"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LPPL-1.3c",
+                "old": [
+                  "http://www.latex-project.org/lppl/lppl-1-3c.txt",
+                  "https://opensource.org/licenses/LPPL-1.3c"
+                ],
+                "new": [
+                  "http://www.latex-project.org/lppl/LPPL-1.3c.txt",
+                  "https://opensource.org/license/LPPL-1.3c"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MirOS",
+                "old": [
+                  "https://opensource.org/licenses/MirOS"
+                ],
+                "new": [
+                  "https://opensource.org/license/MirOS"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MIT",
+                "old": [
+                  "https://opensource.org/license/mit/",
+                  "http://opensource.org/licenses/MIT"
+                ],
+                "new": [
+                  "https://opensource.org/license/MIT",
+                  "https://gitlab.freedesktop.org/xorg/xserver/-/blob/dd5c2595a42d3ff0c4f18d9b53d1f6c3fd934fd4/COPYING#L365-389"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Motosoto",
+                "old": [
+                  "https://opensource.org/licenses/Motosoto"
+                ],
+                "new": [
+                  "https://opensource.org/license/Motosoto"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MPL-1.0",
+                "old": [
+                  "http://www.mozilla.org/MPL/MPL-1.0.html",
+                  "https://opensource.org/licenses/MPL-1.0"
+                ],
+                "new": [
+                  "http://www.mozilla.org/MPL/MPL-1.0.html",
+                  "https://opensource.org/license/MPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MPL-1.1",
+                "old": [
+                  "http://www.mozilla.org/MPL/MPL-1.1.html",
+                  "https://opensource.org/licenses/MPL-1.1"
+                ],
+                "new": [
+                  "http://www.mozilla.org/MPL/MPL-1.1.html",
+                  "https://opensource.org/license/MPL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MPL-2.0",
+                "old": [
+                  "https://www.mozilla.org/MPL/2.0/",
+                  "https://opensource.org/licenses/MPL-2.0"
+                ],
+                "new": [
+                  "https://www.mozilla.org/MPL/2.0/",
+                  "https://opensource.org/license/MPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MPL-2.0-no-copyleft-exception",
+                "old": [
+                  "https://www.mozilla.org/MPL/2.0/",
+                  "https://opensource.org/licenses/MPL-2.0"
+                ],
+                "new": [
+                  "https://www.mozilla.org/MPL/2.0/",
+                  "https://opensource.org/license/MPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MS-PL",
+                "old": [
+                  "http://www.microsoft.com/opensource/licenses.mspx",
+                  "https://opensource.org/licenses/MS-PL"
+                ],
+                "new": [
+                  "http://www.microsoft.com/opensource/licenses.mspx",
+                  "https://opensource.org/license/MS-PL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "MS-RL",
+                "old": [
+                  "http://www.microsoft.com/opensource/licenses.mspx",
+                  "https://opensource.org/licenses/MS-RL"
+                ],
+                "new": [
+                  "http://www.microsoft.com/opensource/licenses.mspx",
+                  "https://opensource.org/license/MS-RL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Multics",
+                "old": [
+                  "https://opensource.org/licenses/Multics"
+                ],
+                "new": [
+                  "https://opensource.org/license/Multics"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NASA-1.3",
+                "old": [
+                  "http://ti.arc.nasa.gov/opensource/nosa/",
+                  "https://opensource.org/licenses/NASA-1.3"
+                ],
+                "new": [
+                  "http://ti.arc.nasa.gov/opensource/nosa/",
+                  "https://opensource.org/license/NASA-1.3"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Naumen",
+                "old": [
+                  "https://opensource.org/licenses/Naumen"
+                ],
+                "new": [
+                  "https://opensource.org/license/Naumen"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NCSA",
+                "old": [
+                  "http://otm.illinois.edu/uiuc_openSource",
+                  "https://opensource.org/licenses/NCSA"
+                ],
+                "new": [
+                  "http://otm.illinois.edu/uiuc_openSource",
+                  "https://opensource.org/license/NCSA"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NGPL",
+                "old": [
+                  "https://opensource.org/licenses/NGPL"
+                ],
+                "new": [
+                  "https://opensource.org/license/NGPL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NIST-Software",
+                "old": [
+                  "https://github.com/open-quantum-safe/liboqs/blob/40b01fdbb270f8614fde30e65d30e9da18c02393/src/common/rand/rand_nist.c#L1-L15"
+                ],
+                "new": [
+                  "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+                  "https://github.com/open-quantum-safe/liboqs/blob/40b01fdbb270f8614fde30e65d30e9da18c02393/src/common/rand/rand_nist.c#L1-L15"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Nokia",
+                "old": [
+                  "https://opensource.org/licenses/nokia"
+                ],
+                "new": [
+                  "https://opensource.org/license/Nokia"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NPOSL-3.0",
+                "old": [
+                  "https://opensource.org/licenses/NOSL3.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/NPOSL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "NTP",
+                "old": [
+                  "https://opensource.org/licenses/NTP"
+                ],
+                "new": [
+                  "https://opensource.org/license/NTP"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OCLC-2.0",
+                "old": [
+                  "http://www.oclc.org/research/activities/software/license/v2final.htm",
+                  "https://opensource.org/licenses/OCLC-2.0"
+                ],
+                "new": [
+                  "http://www.oclc.org/research/activities/software/license/v2final.htm",
+                  "https://opensource.org/license/OCLC-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OFL-1.1",
+                "old": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/licenses/OFL-1.1"
+                ],
+                "new": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/license/OFL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OFL-1.1-no-RFN",
+                "old": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/licenses/OFL-1.1"
+                ],
+                "new": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/license/OFL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OFL-1.1-RFN",
+                "old": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/licenses/OFL-1.1"
+                ],
+                "new": [
+                  "http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web",
+                  "https://opensource.org/license/OFL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OGTSL",
+                "old": [
+                  "http://www.opengroup.org/testing/downloads/The_Open_Group_TSL.txt",
+                  "https://opensource.org/licenses/OGTSL"
+                ],
+                "new": [
+                  "http://www.opengroup.org/testing/downloads/The_Open_Group_TSL.txt",
+                  "https://opensource.org/license/OGTSL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OLFL-1.3",
+                "old": [
+                  "https://openlogisticsfoundation.org/licenses/",
+                  "https://opensource.org/license/olfl-1-3/"
+                ],
+                "new": [
+                  "https://openlogisticsfoundation.org/licenses/",
+                  "https://opensource.org/license/OLFL-1.3"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OSET-PL-2.1",
+                "old": [
+                  "http://www.osetfoundation.org/public-license",
+                  "https://opensource.org/licenses/OPL-2.1"
+                ],
+                "new": [
+                  "http://www.osetfoundation.org/public-license",
+                  "https://opensource.org/license/OSET-PL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OSL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/OSL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/OSL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OSL-2.1",
+                "old": [
+                  "http://web.archive.org/web/20050212003940/http://www.rosenlaw.com/osl21.htm",
+                  "https://opensource.org/licenses/OSL-2.1"
+                ],
+                "new": [
+                  "http://web.archive.org/web/20050212003940/http://www.rosenlaw.com/osl21.htm",
+                  "https://opensource.org/license/OSL-2.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "OSL-3.0",
+                "old": [
+                  "https://web.archive.org/web/20120101081418/http://rosenlaw.com:80/OSL3.0.htm",
+                  "https://opensource.org/licenses/OSL-3.0"
+                ],
+                "new": [
+                  "https://web.archive.org/web/20120101081418/http://rosenlaw.com:80/OSL3.0.htm",
+                  "https://opensource.org/license/OSL-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "PHP-3.0",
+                "old": [
+                  "http://www.php.net/license/3_0.txt",
+                  "https://opensource.org/licenses/PHP-3.0"
+                ],
+                "new": [
+                  "http://www.php.net/license/3_0.txt",
+                  "https://opensource.org/license/PHP-3.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "PostgreSQL",
+                "old": [
+                  "http://www.postgresql.org/about/licence",
+                  "https://opensource.org/licenses/PostgreSQL"
+                ],
+                "new": [
+                  "http://www.postgresql.org/about/licence",
+                  "https://opensource.org/license/PostgreSQL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "PSF-2.0",
+                "old": [
+                  "https://opensource.org/licenses/Python-2.0",
+                  "https://matplotlib.org/stable/project/license.html"
+                ],
+                "new": [
+                  "https://opensource.org/license/PSF-2-0",
+                  "https://matplotlib.org/stable/project/license.html"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Python-2.0",
+                "old": [
+                  "https://opensource.org/licenses/Python-2.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Python-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Python-2.0.1",
+                "old": [
+                  "https://www.python.org/download/releases/2.0.1/license/",
+                  "https://docs.python.org/3/license.html",
+                  "https://github.com/python/cpython/blob/main/LICENSE"
+                ],
+                "new": [
+                  "https://www.python.org/download/releases/2.0.1/license/",
+                  "https://docs.python.org/3/license.html",
+                  "https://github.com/python/cpython/blob/main/LICENSE",
+                  "https://opensource.org/license/Python-2.0.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "QPL-1.0",
+                "old": [
+                  "http://doc.qt.nokia.com/3.3/license.html",
+                  "https://opensource.org/licenses/QPL-1.0",
+                  "https://doc.qt.io/archives/3.3/license.html"
+                ],
+                "new": [
+                  "http://doc.qt.nokia.com/3.3/license.html",
+                  "https://opensource.org/license/QPL-1.0",
+                  "https://doc.qt.io/archives/3.3/license.html"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "RPL-1.1",
+                "old": [
+                  "https://opensource.org/licenses/RPL-1.1"
+                ],
+                "new": [
+                  "https://opensource.org/license/RPL-1.1"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "RPL-1.5",
+                "old": [
+                  "https://opensource.org/licenses/RPL-1.5"
+                ],
+                "new": [
+                  "https://opensource.org/license/RPL-1.5"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "RPSL-1.0",
+                "old": [
+                  "https://helixcommunity.org/content/rpsl",
+                  "https://opensource.org/licenses/RPSL-1.0"
+                ],
+                "new": [
+                  "https://helixcommunity.org/content/rpsl",
+                  "https://opensource.org/license/RPSL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "RSCPL",
+                "old": [
+                  "http://wayback.archive.org/web/20060715140826/http://www.risource.org/RPL/RPL-1.0A.shtml",
+                  "https://opensource.org/licenses/RSCPL"
+                ],
+                "new": [
+                  "http://wayback.archive.org/web/20060715140826/http://www.risource.org/RPL/RPL-1.0A.shtml",
+                  "https://opensource.org/license/RSCPL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "SimPL-2.0",
+                "old": [
+                  "https://opensource.org/licenses/SimPL-2.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/SiMPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "SISSL",
+                "old": [
+                  "http://www.openoffice.org/licenses/sissl_license.html",
+                  "https://opensource.org/licenses/SISSL"
+                ],
+                "new": [
+                  "http://www.openoffice.org/licenses/sissl_license.html",
+                  "https://opensource.org/license/SISSL"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Sleepycat",
+                "old": [
+                  "https://opensource.org/licenses/Sleepycat"
+                ],
+                "new": [
+                  "https://opensource.org/license/Sleepycat"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "SPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/SPL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/SPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "UCL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/UCL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/UCL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "UPL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/UPL"
+                ],
+                "new": [
+                  "https://opensource.org/license/UPL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "VSL-1.0",
+                "old": [
+                  "https://opensource.org/licenses/VSL-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/VSL-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "W3C",
+                "old": [
+                  "http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231.html",
+                  "https://opensource.org/licenses/W3C"
+                ],
+                "new": [
+                  "http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231.html",
+                  "https://opensource.org/license/W3C"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Watcom-1.0",
+                "old": [
+                  "https://opensource.org/licenses/Watcom-1.0"
+                ],
+                "new": [
+                  "https://opensource.org/license/Watcom-1.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "wxWindows",
+                "old": [
+                  "https://opensource.org/licenses/WXwindows"
+                ],
+                "new": [
+                  "https://opensource.org/license/wxWindows"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Xnet",
+                "old": [
+                  "https://opensource.org/licenses/Xnet"
+                ],
+                "new": [
+                  "https://opensource.org/license/Xnet"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Zlib",
+                "old": [
+                  "http://www.zlib.net/zlib_license.html",
+                  "https://opensource.org/licenses/Zlib"
+                ],
+                "new": [
+                  "http://www.zlib.net/zlib_license.html",
+                  "https://opensource.org/license/Zlib"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "ZPL-2.0",
+                "old": [
+                  "http://old.zope.org/Resources/License/ZPL-2.0",
+                  "https://opensource.org/licenses/ZPL-2.0"
+                ],
+                "new": [
+                  "http://old.zope.org/Resources/License/ZPL-2.0",
+                  "https://opensource.org/license/ZPL-2.0"
+                ],
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          }
+        },
+        "transitions": {
+          "isDeprecatedLicenseId": {
+            "false→false": 667,
+            "true→true": 32
+          },
+          "isOsiApproved": {
+            "true→true": 145,
+            "false→false": 549,
+            "false→true": 5
+          },
+          "isFsfLibre": {
+            "missing→missing": 552,
+            "true→true": 127,
+            "false→false": 20
+          }
+        },
+        "orderStable": true
+      },
+      {
+        "from": "3.27.0",
+        "to": "3.29.0",
+        "kind": "exception",
+        "old": 79,
+        "new": 86,
+        "shared": 79,
+        "added": [
+          {
+            "id": "Classpath-exception-2.0-short",
+            "name": "Classpath exception 2.0 - short",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 34
+          },
+          {
+            "id": "Google-Patent-WebM",
+            "name": "Google Additional IP Rights Grant (Patents) - WebM",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 70
+          },
+          {
+            "id": "kvirc-openssl-exception",
+            "name": "kvirc OpenSSL Exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 59
+          },
+          {
+            "id": "rsync-linking-exception",
+            "name": "rsync Linking Exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 3
+          },
+          {
+            "id": "Simple-Library-Usage-exception",
+            "name": "Simple Library Usage Exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 79
+          },
+          {
+            "id": "Spelling-Provider-LGPL-exception",
+            "name": "Spelling Provider LGPL exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 30
+          },
+          {
+            "id": "sqlitestudio-OpenSSL-exception",
+            "name": "sqlitestudio OpenSSL exception",
+            "deprecated": "false",
+            "osi": "missing",
+            "fsf": "missing",
+            "number": 28
+          }
+        ],
+        "removed": [],
+        "numeric": {
+          "matched": 79,
+          "wrong": 77,
+          "correct": 2,
+          "unmatched": 0
+        },
+        "changed": {
+          "name": {
+            "count": 0,
+            "examples": []
+          },
+          "isDeprecatedLicenseId": {
+            "count": 0,
+            "examples": []
+          },
+          "isOsiApproved": {
+            "count": 0,
+            "examples": []
+          },
+          "isFsfLibre": {
+            "count": 0,
+            "examples": []
+          },
+          "referenceNumber": {
+            "count": 77,
+            "examples": [
+              {
+                "id": "389-exception",
+                "old": 36,
+                "new": 72,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Asterisk-exception",
+                "old": 16,
+                "new": 18,
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "Asterisk-linking-protocols-exception",
+                "old": 22,
+                "new": 25,
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          },
+          "reference": {
+            "count": 0,
+            "examples": []
+          },
+          "detailsUrl": {
+            "count": 0,
+            "examples": []
+          },
+          "seeAlso": {
+            "count": 3,
+            "examples": [
+              {
+                "id": "GNU-compiler-exception",
+                "old": [
+                  "https://sourceware.org/git?p=binutils-gdb.git;a=blob;f=libiberty/unlink-if-ordinary.c;h=e49f2f2f67bfdb10d6b2bd579b0e01cad0fd708e;hb=HEAD#l19"
+                ],
+                "new": [
+                  "https://sourceware.org/git?p=binutils-gdb.git;a=blob;f=libiberty/unlink-if-ordinary.c;h=e49f2f2f67bfdb10d6b2bd579b0e01cad0fd708e;hb=HEAD#l19",
+                  "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/powerpc/lib/crtsavres.S?h=v6.16-rc6#n34"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "LLVM-exception",
+                "old": [
+                  "http://llvm.org/foundation/relicensing/LICENSE.txt"
+                ],
+                "new": [
+                  "http://llvm.org/foundation/relicensing/LICENSE.txt",
+                  "https://web.archive.org/web/20240423023852/https://foundation.llvm.org/relicensing/LICENSE.txt"
+                ],
+                "old_present": true,
+                "new_present": true
+              },
+              {
+                "id": "WxWindows-exception-3.1",
+                "old": [
+                  "http://www.opensource.org/licenses/WXwindows"
+                ],
+                "new": [
+                  "http://www.opensource.org/license/WXwindows"
+                ],
+                "old_present": true,
+                "new_present": true
+              }
+            ]
+          }
+        },
+        "transitions": {
+          "isDeprecatedLicenseId": {
+            "false→false": 78,
+            "true→true": 1
+          },
+          "isOsiApproved": {
+            "missing→missing": 79
+          },
+          "isFsfLibre": {
+            "missing→missing": 79
+          }
+        },
+        "orderStable": true
+      }
+    ],
+    "flag_counts": [
+      {
+        "version": "3.27.0",
+        "kind": "license",
+        "field": "isDeprecatedLicenseId",
+        "n": 699,
+        "true": 32,
+        "false": 667,
+        "missing": 0,
+        "other": 0
+      },
+      {
+        "version": "3.27.0",
+        "kind": "license",
+        "field": "isOsiApproved",
+        "n": 699,
+        "true": 145,
+        "false": 554,
+        "missing": 0,
+        "other": 0
+      },
+      {
+        "version": "3.27.0",
+        "kind": "license",
+        "field": "isFsfLibre",
+        "n": 699,
+        "true": 127,
+        "false": 20,
+        "missing": 552,
+        "other": 0
+      },
+      {
+        "version": "3.27.0",
+        "kind": "exception",
+        "field": "isDeprecatedLicenseId",
+        "n": 79,
+        "true": 1,
+        "false": 78,
+        "missing": 0,
+        "other": 0
+      },
+      {
+        "version": "3.27.0",
+        "kind": "exception",
+        "field": "isOsiApproved",
+        "n": 79,
+        "true": 0,
+        "false": 0,
+        "missing": 79,
+        "other": 0
+      },
+      {
+        "version": "3.27.0",
+        "kind": "exception",
+        "field": "isFsfLibre",
+        "n": 79,
+        "true": 0,
+        "false": 0,
+        "missing": 79,
+        "other": 0
+      },
+      {
+        "version": "3.28.0",
+        "kind": "license",
+        "field": "isDeprecatedLicenseId",
+        "n": 727,
+        "true": 32,
+        "false": 695,
+        "missing": 0,
+        "other": 0
+      },
+      {
+        "version": "3.28.0",
+        "kind": "license",
+        "field": "isOsiApproved",
+        "n": 727,
+        "true": 149,
+        "false": 578,
+        "missing": 0,
+        "other": 0
+      },
+      {
+        "version": "3.28.0",
+        "kind": "license",
+        "field": "isFsfLibre",
+        "n": 727,
+        "true": 127,
+        "false": 20,
+        "missing": 580,
+        "other": 0
+      },
+      {
+        "version": "3.28.0",
+        "kind": "exception",
+        "field": "isDeprecatedLicenseId",
+        "n": 84,
+        "true": 1,
+        "false": 83,
+        "missing": 0,
+        "other": 0
+      },
+      {
+        "version": "3.28.0",
+        "kind": "exception",
+        "field": "isOsiApproved",
+        "n": 84,
+        "true": 0,
+        "false": 0,
+        "missing": 84,
+        "other": 0
+      },
+      {
+        "version": "3.28.0",
+        "kind": "exception",
+        "field": "isFsfLibre",
+        "n": 84,
+        "true": 0,
+        "false": 0,
+        "missing": 84,
+        "other": 0
+      },
+      {
+        "version": "3.29.0",
+        "kind": "license",
+        "field": "isDeprecatedLicenseId",
+        "n": 740,
+        "true": 32,
+        "false": 708,
+        "missing": 0,
+        "other": 0
+      },
+      {
+        "version": "3.29.0",
+        "kind": "license",
+        "field": "isOsiApproved",
+        "n": 740,
+        "true": 154,
+        "false": 586,
+        "missing": 0,
+        "other": 0
+      },
+      {
+        "version": "3.29.0",
+        "kind": "license",
+        "field": "isFsfLibre",
+        "n": 740,
+        "true": 127,
+        "false": 20,
+        "missing": 593,
+        "other": 0
+      },
+      {
+        "version": "3.29.0",
+        "kind": "exception",
+        "field": "isDeprecatedLicenseId",
+        "n": 86,
+        "true": 1,
+        "false": 85,
+        "missing": 0,
+        "other": 0
+      },
+      {
+        "version": "3.29.0",
+        "kind": "exception",
+        "field": "isOsiApproved",
+        "n": 86,
+        "true": 0,
+        "false": 0,
+        "missing": 86,
+        "other": 0
+      },
+      {
+        "version": "3.29.0",
+        "kind": "exception",
+        "field": "isFsfLibre",
+        "n": 86,
+        "true": 0,
+        "false": 0,
+        "missing": 86,
+        "other": 0
+      }
+    ],
+    "status": "LOCAL_VERIFIED",
+    "limits": "Source metadata only; no license text or legal assessment; no new supported adapter format."
   }
 }
