@@ -2,7 +2,7 @@
 
 **External product, industry and competitive intelligence for Knowhere** — independent product research for the team, developers, prospective users and agents.
 
-[Research contract](../../contracts/audience-intelligence.md) · [Area 03 evidence](../integration/2026-12-03.md) · [Area 04 discovery](../../geo/contract.md) · [Official product](https://github.com/Ontos-AI/knowhere)
+[Research contract](../../contracts/audience-intelligence.md) · [Area 03 evidence](../integration/2026-12-04.md) · [Area 04 discovery](../../geo/contract.md) · [Official product](https://github.com/Ontos-AI/knowhere)
 
 ## Current findings / 当前研究要点 · 2026-12-04
 
@@ -24,11 +24,11 @@
 
 | Decision | Start here | What the material can support |
 |---|---|---|
-| Select a document tool | [Task and layer comparison](analysis/2026-12-02.md) · [Current alternatives](analysis/2026-12-03.md) | Shortlist by required operation and evidence lifecycle; keep non-fit visible |
+| Select a document tool | [Task and layer comparison](analysis/2026-12-02.md) · [Earlier alternatives](analysis/2026-12-03.md) · [Operation economics](analysis/2026-12-04.md) | Shortlist by required operation and evidence lifecycle; keep non-fit visible |
 | Assess product experience | [UC03–UC05](cases/2026-12-03.md) | Independent readiness, reference resolution and cross-tool provenance designs |
-| Estimate adoption cost | [Commercial intelligence](analysis/2026-12-03.md#commercial-intelligence--商业情报--2026-12-03) · UC07 | Published billing units, planned job cost and unknown recurring costs |
-| Decide what to investigate next | [Strategy](strategy/2026-12-03.md) | Candidate priorities, counterevidence and evidence required to change a judgment |
-| Verify a claim | [December 2](materials/2026-12-02.json) · [December 3](materials/2026-12-03.json) | Pinned source or dated public page, claim type and review limitations |
+| Estimate adoption cost | [Commercial intelligence](analysis/2026-12-03.md#commercial-intelligence--商业情报--2026-12-03) · UC07 · [UC08](cases/2026-12-04.md) | Published billing units, planned job cost and unknown recurring costs |
+| Decide what to investigate next | [Strategy](strategy/2026-12-04.md) | Candidate priorities, counterevidence and evidence required to change a judgment |
+| Verify a claim | [December 2](materials/2026-12-02.json) · [December 3](materials/2026-12-03.json) · [December 4](materials/2026-12-04.json) | Pinned source or dated public page, claim type and review limitations |
 
 Read the analysis for a decision, materials for its evidence and cases for a possible acceptance procedure. A new reader or Bot may use the sources to reach a different supported conclusion. These are not prescribed product recommendations or official roadmap decisions.
 
