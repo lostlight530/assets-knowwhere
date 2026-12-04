@@ -46,5 +46,53 @@
     "title": "SHACL validation boundary / 约束验证边界",
     "text": "Conformance is relative to the chosen shapes and graph, not proof of external truth, provenance authenticity or fitness for every task. 中文：符合性绑定约束和数据，不证明外部事实、来源真实性或全部用途适用性\n\nApplication (§3.4): unsupported recursion, ill-formed shapes and execution failure require explicit unknown/failure states. A valid result cannot prove asserted provenance true or cover resources outside the target. 中文：递归和异常执行需独立标注，事实真实性另行核验",
     "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-property-paths",
+    "title": "SHACL property path identity",
+    "text": "§2.3.1 defines predicate, sequence, alternative, inverse and three quantified path operators. A path maps a focus node to a set of reachable RDF terms. Preserve the operator tree and predicate IRIs when representing a constraint; a plain flattened string loses direction and grouping. A cyclic data graph may be valid even though a self-referential blank-node path definition is not well formed.",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-class-membership",
+    "title": "SHACL class membership",
+    "text": "§2.1.3.2 and §4.1.1 distinguish target selection from class constraints. SHACL instances include nodes typed as subclasses through rdfs:subClassOf reachability. Store the class hierarchy used for evaluation separately from each resource's explicit rdf:type statement. A class constraint does not require arbitrary OWL entailment.",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-node-kind",
+    "title": "SHACL RDF node kind",
+    "text": "§4.1.3 distinguishes IRI, literal and blank node, with specified union kinds. Display text alone cannot establish kind or identity. Keep typed RDF terms and scope blank node identifiers to the graph or canonicalization context; do not treat a serialization-local label as a global asset ID.",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-property-pair",
+    "title": "SHACL property-pair comparison",
+    "text": "§4.5.1–4.5.2 compare the value set reached by a property shape with values of a second predicate on the focus node. Equality requires both set differences to be empty; disjointness requires the intersection to be empty. Report which side owns an unmatched value, rather than only a Boolean.",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-language-constraints",
+    "title": "SHACL language-tag constraints",
+    "text": "§4.4.4–4.4.5 distinguish allowed language ranges from unique nonempty language tags. Multiple distinct terms using one nonempty tag can violate uniqueness; a plain untagged literal is a separate case. Translation coverage and duplicate language labels are different quality questions.",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-qualified-count",
+    "title": "SHACL qualified cardinality",
+    "text": "§4.7.3 counts only value nodes conforming to a specified shape; optional disjointness excludes values conforming to sibling qualified shapes. Ordinary cardinality, qualified cardinality and business role assignment must remain distinct. Overlapping memberships can change the eligible count without changing the source graph.",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-logical-composition",
+    "title": "SHACL logical shape composition",
+    "text": "§4.6 defines not, and, or and xone as conditions over conformance to other shapes. Exactly-one conformance differs from at-least-one conformance; processor failure is not equivalent to nonconformance. Preserve each operand identity and report outcome when designing a consumer-side decision model.",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "asset_id": "shacl-required-value",
+    "title": "SHACL required and permitted value sets",
+    "text": "§4.8.2–4.8.3 distinguish hasValue, which requires a particular RDF term among the value nodes, from in, which restricts every reached value to an allowed list. An empty value set may satisfy the latter while failing the former. Add an explicit minimum cardinality when the consuming task requires presence.",
+    "source": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
   }
 ]
