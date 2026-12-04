@@ -4,6 +4,7 @@ Start with the [repository overview](README.md); for read-only research follow t
 
 - Preserve independent native knowledge production, input-driven data adaptation, optional Knowhere integration, Knowhere-focused GEO and independent product/industry/competitive intelligence
 - Work with explicit inputs and scoped permissions; protect credentials and private data
+- Lead with research findings, technical judgment and reusable insight; state shared evidence scope once, retaining specific qualifications only where they change the conclusion
 - Use accurate source identities and distinguish source review, mock verification, local execution and live acceptance
 - Maintain the authoritative source, regenerate public artifacts, and run the applicable verification checks
 - Keep the source tree free of intermediate packages, working databases and private observation evidence

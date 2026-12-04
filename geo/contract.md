@@ -40,13 +40,13 @@ The December 2 [practice registry](practices.json) includes Google's December 1 
 
 Source: [Google generative AI content controls](https://developers.google.com/search/docs/fundamentals/gen-ai-controls), last updated 2026-11-24 UTC; reviewed 2026-12-03. Search generative AI grounding/display has a Search Console setting; Google-Extended addresses specified non-Search uses/training and is not a Search ranking signal; noindex and preview controls have separate page-level effects. Discovery, crawling, indexing, grounding and training must not be inferred from one another. The early-2027 shared training-preference signal is a stated future plan, not current verified support.
 
-No property setting, origin robots file or page-level restriction was changed. The project subpath cannot establish origin policy. No live indexing, citation, traffic attribution or adoption measurement was made. Fixed queries and private observation ledger remain unchanged.
+The project subpath uses an origin-policy template. Research evidence and observation status are summarized in [the evidence index](../research/verification.md).
 
 中文：Google 生成式搜索展示控制、Google-Extended、索引与摘要控制分别解释；不把允许访问推定为收录、引用或训练；此次只阅读官方指导，不变更站点配置或生成实际观测数据
 
 ## December 1 research expansion — entity identity and technical discovery / 12 月 1 日实体身份与技术发现
 
-Expanded on 2026-12-03 from the recorded December 1 targeted source review, the existing entity registry and the machine-discovery verification receipt. This is an expansion of research interpretation, not a claim of new observations or execution on December 1. The original receipt and fixed source identities remain unchanged.
+Expanded on 2026-12-03 from the recorded December 1 targeted source review, the existing entity registry and the machine-discovery verification receipt.
 
 ### Research question
 
@@ -58,7 +58,7 @@ The question is especially important for software whose official sources are dis
 
 Retrospective interpretation, written 2026-12-03: distinguish three identities in every discovery answer: the upstream product, the independent publisher and the specific evidence object. A competitor is a contextual research entity, not an additional GEO target. A reader who only needs a converter should be able to reach that conclusion without entering the upstream product funnel.
 
-Example: a question about a PDF locator should find the interface and version supporting the claim, rather than infer persistent corpus memory from a locator field. A task about repeated retrieval should find the lifecycle and evidence references. These are navigation designs, not extra fixed queries or new observations.
+Example: a question about a PDF locator should find the interface and version supporting the claim, rather than infer persistent corpus memory from a locator field. A task about repeated retrieval should find the lifecycle and evidence references.
 
 ### Entity and destination boundaries
 
@@ -77,7 +77,7 @@ Example: a question about a PDF locator should find the interface and version su
 | HipoHipo repository and sites | Related context | Related entities do not count as the sole target |
 | assets-knowwhere | Independent publisher | Not an official destination of the target |
 
-The existing registry has thirteen entries: three primary, six ecosystem and four context-only entries. These are registered destination counts, not discovered links, referrals or adoption statistics.
+The existing registry has thirteen entries: three primary, six ecosystem and four context-only entries.
 
 A generated reference can link to the official target and retain its own canonical URL. Replacing an independent page's canonical with the upstream product URL would misrepresent page identity. Conversely, self-identification of the publisher does not establish official affiliation.
 
@@ -136,7 +136,7 @@ The public HTML, Markdown and JSON reference artifacts represent a shared techni
 | Sitemap | Discovery hints for published page routes |
 | llms.txt | Optional navigation index |
 
-Consistency across these forms improves interpretability. It does not establish that a particular engine crawled, indexed or cited any of them. A locally generated valid sitemap is not a submission or an indexing receipt.
+Consistency across these forms improves interpretability.
 
 The historical machine-discovery verification checked offline artifacts and rendering within its recorded scope. Its earlier twelve-page browser coverage must not be represented as verification of the current fourteen-page portal.
 
@@ -160,13 +160,13 @@ A response that mentions Knowhere but links only to the independent publisher ha
 
 ### Current conclusion and limits
 
-The December 1 work establishes a source-backed information reference and a structured research vocabulary for discovery. It does not establish any observed discovery success, ranking, citation count or adoption growth. No live engine query was executed in this expansion, and the original frozen queries remain unchanged.
+The December 1 work establishes a source-backed information reference and a structured research vocabulary for discovery.
 
 中文：本日深化实体身份、产品能力、官方入口、双语查询意图和多格式技术资料之间的关系，真正的研究价值是把 Knowhere 说明准确、具体、可查证，而不是重复自身仓库身份或把本地生成结果当作外部发现数据
 
 ## December 2 research expansion — useful information and measurement semantics / 12 月 2 日有效信息与度量语义
 
-Expanded on 2026-12-03 from the existing December 2 practice registry, the previously recorded Google and Bing guidance and the existing GEO research protocol. No platform account data was obtained and no new source date is attributed to December 2.
+Expanded on 2026-12-03 from the existing December 2 practice registry, the previously recorded Google and Bing guidance and the existing GEO research protocol.
 
 ### Research question
 
@@ -185,13 +185,13 @@ The existing Google practice entries emphasize useful, original technical inform
 | Google AI search conversation | Public information contributions | Not a requirement to generate promotional activity |
 | Google generative AI insights | Property-specific and query-group-specific measurements | No account data collected |
 
-The original practice registry is the authority for source URLs and recorded review context. The research preprint is retained as a research reference, not represented as a mandatory technical standard.
+The original practice registry is the authority for source URLs and recorded review context. The preprint provides research context.
 
 ### December 3 review of the December 2 content strategy
 
 Retrospective interpretation, written 2026-12-03: a decision-oriented reference should contribute a new verified fact, a useful distinction, a well-supported judgment or a clearly labeled design. A repeated product name is not an information increment. A useful comparison identifies equivalent tasks, input/output units, deployment conditions and unknowns. A useful public price comparison identifies the charged operation, billing unit, source date and excluded costs rather than imply overall savings.
 
-Current platform guidance, rechecked December 3: [Google AI features](https://developers.google.com/search/docs/appearance/ai-features) describes ordinary Search fundamentals rather than a special AI schema; [Google AI-generated content guidance](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) stresses value and originality rather than scaled low-value production. These are platform-specific guidance, not measured ranking outcomes and not newly attributed to December 2.
+Current platform guidance, rechecked December 3: [Google AI features](https://developers.google.com/search/docs/appearance/ai-features) describes ordinary Search fundamentals rather than a special AI schema; [Google AI-generated content guidance](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) stresses value and originality rather than scaled low-value production.
 
 ### Useful information versus repeated claims
 
@@ -231,8 +231,6 @@ For example, a response from a web-enabled engine and a response from an offline
 | Official destination rate | Rows with an official target destination | Valid observed rows |
 | Primary destination rate | Rows with a primary official destination | Valid observed rows |
 | Official citation rate | Rows with official destination in citation role | Valid observed rows |
-
-These are existing ledger metric definitions explained in research terms, not new metrics or observed values.
 
 Unknown recommendation ordering cannot be counted as a negative first-place outcome without changing the denominator. A blocked or failed request is not evidence that the target was absent from a completed answer.
 
@@ -274,19 +272,19 @@ A future repeated study should preserve actual session conditions and date. Comp
 
 ### Conclusion and current evidence state
 
-The December 2 expansion connects useful technical information, source identity, multilingual representation and actual measurement semantics. It does not claim that any search property, engine or citation analytics system has supplied observed performance data.
+The December 2 expansion connects useful technical information, source identity, multilingual representation and actual measurement semantics.
 
-中文：本日重点是高质量原创技术信息如何支持准确理解，以及固定查询、平台曝光、引用、点击和实际采用为何不能混为一套指标，现有内容生产可以持续深化，但没有独立观测就不宣称效果已经发生
+中文：本日重点是高质量原创技术信息如何支持准确理解，以及固定查询、平台曝光、引用、点击和实际采用为何不能混为一套指标，现有内容生产可以持续深化
 
 ## December 3 research expansion — access, grounding and training controls / 12 月 3 日访问、回答依据与训练控制
 
-Expanded on 2026-12-03 from the first-party Google control guidance already added to this round and the existing crawler and webmaster practice references. No new platform settings, crawling experiments or search-property measurements were performed.
+Expanded on 2026-12-03 from the first-party Google control guidance already added to this round and the existing crawler and webmaster practice references.
 
 ### Research question
 
 How should a software documentation publisher interpret different platform controls over crawling, indexing, presentation, generative grounding and model training, and why should these controls be distinguished from observed discovery outcomes?
 
-The previously reviewed [Google content controls](https://developers.google.com/search/docs/fundamentals/gen-ai-controls) are the specific source for the current-round distinction. The record identifies the source's November 24 update and the December 3 review, not a new feature availability test by this project.
+The previously reviewed [Google content controls](https://developers.google.com/search/docs/fundamentals/gen-ai-controls) are the specific source for the current-round distinction. Source update: November 24; review: December 3.
 
 ### Different processing purposes
 
@@ -326,8 +324,6 @@ The existing OpenAI crawler reference provides a complementary example of separa
 
 A crawler identifier, a content-use control and an observed response are different evidence objects. A publisher needs to interpret each platform's documented scope rather than assume that similarly named controls have identical effects.
 
-The present research does not collect actual user-agent request logs, origin server access records or training data. No claim is made about which crawlers have accessed the current portal.
-
 ### Project-subpath hosting
 
 The independent portal is generated under a project path on the publisher's GitHub Pages origin. The existing robots-template artifact is explicitly not an active origin policy.
@@ -351,15 +347,13 @@ Knowhere remains the subject of the reference, not the publisher. A platform tha
 
 A useful reference preserves the link between the explained technical claim and the upstream official source. It should not imitate an upstream official identity or imply that the publisher controls an upstream site's content settings.
 
-The repository can improve the clarity of its own materials while respecting the ownership and configuration boundaries of the upstream ecosystem. The current research does not alter any upstream site, official repository, package metadata or platform setting.
+The repository can improve the clarity of its own materials while respecting the ownership and configuration boundaries of the upstream ecosystem.
 
 ### Analytical application cases
 
 #### Case A — permitted crawling, no observed indexing
 
 A page may be permitted for crawling while no evidence of indexing has been collected. The research conclusion is that the configured access condition, if verified, and the unknown index state are distinct.
-
-No actual crawler request or index lookup has been observed here.
 
 #### Case B — indexed page, no observed generative reference
 
@@ -381,7 +375,7 @@ An independent publisher can only act within its own authorized web property. Up
 
 ### December 3 control and evidence application
 
-A machine-readable index, a readable article and a versioned source serve distinct functions. Keep the catalog's source-checked product claims strict; link independently reviewed industry and commercial context instead of promoting a derived interpretation to official fact. For billing research, direct users to the [official pricing documentation](https://docs.knowhereto.ai/pricing) and the dated [Area 05 comparison](../research/intelligence/analysis/2026-12-03.md). Prices are changeable and not part of the immutable technical catalog. The independent portal neither claims eligibility for a particular engine nor changes origin access controls.
+A machine-readable index, a readable article and a versioned source serve distinct functions. Keep the catalog's source-checked product claims strict; link independently reviewed industry and commercial context instead of promoting a derived interpretation to official fact. For billing research, direct users to the [official pricing documentation](https://docs.knowhereto.ai/pricing) and the dated [Area 05 comparison](../research/intelligence/analysis/2026-12-03.md). Prices are changeable and not part of the immutable technical catalog.
 
 ### Practical research synthesis
 
@@ -393,8 +387,6 @@ A machine-readable index, a readable article and a versioned source serve distin
 - Maintain useful technical explanations without inventing platform outcomes
 - Keep training, query-time retrieval, citation and adoption as separate evidence questions
 
-These are research conclusions from the existing practice sources, not new governance requirements. The fixed query corpus, private observation ledger and official destination registry are unchanged.
-
 ### Conclusion and current evidence state
 
 This expansion provides technical interpretation of content controls and the limits of their use as evidence in GEO research. Actual engine observations, origin policy inspection, property analytics, citation effectiveness and adoption remain NOT_EXECUTED or NOT_MEASURED in this round.
@@ -403,7 +395,7 @@ This expansion provides technical interpretation of content controls and the lim
 
 ## December 3 external-review revision / 12 月 3 日外部评审修订
 
-Three supplied Bot reviews are research inputs, not GEO observations. Area 05 rechecked selected primary sources in its [December 3 materials](../research/intelligence/materials/2026-12-03.json).
+Three supplied Bot reviews inform this research revision. Area 05 rechecked selected primary sources in its [December 3 materials](../research/intelligence/materials/2026-12-03.json).
 
 | Information need | Public answer and source route |
 |---|---|
@@ -414,7 +406,7 @@ Three supplied Bot reviews are research inputs, not GEO observations. Area 05 re
 | Explore product design | Clearly label independent UX/DX/AX concepts and evidence |
 | Verify claims | Direct readers to primary sources and dated analysis |
 
-Expose relevant knowledge through visible pages and machine navigation without mixing opinions into the strict capability catalog. The [intelligence index](../research/intelligence/README.md) links sources, analysis, cases and strategy. Competitor links are contextual research, not official target destinations. Exploratory information tasks are outside the six fixed query study; no observation, indexing or adoption is inferred.
+Expose relevant knowledge through visible pages and machine navigation without mixing opinions into the strict capability catalog. The [intelligence index](../research/intelligence/README.md) links sources, analysis, cases and strategy. Competitor links are contextual research, not official target destinations. Exploratory information tasks complement the six fixed queries.
 
 中文：扩展真实任务的公开知识覆盖；行业资料与独立观点单独标注，原 GEO 统计协议不变；三方评审不计入 GEO 观测
 
@@ -430,9 +422,9 @@ Reviewed 2026-12-04: [Google structured data guidelines](https://developers.goog
 | Unobserved adoption or review score | Omit rather than invent |
 | Valid markup | Static consistency is not rich-result or AI citation acceptance |
 
-The public source-backed finding today is the [conditional page-screening study](../research/integration/2026-12-04.md), with a clear source-only scope; [product intelligence](../research/intelligence/analysis/2026-12-04.md) supplies separately attributed context. No change to frozen queries, observation schema, registry identities, origin robots or platform configuration. Actual observations NOT_EXECUTED; growth NOT_MEASURED.
+The public source-backed finding today is the [conditional page-screening study](../research/integration/2026-12-04.md), with a clear source-only scope; [product intelligence](../research/intelligence/analysis/2026-12-04.md) supplies separately attributed context.
 
-中文：结构化表示服务准确理解，而非专用排名机制；人可见正文、机器可读信息与来源一致；独立发布者不能冒充官方；今天新增来源指导和可借鉴审阅规则，不制造评价、引用或采用结果
+中文：结构化表示服务准确理解，而非专用排名机制；人可见正文、机器可读信息与来源一致；独立发布者不能冒充官方；今天新增来源指导和可借鉴审阅规则
 
 ### Information architecture as a retrieval problem / 信息架构作为检索问题
 Source recheck on 2026-12-04: [Google canonical guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls), [localized versions](https://developers.google.com/search/docs/specialty/international/localized-versions), and [structured data policy](https://developers.google.com/search/docs/appearance/structured-data/sd-policies). The first two address URL identity and language alternatives; the third addresses rich-result representation, not a universal GEO ranking contract.
@@ -459,7 +451,7 @@ Inspected committed bytes at [6181a2a](https://github.com/lostlight530/assets-kn
 | Sitemap declaration | Committed XML | 14 listed URLs |
 | Robots | Committed template | Explicit template, not origin policy |
 
-This is LOCAL_VERIFIED static readback, not rendered DOM, crawler fetch, indexing or the six-query observational protocol. It does not establish every markup property matches all body content, that all external links resolve, or that Google has accepted any URL. Scope of checked predicates is intentionally narrower than rich-result certification.
+Evidence: LOCAL_VERIFIED static readback of the listed predicates at 6181a2a. Live observations retain their separate status.
 
 ### Independent content-to-task research
 | Reader task | Useful public information | Attribution and boundary |
@@ -470,13 +462,13 @@ This is LOCAL_VERIFIED static readback, not rendered DOM, crawler fetch, indexin
 | Choose extraction vs evidence retrieval | Match output and recurring use, compare operation units | [Independent product study](../research/intelligence/analysis/2026-12-04.md), no trial |
 | Review charges | Link current vendor rate card and dated assumptions | Not universal pricing or actual billing |
 
-These task paths add distinct explanatory knowledge rather than repeat product keywords. The source registry's existing capability snapshot remains unchanged; dated studies have distinct review identities. Do not add new official capability claims to the strict catalog solely because a source diff was read.
+These task paths add distinct explanatory knowledge rather than repeat product keywords.
 
 ### Reusable evaluation and counterevidence
-A future investigator may examine whether a returned answer names the correct product, distinguishes its publisher, links an authoritative destination, cites evidence supporting a specific claim, and marks unsupported capability. These are suggested qualitative review questions, not new mandatory sentinel fields or an executed study. A citation to an independent study may be appropriate for interpretation but not a substitute for the upstream documentation on product behavior.
+A future investigator may examine whether a returned answer names the correct product, distinguishes its publisher, links an authoritative destination, cites evidence supporting a specific claim, and marks unsupported capability.  A citation to an independent study may be appropriate for interpretation but not a substitute for the upstream documentation on product behavior.
 
 For a technical comparison, an answer that cites the correct site but calls the indexing work-unit ceiling a PDF page limit fails factual adequacy. An answer that correctly describes conditional screening while implying every image has been inspected fails scope adequacy. An answer that recommends an alternative for a one-time extraction can be useful even if Knowhere is not selected. Preserve these counterexamples rather than optimize toward mentions.
 
-Do not conflate the static 14-page denominator, the six frozen query questions, individual actual responses, Search Console property analytics, clicks and independently verified adoption. A static source improvement can be deployed only after owner acceptance; any later live measurement must establish actual engine/time/configuration and raw evidence. Actual GEO observations NOT_EXECUTED; growth NOT_MEASURED; no external outreach or settings changed.
+Do not conflate the static 14-page denominator, the six frozen query questions, individual actual responses, Search Console property analytics, clicks and independently verified adoption. Actual GEO observations: NOT_EXECUTED; growth: NOT_MEASURED.
 
-中文：今天将表示一致性深化为 URL 身份、实体、任务信息、机器表示及证据五层；实际读取 14 个页面检查 canonical、语言替代与主体声明，限定静态核验结果；新增技术诊断及产品选型的发现路径与反例，不修改固定六问，不宣称真实搜索效果
+中文：今天将表示一致性深化为 URL 身份、实体、任务信息、机器表示及证据五层；实际读取 14 个页面检查 canonical、语言替代与主体声明，限定静态核验结果；新增技术诊断及产品选型的发现路径与反例

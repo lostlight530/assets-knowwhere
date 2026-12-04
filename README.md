@@ -1,6 +1,6 @@
 # assets-knowwhere
 
-**Independent knowledge asset infrastructure & Knowhere research**  
+**Independent knowledge asset infrastructure & Knowhere research**
 独立知识资产基础设施与 Knowhere 专项研究
 
 A local, standard-library Python runtime for immutable knowledge revisions, guarded activation, scoped lexical retrieval and historical citations. Optional Knowhere integration and an attributable technical discovery surface for bots, crawlers and scripts. The GEO goal is correct discovery and adoption of Knowhere; observation is feedback, not growth itself. Independent MIT-licensed research software.
@@ -11,7 +11,7 @@ A local, standard-library Python runtime for immutable knowledge revisions, guar
 
 Areas 01–03 retain autonomous knowledge, data and interoperability governance; Areas 04–05 focus on external product value for Knowhere without official affiliation or delegated authority. For independent inquiry, read the relevant area rather than every contract. For industry context, alternatives, public demand signals, independent UX/DX/AX and strategy, start with [Area 05](research/intelligence/README.md); for discoverable product knowledge use [Area 04](geo/contract.md) and the [bilingual intelligence portal](docs/intelligence.html). The sole GEO target remains Ontos-AI/knowhere.
 
-中文：01—03 自主治理不变；04—05 面向 Knowhere 产品价值；外部读者和 Bot 可按需获取公开资料，独立研究行业、竞争、受众及体验，不代表官方或正式合作
+中文：01—03 自主治理不变；04—05 面向 Knowhere 产品价值；外部读者和 Bot 可按需获取公开资料，独立研究行业、竞争、受众及体验
 
 ## Start / 快速开始
 
@@ -54,7 +54,7 @@ The bilingual portal and machine-readable catalog serve discovery; verification,
 
 The native runtime and Model Atlas adapter have separate active specifications: [native lifecycle and maintenance](contracts/runtime.md), and [adapter input, replay and independence](contracts/independence.md). Local asset revisions, Atlas release IDs and remote document IDs are distinct. Preparing data is not activation; local replay publication is not external publication. These modules can evolve independently without expanding Knowhere/GEO authority or importing Atlas core code.
 
-中文：内核与适配器是我们自主维护的两块能力；分别完善自身规范，保持身份、存储与职责独立；规范描述不等于新增实现或运行验收
+中文：内核与适配器是我们自主维护的两块能力；分别完善自身规范，保持身份、存储与职责独立
 
 Native knowledge production starts from research questions and attributable primary sources. Data adaptation starts from existing, explicitly supplied data and develops useful transformations, derived knowledge, analysis and application cases. The two areas share the native record interface while keeping their inputs and identities distinct. The current adapter accepts only the documented two-CSV format; the historical 128-card run is a compatibility baseline, not a shipped corpus.
 
@@ -88,7 +88,7 @@ Files are classified by responsibility, not moved merely to make the tree look t
 
 `python scripts/maintain.py` runs offline regression and compares generated site bytes. `python scripts/build_release.py --output NEW_DIRECTORY` builds deterministic Wheel and source ZIP outside the repository. Optional UI verification: `python scripts/check_ui.py --output NEW_DIRECTORY --chromium /path/to/chromium` with caller-installed Playwright/Chromium. Generate the site with `python scripts/build_site.py --output NEW_DIRECTORY`; replace `docs/` only after review.
 
-GEO observations require actual operator-captured evidence and a private ledger; no observation, indexing, ranking or traffic result is claimed. The SDK is optional and live calls have not been exercised. No full parser, semantic retrieval, distributed storage or Agent orchestration is claimed. Original software and documentation are [MIT licensed](LICENSE); package publication remains an owner decision.
+GEO uses an operator-captured private evidence ledger. Current verification and execution scope are maintained in [the evidence index](research/verification.md). Original software and documentation are [MIT licensed](LICENSE); package publication remains an owner decision.
 
 ## Knowhere adoption loop / Knowhere 采用完善闭环
 

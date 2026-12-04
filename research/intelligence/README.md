@@ -42,12 +42,12 @@ Read the analysis for a decision, materials for its evidence and cases for a pos
 | 2026-12-03 | [Sources](materials/2026-12-03.json) | [Scope and product intelligence](analysis/2026-12-03.md) | [Selection and UX/DX/AX](cases/2026-12-03.md) | [Decision reference](strategy/2026-12-03.md) |
 | 2026-12-04 | [Sources](materials/2026-12-04.json) | [Operation economics](analysis/2026-12-04.md) | [UC08–UC12](cases/2026-12-04.md) | [Strategy](strategy/2026-12-04.md) |
 
-The two original rounds were expanded on December 3. A later same-day revision used three supplied external Bot reviews as research leads and rechecked selected primary sources. No December 1 Area 05 round existed. The December 2 materials, analysis, cases and strategy were revised in place on December 3 using their original evidence, and new commercial sources were recorded only in the December 3 round. Issue reports are not reproduced defects or representative statistics; live service and growth outcomes remain unmeasured.
+The two original rounds were expanded on December 3. A later same-day revision used three supplied external Bot reviews as research leads and rechecked selected primary sources. The December 2 materials, analysis, cases and strategy were revised in place on December 3 using their original evidence, and new commercial sources were recorded only in the December 3 round. 
 
-中文：先读当前判断，再按需读取四类资料；从行业、竞争、公开需求和产品理念出发，独立思考体验和策略；前三个区域自主治理不变
+中文：先读当前判断，再按需读取四类资料；从行业、竞争、公开需求和产品理念出发，独立思考体验和策略
 
 ### December 4 independent decision update
 
 [Current analysis](analysis/2026-12-04.md) and [source inventory](materials/2026-12-04.json) extend the Reducto study to typed full/URL results, SDK version continuity, retention and deletion scope, published operating rates and four selected public issue objects. [UC08–UC12](cases/2026-12-04.md) cover task economics, mixed-media readiness, evidence custody, versioned integration and deletion-state decisions. [Strategy](strategy/2026-12-04.md) prioritizes matched-task acceptance and counterevidence. Earlier findings retain their original review dates. No user trial, paid operation, defect reproduction, outreach or growth observation.
 
-中文：补足产品、开发者及 Agent 的独立决策路径；公开问题只作需求线索，方案与真实验收分开
+中文：补足产品、开发者及 Agent 的独立决策路径
