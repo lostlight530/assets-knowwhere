@@ -1,0 +1,594 @@
+{
+  "date": "2026-12-05",
+  "area": "05",
+  "scope": "Independent product intelligence; source inspection and controlled consumer-side synthetic calculations only",
+  "sources": [
+    {
+      "id": "G1",
+      "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest/v1/Document",
+      "type": "official_documentation",
+      "reviewed_on": "2026-12-05",
+      "identity": "REST v1 Document schema, mutable documentation",
+      "supports": [
+        "ShardInfo shardIndex, shardCount, textOffset and splitter-specific pageOffset",
+        "TextSegment may cross shard bounds; text offsets described as UTF-8 character indexes",
+        "PageAnchor.pageRefs refer to Document.pages; default page index 0",
+        "Revision and parentIds are document-scoped provenance"
+      ],
+      "limits": "Not a live output sample; exact non-ASCII slicing convention requires representative acceptance."
+    },
+    {
+      "id": "G2",
+      "url": "https://docs.cloud.google.com/document-ai/docs/handle-response",
+      "type": "official_documentation",
+      "reviewed_on": "2026-12-05",
+      "identity": "Document AI response handling guide, mutable documentation",
+      "supports": [
+        "Text anchors refer to returned document text; client extraction example"
+      ],
+      "limits": "Guide examples are not our execution or a guarantee of all processors."
+    },
+    {
+      "id": "G3",
+      "url": "https://docs.cloud.google.com/document-ai/docs/splitters?hl=en",
+      "type": "official_documentation",
+      "reviewed_on": "2026-12-05",
+      "identity": "Document AI splitter guide, mutable documentation",
+      "supports": [
+        "Document splitting and classification can produce logical document boundaries"
+      ],
+      "limits": "No split-quality or throughput measurement."
+    },
+    {
+      "id": "K1",
+      "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/storage/readable-parsed-document-snapshots.ts",
+      "type": "pinned_source",
+      "reviewed_on": "2026-12-05",
+      "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+      "blob_sha": "0a9ddd62e3fca6ec25870f6d6b2378ab91e66b20",
+      "path": "src/storage/readable-parsed-document-snapshots.ts",
+      "supports": [
+        "Readable barrier separate from full archive commit",
+        "Pinned document, snapshot, job-result and checksum identities; essential object integrity"
+      ],
+      "limits": "Some object classes may be acquired on demand; readable does not mean every artifact is local."
+    },
+    {
+      "id": "K2",
+      "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/storage/streamed-parsed-document-sync.ts",
+      "type": "pinned_source",
+      "reviewed_on": "2026-12-05",
+      "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+      "blob_sha": "a09d81ce65327986c11a3361a2047ed1d53d30c9",
+      "path": "src/storage/streamed-parsed-document-sync.ts",
+      "supports": [
+        "Contiguous successful prefix checkpoint under concurrent transfers",
+        "Snapshot checksum and upstream job-result continuity; archive verification before completion"
+      ],
+      "limits": "Code inspection, not a crash-injection or network test."
+    },
+    {
+      "id": "K3",
+      "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/types/retrieval.ts",
+      "type": "pinned_source",
+      "reviewed_on": "2026-12-05",
+      "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+      "blob_sha": "e2393b2c232e8b72dba1999c94568f791c4dcc68",
+      "path": "src/types/retrieval.ts",
+      "supports": [
+        "Retrieval references carry document and chunk identity with optional fields including jobResultId"
+      ],
+      "limits": "Optional revision identity must not be treated as guaranteed."
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "sources": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "claim": "Document AI shard reconstruction, logical splitting and page references are separate identity/offset concerns.",
+      "status": "SOURCE_CHECKED"
+    },
+    {
+      "id": "F2",
+      "sources": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "claim": "Knowhere Node SDK distinguishes readable snapshot from completed archive, and pins identity during recovery.",
+      "status": "SOURCE_CHECKED"
+    },
+    {
+      "id": "F3",
+      "sources": [
+        "G1",
+        "K1",
+        "K2"
+      ],
+      "claim": "An agent handoff needs explicit evidence readiness and identity checks across these unlike product boundaries.",
+      "status": "INDEPENDENT_INFERENCE"
+    }
+  ],
+  "fixture_execution": {
+    "environment": "JavaScript independent deterministic calculation; no provider SDK",
+    "case_count": 28,
+    "matched_count": 28,
+    "fixtures": [
+      {
+        "operation": "stitch",
+        "id": "ordered_overlap",
+        "input": [
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 0,
+            "text": "ABCD"
+          },
+          {
+            "index": 1,
+            "count": 2,
+            "offset": 2,
+            "text": "CDEF"
+          }
+        ],
+        "expected": "ABCDEF",
+        "independent_js_result": "ABCDEF"
+      },
+      {
+        "operation": "stitch",
+        "id": "out_of_order",
+        "input": [
+          {
+            "index": 1,
+            "count": 2,
+            "offset": 2,
+            "text": "CDEF"
+          },
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 0,
+            "text": "ABCD"
+          }
+        ],
+        "expected": "ABCDEF",
+        "independent_js_result": "ABCDEF"
+      },
+      {
+        "operation": "stitch",
+        "id": "exact_adjacency",
+        "input": [
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 0,
+            "text": "AB"
+          },
+          {
+            "index": 1,
+            "count": 2,
+            "offset": 2,
+            "text": "CD"
+          }
+        ],
+        "expected": "ABCD",
+        "independent_js_result": "ABCD"
+      },
+      {
+        "operation": "stitch",
+        "id": "contained_overlap",
+        "input": [
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 0,
+            "text": "ABCD"
+          },
+          {
+            "index": 1,
+            "count": 2,
+            "offset": 1,
+            "text": "BC"
+          }
+        ],
+        "expected": "ABCD",
+        "independent_js_result": "ABCD"
+      },
+      {
+        "operation": "stitch",
+        "id": "conflicting_overlap",
+        "input": [
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 0,
+            "text": "ABCD"
+          },
+          {
+            "index": 1,
+            "count": 2,
+            "offset": 2,
+            "text": "CXEF"
+          }
+        ],
+        "expected": {
+          "error": "overlap"
+        },
+        "independent_js_result": {
+          "error": "overlap"
+        }
+      },
+      {
+        "operation": "stitch",
+        "id": "gap",
+        "input": [
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 0,
+            "text": "AB"
+          },
+          {
+            "index": 1,
+            "count": 2,
+            "offset": 3,
+            "text": "D"
+          }
+        ],
+        "expected": {
+          "error": "gap"
+        },
+        "independent_js_result": {
+          "error": "gap"
+        }
+      },
+      {
+        "operation": "stitch",
+        "id": "missing_shard",
+        "input": [
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 0,
+            "text": "AB"
+          }
+        ],
+        "expected": {
+          "error": "inventory"
+        },
+        "independent_js_result": {
+          "error": "inventory"
+        }
+      },
+      {
+        "operation": "stitch",
+        "id": "duplicate_index",
+        "input": [
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 0,
+            "text": "AB"
+          },
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 2,
+            "text": "CD"
+          }
+        ],
+        "expected": {
+          "error": "inventory"
+        },
+        "independent_js_result": {
+          "error": "inventory"
+        }
+      },
+      {
+        "operation": "stitch",
+        "id": "count_disagreement",
+        "input": [
+          {
+            "index": 0,
+            "count": 2,
+            "offset": 0,
+            "text": "AB"
+          },
+          {
+            "index": 1,
+            "count": 3,
+            "offset": 2,
+            "text": "CD"
+          }
+        ],
+        "expected": {
+          "error": "inventory"
+        },
+        "independent_js_result": {
+          "error": "inventory"
+        }
+      },
+      {
+        "operation": "stitch",
+        "id": "non_ascii",
+        "input": [
+          {
+            "index": 0,
+            "count": 1,
+            "offset": 0,
+            "text": "é"
+          }
+        ],
+        "expected": {
+          "error": "ascii"
+        },
+        "independent_js_result": {
+          "error": "ascii"
+        }
+      },
+      {
+        "operation": "stitch",
+        "id": "initial_gap",
+        "input": [
+          {
+            "index": 0,
+            "count": 1,
+            "offset": 1,
+            "text": "AB"
+          }
+        ],
+        "expected": {
+          "error": "gap"
+        },
+        "independent_js_result": {
+          "error": "gap"
+        }
+      },
+      {
+        "operation": "stitch",
+        "id": "empty_inventory",
+        "input": [],
+        "expected": {
+          "error": "inventory"
+        },
+        "independent_js_result": {
+          "error": "inventory"
+        }
+      },
+      {
+        "operation": "prefix",
+        "id": "empty",
+        "input": [],
+        "expected": 0,
+        "independent_js_result": 0
+      },
+      {
+        "operation": "prefix",
+        "id": "all_success",
+        "input": [
+          true,
+          true,
+          true
+        ],
+        "expected": 3,
+        "independent_js_result": 3
+      },
+      {
+        "operation": "prefix",
+        "id": "hole",
+        "input": [
+          true,
+          false,
+          true
+        ],
+        "expected": 1,
+        "independent_js_result": 1
+      },
+      {
+        "operation": "prefix",
+        "id": "late_success",
+        "input": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "expected": 2,
+        "independent_js_result": 2
+      },
+      {
+        "operation": "prefix",
+        "id": "first_missing",
+        "input": [
+          false,
+          true
+        ],
+        "expected": 0,
+        "independent_js_result": 0
+      },
+      {
+        "operation": "page",
+        "id": "omitted",
+        "input": {
+          "ref": {},
+          "count": 3
+        },
+        "expected": 0,
+        "independent_js_result": 0
+      },
+      {
+        "operation": "page",
+        "id": "explicit_zero",
+        "input": {
+          "ref": {
+            "page": "0"
+          },
+          "count": 3
+        },
+        "expected": 0,
+        "independent_js_result": 0
+      },
+      {
+        "operation": "page",
+        "id": "last",
+        "input": {
+          "ref": {
+            "page": "2"
+          },
+          "count": 3
+        },
+        "expected": 2,
+        "independent_js_result": 2
+      },
+      {
+        "operation": "page",
+        "id": "outside",
+        "input": {
+          "ref": {
+            "page": "3"
+          },
+          "count": 3
+        },
+        "expected": {
+          "error": "page"
+        },
+        "independent_js_result": {
+          "error": "page"
+        }
+      },
+      {
+        "operation": "page",
+        "id": "negative",
+        "input": {
+          "ref": {
+            "page": "-1"
+          },
+          "count": 3
+        },
+        "expected": {
+          "error": "page"
+        },
+        "independent_js_result": {
+          "error": "page"
+        }
+      },
+      {
+        "operation": "page",
+        "id": "noncanonical",
+        "input": {
+          "ref": {
+            "page": "01"
+          },
+          "count": 3
+        },
+        "expected": {
+          "error": "page"
+        },
+        "independent_js_result": {
+          "error": "page"
+        }
+      },
+      {
+        "operation": "page",
+        "id": "missing_pages",
+        "input": {
+          "ref": {},
+          "count": 0
+        },
+        "expected": {
+          "error": "page"
+        },
+        "independent_js_result": {
+          "error": "page"
+        }
+      },
+      {
+        "operation": "identity",
+        "id": "same",
+        "input": {
+          "expected": [
+            "d",
+            "s",
+            "j",
+            "h"
+          ],
+          "actual": [
+            "d",
+            "s",
+            "j",
+            "h"
+          ]
+        },
+        "expected": true,
+        "independent_js_result": true
+      },
+      {
+        "operation": "identity",
+        "id": "replaced_snapshot",
+        "input": {
+          "expected": [
+            "d",
+            "s",
+            "j",
+            "h"
+          ],
+          "actual": [
+            "d",
+            "s2",
+            "j",
+            "h"
+          ]
+        },
+        "expected": false,
+        "independent_js_result": false
+      },
+      {
+        "operation": "identity",
+        "id": "missing_checksum",
+        "input": {
+          "expected": [
+            "d",
+            "s",
+            "j",
+            "h"
+          ],
+          "actual": [
+            "d",
+            "s",
+            "j",
+            null
+          ]
+        },
+        "expected": false,
+        "independent_js_result": false
+      },
+      {
+        "operation": "identity",
+        "id": "different_job",
+        "input": {
+          "expected": [
+            "d",
+            "s",
+            "j",
+            "h"
+          ],
+          "actual": [
+            "d",
+            "s",
+            "j2",
+            "h"
+          ]
+        },
+        "expected": false,
+        "independent_js_result": false
+      }
+    ],
+    "limits": "ASCII text only; no provider-generated output, network, timing or performance benchmark. Python replay is separately exercised by repository CI."
+  },
+  "live_service": "NOT_EXECUTED",
+  "market_prevalence": "NOT_MEASURED"
+}

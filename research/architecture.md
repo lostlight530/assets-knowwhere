@@ -163,3 +163,7 @@ See the dated analyses and [verification index](verification.md) for exact input
 ## 2026-12-05 · Area 04 attribution study
 
 [Research](../geo/research/2026-12-05.md) · [Receipt](../geo/research/2026-12-05.json). Fixed snapshots, conservative destination identity, attribution and denominator research; no actual GEO observation.
+
+### December 5 · Area 05 evidence handoff / 证据交接
+
+[Source and fixture ledger](intelligence/materials/2026-12-05.json) · [Analysis](intelligence/analysis/2026-12-05.md) · [UC17–UC20](intelligence/cases/2026-12-05.md) · [Decision reference](intelligence/strategy/2026-12-05.md). Compare document processor output and corpus recovery at their appropriate layers. 28 deterministic consumer fixtures; no live acceptance. Shared bilingual architecture navigation now links all five December 5 research outputs without merging their contracts or evidence.

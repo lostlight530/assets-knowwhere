@@ -279,3 +279,7 @@ The five research increments are independently attributed. Source material, gene
 ## 2026-12-05 · Area 04 evidence
 
 [Fixed snapshot and synthetic calculation](../geo/research/2026-12-05.json) · [Analysis](../geo/research/2026-12-05.md) · [Python tests](../tests/test_geo_measurement_20261205.py). Actual registry readback, synthetic classification and source guidance only. No private ledger, property analytics, live discovery or growth result.
+
+### 2026-12-05 Area 05 / Evidence handoff
+
+[Materials and calculated results](intelligence/materials/2026-12-05.json) preserve three public documentation routes, three pinned Node SDK files and 28 synthetic fixtures independently calculated in JavaScript. [Python replay](intelligence/replay_handoff_20261205.py) and [regression](../tests/test_intelligence_handoff_20261205.py) check fixture behavior through the repository CI, not a provider environment. No live SDK, real recovery fault, production or market outcome is asserted. Execution status is established by exact-commit CI rather than this index.

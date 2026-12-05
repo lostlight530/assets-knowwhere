@@ -4,7 +4,11 @@
 
 [Research contract](../../contracts/audience-intelligence.md) · [Area 03 evidence](../integration/2026-12-04.md) · [Area 04 discovery](../../geo/contract.md) · [Official product](https://github.com/Ontos-AI/knowhere)
 
-## Current findings / 当前研究要点 · 2026-12-04
+## Current findings / 当前研究要点 · 2026-12-05
+
+[December 5 decision brief](analysis/2026-12-05.md) · [Sources and fixture results](materials/2026-12-05.json) · [UC17–UC20](cases/2026-12-05.md) · [Strategy](strategy/2026-12-05.md). Document output sharding versus readable snapshot/full archive recovery; evidence readiness and consumer identity. Source inspection and 28 synthetic cases, no live service.
+
+## Previous findings / 上轮研究要点 · 2026-12-04
 
 [December 4 decision brief](analysis/2026-12-04.md) · [Sources](materials/2026-12-04.json) · [Cases](cases/2026-12-04.md) · [Strategy](strategy/2026-12-04.md): Reducto operation-specific alternatives and pricing, future default change distinguished from current state, mixed-media evidence readiness design. Earlier findings below remain dated December 3.
 
@@ -41,6 +45,7 @@ Read the analysis for a decision, materials for its evidence and cases for a pos
 | 2026-12-02 | [Sources](materials/2026-12-02.json) | [Comparison and audience](analysis/2026-12-02.md) | [Stories and use cases](cases/2026-12-02.md) | [Strategy](strategy/2026-12-02.md) |
 | 2026-12-03 | [Sources](materials/2026-12-03.json) | [Scope and product intelligence](analysis/2026-12-03.md) | [Selection and UX/DX/AX](cases/2026-12-03.md) | [Decision reference](strategy/2026-12-03.md) |
 | 2026-12-04 | [Sources](materials/2026-12-04.json) | [Operation economics](analysis/2026-12-04.md) | [UC08–UC16](cases/2026-12-04.md) | [Strategy](strategy/2026-12-04.md) |
+| 2026-12-05 | [Sources and fixtures](materials/2026-12-05.json) | [Evidence handoff](analysis/2026-12-05.md) | [UC17–UC20](cases/2026-12-05.md) | [Strategy](strategy/2026-12-05.md) |
 
 The two original rounds were expanded on December 3. A later same-day revision used three supplied external Bot reviews as research leads and rechecked selected primary sources. The December 2 materials, analysis, cases and strategy were revised in place on December 3 using their original evidence, and new commercial sources were recorded only in the December 3 round. 
 
