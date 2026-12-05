@@ -29,8 +29,8 @@ def public_base(value):
 
 
 def catalog(base=None):
-    data = json.loads((ROOT / 'geo/capabilities.json').read_text(encoding='utf-8'))
-    registry = json.loads((ROOT / 'geo/sources.json').read_text(encoding='utf-8'))
+    data = json.loads((ROOT / 'research/04-generative-engine-optimization/registry/capabilities.json').read_text(encoding='utf-8'))
+    registry = json.loads((ROOT / 'research/04-generative-engine-optimization/registry/sources.json').read_text(encoding='utf-8'))
     if (data['schema'] != 'knowhere-capability-catalog/v1'
             or data['target']['repository'] != TARGET
             or data['publisher']['official'] is not False
@@ -102,7 +102,7 @@ def artifact_bytes(data):
         '- [Source identities](' + base + 'sources.json)',
         '- [Audience and competitive intelligence](' + base + 'intelligence.html)',
         '- [产品受众与竞争情报](' + base + 'zh/intelligence.html)',
-        '- [Research index: industry, competitive and independent UX/DX/AX analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/intelligence/README.md)',
+        '- [Research index: industry, competitive and independent UX/DX/AX analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/README.md)',
         'Independent analysis is separate from source-checked product facts; optional navigation is not evidence of indexing or adoption.', '',
         'Live service: NOT_EXECUTED; growth outcomes: NOT_MEASURED', '',
     ])
@@ -169,7 +169,7 @@ def audit_site(directory, base=None):
             path = root / name
             if not path.is_file() or path.read_bytes() != body:
                 issues.append(name + ': missing or inconsistent artifact')
-        registry = json.loads((ROOT / 'geo/sources.json').read_text(encoding='utf-8'))['repositories']
+        registry = json.loads((ROOT / 'research/04-generative-engine-optimization/registry/sources.json').read_text(encoding='utf-8'))['repositories']
         if json.loads((root / 'sources.json').read_text(encoding='utf-8')) != registry:
             issues.append('sources.json: public registry mismatch')
         routes = []

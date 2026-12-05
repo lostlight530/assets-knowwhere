@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 class GeoMeasurementRound(unittest.TestCase):
     def test_classification_fixtures_against_actual_classifier(self):
-        receipt=json.loads((ROOT/"geo/research/2026-12-05.json").read_text(encoding="utf-8"))
+        receipt=json.loads((ROOT/"research/04-generative-engine-optimization/materials/2026-12-05.json").read_text(encoding="utf-8"))
         q,r=g.registry()
         self.assertEqual(g.digest(q),receipt["queries"]["sha256"])
         self.assertEqual(g.digest(r),receipt["registry"]["sha256"])

@@ -26,8 +26,8 @@ class RecordTests(unittest.TestCase):
 
     def test_public_native_materials_lifecycle(self):
         root = Path(__file__).resolve().parents[1]/'research'
-        sources = [root/'native-materials.json', root/'native/materials/2026-12-01.json',
-                   root/'native/materials/2026-12-02.json', root/'native/materials/2026-12-03.json', root/'native/materials/2026-12-04.json', root/'native/materials/2026-12-05.json']
+        sources = [root/'01-native-knowledge/materials/baseline.json', root/'01-native-knowledge/materials/2026-12-01.json',
+                   root/'01-native-knowledge/materials/2026-12-02.json', root/'01-native-knowledge/materials/2026-12-03.json', root/'01-native-knowledge/materials/2026-12-04.json', root/'01-native-knowledge/materials/2026-12-05.json']
         before = {source: source.read_bytes() for source in sources}
         records = []
         for raw in before.values():

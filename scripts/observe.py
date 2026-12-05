@@ -13,7 +13,7 @@ TARGETS={'https://github.com/Ontos-AI/knowhere','https://knowhereto.ai/','https:
 
 def validate(row):
     if set(row)!=FIELDS: raise ValueError('Observation fields do not match contract')
-    query={x['id']:x for x in json.loads((ROOT/'geo/queries.json').read_text(encoding='utf-8'))['queries']}
+    query={x['id']:x for x in json.loads((ROOT/'research/04-generative-engine-optimization/observation/queries.json').read_text(encoding='utf-8'))['queries']}
     if row['query_id'] not in query or row['locale']!=query[row['query_id']]['locale']: raise ValueError('Unknown query or locale mismatch')
     if not all(isinstance(row[k],str) and row[k].strip() for k in ('observation_id','engine','model','region','mode')): raise ValueError('Missing observation context')
     if row['mode'] not in ('web-search','ai-search','ai-offline','registry'): raise ValueError('Unknown mode')
@@ -50,8 +50,8 @@ def append(ledger, row, evidence):
 
 def summarize(rows):
     groups={}
-    queries={x['id']:x for x in json.loads((ROOT/'geo/queries.json').read_text(encoding='utf-8'))['queries']}
-    destinations={x['url'] for x in json.loads((ROOT/'geo/entities.json').read_text(encoding='utf-8'))['entities'] if x['scope'] in ('primary_target','target_ecosystem') and x['id']!='dashboard'}
+    queries={x['id']:x for x in json.loads((ROOT/'research/04-generative-engine-optimization/observation/queries.json').read_text(encoding='utf-8'))['queries']}
+    destinations={x['url'] for x in json.loads((ROOT/'research/04-generative-engine-optimization/registry/entities.json').read_text(encoding='utf-8'))['entities'] if x['scope'] in ('primary_target','target_ecosystem') and x['id']!='dashboard'}
     for r in rows:
         key=tuple(r[k] for k in ('engine','model','region','locale','mode','fresh_session'))+(r['query_id'],queries[r['query_id']]['kind'],r['observed_at'][:10])
         g=groups.setdefault(key,dict(zip(('engine','model','region','locale','mode','fresh_session','query_id','query_kind','date'),key),observed=0,failed=0,blocked=0,mentioned=0,first=0,exact_first=0,official_ecosystem_first=0,official_destination=0))

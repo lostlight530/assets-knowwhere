@@ -13,7 +13,7 @@ FIELDS={'observation_id','batch_id','observed_at','query_id','engine','model','r
 
 def digest(raw): return hashlib.sha256(raw).hexdigest()
 def registry():
-    q=(ROOT/'geo/queries.json').read_bytes(); r=(ROOT/'geo/entities.json').read_bytes()
+    q=(ROOT/'research/04-generative-engine-optimization/observation/queries.json').read_bytes(); r=(ROOT/'research/04-generative-engine-optimization/registry/entities.json').read_bytes()
     return q,r
 
 def normalize(url):

@@ -1,7 +1,7 @@
 import importlib.util
 from pathlib import Path
 import unittest
-spec = importlib.util.spec_from_file_location("link_replay", Path(__file__).resolve().parents[1]/"research/adapter/replay_links_20261205.py")
+spec = importlib.util.spec_from_file_location("link_replay", Path(__file__).resolve().parents[1]/"research/02-data-adaptation/experiments/replay_links_20261205.py")
 m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
 
