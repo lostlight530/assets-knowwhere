@@ -263,3 +263,7 @@ Baseline [86234b1](https://github.com/lostlight530/assets-knowwhere/tree/86234b1
 | 05 | [Analysis](intelligence/analysis/2026-12-04.md) · [case ledger](intelligence/cases/2026-12-04.md) | Six primary documentation entries; three evidence interfaces; 20/20 synthetic consumer assertions, UC13–UC16; no vendor calls |
 
 The five research increments are independently attributed. Source material, generated site duplicates and checksum updates do not contribute to the substantive research line counts. Final repository CI is established only by the corresponding GitHub Actions run.
+
+## 2026-12-05 · Area 01 evidence
+
+[Identity study](native/analysis/2026-12-05.md) · [Cases](native/cases/2026-12-05.md) · [Test definitions](../tests/test_native_identity_20261205.py). SOURCE_CHECKED for W3C guidance; synthetic regression definitions are executable in CI, not a claim of RDF canonicalization or live acceptance.
