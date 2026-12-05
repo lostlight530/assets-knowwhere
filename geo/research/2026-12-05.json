@@ -1,0 +1,378 @@
+{
+  "round": "2026-12-05",
+  "reviewed_ref": "f44c5ca9553f5c57e5e7037ce8615e1dff6e2bcb",
+  "registry": {
+    "path": "geo/entities.json",
+    "blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+    "sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+    "count": 13,
+    "scope_counts": {
+      "primary_target": 3,
+      "target_ecosystem": 6,
+      "owner_context": 1,
+      "related_context": 3
+    },
+    "normalized_distinct": 13
+  },
+  "queries": {
+    "path": "geo/queries.json",
+    "blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+    "sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+    "count": 6,
+    "kind_locale_counts": {
+      "unbranded/en": 2,
+      "unbranded/zh-CN": 2,
+      "branded/en": 1,
+      "branded/zh-CN": 1
+    }
+  },
+  "source_guidance": [
+    {
+      "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
+      "last_updated": "2026-11-24",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "url": "https://developers.google.com/search/updates",
+      "last_updated": "2026-12-04",
+      "reviewed_on": "2026-12-05"
+    }
+  ],
+  "synthetic_classification": {
+    "status": "LOCAL_VERIFIED (independent JavaScript calculation on fixed registry; synthetic URLs)",
+    "passed": 46,
+    "total": 46,
+    "initial_failure": "Independent preflight incorrectly rejected @ in npm scope path. Corrected authority-only userinfo check before repository mutation; no production defect inferred.",
+    "fixtures": [
+      {
+        "id": "knowhere",
+        "case": "canonical",
+        "url": "https://github.com/Ontos-AI/knowhere",
+        "expected": "primary_target",
+        "calculated": "primary_target"
+      },
+      {
+        "id": "knowhere",
+        "case": "query-fragment",
+        "url": "https://github.com/Ontos-AI/knowhere/?googsrc=ai-uk#fixture",
+        "expected": "primary_target",
+        "calculated": "primary_target"
+      },
+      {
+        "id": "knowhere",
+        "case": "unregistered-subpath",
+        "url": "https://github.com/Ontos-AI/knowhere/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "ontos-ai",
+        "case": "canonical",
+        "url": "https://github.com/Ontos-AI",
+        "expected": "owner_context",
+        "calculated": "owner_context"
+      },
+      {
+        "id": "ontos-ai",
+        "case": "query-fragment",
+        "url": "https://github.com/Ontos-AI/?googsrc=ai-uk#fixture",
+        "expected": "owner_context",
+        "calculated": "owner_context"
+      },
+      {
+        "id": "ontos-ai",
+        "case": "unregistered-subpath",
+        "url": "https://github.com/Ontos-AI/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "knowhere-web",
+        "case": "canonical",
+        "url": "https://knowhereto.ai/",
+        "expected": "primary_target",
+        "calculated": "primary_target"
+      },
+      {
+        "id": "knowhere-web",
+        "case": "query-fragment",
+        "url": "https://knowhereto.ai/?googsrc=ai-uk#fixture",
+        "expected": "primary_target",
+        "calculated": "primary_target"
+      },
+      {
+        "id": "knowhere-web",
+        "case": "unregistered-subpath",
+        "url": "https://knowhereto.ai/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "knowhere-docs",
+        "case": "canonical",
+        "url": "https://docs.knowhereto.ai/",
+        "expected": "primary_target",
+        "calculated": "primary_target"
+      },
+      {
+        "id": "knowhere-docs",
+        "case": "query-fragment",
+        "url": "https://docs.knowhereto.ai/?googsrc=ai-uk#fixture",
+        "expected": "primary_target",
+        "calculated": "primary_target"
+      },
+      {
+        "id": "knowhere-docs",
+        "case": "unregistered-subpath",
+        "url": "https://docs.knowhereto.ai/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "python-sdk",
+        "case": "canonical",
+        "url": "https://github.com/Ontos-AI/knowhere-python-sdk",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "python-sdk",
+        "case": "query-fragment",
+        "url": "https://github.com/Ontos-AI/knowhere-python-sdk/?googsrc=ai-uk#fixture",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "python-sdk",
+        "case": "unregistered-subpath",
+        "url": "https://github.com/Ontos-AI/knowhere-python-sdk/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "pypi-sdk",
+        "case": "canonical",
+        "url": "https://pypi.org/project/knowhere-python-sdk/",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "pypi-sdk",
+        "case": "query-fragment",
+        "url": "https://pypi.org/project/knowhere-python-sdk/?googsrc=ai-uk#fixture",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "pypi-sdk",
+        "case": "unregistered-subpath",
+        "url": "https://pypi.org/project/knowhere-python-sdk/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "node-sdk",
+        "case": "canonical",
+        "url": "https://github.com/Ontos-AI/knowhere-node-sdk",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "node-sdk",
+        "case": "query-fragment",
+        "url": "https://github.com/Ontos-AI/knowhere-node-sdk/?googsrc=ai-uk#fixture",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "node-sdk",
+        "case": "unregistered-subpath",
+        "url": "https://github.com/Ontos-AI/knowhere-node-sdk/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "npm-sdk",
+        "case": "canonical",
+        "url": "https://www.npmjs.com/package/@ontos-ai/knowhere-sdk",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "npm-sdk",
+        "case": "query-fragment",
+        "url": "https://www.npmjs.com/package/@ontos-ai/knowhere-sdk/?googsrc=ai-uk#fixture",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "npm-sdk",
+        "case": "unregistered-subpath",
+        "url": "https://www.npmjs.com/package/@ontos-ai/knowhere-sdk/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "self-hosted",
+        "case": "canonical",
+        "url": "https://github.com/Ontos-AI/knowhere-self-hosted",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "self-hosted",
+        "case": "query-fragment",
+        "url": "https://github.com/Ontos-AI/knowhere-self-hosted/?googsrc=ai-uk#fixture",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "self-hosted",
+        "case": "unregistered-subpath",
+        "url": "https://github.com/Ontos-AI/knowhere-self-hosted/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "dashboard",
+        "case": "canonical",
+        "url": "https://github.com/Ontos-AI/knowhere-dashboard",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "dashboard",
+        "case": "query-fragment",
+        "url": "https://github.com/Ontos-AI/knowhere-dashboard/?googsrc=ai-uk#fixture",
+        "expected": "target_ecosystem",
+        "calculated": "target_ecosystem"
+      },
+      {
+        "id": "dashboard",
+        "case": "unregistered-subpath",
+        "url": "https://github.com/Ontos-AI/knowhere-dashboard/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "hipohipo-plugins",
+        "case": "canonical",
+        "url": "https://github.com/Ontos-AI/hipohipo-plugins",
+        "expected": "related_context",
+        "calculated": "related_context"
+      },
+      {
+        "id": "hipohipo-plugins",
+        "case": "query-fragment",
+        "url": "https://github.com/Ontos-AI/hipohipo-plugins/?googsrc=ai-uk#fixture",
+        "expected": "related_context",
+        "calculated": "related_context"
+      },
+      {
+        "id": "hipohipo-plugins",
+        "case": "unregistered-subpath",
+        "url": "https://github.com/Ontos-AI/hipohipo-plugins/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "hipohipo-install",
+        "case": "canonical",
+        "url": "https://hipohipo.ai/install/README.md",
+        "expected": "related_context",
+        "calculated": "related_context"
+      },
+      {
+        "id": "hipohipo-install",
+        "case": "query-fragment",
+        "url": "https://hipohipo.ai/install/README.md/?googsrc=ai-uk#fixture",
+        "expected": "related_context",
+        "calculated": "related_context"
+      },
+      {
+        "id": "hipohipo-install",
+        "case": "unregistered-subpath",
+        "url": "https://hipohipo.ai/install/README.md/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "hipohipo-web",
+        "case": "canonical",
+        "url": "https://hipohipo.ai/",
+        "expected": "related_context",
+        "calculated": "related_context"
+      },
+      {
+        "id": "hipohipo-web",
+        "case": "query-fragment",
+        "url": "https://hipohipo.ai/?googsrc=ai-uk#fixture",
+        "expected": "related_context",
+        "calculated": "related_context"
+      },
+      {
+        "id": "hipohipo-web",
+        "case": "unregistered-subpath",
+        "url": "https://hipohipo.ai/__synthetic_unregistered_path__",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "knowhere",
+        "case": "case-variant",
+        "url": "https://GITHUB.COM/ONTOS-AI/KNOWHERE",
+        "expected": "primary_target",
+        "calculated": "primary_target"
+      },
+      {
+        "id": "knowhere",
+        "case": "explicit-default-port",
+        "url": "https://github.com:443/Ontos-AI/knowhere",
+        "expected": "primary_target",
+        "calculated": "primary_target"
+      },
+      {
+        "id": "knowhere",
+        "case": "plain-http",
+        "url": "http://github.com/Ontos-AI/knowhere",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "knowhere",
+        "case": "nondefault-port",
+        "url": "https://github.com:444/Ontos-AI/knowhere",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "knowhere",
+        "case": "userinfo-lookalike",
+        "url": "https://github.com@example.invalid/Ontos-AI/knowhere",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "knowhere",
+        "case": "encoded-path",
+        "url": "https://github.com/Ontos-AI/%6bnowhere",
+        "expected": "other",
+        "calculated": "other"
+      },
+      {
+        "id": "publisher",
+        "case": "independent-publisher",
+        "url": "https://lostlight530.github.io/assets-knowwhere/",
+        "expected": "other",
+        "calculated": "other"
+      }
+    ]
+  },
+  "real_geo": "NOT_EXECUTED",
+  "property_analytics": "NOT_COLLECTED",
+  "growth": "NOT_MEASURED"
+}
