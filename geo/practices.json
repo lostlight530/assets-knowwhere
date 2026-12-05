@@ -1,6 +1,6 @@
 {
   "schema": "knowhere-discovery-practices/v1",
-  "reviewed_on": "2026-12-04",
+  "reviewed_on": "2026-12-05",
   "authority": "Platform guidance and research references, not a universal GEO standard or growth receipt",
   "sources": [
     {
@@ -107,6 +107,27 @@
       "kind": "FIRST_PARTY_GUIDANCE",
       "application": "Ordinary a href links and descriptive anchor text facilitate discovery and navigation.",
       "research_interpretation": "Static link graph and source association checks test publisher representation, not actual crawling, indexing or citations."
+    },
+    {
+      "id": "google-gen-ai-attribution-2026-12-05",
+      "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reviewed 2026-12-05; updated 2026-11-24 UTC. Retrieval, grounding and displayed supporting links differ.",
+      "research_interpretation": "Claim support and destination hit are separate; no observed attribution claimed."
+    },
+    {
+      "id": "google-search-traffic-2026-12-05",
+      "url": "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reviewed 2026-12-05. Origin Referer lacks query; googsrc=ai-uk is documented for UK generative Search landing URLs.",
+      "research_interpretation": "No global AI-traffic or adoption inference; no logs collected."
+    },
+    {
+      "id": "google-search-updates-2026-12-05",
+      "url": "https://developers.google.com/search/updates",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "application": "Reviewed 2026-12-05; updated 2026-12-04. December 3–4 ecosystem/aggregator/supplier availability updates.",
+      "research_interpretation": "Announcements do not establish project eligibility or appearance."
     }
   ],
   "runtime": "No external platform operations, paid calls or scheduler installed",

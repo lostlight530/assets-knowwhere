@@ -159,3 +159,7 @@ See the dated analyses and [verification index](verification.md) for exact input
 ## 2026-12-05 · Area 03 source reconciliation
 
 [Integration study](integration/2026-12-05.md) · [Evidence](integration/2026-12-05-evidence.json). Reconcile upstream merged #607/#610 and closed-unmerged #608; distinguish early-exit test oracle from deadline diagnostics and preserve prior PDF experiment. Local mock acceptance only.
+
+## 2026-12-05 · Area 04 attribution study
+
+[Research](../geo/research/2026-12-05.md) · [Receipt](../geo/research/2026-12-05.json). Fixed snapshots, conservative destination identity, attribution and denominator research; no actual GEO observation.

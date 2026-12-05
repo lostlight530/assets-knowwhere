@@ -630,3 +630,7 @@ registry 精确入口计数采用 HTTPS、GitHub 路径大小写、末尾斜线�
 - 若页面数发生变化，先确定新的检查总体再计算可达率；不能把历史 14/14 自动移植到新版本
 - 若能力来源发生变化，检查源提交是否包含新路径、卡片链接是否仍指向正确位置以及旧事实是否需要注明历史版本
 - 若导航出现新的竞争产品，必须保持其背景实体身份，不改变 Knowhere 唯一 GEO 目标
+
+## 2026-12-05 · Attribution and measurement scope
+
+[Research](research/2026-12-05.md) · [Receipt](research/2026-12-05.json). Fixed query and registry snapshots re-read; 46 synthetic URL classifications and Python denominator test definitions. Google attribution and UK landing-parameter guidance reviewed; no property, engine, traffic or adoption observation. Earlier candidate references remain historical; see [Area 03 reconciliation](../research/integration/2026-12-05.md).

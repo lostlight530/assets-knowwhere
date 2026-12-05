@@ -275,3 +275,7 @@ The five research increments are independently attributed. Source material, gene
 ## 2026-12-05 · Area 03 evidence
 
 [Source and synthetic timing receipt](integration/2026-12-05-evidence.json) · [Integration analysis](integration/2026-12-05.md) · [Local mock test definitions](../tests/test_integration_20261205.py). Upstream source/CI readback, arithmetic fixture execution and local CI are distinct; no live SDK or service acceptance.
+
+## 2026-12-05 · Area 04 evidence
+
+[Fixed snapshot and synthetic calculation](../geo/research/2026-12-05.json) · [Analysis](../geo/research/2026-12-05.md) · [Python tests](../tests/test_geo_measurement_20261205.py). Actual registry readback, synthetic classification and source guidance only. No private ledger, property analytics, live discovery or growth result.
