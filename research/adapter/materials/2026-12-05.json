@@ -1,0 +1,187 @@
+{
+  "round": "2026-12-05",
+  "source": "spdx/license-list-data",
+  "status": "LOCAL_VERIFIED (connector-returned UTF-8, JavaScript calculation)",
+  "method": "Exact typed-ID and seeAlso string comparison. HTTP(S) authority is regex-extracted, case-folded; no URL resolution or network request.",
+  "inputs": [
+    {
+      "version": "3.27.0",
+      "commit": "d46e94e2c78ceede1cfc63cfa0396472d2798d4c",
+      "kind": "license",
+      "path": "json/licenses.json",
+      "blob": "8970ea00c761a7bd7c9f63a6a9572b2d09b8d930",
+      "sha256": "157789ba91984aecba5c67b84168dbbd41a235b910a7569aa64bf42a88b24290",
+      "result": {
+        "records": 699,
+        "records_empty_links": 2,
+        "link_occurrences": 931,
+        "distinct_exact_links": 841,
+        "repeated_within_record": 0,
+        "links_shared_by_multiple_ids": 41,
+        "distinct_http_authorities": 235,
+        "scheme_counts": {
+          "http": 205,
+          "https": 725,
+          "other": 1
+        }
+      }
+    },
+    {
+      "version": "3.27.0",
+      "commit": "d46e94e2c78ceede1cfc63cfa0396472d2798d4c",
+      "kind": "exception",
+      "path": "json/exceptions.json",
+      "blob": "db8d7dcdfe1ea80bde2ca868b924dbb1abbb98f8",
+      "sha256": "650f497016c3a979ec4062067625aedfc10211220abb3b587ca1fb05a22c34eb",
+      "result": {
+        "records": 79,
+        "records_empty_links": 1,
+        "link_occurrences": 119,
+        "distinct_exact_links": 115,
+        "repeated_within_record": 0,
+        "links_shared_by_multiple_ids": 3,
+        "distinct_http_authorities": 56,
+        "scheme_counts": {
+          "http": 31,
+          "https": 88,
+          "other": 0
+        }
+      }
+    },
+    {
+      "version": "3.28.0",
+      "commit": "c4a7237ec8f4654e867546f9f409749300f1bf4c",
+      "kind": "license",
+      "path": "json/licenses.json",
+      "blob": "4b7c3d5537191f08dc9771cb0ec5f59fe9c3f9ff",
+      "sha256": "f728c534d8bd1044fc515a2ddb2292be99559021d830bfa3281be0bcd36302ee",
+      "result": {
+        "records": 727,
+        "records_empty_links": 3,
+        "link_occurrences": 972,
+        "distinct_exact_links": 880,
+        "repeated_within_record": 0,
+        "links_shared_by_multiple_ids": 43,
+        "distinct_http_authorities": 248,
+        "scheme_counts": {
+          "http": 205,
+          "https": 766,
+          "other": 1
+        }
+      }
+    },
+    {
+      "version": "3.28.0",
+      "commit": "c4a7237ec8f4654e867546f9f409749300f1bf4c",
+      "kind": "exception",
+      "path": "json/exceptions.json",
+      "blob": "9d361aeb406b9a2f490b99806aebdcbc3f3d84be",
+      "sha256": "bd145bb558f44432fcd6f0d7e956ed0124dff72af7641a7cfcb1b557dc390a5b",
+      "result": {
+        "records": 84,
+        "records_empty_links": 1,
+        "link_occurrences": 126,
+        "distinct_exact_links": 122,
+        "repeated_within_record": 0,
+        "links_shared_by_multiple_ids": 3,
+        "distinct_http_authorities": 56,
+        "scheme_counts": {
+          "http": 31,
+          "https": 95,
+          "other": 0
+        }
+      }
+    },
+    {
+      "version": "3.29.0",
+      "commit": "31ba1a50e5397e00a304dbadc76531740e89ee48",
+      "kind": "license",
+      "path": "json/licenses.json",
+      "blob": "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+      "sha256": "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+      "result": {
+        "records": 740,
+        "records_empty_links": 3,
+        "link_occurrences": 997,
+        "distinct_exact_links": 910,
+        "repeated_within_record": 0,
+        "links_shared_by_multiple_ids": 42,
+        "distinct_http_authorities": 255,
+        "scheme_counts": {
+          "http": 204,
+          "https": 792,
+          "other": 1
+        }
+      }
+    },
+    {
+      "version": "3.29.0",
+      "commit": "31ba1a50e5397e00a304dbadc76531740e89ee48",
+      "kind": "exception",
+      "path": "json/exceptions.json",
+      "blob": "ff15183baf7105f9b5747539950018bec7e43ada",
+      "sha256": "59ee7c150de521d635cbf9367b8cf543b8da6781ea3ac1c073d305524f84ada2",
+      "result": {
+        "records": 86,
+        "records_empty_links": 1,
+        "link_occurrences": 128,
+        "distinct_exact_links": 124,
+        "repeated_within_record": 0,
+        "links_shared_by_multiple_ids": 3,
+        "distinct_http_authorities": 57,
+        "scheme_counts": {
+          "http": 31,
+          "https": 97,
+          "other": 0
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "kind": "license",
+      "from": "3.27.0",
+      "to": "3.28.0",
+      "common": 699,
+      "changed_order_sensitive": 7,
+      "changed_membership": 7,
+      "order_or_multiplicity_only": 0,
+      "added_exact_links_on_common_ids": 8,
+      "removed_exact_links_on_common_ids": 0
+    },
+    {
+      "kind": "license",
+      "from": "3.28.0",
+      "to": "3.29.0",
+      "common": 727,
+      "changed_order_sensitive": 118,
+      "changed_membership": 118,
+      "order_or_multiplicity_only": 0,
+      "added_exact_links_on_common_ids": 122,
+      "removed_exact_links_on_common_ids": 116
+    },
+    {
+      "kind": "exception",
+      "from": "3.27.0",
+      "to": "3.28.0",
+      "common": 79,
+      "changed_order_sensitive": 2,
+      "changed_membership": 2,
+      "order_or_multiplicity_only": 0,
+      "added_exact_links_on_common_ids": 2,
+      "removed_exact_links_on_common_ids": 0
+    },
+    {
+      "kind": "exception",
+      "from": "3.28.0",
+      "to": "3.29.0",
+      "common": 84,
+      "changed_order_sensitive": 1,
+      "changed_membership": 1,
+      "order_or_multiplicity_only": 0,
+      "added_exact_links_on_common_ids": 1,
+      "removed_exact_links_on_common_ids": 1
+    }
+  ],
+  "limits": "No link liveness, legal status, source equivalence, new input contract or persistent corpus asserted."
+}

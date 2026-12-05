@@ -151,3 +151,7 @@ See the dated analyses and [verification index](verification.md) for exact input
 [Materials](native/materials/2026-12-05.json) · [Analysis](native/analysis/2026-12-05.md) · [Cases](native/cases/2026-12-05.md). Eight new source-attributed records on RDF graph/dataset identity, canonicalization and PROV ordering; native lifecycle tests and synthetic counterexamples remain distinct from actual RDF processing.
 
 中文：本轮新增八条逻辑素材及身份边界案例，保留原生契约与历史记录
+
+## 2026-12-05 · Area 02 reference continuity
+
+[Receipt](adapter/materials/2026-12-05.json) · [Analysis](adapter/analysis/2026-12-05.md) · [Cases](adapter/cases/2026-12-05.md). Six pinned SPDX inputs re-read and hash-matched; link ownership, array versus set differences and scheme distributions independently calculated. Offline replay and tests do not expand the two-CSV adapter contract.
