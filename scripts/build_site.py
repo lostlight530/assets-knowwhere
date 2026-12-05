@@ -107,6 +107,8 @@ def content(page,zh,data,sources):
     }
     if page in dated_research:
         body += dated_research[page][zh]
+    if page == 'knowhere':
+        body += t("<section class=\"section\"><h2>December 5 upstream reconciliation</h2><p>Readback confirms #607 and #610 merged, #608 closed without merge; distinguish scanning evidence, native wait cancellation and settlement. <a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/integration/2026-12-05.md\">Integration research</a> · <a href=\"https://github.com/Ontos-AI/knowhere/pull/610\">Upstream test change</a>. Live service acceptance not executed.</p></section>", "<section class=\"section\"><h2>12 月 5 日上游状态对账</h2><p>#607 与 #610 已合并，#608 关闭未合并；区分扫描证据、原生等待取消与结算；<a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/integration/2026-12-05.md\">集成研究</a> · <a href=\"https://github.com/Ontos-AI/knowhere/pull/610\">上游测试变化</a>；未执行真实服务验收</p></section>")
     return f'<header class="page-title"><p class="eyebrow">assets-knowwhere / {t("Research & engineering","科研与工程")}</p><h1>{title}</h1><p>{lead}</p></header>'+body
 
 def build(output,base=None):

@@ -1,0 +1,267 @@
+{
+  "round": "2026-12-05",
+  "scope": "Read-only GitHub source delta and independent synthetic arithmetic; no live SDK",
+  "baseline": "78dd49a32e56b4fe2ee653ddafa792299a415c18",
+  "head": "7d1948db2cd8427c33fe9a29ca089fa60785b8e1",
+  "comparison": {
+    "ahead_by": 5,
+    "total_commits": 5,
+    "changed_paths": [
+      {
+        "filename": "apps/api/tests/contract/test_indexing_execution_contract.py",
+        "status": "modified",
+        "additions": 15,
+        "deletions": 6,
+        "changes": 21,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/app/services/document_agent/bootstrap/aggregate_stats.py",
+        "status": "modified",
+        "additions": 7,
+        "deletions": 2,
+        "changes": 9,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/app/services/document_agent/coarse_profile/classifier.py",
+        "status": "modified",
+        "additions": 4,
+        "deletions": 5,
+        "changes": 9,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/app/services/document_agent/coarse_profile/prompts.py",
+        "status": "modified",
+        "additions": 14,
+        "deletions": 2,
+        "changes": 16,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/app/services/document_agent/manifest.py",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "changes": 2,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/app/services/document_agent/tools/classify_page_kinds.py",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "changes": 2,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/app/services/document_agent/tools/probe_page_features.py",
+        "status": "modified",
+        "additions": 43,
+        "deletions": 34,
+        "changes": 77,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/app/services/page_memory/page_plan.py",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "changes": 2,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/app/services/page_memory/scope_enrichment_service.py",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "changes": 2,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/tests/contract/test_doc_profile_anatomy_contract.py",
+        "status": "modified",
+        "additions": 14,
+        "deletions": 14,
+        "changes": 28,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/tests/contract/test_page_memory_scope_enrichment_task_contract.py",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "changes": 2,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/tests/contract/test_profile_skeleton_anchor_wiring_contract.py",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 2,
+        "changes": 4,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/tests/contract/test_toc_graft_contract.py",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "changes": 2,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/tests/unit/test_probe_dense_visual_assets.py",
+        "status": "modified",
+        "additions": 4,
+        "deletions": 2,
+        "changes": 6,
+        "previous_filename": null
+      },
+      {
+        "filename": "apps/worker/tests/unit/test_probe_visible_text.py",
+        "status": "modified",
+        "additions": 23,
+        "deletions": 0,
+        "changes": 23,
+        "previous_filename": null
+      }
+    ]
+  },
+  "pull_requests": [
+    {
+      "number": 607,
+      "state": "closed",
+      "merged": true,
+      "head": "8b6e14739597a83d7cff2984612be96d93f13a98",
+      "merge": "2554ce25ea00605463d0e21803107dbc24a940f4",
+      "merged_at": "2026-12-04T12:37:56Z",
+      "url": "https://github.com/Ontos-AI/knowhere/pull/607"
+    },
+    {
+      "number": 608,
+      "state": "closed",
+      "merged": false,
+      "head": "4d33ef3b5baef601e294b4ca95997a64e856b190",
+      "merge": null,
+      "merged_at": null,
+      "url": "https://github.com/Ontos-AI/knowhere/pull/608"
+    },
+    {
+      "number": 610,
+      "state": "closed",
+      "merged": true,
+      "head": "749da16707f2865e017c887ddf5400da09ffd998",
+      "merge": "7d1948db2cd8427c33fe9a29ca089fa60785b8e1",
+      "merged_at": "2026-12-04T13:26:12Z",
+      "url": "https://github.com/Ontos-AI/knowhere/pull/610"
+    }
+  ],
+  "source_ci": [
+    {
+      "pr": 607,
+      "head": "8b6e14739597a83d7cff2984612be96d93f13a98",
+      "run_id": 47333376271,
+      "conclusion": "success"
+    },
+    {
+      "pr": 610,
+      "head": "749da16707f2865e017c887ddf5400da09ffd998",
+      "run_id": 47338318312,
+      "conclusion": "success"
+    }
+  ],
+  "candidate_608_history": "Closed without merge; not the same timing oracle as final #607.",
+  "python_sdk_head": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+  "synthetic_timing_calculation": {
+    "status": "LOCAL_VERIFIED (JavaScript arithmetic; simulated event values)",
+    "fixtures": [
+      {
+        "id": "old-budget-prewait-exhaustion",
+        "budget": 0.08,
+        "prewait": 0.12,
+        "wait": 0,
+        "returned": 0.25,
+        "terminal": "failed",
+        "calls": 0,
+        "fake_wait": 1.6,
+        "final_source_oracle": false,
+        "diagnostic_deadline_overrun": null
+      },
+      {
+        "id": "new-budget-slow-start",
+        "budget": 1,
+        "prewait": 0.12,
+        "wait": 0.88,
+        "returned": 1.65,
+        "terminal": "failed",
+        "calls": 1,
+        "fake_wait": 20,
+        "final_source_oracle": true,
+        "diagnostic_deadline_overrun": 0
+      },
+      {
+        "id": "new-budget-fast-start",
+        "budget": 1,
+        "prewait": 0.04,
+        "wait": 0.96,
+        "returned": 1.13,
+        "terminal": "failed",
+        "calls": 1,
+        "fake_wait": 20,
+        "final_source_oracle": true,
+        "diagnostic_deadline_overrun": 0
+      },
+      {
+        "id": "long-wait-not-cancelled",
+        "budget": 1,
+        "prewait": 0.04,
+        "wait": 20,
+        "returned": 20.2,
+        "terminal": "failed",
+        "calls": 1,
+        "fake_wait": 20,
+        "final_source_oracle": false,
+        "diagnostic_deadline_overrun": 19.04
+      },
+      {
+        "id": "settlement-incomplete",
+        "budget": 1,
+        "prewait": 0.1,
+        "wait": 0.9,
+        "returned": 3.2,
+        "terminal": "pending",
+        "calls": 1,
+        "fake_wait": 20,
+        "final_source_oracle": false,
+        "diagnostic_deadline_overrun": 0
+      },
+      {
+        "id": "unexpected-replay",
+        "budget": 1,
+        "prewait": 0.1,
+        "wait": 0.9,
+        "returned": 1.2,
+        "terminal": "failed",
+        "calls": 2,
+        "fake_wait": 20,
+        "final_source_oracle": false,
+        "diagnostic_deadline_overrun": null
+      },
+      {
+        "id": "near-end-weak-oracle",
+        "budget": 1,
+        "prewait": 0.04,
+        "wait": 19.9,
+        "returned": 20.2,
+        "terminal": "failed",
+        "calls": 1,
+        "fake_wait": 20,
+        "final_source_oracle": true,
+        "diagnostic_deadline_overrun": 18.94
+      }
+    ]
+  },
+  "live_service": "NOT_EXECUTED"
+}

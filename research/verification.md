@@ -271,3 +271,7 @@ The five research increments are independently attributed. Source material, gene
 ## 2026-12-05 · Area 02 evidence
 
 [Receipt](adapter/materials/2026-12-05.json) records six source identities and actual standalone calculations; [replay](adapter/replay_links_20261205.py) and [cases](adapter/cases/2026-12-05.md) support reproduction. No link-liveness or legal conclusion; no persistent dataset.
+
+## 2026-12-05 · Area 03 evidence
+
+[Source and synthetic timing receipt](integration/2026-12-05-evidence.json) · [Integration analysis](integration/2026-12-05.md) · [Local mock test definitions](../tests/test_integration_20261205.py). Upstream source/CI readback, arithmetic fixture execution and local CI are distinct; no live SDK or service acceptance.

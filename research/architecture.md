@@ -155,3 +155,7 @@ See the dated analyses and [verification index](verification.md) for exact input
 ## 2026-12-05 · Area 02 reference continuity
 
 [Receipt](adapter/materials/2026-12-05.json) · [Analysis](adapter/analysis/2026-12-05.md) · [Cases](adapter/cases/2026-12-05.md). Six pinned SPDX inputs re-read and hash-matched; link ownership, array versus set differences and scheme distributions independently calculated. Offline replay and tests do not expand the two-CSV adapter contract.
+
+## 2026-12-05 · Area 03 source reconciliation
+
+[Integration study](integration/2026-12-05.md) · [Evidence](integration/2026-12-05-evidence.json). Reconcile upstream merged #607/#610 and closed-unmerged #608; distinguish early-exit test oracle from deadline diagnostics and preserve prior PDF experiment. Local mock acceptance only.
