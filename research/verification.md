@@ -267,3 +267,7 @@ The five research increments are independently attributed. Source material, gene
 ## 2026-12-05 · Area 01 evidence
 
 [Identity study](native/analysis/2026-12-05.md) · [Cases](native/cases/2026-12-05.md) · [Test definitions](../tests/test_native_identity_20261205.py). SOURCE_CHECKED for W3C guidance; synthetic regression definitions are executable in CI, not a claim of RDF canonicalization or live acceptance.
+
+## 2026-12-05 · Area 02 evidence
+
+[Receipt](adapter/materials/2026-12-05.json) records six source identities and actual standalone calculations; [replay](adapter/replay_links_20261205.py) and [cases](adapter/cases/2026-12-05.md) support reproduction. No link-liveness or legal conclusion; no persistent dataset.
