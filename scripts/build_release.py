@@ -14,6 +14,10 @@ PACKAGE_FILES = tuple('knowledge_assets/' + n for n in (
     '__init__.py', '__main__.py', 'assets.py', 'asset_cli.py',
     'composition.py', 'sdk.py', 'records.py', 'bridge.py', 'atlas_cli.py'))
 SOURCE_FILES = PACKAGE_FILES + (
+    'research/native/materials/2026-12-05.json',
+    'research/native/analysis/2026-12-05.md',
+    'research/native/cases/2026-12-05.md',
+    'tests/test_native_identity_20261205.py',
     'research/native/materials/2026-12-04.json',
     'research/native/analysis/2026-12-04.md',
     'research/native/cases/2026-12-04.md',

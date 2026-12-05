@@ -1,0 +1,50 @@
+[
+  {
+    "asset_id": "rdf-graph-set",
+    "title": "Graph set semantics",
+    "text": "Graph set semantics: Identical RDF triples are a single graph member. A serialization line count is not a triple count; count distinct parsed triples, then retain source serialization separately.",
+    "source": "https://www.w3.org/TR/rdf11-concepts/"
+  },
+  {
+    "asset_id": "rdf-blank-node-scope",
+    "title": "Blank node scope",
+    "text": "Blank node scope: Blank node labels are local to a concrete syntax or store. Never join labels from independent documents as global identifiers; allocate explicit scope before merging.",
+    "source": "https://www.w3.org/TR/rdf11-concepts/"
+  },
+  {
+    "asset_id": "rdf-literal-term",
+    "title": "Literal term identity",
+    "text": "Literal term identity: Lexical form, datatype and language distinguish RDF literals. Value equivalence does not imply term identity; preserve original lexical form before numeric conversion.",
+    "source": "https://www.w3.org/TR/rdf11-concepts/"
+  },
+  {
+    "asset_id": "rdf-dataset-boundary",
+    "title": "Dataset graph boundary",
+    "text": "Dataset graph boundary: A dataset separates a default graph from named graphs. Preserve graph membership during projection; a union is a new derived view, not an equivalent dataset.",
+    "source": "https://www.w3.org/TR/rdf11-concepts/"
+  },
+  {
+    "asset_id": "rdf-canonical-dataset",
+    "title": "Canonical dataset representation",
+    "text": "Canonical dataset representation: RDFC-1.0 gives canonical blank-node identifiers for supported RDF datasets. A raw byte digest and a canonical dataset digest answer different questions; record algorithm and scope.",
+    "source": "https://www.w3.org/TR/rdf-canon/"
+  },
+  {
+    "asset_id": "rdf-canonical-limit",
+    "title": "Canonicalization limit",
+    "text": "Canonicalization limit: Canonicalization supports isomorphism-oriented comparison; it does not establish source authority, factual truth or entailment equivalence. Bound resource use and preserve failure.",
+    "source": "https://www.w3.org/TR/rdf-canon/"
+  },
+  {
+    "asset_id": "prov-version-specialization",
+    "title": "Version specialization",
+    "text": "Version specialization: A version-specific entity can specialize a more general entity; preserve revision identity rather than treating all versions as interchangeable. Invalidation concerns the identified entity.",
+    "source": "https://www.w3.org/TR/prov-constraints/"
+  },
+  {
+    "asset_id": "prov-event-order",
+    "title": "Provenance event ordering",
+    "text": "Provenance event ordering: Generation, usage and invalidation have ordering constraints; provenance records may be incomplete. Missing timestamps are not proof of a valid execution order.",
+    "source": "https://www.w3.org/TR/prov-constraints/"
+  }
+]

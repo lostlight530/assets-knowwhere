@@ -145,3 +145,9 @@ Baseline: PR #25, 86234b1. Same-day research was deepened without adding duplica
 | 05 | Three documented evidence interfaces, UC13–UC16 and 20 executed synthetic assertions | Source offsets, geometry, original page mapping and evidence custody |
 
 See the dated analyses and [verification index](verification.md) for exact input, scope and counterexamples. The new results do not replace earlier historical receipts.
+
+## 2026-12-05 · Area 01 identity study
+
+[Materials](native/materials/2026-12-05.json) · [Analysis](native/analysis/2026-12-05.md) · [Cases](native/cases/2026-12-05.md). Eight new source-attributed records on RDF graph/dataset identity, canonicalization and PROV ordering; native lifecycle tests and synthetic counterexamples remain distinct from actual RDF processing.
+
+中文：本轮新增八条逻辑素材及身份边界案例，保留原生契约与历史记录
