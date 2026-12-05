@@ -1,14 +1,12 @@
 # Agent guidance
 
-Start with the [repository overview](README.md); for read-only research follow the relevant area links. For changes read [architecture](research/architecture.md), [maintenance](contracts/maintenance.md) and the applicable contract.
+Start with [research](research/README.md) and the relevant area contract. For changes follow [maintenance](contracts/maintenance.md)
 
-- Preserve independent native knowledge production, input-driven data adaptation, optional Knowhere integration, Knowhere-focused GEO and independent product/industry/competitive intelligence
-- Work with explicit inputs and scoped permissions; protect credentials and private data
-- Lead with research findings, technical judgment and reusable insight; state shared evidence scope once, retaining specific qualifications only where they change the conclusion
-- Use accurate source identities and distinguish source review, mock verification, local execution and live acceptance
-- Maintain the authoritative source, regenerate public artifacts, and run the applicable verification checks
-- Keep the source tree free of intermediate packages, working databases and private observation evidence
+- Lead with findings, evidence, technical judgment and reusable applications
+- Areas 01–03 retain autonomous governance; 04–05 pursue Knowhere's external product value through independent inquiry
+- Choose sources, questions, methods and alternatives freely within the requested scope; challenge conclusions and record counterevidence
+- Preserve source identity, research results and actual execution scope; distinguish evidence, inference and design
+- Use explicit inputs and authorization for external operations; protect credentials and private data
+- Maintain authoritative sources, regenerate outputs and run applicable checks
 
-- Areas 01–03 retain autonomous governance. Areas 04–05 pursue Knowhere's external product value: [GEO](geo/contract.md) and [product intelligence](research/intelligence/README.md). Agents may choose relevant public sources, questions, competitors and methods, challenge conclusions, propose independent UX/DX/AX and strategy, and identify non-fit. Separate evidence, inference and design from actual experience; research freedom does not expand execution or publication authority.
-
-中文：01—03 自主治理，04—05 关注对方产品价值；按需阅读、开放独立研究及体验设计，允许反证和不适用结论；真实来源、执行授权、生成物一致性及私有数据边界不变
+中文：以科研发现与实际价值为中心，五区独立发展，按需阅读契约；维护真实证据、执行授权及生成物一致性

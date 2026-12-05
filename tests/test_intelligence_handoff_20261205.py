@@ -6,7 +6,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location(
-    "handoff_replay", ROOT / "research/intelligence/replay_handoff_20261205.py"
+    "handoff_replay", ROOT / "research/05-audience-competitive-intelligence/experiments/replay_handoff_20261205.py"
 )
 REPLAY = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(REPLAY)

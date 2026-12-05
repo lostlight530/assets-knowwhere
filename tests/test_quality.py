@@ -43,8 +43,48 @@ class QualityTests(unittest.TestCase):
         self.assertIn('intelligence', PAGES)
         for prefix in ('', 'zh/'):
             self.assertIn('intelligence.html', (site / prefix / 'index.html').read_text(encoding='utf-8'))
-            self.assertIn('research/intelligence/README.md', (site / prefix / 'intelligence.html').read_text(encoding='utf-8'))
+            self.assertIn('research/05-audience-competitive-intelligence/README.md', (site / prefix / 'intelligence.html').read_text(encoding='utf-8'))
         for f in site.rglob('*.html'):
             p=Parser();p.feed(f.read_text());self.assertEqual((p.main,p.h1,p.current),(1,1,1))
             for l in p.links:
                 if not l.startswith(('https:','#')):self.assertTrue((f.parent/l).is_file(),l)
+
+    def test_repository_layout_and_current_references(self):
+        import re
+        from urllib.parse import unquote, urlsplit
+        root = Path(__file__).resolve().parents[1]
+        research = root / 'research'
+        expected = {
+            '01-native-knowledge', '02-data-adaptation', '03-knowhere-integration',
+            '04-generative-engine-optimization', '05-audience-competitive-intelligence'
+        }
+        self.assertEqual({p.name for p in research.iterdir() if p.is_dir() and not p.name.startswith('__')}, expected)
+        for name in expected:
+            self.assertTrue((research / name / 'README.md').is_file())
+            self.assertTrue((research / name / 'contract.md').is_file())
+        self.assertFalse((root / 'geo').exists())
+        self.assertEqual({p.name for p in (root / 'contracts').glob('*.md')}, {'maintenance.md'})
+        prefix = 'https://github.com/lostlight530/assets-knowwhere/'
+        missing = []
+        for p in root.rglob('*.md'):
+            if any(x.startswith('.') for x in p.relative_to(root).parts):
+                continue
+            for url in re.findall(r'\]\(([^)\n]+)\)', p.read_text(encoding='utf-8')):
+                if url.startswith(prefix + 'blob/main/') or url.startswith(prefix + 'tree/main/'):
+                    target = root / unquote(urlsplit(url).path.split('/main/', 1)[1])
+                elif url.startswith(('http:', 'https:', 'mailto:', '#')):
+                    continue
+                else:
+                    path = unquote(urlsplit(url).path)
+                    if not path:
+                        continue
+                    target = (p.parent / path).resolve()
+                if not target.exists():
+                    if not (root / 'evidence').exists() and (root / 'evidence') in target.parents:
+                        continue  # Historical receipts are excluded from the source distribution.
+                    missing.append((str(p.relative_to(root)), url))
+        for p in (root / 'docs').rglob('*.html'):
+            for path in re.findall(r'https://github\.com/lostlight530/assets-knowwhere/(?:blob|tree)/main/([^"<>#\s]+)', p.read_text(encoding='utf-8')):
+                if not (root / unquote(path)).exists():
+                    missing.append((str(p.relative_to(root)), path))
+        self.assertEqual(missing, [])
