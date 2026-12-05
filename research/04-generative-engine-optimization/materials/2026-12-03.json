@@ -1,0 +1,45 @@
+{
+  "round": "2026-12-03",
+  "archived_on": "2026-12-05",
+  "archive_kind": "retrospective structured extraction; original review dates retained",
+  "origin": {
+    "ref": "137e7e4aec1f654a1f6ee44d3419f845decf7c26",
+    "path": "research/04-generative-engine-optimization/analysis/2026-12-03.md",
+    "blob": "965281120ff830adf5f438bb76756e44191730bf",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/137e7e4aec1f654a1f6ee44d3419f845decf7c26/research/04-generative-engine-optimization/analysis/2026-12-03.md"
+  },
+  "practice_snapshot": {
+    "ref": "f3a59b7bea3c2f189556c2e852dd85a34aeee95f",
+    "path": "geo/practices.json",
+    "blob": "ef5c75b35da8dc311824352e041055b107296881",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/f3a59b7bea3c2f189556c2e852dd85a34aeee95f/geo/practices.json",
+    "source_ids": [
+      "google-ai",
+      "google-languages",
+      "bing-guidance",
+      "bing-measurement",
+      "openai-crawlers",
+      "geo-survey",
+      "google-ai-conversation",
+      "google-ai-insights",
+      "google-gen-ai-controls",
+      "google-ai-features-review",
+      "google-generated-content-review"
+    ]
+  },
+  "topic": "Access, grounding, training and content quality",
+  "new_source_ids": [
+    "google-gen-ai-controls",
+    "google-ai-features-review",
+    "google-generated-content-review"
+  ],
+  "facts": [
+    "Search generative grounding control, Google-Extended, indexing and preview controls have distinct purposes.",
+    "Google control guidance reviewed December 3, updated November 24 UTC.",
+    "Origin policy template at a project subpath is not the origin's effective policy.",
+    "Announced early-2027 training preference signal is future plan, not verified support."
+  ],
+  "real_geo": "NOT_EXECUTED",
+  "property_analytics": "NOT_EXECUTED",
+  "growth": "NOT_MEASURED"
+}

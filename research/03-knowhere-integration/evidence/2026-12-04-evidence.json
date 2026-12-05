@@ -1,0 +1,424 @@
+{
+  "round": "2026-12-04",
+  "archived_on": "2026-12-05",
+  "archive_kind": "retrospective extraction from existing dated research; not new historical execution",
+  "origin": {
+    "ref": "137e7e4aec1f654a1f6ee44d3419f845decf7c26",
+    "path": "research/03-knowhere-integration/analysis/2026-12-04.md",
+    "blob": "71203c58ecde66e7a69b85a2cf4429a58f281102",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/137e7e4aec1f654a1f6ee44d3419f845decf7c26/research/03-knowhere-integration/analysis/2026-12-04.md"
+  },
+  "reviewed_on": "2026-12-04",
+  "baseline": "8fccc9d363e5511769c4b9d110c9920dccadf69f",
+  "head": "78dd49a32e56b4fe2ee653ddafa792299a415c18",
+  "comparison": {
+    "commits": 8,
+    "changed_paths": 23,
+    "intermediate_head": "361ea068903a29ab90599b048b2ed693b692c1bc",
+    "intermediate_commits": 5,
+    "intermediate_changed_paths": 14,
+    "url": "https://github.com/Ontos-AI/knowhere/compare/8fccc9d363e5511769c4b9d110c9920dccadf69f...78dd49a32e56b4fe2ee653ddafa792299a415c18"
+  },
+  "findings": [
+    "Conditional page screening: slides or no native text; existing TOC can short circuit.",
+    "Child process timing and job context, Redis ownership versus durable callback, cgroup CPU counters, event-loop stalls and stage coverage are distinct evidence.",
+    "Candidate #607 changes visible/invisible text, image coverage and page labels; candidate #608 timing oracle separates cancellation and settlement."
+  ],
+  "candidates": [
+    {
+      "pr": 607,
+      "head": "e9b3e63af5a8c31b9708476cad274732684edbf3",
+      "state_at_review": "candidate",
+      "ci": {
+        "run": 47304933324,
+        "conclusion": "failure",
+        "test_log": {
+          "passed": 1038,
+          "skipped": 77,
+          "failed": 1
+        },
+        "failed_elapsed_seconds": 0.809103702,
+        "old_assertion_seconds": 0.4
+      },
+      "author_reports": {
+        "passed": 1066,
+        "skipped": 3,
+        "failed": 1
+      }
+    },
+    {
+      "pr": 608,
+      "head": "4d33ef3b5baef601e294b4ca95997a64e856b190",
+      "state_at_review": "candidate",
+      "ci": {
+        "run": 47320300395,
+        "conclusion": "success"
+      },
+      "author_reports": {
+        "fresh_processes_passed": 20,
+        "fresh_processes_total": 20,
+        "whole_file_passed": 17,
+        "whole_file_total": 18
+      }
+    }
+  ],
+  "pdf_experiment": {
+    "executed_on": "2026-12-04",
+    "status": "LOCAL_VERIFIED (historical synthetic PDF measurement)",
+    "python": "3.13",
+    "pymupdf": "1.26.7",
+    "page_size": [
+      100,
+      100
+    ],
+    "image_size": [
+      10,
+      10
+    ],
+    "columns": [
+      "case",
+      "image_info_rows",
+      "image_resource_rows",
+      "distinct_clipped_boxes",
+      "capped_sum",
+      "union",
+      "visible_chars",
+      "invisible_chars"
+    ],
+    "rows": [
+      [
+        "empty",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "full",
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "half",
+        1,
+        1,
+        1,
+        0.5,
+        0.5,
+        0,
+        0
+      ],
+      [
+        "overlap",
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "partial-overlap",
+        2,
+        2,
+        2,
+        0.5,
+        0.4375,
+        0,
+        0
+      ],
+      [
+        "same-placement",
+        2,
+        2,
+        1,
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      [
+        "disjoint",
+        2,
+        2,
+        2,
+        0.5,
+        0.5,
+        0,
+        0
+      ],
+      [
+        "clipped",
+        1,
+        1,
+        1,
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      [
+        "digital-large-image",
+        1,
+        1,
+        1,
+        1,
+        1,
+        7,
+        0
+      ],
+      [
+        "invisible-layer",
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        7
+      ],
+      [
+        "text-only",
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0
+      ]
+    ],
+    "method": "Reload synthetic PDF; get_image_info/get_images/get_texttrace; intersect bboxes with page, deduplicate, sum/cap vs grid union; type=3 text trace counted separately.",
+    "replay_inputs": {
+      "full": [
+        [
+          0,
+          0,
+          100,
+          100
+        ]
+      ],
+      "half": [
+        [
+          0,
+          0,
+          50,
+          100
+        ]
+      ],
+      "overlap": [
+        [
+          0,
+          0,
+          75,
+          100
+        ],
+        [
+          25,
+          0,
+          100,
+          100
+        ]
+      ],
+      "partial-overlap": [
+        [
+          0,
+          0,
+          50,
+          50
+        ],
+        [
+          25,
+          25,
+          75,
+          75
+        ]
+      ],
+      "same-placement": [
+        [
+          0,
+          0,
+          50,
+          50
+        ],
+        [
+          0,
+          0,
+          50,
+          50
+        ]
+      ],
+      "disjoint": [
+        [
+          0,
+          0,
+          25,
+          100
+        ],
+        [
+          75,
+          0,
+          100,
+          100
+        ]
+      ],
+      "clipped": [
+        [
+          -25,
+          0,
+          25,
+          100
+        ]
+      ]
+    },
+    "limits": "Original PDF bytes were not retained; measured table and construction recipe retained. December 5 independent reconstruction is separately recorded below.",
+    "reconstruction": {
+      "executed_on": "2026-12-05",
+      "status": "LOCAL_VERIFIED",
+      "python": "3.13.5",
+      "pymupdf": "1.26.7",
+      "script": "research/03-knowhere-integration/experiments/replay_pdf_geometry_20261204.py",
+      "script_sha256": "f53a7c1b94e648b06cced10f7d2e143fc4f0cb4d6f6ccfd5a105037fc6c4b269",
+      "matched": 11,
+      "total": 11,
+      "matching_metrics_per_row": 7,
+      "rows": [
+        [
+          "empty",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "full",
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "half",
+          1,
+          1,
+          1,
+          0.5,
+          0.5,
+          0,
+          0
+        ],
+        [
+          "overlap",
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          "partial-overlap",
+          2,
+          2,
+          2,
+          0.5,
+          0.4375,
+          0,
+          0
+        ],
+        [
+          "same-placement",
+          2,
+          2,
+          1,
+          0.25,
+          0.25,
+          0,
+          0
+        ],
+        [
+          "disjoint",
+          2,
+          2,
+          2,
+          0.5,
+          0.5,
+          0,
+          0
+        ],
+        [
+          "clipped",
+          1,
+          1,
+          1,
+          0.25,
+          0.25,
+          0,
+          0
+        ],
+        [
+          "digital-large-image",
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          0
+        ],
+        [
+          "invisible-layer",
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          7
+        ],
+        [
+          "text-only",
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0
+        ]
+      ],
+      "scope": "New in-memory synthetic PDF reconstructed from archived placement recipe; each of eleven result rows matches historical table; not original PDF byte identity or upstream implementation replay. Optional dependency, outside standard-library CI."
+    }
+  },
+  "historical_prs": [
+    {
+      "number": 24,
+      "merge_commit": "a1c0f00e74855e9f5fb2f872ef6737a3a2a429f2",
+      "url": "https://github.com/lostlight530/assets-knowwhere/pull/24"
+    },
+    {
+      "number": 26,
+      "merge_commit": "776eca6b637d823894f8042c71ac83cb51747386",
+      "url": "https://github.com/lostlight530/assets-knowwhere/pull/26"
+    }
+  ],
+  "status": "SOURCE_CHECKED + historical LOCAL_VERIFIED + upstream CI readback",
+  "later_reconciliation": "2026-12-05-evidence.json; #608 closed unmerged, #607/#610 merged; historical candidate oracle is not final.",
+  "live_service": "NOT_EXECUTED"
+}

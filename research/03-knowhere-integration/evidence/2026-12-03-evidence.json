@@ -1,0 +1,84 @@
+{
+  "round": "2026-12-03",
+  "archived_on": "2026-12-05",
+  "archive_kind": "retrospective extraction from existing dated research; not new historical execution",
+  "origin": {
+    "ref": "137e7e4aec1f654a1f6ee44d3419f845decf7c26",
+    "path": "research/03-knowhere-integration/analysis/2026-12-03.md",
+    "blob": "15cd7f9b8f5b66879f13f0ad44d0f2126423cea2",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/137e7e4aec1f654a1f6ee44d3419f845decf7c26/research/03-knowhere-integration/analysis/2026-12-03.md"
+  },
+  "reviewed_on": "2026-12-03",
+  "sources": [
+    {
+      "repo": "Ontos-AI/knowhere",
+      "commit": "8fccc9d363e5511769c4b9d110c9920dccadf69f",
+      "path": "docs/retrieval-document-scope.md",
+      "blob": "36775430c05cecc659f387f5924642f39a0de567",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/8fccc9d363e5511769c4b9d110c9920dccadf69f/docs/retrieval-document-scope.md"
+    },
+    {
+      "repo": "Ontos-AI/knowhere-python-sdk",
+      "commit": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+      "path": "src/knowhere/resources/retrieval.py",
+      "blob": "2ce427ed4448fe6805bb89d8d0004ff604f6bdd2",
+      "url": "https://github.com/Ontos-AI/knowhere-python-sdk/blob/5cd047c544972e3ed73bf00fe49cdf474f2a8c0f/src/knowhere/resources/retrieval.py",
+      "sync_lines": [
+        20,
+        82
+      ],
+      "async_lines": [
+        87,
+        149
+      ]
+    }
+  ],
+  "scope_cases": [
+    {
+      "input": "None",
+      "serialized": "omitted",
+      "documented_meaning": "otherwise eligible accessible namespace documents"
+    },
+    {
+      "input": [],
+      "serialized": [],
+      "documented_meaning": "no eligible documents"
+    },
+    {
+      "input": [
+        "D1"
+      ],
+      "serialized": [
+        "D1"
+      ],
+      "documented_meaning": "eligible explicitly selected documents"
+    },
+    {
+      "input": "exclusion supplied",
+      "documented_meaning": "exclusion overrides inclusion"
+    },
+    {
+      "input": "use_agentic=False",
+      "serialized": false,
+      "documented_meaning": "explicit false retained"
+    }
+  ],
+  "local_wrapper": "Requires nonempty explicit IDs, deduplicates, sends use_agentic=False; no implicit broadening.",
+  "side_effects": "Remote query may record activity, queue enrichment or consume quota.",
+  "status": "SOURCE_CHECKED",
+  "historical_prs": [
+    {
+      "number": 14,
+      "merge_commit": "dc7e539343b11bf8641bab4166fc6fba854cf895",
+      "url": "https://github.com/lostlight530/assets-knowwhere/pull/14"
+    },
+    {
+      "number": 19,
+      "merge_commit": "eed255476433aae62ad700d54a8f324ebf8103f3",
+      "url": "https://github.com/lostlight530/assets-knowwhere/pull/19"
+    }
+  ],
+  "upstream_tests": "NOT_EXECUTED",
+  "local_experiment": "NOT_EXECUTED",
+  "live_service": "NOT_EXECUTED"
+}

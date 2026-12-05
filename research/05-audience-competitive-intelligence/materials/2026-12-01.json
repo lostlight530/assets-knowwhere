@@ -1,0 +1,129 @@
+{
+  "round": "2026-12-01",
+  "recorded_on": "2026-12-05",
+  "reviewed_on": "2026-12-05",
+  "kind": "RETROSPECTIVE_NEW_RESEARCH",
+  "historical_cutoff": "2026-12-01T15:59:59Z (end of December 1 UTC+08)",
+  "area_established": "2026-12-02",
+  "sources": [
+    {
+      "repo": "Ontos-AI/knowhere",
+      "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+      "path": "README.md",
+      "blob": "2f4726d616e2c1c94951098154b7bba48ed50aa8",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/4cdf625cc0905cf6b1c17801db685a8e978fda1a/README.md",
+      "committed_at": "2026-11-29T14:35:05Z",
+      "type": "DOCUMENTED",
+      "finding": "Persistent navigable document memory; format-aware parsing, hierarchy, classic or agent retrieval, MCP tools and page-grounded citations. Internal benchmark assertions not independently measured."
+    },
+    {
+      "repo": "Ontos-AI/knowhere",
+      "commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+      "path": "docs/adr/0031-use-one-completion-notice-for-ingestion.md",
+      "blob": "c7827fdec0a6d056045632d92c1a94c26a8f5e88",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/4cdf625cc0905cf6b1c17801db685a8e978fda1a/docs/adr/0031-use-one-completion-notice-for-ingestion.md",
+      "committed_at": "2026-11-29T14:35:05Z",
+      "type": "DOCUMENTED",
+      "finding": "Initial parsed body and searchable index define completion; retrieval triggers unit enrichment, which may fail without invalidating ready baseline; initial package remains fixed."
+    },
+    {
+      "repo": "Ontos-AI/knowhere-node-sdk",
+      "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+      "path": "README.md",
+      "blob": "02ffcccb504cd8a604bdc5827238faee2b67f29b",
+      "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/README.md",
+      "committed_at": "2026-11-21T14:05:33Z",
+      "type": "DOCUMENTED",
+      "finding": "SDK exposes typed chunks and page assets; job result document ID is canonical after publication, planned ID is not sufficient."
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "commit": "f4ffbe063bd7521e636aec8df3dc7ed537ae46e5",
+      "path": "internal/service/nlp/retrieval.go",
+      "blob": "8069513cf9bd2db24fb9570540ad192aa74d30f6",
+      "url": "https://github.com/infiniflow/ragflow/blob/f4ffbe063bd7521e636aec8df3dc7ed537ae46e5/internal/service/nlp/retrieval.go",
+      "committed_at": "2026-12-01T14:40:28Z",
+      "type": "SOURCE_CHECKED",
+      "lines": [
+        66,
+        193
+      ],
+      "finding": "RetrievalRequest exposes document permissions flag, dense-only mode, rerank and KNN controls. Compare internal service layer, not end-to-end public product."
+    },
+    {
+      "repo": "Unstructured-IO/unstructured",
+      "commit": "ef797d631165af9a75cb95c3bc80b431fa5b600c",
+      "path": "unstructured/partition/auto.py",
+      "blob": "8cf52298d4277ac7b7880a6e7df4f4b63ff1e6a5",
+      "url": "https://github.com/Unstructured-IO/unstructured/blob/ef797d631165af9a75cb95c3bc80b431fa5b600c/unstructured/partition/auto.py",
+      "committed_at": "2026-11-30T22:29:24Z",
+      "type": "SOURCE_CHECKED",
+      "lines": [
+        28,
+        61
+      ],
+      "finding": "Automatic file type dispatch to format-specific partitioners; typed elements, explicit partition strategy and metadata inputs."
+    }
+  ],
+  "decision_cases": [
+    {
+      "id": "R01",
+      "task": "single file conversion",
+      "needs": [
+        "typed_elements"
+      ],
+      "candidate": "partition-first",
+      "reason": "No persistent corpus required"
+    },
+    {
+      "id": "R02",
+      "task": "retrieval tuning in an existing indexed corpus",
+      "needs": [
+        "retrieval_controls"
+      ],
+      "candidate": "retrieval-first",
+      "reason": "Compare scope and ranking knobs before replacing ingestion"
+    },
+    {
+      "id": "R03",
+      "task": "agent explores cross-document hierarchy",
+      "needs": [
+        "hierarchy",
+        "resolvable_evidence"
+      ],
+      "candidate": "document-memory-first",
+      "reason": "Persistent navigation is central"
+    },
+    {
+      "id": "R04",
+      "task": "baseline ready, enrichment pending",
+      "needs": [
+        "readable_baseline"
+      ],
+      "candidate": "baseline-acceptable",
+      "reason": "Separate readiness from later enhancement"
+    },
+    {
+      "id": "R05",
+      "task": "planned ID before terminal ingestion",
+      "needs": [
+        "published_document_id"
+      ],
+      "candidate": "wait-and-readback",
+      "reason": "Planned ID does not establish publication"
+    },
+    {
+      "id": "R06",
+      "task": "exact page citation unavailable",
+      "needs": [
+        "resolvable_evidence"
+      ],
+      "candidate": "reject-result-for-task",
+      "reason": "Answer text alone is insufficient"
+    }
+  ],
+  "case_status": "analytical designs, not executed vendor acceptance",
+  "market_prevalence": "UNKNOWN",
+  "live_product_execution": "NOT_EXECUTED",
+  "scope": "Selected source-layer comparison on five pinned files available before historical cutoff. No claim of original December 1 research."
+}

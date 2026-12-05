@@ -7,3 +7,13 @@ Independent technical studies of Knowhere interfaces, deployment, retrieval scop
 [SDK boundary](../../knowledge_assets/sdk.py) · [Composition](../../knowledge_assets/composition.py)
 
 [Shared evidence](../verification.md)
+
+## Dated source evidence
+
+- [2026-12-01 analysis](analysis/2026-12-01.md) · [Evidence](evidence/2026-12-01-evidence.json)
+- [2026-12-02 analysis](analysis/2026-12-02.md) · [Evidence](evidence/2026-12-02-evidence.json)
+- [2026-12-03 analysis](analysis/2026-12-03.md) · [Evidence](evidence/2026-12-03-evidence.json)
+- [2026-12-04 analysis](analysis/2026-12-04.md) · [Evidence](evidence/2026-12-04-evidence.json)
+- [2026-12-05 analysis](analysis/2026-12-05.md) · [Evidence](evidence/2026-12-05-evidence.json)
+
+[Optional PDF geometry replay](experiments/replay_pdf_geometry_20261204.py) · December 5 actual reconstruction: 11/11 matching rows
