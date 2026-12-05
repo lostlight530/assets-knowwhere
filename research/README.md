@@ -11,3 +11,7 @@
 [Architecture](architecture.md) · [Evidence](verification.md) · [Maintenance](../contracts/maintenance.md)
 
 Historical paths and original research wording remain available at the [pre-reorganization commit](https://github.com/lostlight530/assets-knowwhere/tree/3f1729f33ca00f256ed3606a2a96988b39aee192); current area names replace native, adapter, integration, geo and intelligence respectively
+
+## Round coverage / 轮次覆盖
+
+December 1–5 classified coverage: 01/02 materials, analysis, cases; 03 analysis and evidence; 04 materials and analysis; 05 materials, analysis, cases, strategy. December 1 Area 05 is a December 5 retrospective; historical archives in 03/04 retain actual review dates. Future increments follow findings, not mandatory daily file counts

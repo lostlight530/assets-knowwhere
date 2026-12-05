@@ -88,3 +88,48 @@ class QualityTests(unittest.TestCase):
                 if not (root / unquote(path)).exists():
                     missing.append((str(p.relative_to(root)), path))
         self.assertEqual(missing, [])
+
+    def test_first_five_research_rounds(self):
+        root = Path(__file__).resolve().parents[1] / 'research'
+        areas = {
+            '01-native-knowledge': ('materials/{date}.json', 'analysis/{date}.md', 'cases/{date}.md'),
+            '02-data-adaptation': ('materials/{date}.json', 'analysis/{date}.md', 'cases/{date}.md'),
+            '03-knowhere-integration': ('evidence/{date}-evidence.json', 'analysis/{date}.md'),
+            '04-generative-engine-optimization': ('materials/{date}.json', 'analysis/{date}.md'),
+            '05-audience-competitive-intelligence': ('materials/{date}.json', 'analysis/{date}.md', 'cases/{date}.md', 'strategy/{date}.md'),
+        }
+        for area, patterns in areas.items():
+            for day in range(1, 6):
+                date = f'2026-12-{day:02d}'
+                for pattern in patterns:
+                    path = root / area / pattern.format(date=date)
+                    self.assertTrue(path.is_file(), str(path))
+                    body = path.read_text(encoding='utf-8')
+                    self.assertTrue(body.strip(), str(path))
+                    if path.suffix == '.json':
+                        data = json.loads(body)
+                        self.assertTrue(data)
+                        if area.startswith(('03-', '04-')) and day < 5:
+                            self.assertEqual(data['round'], date)
+                            self.assertEqual(data['archived_on'], '2026-12-05')
+                            self.assertEqual(len(data['origin']['blob']), 40)
+        first = json.loads((root / '05-audience-competitive-intelligence/materials/2026-12-01.json').read_text(encoding='utf-8'))
+        self.assertEqual(first['kind'], 'RETROSPECTIVE_NEW_RESEARCH')
+        self.assertEqual(first['reviewed_on'], '2026-12-05')
+        self.assertTrue(all(s['committed_at'] <= '2026-12-01T15:59:59Z' for s in first['sources']))
+        self.assertEqual(len({s['url'] for s in first['sources']}), 5)
+        self.assertEqual(first['live_product_execution'], 'NOT_EXECUTED')
+        geo = json.loads((root / '04-generative-engine-optimization/materials/2026-12-04.json').read_text(encoding='utf-8'))
+        graph = geo['static_audits'][1]
+        self.assertEqual(graph['anchors'], graph['local'] + graph['external'])
+        self.assertEqual(graph['anchors'], 2 * sum(row[1] for row in graph['per_page_type_each_language']))
+        self.assertEqual(graph['directed_distinct_page_edges'], 2 * sum(row[-2] for row in graph['per_page_type_each_language']))
+        pdf = json.loads((root / '03-knowhere-integration/evidence/2026-12-04-evidence.json').read_text(encoding='utf-8'))['pdf_experiment']
+        self.assertEqual(len(pdf['rows']), 11)
+        self.assertAlmostEqual(pdf['rows'][4][4] - pdf['rows'][4][5], 0.0625)
+        import hashlib
+        replay = pdf['reconstruction']
+        self.assertEqual(replay['rows'], pdf['rows'])
+        self.assertEqual(replay['matched'], replay['total'])
+        replay_path = root.parent / replay['script']
+        self.assertEqual(hashlib.sha256(replay_path.read_bytes()).hexdigest(), replay['script_sha256'])

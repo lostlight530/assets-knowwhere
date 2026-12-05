@@ -1,0 +1,42 @@
+{
+  "round": "2026-12-01",
+  "archived_on": "2026-12-05",
+  "archive_kind": "retrospective extraction from existing dated research; not new historical execution",
+  "origin": {
+    "ref": "137e7e4aec1f654a1f6ee44d3419f845decf7c26",
+    "path": "research/03-knowhere-integration/analysis/2026-12-01.md",
+    "blob": "15b20bf4a81e8041372c91003938360904849653",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/137e7e4aec1f654a1f6ee44d3419f845decf7c26/research/03-knowhere-integration/analysis/2026-12-01.md"
+  },
+  "reviewed_on": "2026-12-01",
+  "expanded_on": "2026-12-03",
+  "baseline": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+  "head": "911faff317f66d6ad43d3431b2f4134581e16254",
+  "comparison": {
+    "commits": 4,
+    "merge_commits": 2,
+    "changed_paths": 8,
+    "url": "https://github.com/Ontos-AI/knowhere/compare/4cdf625cc0905cf6b1c17801db685a8e978fda1a...911faff317f66d6ad43d3431b2f4134581e16254"
+  },
+  "findings": [
+    {
+      "subject": "OpenSearch worker",
+      "finding": "Scroll-clear permission added; returned search result and successful cleanup are separate evidence."
+    },
+    {
+      "subject": "Python module identity",
+      "finding": "deploy/opensearch/operator.py renamed native_operator.py to avoid standard-library shadowing."
+    }
+  ],
+  "status": "SOURCE_CHECKED",
+  "historical_prs": [
+    {
+      "number": 19,
+      "merge_commit": "eed255476433aae62ad700d54a8f324ebf8103f3",
+      "url": "https://github.com/lostlight530/assets-knowwhere/pull/19"
+    }
+  ],
+  "local_experiment": "NOT_EXECUTED",
+  "upstream_tests": "NOT_EXECUTED",
+  "live_service": "NOT_EXECUTED"
+}

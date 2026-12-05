@@ -1,0 +1,36 @@
+{
+  "round": "2026-12-01",
+  "archived_on": "2026-12-05",
+  "archive_kind": "retrospective structured extraction; original review dates retained",
+  "origin": {
+    "ref": "137e7e4aec1f654a1f6ee44d3419f845decf7c26",
+    "path": "research/04-generative-engine-optimization/analysis/2026-12-01.md",
+    "blob": "2f119272a659b8be85d07e7accffc69c660d8643",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/137e7e4aec1f654a1f6ee44d3419f845decf7c26/research/04-generative-engine-optimization/analysis/2026-12-01.md"
+  },
+  "practice_snapshot": {
+    "ref": "09a6f7c452a38fadd2509857ec2c3436a653c363",
+    "path": "geo/practices.json",
+    "blob": "9df41632db70e4246dea8de4a78a7c1ba2a21f02",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/09a6f7c452a38fadd2509857ec2c3436a653c363/geo/practices.json",
+    "source_ids": [
+      "google-ai",
+      "google-languages",
+      "bing-guidance",
+      "bing-measurement",
+      "openai-crawlers",
+      "geo-survey"
+    ]
+  },
+  "topic": "Entity identity and technical discovery",
+  "facts": [
+    "Separate independent publisher, official product, ecosystem and related entities.",
+    "Six pinned repository identities and 92 selected source/config/test/document files in the recorded targeted review.",
+    "Original query/registry identity remains unchanged."
+  ],
+  "historical_receipt": "https://github.com/lostlight530/assets-knowwhere/blob/09a6f7c452a38fadd2509857ec2c3436a653c363/evidence/machine-discovery-verification.json",
+  "expanded_on": "2026-12-03",
+  "real_geo": "NOT_EXECUTED",
+  "property_analytics": "NOT_EXECUTED",
+  "growth": "NOT_MEASURED"
+}

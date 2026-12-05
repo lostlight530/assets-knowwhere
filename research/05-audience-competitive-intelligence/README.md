@@ -42,6 +42,7 @@ Read the analysis for a decision, materials for its evidence and cases for a pos
 
 | Round | Materials | Analysis | Cases | Strategy |
 |---|---|---|---|---|
+| 2026-12-01 (retrospective, reviewed 12-05) | [Sources](materials/2026-12-01.json) | [Product layers](analysis/2026-12-01.md) | [R01–R06](cases/2026-12-01.md) | [Strategy](strategy/2026-12-01.md) |
 | 2026-12-02 | [Sources](materials/2026-12-02.json) | [Comparison and audience](analysis/2026-12-02.md) | [Stories and use cases](cases/2026-12-02.md) | [Strategy](strategy/2026-12-02.md) |
 | 2026-12-03 | [Sources](materials/2026-12-03.json) | [Scope and product intelligence](analysis/2026-12-03.md) | [Selection and UX/DX/AX](cases/2026-12-03.md) | [Decision reference](strategy/2026-12-03.md) |
 | 2026-12-04 | [Sources](materials/2026-12-04.json) | [Operation economics](analysis/2026-12-04.md) | [UC08–UC16](cases/2026-12-04.md) | [Strategy](strategy/2026-12-04.md) |

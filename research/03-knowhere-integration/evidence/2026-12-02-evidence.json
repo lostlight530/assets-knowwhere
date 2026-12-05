@@ -1,0 +1,60 @@
+{
+  "round": "2026-12-02",
+  "archived_on": "2026-12-05",
+  "archive_kind": "retrospective extraction from existing dated research; not new historical execution",
+  "origin": {
+    "ref": "137e7e4aec1f654a1f6ee44d3419f845decf7c26",
+    "path": "research/03-knowhere-integration/analysis/2026-12-02.md",
+    "blob": "4d410a699844462485c5105c1895c9527cf1f2ec",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/137e7e4aec1f654a1f6ee44d3419f845decf7c26/research/03-knowhere-integration/analysis/2026-12-02.md"
+  },
+  "reviewed_on": "2026-12-02",
+  "expanded_on": "2026-12-03",
+  "baseline": "911faff317f66d6ad43d3431b2f4134581e16254",
+  "head": "8fccc9d363e5511769c4b9d110c9920dccadf69f",
+  "release": {
+    "tag": "v1.2.75",
+    "published_at": "2026-12-02T01:19:00Z",
+    "url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.75",
+    "precision": "minute in original record"
+  },
+  "comparison": {
+    "commits": 3,
+    "changed_paths": 4,
+    "url": "https://github.com/Ontos-AI/knowhere/compare/911faff317f66d6ad43d3431b2f4134581e16254...8fccc9d363e5511769c4b9d110c9920dccadf69f"
+  },
+  "findings": [
+    {
+      "path": "packages/shared-python/shared/services/retrieval/lexical/cleanup.py",
+      "finding": "Release attempt lease while retaining pending cleanup until emptiness established."
+    },
+    {
+      "path": "packages/shared-python/shared/services/retrieval/lexical/maintenance.py",
+      "finding": "Reconcile uncertain leases expired at least 15 minutes; 30-second request timeout is source rationale, not SLA."
+    },
+    {
+      "path": "apps/api/tests/contract/test_lexical_maintenance_contract.py",
+      "finding": "Source test definitions distinguish uncertain outcomes and lease age."
+    },
+    {
+      "path": "apps/api/tests/contract/test_indexing_execution_contract.py",
+      "finding": "Warm serialization dependencies before timing cancellation."
+    }
+  ],
+  "status": "SOURCE_CHECKED",
+  "historical_prs": [
+    {
+      "number": 10,
+      "merge_commit": "e78913ca6809efbfae08b0f197267f17db978b52",
+      "url": "https://github.com/lostlight530/assets-knowwhere/pull/10"
+    },
+    {
+      "number": 19,
+      "merge_commit": "eed255476433aae62ad700d54a8f324ebf8103f3",
+      "url": "https://github.com/lostlight530/assets-knowwhere/pull/19"
+    }
+  ],
+  "local_experiment": "NOT_EXECUTED",
+  "upstream_tests": "NOT_EXECUTED",
+  "live_service": "NOT_EXECUTED"
+}

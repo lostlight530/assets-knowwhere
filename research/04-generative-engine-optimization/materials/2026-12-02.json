@@ -1,0 +1,41 @@
+{
+  "round": "2026-12-02",
+  "archived_on": "2026-12-05",
+  "archive_kind": "retrospective structured extraction; original review dates retained",
+  "origin": {
+    "ref": "137e7e4aec1f654a1f6ee44d3419f845decf7c26",
+    "path": "research/04-generative-engine-optimization/analysis/2026-12-02.md",
+    "blob": "2fe34846e2897d0e3ae9f65b552cff191c5bdbb2",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/137e7e4aec1f654a1f6ee44d3419f845decf7c26/research/04-generative-engine-optimization/analysis/2026-12-02.md"
+  },
+  "practice_snapshot": {
+    "ref": "e78913ca6809efbfae08b0f197267f17db978b52",
+    "path": "geo/practices.json",
+    "blob": "afe5cc8e07f6638bd0ca89f5f3f91419c9ee937f",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/e78913ca6809efbfae08b0f197267f17db978b52/geo/practices.json",
+    "source_ids": [
+      "google-ai",
+      "google-languages",
+      "bing-guidance",
+      "bing-measurement",
+      "openai-crawlers",
+      "geo-survey",
+      "google-ai-conversation",
+      "google-ai-insights"
+    ]
+  },
+  "topic": "Useful information and measurement semantics",
+  "new_source_ids": [
+    "google-ai-conversation",
+    "google-ai-insights"
+  ],
+  "facts": [
+    "December 1 announcements were recorded in December 2 practice revision.",
+    "Distinguish property/query-group impressions and clicks, fixed-query independent observations, citation, and adoption.",
+    "December 3 expansion reuses earlier evidence; later reviews are not backdated."
+  ],
+  "expanded_on": "2026-12-03",
+  "real_geo": "NOT_EXECUTED",
+  "property_analytics": "NOT_EXECUTED",
+  "growth": "NOT_MEASURED"
+}

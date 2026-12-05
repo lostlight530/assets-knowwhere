@@ -1,0 +1,201 @@
+{
+  "round": "2026-12-04",
+  "archived_on": "2026-12-05",
+  "archive_kind": "retrospective structured extraction; original review dates retained",
+  "origin": {
+    "ref": "137e7e4aec1f654a1f6ee44d3419f845decf7c26",
+    "path": "research/04-generative-engine-optimization/analysis/2026-12-04.md",
+    "blob": "ad21c1996501416362b9476f96d2a212f3cd35f2",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/137e7e4aec1f654a1f6ee44d3419f845decf7c26/research/04-generative-engine-optimization/analysis/2026-12-04.md"
+  },
+  "practice_snapshot": {
+    "ref": "776eca6b637d823894f8042c71ac83cb51747386",
+    "path": "geo/practices.json",
+    "blob": "40a876f6c4b7a6d5d3d48715b4b2e67d19fa8885",
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/776eca6b637d823894f8042c71ac83cb51747386/geo/practices.json",
+    "source_ids": [
+      "google-ai",
+      "google-languages",
+      "bing-guidance",
+      "bing-measurement",
+      "openai-crawlers",
+      "geo-survey",
+      "google-ai-conversation",
+      "google-ai-insights",
+      "google-gen-ai-controls",
+      "google-ai-features-review",
+      "google-generated-content-review",
+      "google-structured-data-visible",
+      "google-canonical-review-2026-12-04",
+      "google-ai-doc-consolidation-2026-12-02",
+      "google-crawlable-link-practice"
+    ]
+  },
+  "topic": "Structured representation and visible source links",
+  "new_source_ids": [
+    "google-structured-data-visible",
+    "google-canonical-review-2026-12-04",
+    "google-ai-doc-consolidation-2026-12-02",
+    "google-crawlable-link-practice"
+  ],
+  "static_audits": [
+    {
+      "ref": "6181a2a2c1d2708f44bfb877cec77c7fbfa1170a",
+      "status": "LOCAL_VERIFIED historical static readback",
+      "pages": 14,
+      "canonical_alternates_pass": 14,
+      "webpage_subject_pass": 14,
+      "subject_present": 6,
+      "subject_absent": 8,
+      "sitemap_urls": 14,
+      "source_blobs": {
+        "sitemap": "b696b0f8d2d1cbb1de4414df8beb179a7a8a88e5",
+        "llms": "5f725f93844486c820572a0d515c230b6738484d",
+        "robots_template": "c457aca8cf38ba65911b3e4eb5b6aeedf25097d4"
+      }
+    },
+    {
+      "ref": "57ec3e1d50088a2f83d14625bf65c0cb4f52c2b1",
+      "status": "LOCAL_VERIFIED historical static link graph",
+      "pages": 14,
+      "anchors": 402,
+      "local": 176,
+      "external": 226,
+      "local_fragments": 14,
+      "empty_text": 0,
+      "fixed_blob_occurrences": 92,
+      "primary_occurrences": 38,
+      "ecosystem_occurrences": 12,
+      "context_occurrences": 8,
+      "directed_distinct_page_edges": 98,
+      "reachable_from_each_language_home": 14,
+      "max_shortest_path": 2,
+      "missing_local_targets": 0,
+      "missing_read_html_fragments": 0,
+      "card_source_checks_passed": 32,
+      "card_source_checks_total": 32,
+      "registry_entries_present": 13,
+      "per_page_type_columns": [
+        "type",
+        "anchors",
+        "local",
+        "external",
+        "local_fragments",
+        "empty_text",
+        "fixed_blob",
+        "primary",
+        "ecosystem",
+        "context",
+        "out_edges",
+        "in_edges"
+      ],
+      "per_page_type_each_language": [
+        [
+          "index",
+          20,
+          18,
+          2,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          "architecture",
+          16,
+          11,
+          5,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          "guides",
+          12,
+          10,
+          2,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          "knowhere",
+          64,
+          14,
+          50,
+          1,
+          0,
+          31,
+          5,
+          6,
+          4,
+          7,
+          7
+        ],
+        [
+          "geo",
+          19,
+          12,
+          7,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          "intelligence",
+          49,
+          10,
+          39,
+          1,
+          0,
+          9,
+          4,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          "evidence",
+          21,
+          13,
+          8,
+          1,
+          0,
+          6,
+          2,
+          0,
+          0,
+          7,
+          7
+        ]
+      ]
+    }
+  ],
+  "facts": [
+    "Static committed bytes, not deployed HTTP availability, indexing or actual citations.",
+    "Platform source document consolidation dated December 2 was reviewed December 4."
+  ],
+  "real_geo": "NOT_EXECUTED",
+  "property_analytics": "NOT_EXECUTED",
+  "growth": "NOT_MEASURED"
+}
