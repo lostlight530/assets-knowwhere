@@ -1,0 +1,13 @@
+# 生成式信息发现 / GEO — 实际应用 / Practice
+
+[全部人类阅读入口 / All human reading](../../../HUMAN.md) · [本区知识 / Area knowledge](../content/README.md)
+
+以下案例包含已整理的工作表、可直接阅读的成果和明确标注的示意或教学模型；原始研究、真实历史证据与尚未进行的用户或厂商试验分别标明 / These cases contain completed worksheets, readable deliverables and labeled illustrative or teaching models; historical evidence and unexecuted user or provider trials remain distinct
+
+| 我想完成什么 / Task | 案例 / Case | 背景知识 / Background |
+|---|---|---|
+| 完整产品身份卡 / Product identity card | [打开案例 / Open case](2026-12-01.md) | [GEO 与产品身份 / GEO and product identity](../content/2026-12-01.md) |
+| 指定文档检索文章 / Scoped retrieval article | [打开案例 / Open case](2026-12-02.md) | [有用知识与测量 / Useful content and measurement](../content/2026-12-02.md) |
+| 平台控制检查表 / Platform control worksheet | [打开案例 / Open case](2026-12-03.md) | [访问、索引与信息使用 / Access, indexing and information use](../content/2026-12-03.md) |
+| 真实门户导览 / Implemented portal walkthrough | [打开案例 / Open case](2026-12-04.md) | [双语门户与来源 / Bilingual portal and sources](../content/2026-12-04.md) |
+| 模拟观测计算 / Worked simulated observation | [打开案例 / Open case](2026-12-05.md) | [归因与效果评价 / Attribution and evaluation](../content/2026-12-05.md) |

@@ -1,0 +1,36 @@
+# 人类阅读指南 / Human reading guide
+
+这里是面向人的知识与实践入口，适合第一次了解知识工程、数据适配、文档智能、生成式搜索和产品研究的读者
+
+Start here to learn about knowledge engineering, data adaptation, document intelligence, generative discovery and product research without having to read the research ledgers first
+
+五个区域可以独立阅读，以下路线按问题组织而不是按研究日期排列；12 月 1–5 日是历史研究轮次，独立知识文章于 12 月 6 日编写和扩展
+
+Each area can be read independently; routes are organized by question rather than research date; December 1–5 identify research rounds and the human articles were independently written and expanded on December 6
+
+## 按主题开始 / Start by topic
+
+| 区域 / Area | 你可以学到什么 / What you can learn | 阅读 / Read |
+|---|---|---|
+| 原生知识 / Native knowledge | 如何组织、标识、验证与追溯知识 / Organize, identify, validate and trace knowledge | [知识文章 / Content](research/01-native-knowledge/content/README.md) |
+| 数据适配 / Data adaptation | 用真实 SPDX 数据学习数据工程与统计 / Learn data engineering and statistics from SPDX | [知识文章 / Content](research/02-data-adaptation/content/README.md) |
+| 技术互操作 / Technical integration | 理解文档系统的接口、执行与失败恢复 / Understand document-system interfaces, execution and recovery | [知识文章 / Content](research/03-knowhere-integration/content/README.md) |
+| 生成式信息发现 / GEO | 理解生成式搜索、准确发现与公开知识建设 / Understand generative discovery and useful publishing | [知识文章 / Content](research/04-generative-engine-optimization/content/README.md) · [实践 / Practice](research/04-generative-engine-optimization/practice/README.md) |
+| 产品受众与竞争情报 / Product intelligence | 理解文档智能市场、产品任务、成本及体验 / Understand document intelligence, task fit, costs and experience | [知识文章 / Content](research/05-audience-competitive-intelligence/content/README.md) · [实践 / Practice](research/05-audience-competitive-intelligence/practice/README.md) |
+
+## 按实际问题阅读 / Read by your task
+
+| 我想了解 / I want to understand | 直接开始 / Start here | 进一步学习 / Next step |
+|---|---|---|
+| 怎样把知识保存得可追溯 / Preserve traceable knowledge | [概念与词表 / Concepts](research/01-native-knowledge/content/2026-12-01.md) | [身份与来源 / Identity and provenance](research/01-native-knowledge/content/2026-12-05.md) |
+| 为什么同一数据有不同统计比例 / Why one dataset yields different ratios | [条件完整性 / Conditional completeness](research/02-data-adaptation/content/2026-12-03.md) | [数据质量 / Quality](research/01-native-knowledge/content/2026-12-03.md) |
+| 如何只查询选定文档 / Search selected documents | [操作知识 / Worked article](research/04-generative-engine-optimization/practice/2026-12-02.md) | [接口语义 / Scope semantics](research/03-knowhere-integration/content/2026-12-03.md) |
+| 如何建设有价值的技术网站 / Build a useful technical site | [GEO 知识 / GEO concepts](research/04-generative-engine-optimization/content/2026-12-01.md) | [门户案例 / Portal case](research/04-generative-engine-optimization/practice/2026-12-04.md) · [效果评价 / Evaluation](research/04-generative-engine-optimization/practice/2026-12-05.md) |
+| 怎样选择文档智能产品 / Choose document intelligence | [产品层次 / Product layers](research/05-audience-competitive-intelligence/content/2026-12-01.md) | [选型 / Selection](research/05-audience-competitive-intelligence/practice/2026-12-01.md) · [费用 / Budget](research/05-audience-competitive-intelligence/practice/2026-12-03.md) |
+| 怎样理解文档证据与任务恢复 / Understand evidence and recovery | [证据接口 / Evidence interfaces](research/05-audience-competitive-intelligence/content/2026-12-04.md) | [交接原型 / Handoff prototype](research/05-audience-competitive-intelligence/practice/2026-12-05.md) · [租约 / Leases](research/03-knowhere-integration/content/2026-12-02.md) |
+
+## 想继续深入 / Further reading
+
+[原有五区科研 / Research index](research/README.md) · [软件使用 / Software](README.md) · [历史证据 / Evidence](research/verification.md)
+
+本指南仅组织已存在的人类阅读资产；不替代科研合同、运行接口或机器发现注册表 / This guide organizes existing human reading assets and does not replace research contracts, runtime interfaces or machine-discovery registries
