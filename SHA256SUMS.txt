@@ -64,7 +64,7 @@ dbeb56250f963b4df5c6b5ebccbc4db801c06b61faef1f98fc5c2568208e9107  research/02-da
 a160aecac878ea50eda9f93b8d539c72679655b2b00b637b3c78c82ec8640f8e  research/02-data-adaptation/analysis/2026-12-02.md
 16165bb29d3dc1b8bf948f963b255251c77049c7793e558e0faf3a04dea83c63  research/02-data-adaptation/analysis/2026-12-03.md
 a5b7c3b51730300a4657aac7f07ae45099dcef76c0c3fb6a639db5d99719b68d  research/02-data-adaptation/analysis/2026-12-04.md
-9c5c3bcaa2138f3013a4815d2dcb5bfbb8eff378beac24d3020342fd3e058d8c  research/02-data-adaptation/analysis/2026-12-05.md
+fd83e1bf30d1c049a0faf045c92ea1ecd37dfc29e503f150fef238436b7b348c  research/02-data-adaptation/analysis/2026-12-05.md
 7c4c09c855086bb0c8409b47e9bfe87a7e270cedc1e44850d07c0c7f9af52c0a  research/02-data-adaptation/cases/2026-12-01.md
 33e4197f08ca06f03457f95659a2461077531e15562ca765254db19dd47e2a4e  research/02-data-adaptation/cases/2026-12-02.md
 81245dd1fdd2f6e97397611fbd8f2baba79cb8ea32793cd05b6b5decef9f67c3  research/02-data-adaptation/cases/2026-12-03.md
@@ -82,7 +82,7 @@ e05b2d2127f457894e3013af0a905c306765ad4bf9b7874cc968c48bd7fef1f3  research/02-da
 861103e2dc555589607b06ce4bc8aafe422eb6bffdc97fa4a34ba85b8e8d06bf  research/03-knowhere-integration/analysis/2026-12-02.md
 db07921eec7bd449fcc2be2b3c56c7ded74b6f148f8fd62bc39505dbd1859570  research/03-knowhere-integration/analysis/2026-12-03.md
 b7a58175e31ea9a87fd81f72d7acc9e81d409ffb0a8df9b23d9f623e42902714  research/03-knowhere-integration/analysis/2026-12-04.md
-a6839dbfecf6905cc2d666bd4eeb1093dcbff743888484253c45804929ed268d  research/03-knowhere-integration/analysis/2026-12-05.md
+9ecd268ca32221e373916dffe0966cc3d68a4612c1bc904bc58168ce0b7cb5f8  research/03-knowhere-integration/analysis/2026-12-05.md
 e74c64285a459476b00d53c460b906caa794f032c51aacfa1b5e5f236c7ba659  research/03-knowhere-integration/contract.md
 feccd802bdbcdeaa0f3b1a6c6735e16eb5c89ac18d2d75e48efb7574d97962d8  research/03-knowhere-integration/evidence/2026-12-01-evidence.json
 521265acbbbe766941905aa5da1c55cbb8192ca8a03747735d47941d097f012b  research/03-knowhere-integration/evidence/2026-12-02-evidence.json
@@ -95,7 +95,7 @@ f53a7c1b94e648b06cced10f7d2e143fc4f0cb4d6f6ccfd5a105037fc6c4b269  research/03-kn
 8270020a707ce4836f9bebf5dc184539138876d48aa64858134a845b80565e6c  research/04-generative-engine-optimization/analysis/2026-12-02.md
 7adcc908bbc84dfe08344b2fd9bf50aa8e1bcb716a8f63abdd7fa0be30d2688c  research/04-generative-engine-optimization/analysis/2026-12-03.md
 98a503e2b102188b497731e74db5287040de1733438be87c4537af6f569e8713  research/04-generative-engine-optimization/analysis/2026-12-04.md
-037cba471a2b4f660f50fcbbaaea03c61ff5fc696704d7660a00f745b35085f9  research/04-generative-engine-optimization/analysis/2026-12-05.md
+269e135b2322c357f28cb368c0541a8e5fe0dd07b4ebb45be317a995c9b07262  research/04-generative-engine-optimization/analysis/2026-12-05.md
 e9cc30177cd6ea3b214e88ad1fb30650e1ee4101f749f3de3e979fb34b68dd74  research/04-generative-engine-optimization/contract.md
 4c95d885f5461430706fff1a65c0f8d3e71114ce97c3740496793787b48eea94  research/04-generative-engine-optimization/materials/2026-12-01.json
 c87abffa27be898f7a55166ee16e8c504e9ff42ba60905abfd20741dfc1ab9fc  research/04-generative-engine-optimization/materials/2026-12-02.json
@@ -119,7 +119,7 @@ fd02bfdc1abe58d58d34b3dbeb61f39a85f0cd6994d28118cdd88165df85e2f4  research/05-au
 a9d13386b1bd6c26306e34b169d08cf8a5a825d372178a59857649feca2e47b5  research/05-audience-competitive-intelligence/cases/2026-12-02.md
 fbede07858c6235d83199f81fc2545f42b3a5ecd4333cece55086cace344c38b  research/05-audience-competitive-intelligence/cases/2026-12-03.md
 d22c42ade801b256731fbbc1b8ed40ff7b6210583bde165c691609027a0cb8f3  research/05-audience-competitive-intelligence/cases/2026-12-04.md
-a16adb70b4195f4424cd477bd39246cc80bd370136a076f78c6f23da1ba736d0  research/05-audience-competitive-intelligence/cases/2026-12-05.md
+70bc96faf815c48d8f9b3ce2b706c096c1ba33368e01c4aa0fb465275b55fb23  research/05-audience-competitive-intelligence/cases/2026-12-05.md
 44c8f834cbff8a3fd39f055a864f7f7f2ddb11aa496c23e222367fe469ed6f0e  research/05-audience-competitive-intelligence/contract.md
 3f529125afc9ea7c3cb332b0a45ea2f698d2d206221cfa00dee485cae4b4dcd2  research/05-audience-competitive-intelligence/experiments/replay_handoff_20261205.py
 c5644b2890b729d31ce92a0d5f944431d07b77e11b6cec1bc7abb2dac18af2a8  research/05-audience-competitive-intelligence/materials/2026-12-01.json
