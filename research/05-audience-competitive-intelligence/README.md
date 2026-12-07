@@ -1,5 +1,12 @@
 # Area 05 · Audience & competitive intelligence / 产品受众与竞争情报
 
+## December 6–7 research / 6–7 日科研
+
+- December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json) · [Cases](cases/2026-12-07.md) · [Strategy](strategy/2026-12-07.md)
+- December 6 retrospective, authored December 7: [Analysis](analysis/2026-12-06.md) · [Materials](materials/2026-12-06.json) · [Cases](cases/2026-12-06.md) · [Strategy](strategy/2026-12-06.md)
+
+Historical research and corrections remain in place; date labels do not imply execution timestamps.
+
 **External product, industry and competitive intelligence for Knowhere** — independent product research for the team, developers, prospective users and agents.
 
 [Research contract](contract.md) · [Area 03 evidence](../03-knowhere-integration/analysis/2026-12-05.md) · [Area 04 discovery](../04-generative-engine-optimization/contract.md) · [Official product](https://github.com/Ontos-AI/knowhere)

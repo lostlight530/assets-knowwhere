@@ -1,5 +1,12 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+## 最新知识 / Latest knowledge · December 6–7
+
+- [异步取消、事务与迁移状态 / Cancellation and migration](2026-12-07.md)
+- [从测试通过理解技术事实 / Test oracles](2026-12-06.md)
+
+原有 1–5 日主题保留下方 / Original five themes follow
+
 [全部人类阅读入口 / All human reading](../../../HUMAN.md) · [原有科研 / Research](../README.md)
 
 理解文档系统的接口、执行与失败恢复 / Understand document-system interfaces, execution and recovery

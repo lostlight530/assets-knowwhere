@@ -1,5 +1,12 @@
 # GEO / 生成式信息发现
 
+## December 6–7 research / 6–7 日科研
+
+- December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json)
+- December 6 retrospective, authored December 7: [Analysis](analysis/2026-12-06.md) · [Materials](materials/2026-12-06.json)
+
+Historical research and corrections remain in place; date labels do not imply execution timestamps.
+
 Accurate discovery and understanding of Knowhere for humans and machines
 
 [Contract](contract.md) · [Registry](registry/) · [Observation](observation/) · [Materials](materials/) · [Analysis](analysis/)

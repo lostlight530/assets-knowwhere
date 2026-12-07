@@ -1,5 +1,12 @@
 # Knowhere integration / 技术互操作
 
+## December 6–7 research / 6–7 日科研
+
+- December 7: [Analysis](analysis/2026-12-07.md) · [Evidence](evidence/2026-12-07-evidence.json)
+- December 6 retrospective, authored December 7: [Analysis](analysis/2026-12-06.md) · [Evidence](evidence/2026-12-06-evidence.json)
+
+Historical research and corrections remain in place; date labels do not imply execution timestamps.
+
 Independent technical studies of Knowhere interfaces, deployment, retrieval scope, parsing, cancellation and evidence
 
 [Contract](contract.md) · [December 1 deployment](analysis/2026-12-01.md) · [Analysis](analysis/) · [Evidence](evidence/)

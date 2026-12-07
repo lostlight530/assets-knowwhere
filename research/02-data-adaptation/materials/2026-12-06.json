@@ -1,0 +1,17 @@
+{
+  "round": "2026-12-06",
+  "reviewed_on": "2026-12-07",
+  "archived_on": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "kind": "RETROSPECTIVE_RECONCILIATION",
+  "baseline": "172ed0cafe616fb21734e4c1a53991781398fae7",
+  "live_service": "NOT_EXECUTED",
+  "original_review": "https://github.com/lostlight530/assets-knowwhere/blob/172ed0cafe616fb21734e4c1a53991781398fae7/research/02-data-adaptation/content/2026-12-05.md",
+  "input_receipt": "https://github.com/lostlight530/assets-knowwhere/blob/172ed0cafe616fb21734e4c1a53991781398fae7/research/02-data-adaptation/materials/2026-12-05.json",
+  "metrics": [
+    "records_empty_links",
+    "repeated_within_record",
+    "distinct_http_authorities"
+  ],
+  "limits": "Restored omitted measures; no new December 6 execution claimed."
+}

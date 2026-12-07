@@ -1,0 +1,22 @@
+{
+  "round": "2026-12-06",
+  "reviewed_on": "2026-12-07",
+  "archived_on": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "kind": "RETROSPECTIVE_SCHEMA_RECONCILIATION",
+  "baseline": "172ed0cafe616fb21734e4c1a53991781398fae7",
+  "actual_observations": "NOT_EXECUTED",
+  "schema_blob": "68688b8da446cc42ef5a66c5fce462fa4e6d736b",
+  "query_blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+  "required_fields": 19,
+  "destination_keys": [
+    "url",
+    "role"
+  ],
+  "roles": [
+    "citation",
+    "recommendation",
+    "reference"
+  ],
+  "origin": "https://github.com/lostlight530/assets-knowwhere/blob/172ed0cafe616fb21734e4c1a53991781398fae7/research/04-generative-engine-optimization/content/2026-12-05.md"
+}

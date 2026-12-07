@@ -1,0 +1,87 @@
+{
+  "round": "2026-12-07",
+  "reviewed_on": "2026-12-07",
+  "archived_on": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "kind": "SYNTHETIC_COVERAGE_METHOD",
+  "baseline": "172ed0cafe616fb21734e4c1a53991781398fae7",
+  "actual_observations": "NOT_EXECUTED",
+  "query_blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+  "attempts": [
+    [
+      "Q01",
+      "hit"
+    ],
+    [
+      "Q02",
+      "miss"
+    ],
+    [
+      "Q03",
+      "failed"
+    ],
+    [
+      "Q04",
+      "failed"
+    ],
+    [
+      "Q05",
+      "hit"
+    ],
+    [
+      "Q06",
+      "hit"
+    ]
+  ],
+  "columns": [
+    "group",
+    "planned",
+    "observed",
+    "hits",
+    "failed",
+    "blocked",
+    "rate",
+    "coverage",
+    "lower",
+    "upper"
+  ],
+  "rows": [
+    [
+      "unbranded",
+      4,
+      2,
+      1,
+      2,
+      0,
+      "1/2",
+      "1/2",
+      "1/4",
+      "3/4"
+    ],
+    [
+      "branded",
+      2,
+      2,
+      2,
+      0,
+      0,
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "total",
+      6,
+      4,
+      3,
+      2,
+      0,
+      "3/4",
+      "2/3",
+      "1/2",
+      "5/6"
+    ]
+  ],
+  "execution": "Local Python Fraction calculation, embedded assertions passed. No actual ledger, network or engine."
+}

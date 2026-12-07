@@ -4,9 +4,21 @@
 
 Start here to learn about knowledge engineering, data adaptation, document intelligence, generative discovery and product research without having to read the research ledgers first
 
-五个区域可以独立阅读，以下路线按问题组织而不是按研究日期排列；12 月 1–5 日是历史研究轮次，独立知识文章于 12 月 6 日编写和扩展
+五个区域可以独立阅读，以下路线按问题组织而不是按研究日期排列；12 月 1–5 日是历史研究轮次，原有独立知识文章于 12 月 6 日编写和扩展，6–7 日独立增量于 7 日整理与创作
 
-Each area can be read independently; routes are organized by question rather than research date; December 1–5 identify research rounds and the human articles were independently written and expanded on December 6
+Each area can be read independently; routes are organized by question rather than research date; December 1–5 identify research rounds and the original human articles were independently written and expanded on December 6; new December 6–7 knowledge works were authored December 7
+
+## 最新知识与应用 / Latest knowledge and applications · 2026-12-06–07
+
+先选感兴趣的区域，优先阅读 7 日最新知识，再按需阅读 6 日背景；两天均为可独立阅读的知识作品，不是科研日志 / Choose any area; start with the newest knowledge and read December 6 for context. These are standalone works, not research logs.
+
+| 区域 / Area | 12-07 最新知识 / Latest | 12-06 背景知识 / Context | 实践 / Practice |
+|---|---|---|---|
+| 01 | [知识修订、历史引用与状态连续性 / Revision continuity](research/01-native-knowledge/content/2026-12-07.md) | [知识的来源、表示与身份 / Source and representation](research/01-native-knowledge/content/2026-12-06.md) | — |
+| 02 | [真实数据的版本对账与反向索引 / Reverse ownership](research/02-data-adaptation/content/2026-12-07.md) | [数据质量、覆盖率与分母 / Quality denominators](research/02-data-adaptation/content/2026-12-06.md) | — |
+| 03 | [异步取消、事务与迁移状态 / Cancellation and migration](research/03-knowhere-integration/content/2026-12-07.md) | [从测试通过理解技术事实 / Test oracles](research/03-knowhere-integration/content/2026-12-06.md) | — |
+| 04 | [生成式发现的覆盖率、缺失与评价 / Coverage and missingness](research/04-generative-engine-optimization/content/2026-12-07.md) | [引用与声明支持 / Claim support](research/04-generative-engine-optimization/content/2026-12-06.md) | [7 日 / Dec 7](research/04-generative-engine-optimization/practice/2026-12-07.md) · [6 日 / Dec 6](research/04-generative-engine-optimization/practice/2026-12-06.md) |
+| 05 | [按任务选择文档智能与设计消费端 / Task-fit and readiness](research/05-audience-competitive-intelligence/content/2026-12-07.md) | [产品证据与可复用验收 / Evidence acceptance](research/05-audience-competitive-intelligence/content/2026-12-06.md) | [7 日 / Dec 7](research/05-audience-competitive-intelligence/practice/2026-12-07.md) · [6 日 / Dec 6](research/05-audience-competitive-intelligence/practice/2026-12-06.md) |
 
 ## 按主题开始 / Start by topic
 

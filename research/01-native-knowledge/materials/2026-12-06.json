@@ -1,0 +1,14 @@
+[
+  {
+    "asset_id": "identity-source-inventory",
+    "title": "Record source inventory",
+    "text": "Count logical record objects and declared sources separately; equal source URLs do not establish equal propositions.",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/172ed0cafe616fb21734e4c1a53991781398fae7/research/01-native-knowledge/materials/2026-12-05.json"
+  },
+  {
+    "asset_id": "identity-graph-count",
+    "title": "Graph cardinality versus serialization",
+    "text": "Duplicate RDF triples do not increase graph membership; retain source bytes, parsed graph and dataset membership separately.",
+    "source": "https://www.w3.org/TR/rdf11-concepts/"
+  }
+]

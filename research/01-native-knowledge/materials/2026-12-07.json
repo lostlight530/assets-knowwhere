@@ -1,0 +1,14 @@
+[
+  {
+    "asset_id": "identity-source-sensitive-revision",
+    "title": "Source-sensitive revision",
+    "text": "Canonical schema/title/text/source JSON includes provenance; equal text SHA-256 does not imply equal revisions.",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/172ed0cafe616fb21734e4c1a53991781398fae7/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "identity-generation-separation",
+    "title": "Generation and historical identity",
+    "text": "Generation guards current head transitions, not scientific truth; retain explicit revision and source for historical citations.",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/172ed0cafe616fb21734e4c1a53991781398fae7/research/01-native-knowledge/contract.md"
+  }
+]

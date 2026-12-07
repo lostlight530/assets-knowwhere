@@ -1,5 +1,17 @@
 # Research / 五区科研
 
+## Latest research / 最新科研 · December 6–7
+
+December 6 reviews are separately archived December 7; December 7 findings distinguish new calculations, source reviews and synthetic tests. Historical records remain intact. Five domains remain parallel.
+
+| Area | Dec 7 | Dec 6 retrospective |
+|---|---|---|
+| 01 native-knowledge | [Analysis](01-native-knowledge/analysis/2026-12-07.md) | [Analysis](01-native-knowledge/analysis/2026-12-06.md) |
+| 02 data-adaptation | [Analysis](02-data-adaptation/analysis/2026-12-07.md) | [Analysis](02-data-adaptation/analysis/2026-12-06.md) |
+| 03 knowhere-integration | [Analysis](03-knowhere-integration/analysis/2026-12-07.md) | [Analysis](03-knowhere-integration/analysis/2026-12-06.md) |
+| 04 generative-engine-optimization | [Analysis](04-generative-engine-optimization/analysis/2026-12-07.md) | [Analysis](04-generative-engine-optimization/analysis/2026-12-06.md) |
+| 05 audience-competitive-intelligence | [Analysis](05-audience-competitive-intelligence/analysis/2026-12-07.md) | [Analysis](05-audience-competitive-intelligence/analysis/2026-12-06.md) |
+
 | Area | Entry | Contract |
 |---|---|---|
 | 01 Native knowledge | [Research](01-native-knowledge/README.md) | [Lifecycle](01-native-knowledge/contract.md) |

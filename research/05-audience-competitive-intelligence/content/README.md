@@ -1,5 +1,12 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 最新知识 / Latest knowledge · December 6–7
+
+- [按任务选择文档智能与设计消费端 / Task-fit and readiness](2026-12-07.md) · [实际应用 / Practice](../practice/2026-12-07.md)
+- [产品证据与可复用验收 / Evidence acceptance](2026-12-06.md) · [实际应用 / Practice](../practice/2026-12-06.md)
+
+原有 1–5 日主题保留下方 / Original five themes follow
+
 [全部人类阅读入口 / All human reading](../../../HUMAN.md) · [原有科研 / Research](../README.md)
 
 理解文档智能市场、产品任务、成本及体验 / Understand document intelligence, task fit, costs and experience
