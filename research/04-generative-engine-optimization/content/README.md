@@ -1,5 +1,12 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+## 最新知识 / Latest knowledge · December 6–7
+
+- [生成式发现的覆盖率、缺失与评价 / Coverage and missingness](2026-12-07.md) · [实际应用 / Practice](../practice/2026-12-07.md)
+- [引用与声明支持 / Claim support](2026-12-06.md) · [实际应用 / Practice](../practice/2026-12-06.md)
+
+原有 1–5 日主题保留下方 / Original five themes follow
+
 [全部人类阅读入口 / All human reading](../../../HUMAN.md) · [原有科研 / Research](../README.md)
 
 理解生成式搜索、准确发现与公开知识建设 / Understand generative discovery and useful publishing

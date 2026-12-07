@@ -1,0 +1,15 @@
+{
+  "round": "2026-12-06",
+  "reviewed_on": "2026-12-07",
+  "archived_on": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "kind": "RETROSPECTIVE_EVIDENCE_CUSTODY",
+  "baseline": "172ed0cafe616fb21734e4c1a53991781398fae7",
+  "live_service": "NOT_EXECUTED",
+  "origin": "https://github.com/lostlight530/assets-knowwhere/blob/172ed0cafe616fb21734e4c1a53991781398fae7/research/05-audience-competitive-intelligence/content/2026-12-05.md",
+  "fixture_receipt": "https://github.com/lostlight530/assets-knowwhere/blob/172ed0cafe616fb21734e4c1a53991781398fae7/research/05-audience-competitive-intelligence/materials/2026-12-05.json",
+  "fixture_namespace": "F01–F20 and F1–F3 require date/type qualification",
+  "old_command": "research/intelligence/replay_handoff_20261205.py",
+  "current_command": "research/05-audience-competitive-intelligence/experiments/replay_handoff_20261205.py",
+  "limits": "ASCII is local fixture boundary, not provider limitation; original case path corrected in PR #43."
+}

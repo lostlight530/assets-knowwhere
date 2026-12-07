@@ -40,3 +40,7 @@ Historical evidence and the full dated index remain at the [pre-reorganization c
 All five dates now have classified research assets. Areas 03 and 04 December 1–4 structured records were archived on December 5 from historical analyses and fixed snapshots; Area 05 December 1 is a new retrospective reviewed December 5, not an original December 1 execution. See [Area 03 evidence](03-knowhere-integration/evidence/) and [Area 04 materials](04-generative-engine-optimization/materials/). Date labels are not execution timestamps
 
 [December 4 PDF reconstruction](03-knowhere-integration/experiments/replay_pdf_geometry_20261204.py): executed December 5 with PyMuPDF 1.26.7, all 11 historical measurement rows matched; see the [receipt](03-knowhere-integration/evidence/2026-12-04-evidence.json)
+
+## December 6–7 independent research and human knowledge
+
+December 6 retrospectives were authored December 7; original human reviews and PR #43 remain intact. December 7 adds actual six-input SPDX reverse-index computation, source-sensitive digest calculation, upstream release-tree evidence, synthetic coverage arithmetic and 14 consumer-model expectations. The [five-area index](README.md) provides the independent evidence lanes and limits. No live service, GEO or adoption claim. New human practice scripts are repository knowledge assets, not package runtime or release inputs. [PR #43](https://github.com/lostlight530/assets-knowwhere/pull/43) documents earlier same-day increments; merged main verification and Pages runs 47715042380 and 47715041702 respectively.

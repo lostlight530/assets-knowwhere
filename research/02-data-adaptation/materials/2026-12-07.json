@@ -1,0 +1,82 @@
+{
+  "round": "2026-12-07",
+  "reviewed_on": "2026-12-07",
+  "archived_on": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "kind": "INDEPENDENT_REVERSE_INDEX",
+  "baseline": "172ed0cafe616fb21734e4c1a53991781398fae7",
+  "live_service": "NOT_EXECUTED",
+  "input_receipt": "https://github.com/lostlight530/assets-knowwhere/blob/172ed0cafe616fb21734e4c1a53991781398fae7/research/02-data-adaptation/materials/2026-12-05.json",
+  "input_git_blobs": [
+    "8970ea00c761a7bd7c9f63a6a9572b2d09b8d930",
+    "db8d7dcdfe1ea80bde2ca868b924dbb1abbb98f8",
+    "4b7c3d5537191f08dc9771cb0ec5f59fe9c3f9ff",
+    "9d361aeb406b9a2f490b99806aebdcbc3f3d84be",
+    "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+    "ff15183baf7105f9b5747539950018bec7e43ada"
+  ],
+  "columns": [
+    "kind",
+    "from",
+    "to",
+    "common_urls",
+    "equal_owner_sets",
+    "changed_owner_sets",
+    "disjoint_owner_sets",
+    "added_urls",
+    "removed_urls",
+    "net_occurrences"
+  ],
+  "rows": [
+    [
+      "license",
+      "3.27",
+      "3.28",
+      841,
+      841,
+      0,
+      0,
+      39,
+      0,
+      41
+    ],
+    [
+      "license",
+      "3.28",
+      "3.29",
+      784,
+      784,
+      0,
+      0,
+      126,
+      96,
+      25
+    ],
+    [
+      "exception",
+      "3.27",
+      "3.28",
+      115,
+      115,
+      0,
+      0,
+      7,
+      0,
+      7
+    ],
+    [
+      "exception",
+      "3.28",
+      "3.29",
+      121,
+      121,
+      0,
+      0,
+      3,
+      1,
+      2
+    ]
+  ],
+  "method": "Six fixed source files retrieved; Git blob identities matched; JavaScript URL to exact typed ID set comparison.",
+  "limits": "No independent byte SHA-256 recalculation, HTTP requests or legal conclusions."
+}

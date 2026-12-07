@@ -1,5 +1,10 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 最新实践 / Latest practice
+
+- [六问评价计算器 / Coverage calculator](2026-12-07.md) · [知识 / Content](../content/2026-12-07.md)
+- [逐声明引用验收 / Claim review](2026-12-06.md) · [知识 / Content](../content/2026-12-06.md)
+
 [全部人类阅读入口 / All human reading](../../../HUMAN.md) · [本区知识 / Area knowledge](../content/README.md)
 
 以下案例包含已整理的工作表、可直接阅读的成果和明确标注的示意或教学模型；原始研究、真实历史证据与尚未进行的用户或厂商试验分别标明 / These cases contain completed worksheets, readable deliverables and labeled illustrative or teaching models; historical evidence and unexecuted user or provider trials remain distinct

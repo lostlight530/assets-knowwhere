@@ -1,5 +1,12 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 最新知识 / Latest knowledge · December 6–7
+
+- [真实数据的版本对账与反向索引 / Reverse ownership](2026-12-07.md)
+- [数据质量、覆盖率与分母 / Quality denominators](2026-12-06.md)
+
+原有 1–5 日主题保留下方 / Original five themes follow
+
 [全部人类阅读入口 / All human reading](../../../HUMAN.md) · [原有科研 / Research](../README.md)
 
 用真实 SPDX 数据学习数据工程与统计 / Learn data engineering and statistics from SPDX

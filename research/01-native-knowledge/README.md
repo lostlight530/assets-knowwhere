@@ -1,5 +1,12 @@
 # Native knowledge assets / 原生知识资产
 
+## December 6–7 research / 6–7 日科研
+
+- December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json) · [Cases](cases/2026-12-07.md)
+- December 6 retrospective, authored December 7: [Analysis](analysis/2026-12-06.md) · [Materials](materials/2026-12-06.json) · [Cases](cases/2026-12-06.md)
+
+Historical research and corrections remain in place; date labels do not imply execution timestamps.
+
 Knowledge identity, provenance, organization, quality and lifecycle; source-attributed records and applications
 
 [Contract](contract.md) · [Materials](materials/) · [Analysis](analysis/) · [Cases](cases/)

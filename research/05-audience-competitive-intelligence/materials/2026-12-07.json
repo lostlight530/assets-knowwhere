@@ -1,0 +1,33 @@
+{
+  "round": "2026-12-07",
+  "reviewed_on": "2026-12-07",
+  "archived_on": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "kind": "SOURCE_REVIEW_AND_SYNTHETIC_CONSUMER_MODEL",
+  "baseline": "172ed0cafe616fb21734e4c1a53991781398fae7",
+  "live_service": "NOT_EXECUTED",
+  "historical_replay": {
+    "blob": "282b4d6da99e2da795eff14d9b991f198d44c0ef",
+    "independent_js_matched": 28,
+    "total": 28,
+    "execution_date": "2026-12-07"
+  },
+  "prior_teaching": {
+    "matched": 11,
+    "total": 11
+  },
+  "new_teaching": {
+    "valid": 7,
+    "rejected": 7,
+    "total": 14,
+    "execution": "Local Python",
+    "source": "practice/handoff_20261207.py"
+  },
+  "alternative": {
+    "repo": "docling-project/docling",
+    "ref": "a0bd0155522ad8d058d78a642f65b7fb4335a652",
+    "path": "README.md",
+    "blob": "9eb5780e933f3ff23319b542d00e0fe46f8b7a45"
+  },
+  "limits": "README-declared capability; no provider execution, real user preference, performance, adoption or pricing comparison."
+}

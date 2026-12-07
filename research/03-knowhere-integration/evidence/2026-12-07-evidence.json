@@ -1,0 +1,57 @@
+{
+  "round": "2026-12-07",
+  "archived_on": "2026-12-07",
+  "reviewed_on": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "kind": "PINNED_SOURCE_AND_RELEASE_TREE_REVIEW",
+  "baseline": "172ed0cafe616fb21734e4c1a53991781398fae7",
+  "live_service": "NOT_EXECUTED",
+  "knowhere": {
+    "base": "7d1948db2cd8427c33fe9a29ca089fa60785b8e1",
+    "head": "e42c21534ea2622307c02b7a475a743335e37e52",
+    "pr": 611,
+    "pr_head": "8ca4b761e5ca947f47bfbfe9989e9b48a8ada764",
+    "merged_at": "2026-12-06T13:54:58Z",
+    "commits": 3,
+    "paths": 11,
+    "pr_ci": [
+      47620891758,
+      47620891706,
+      47620891720
+    ],
+    "sources": {
+      "apps/api/tests/contract/test_api_pool_cancellation_contract.py": "6dcd66f9f4248ca5ce3fb9c6740b1093090224c1",
+      "packages/shared-python/shared/utils/affected_rows.py": "4fa0180cd6e0c877c7009b3efa4226038ee01014",
+      "packages/shared-python/shared/core/database.py": "4aeac9a1879788a5434c5a971854ffda5e227847"
+    }
+  },
+  "hipohipo": {
+    "old": "7f381bcdeddea349ad73789b2a4250b091f997f1",
+    "head": "bd50c64bfcd8751740ada09e16e5cf6d514ae07d",
+    "committed_at": "2026-12-07T02:16:04Z",
+    "versions": [
+      "1.0.18",
+      "1.0.19"
+    ],
+    "parents": 0,
+    "old_blobs": 161,
+    "new_blobs": 161,
+    "added": 0,
+    "removed": 0,
+    "modified": 15,
+    "unchanged": 146,
+    "source_commit": "b6c16084c8daf08e347391811d2741f25d0ca054",
+    "reported_source_ci": 47732582137,
+    "blobs": {
+      "CHANGELOG.md": "b7a9be17c3e0e749983d86b27ea27c55fa168a47",
+      "release.json": "77d47c711cb3c71989c833c5a947de2b43e71e12"
+    }
+  },
+  "other_heads": {
+    "knowhere-python-sdk": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+    "knowhere-node-sdk": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+    "knowhere-self-hosted": "eab72022c4352da3d021b2822c8a22b68a3adc32",
+    "knowhere-dashboard": "0965574ef0159fc90367d37cbc504b35cbd980ae"
+  },
+  "limits": "No live PostgreSQL, plugin installation, source-project CI or binary download verification. Changelog is publisher statement, not observed migration."
+}

@@ -5,6 +5,10 @@
 
 Local, standard-library Python software for versioned knowledge, explicit data adaptation and optional Knowhere interoperability; five research areas produce reusable knowledge, technical evidence and independent product intelligence
 
+**[按问题学习 / Learn by question → HUMAN.md](https://github.com/lostlight530/assets-knowwhere/blob/main/HUMAN.md)** — 五区最新知识、独立文章与实践 / Latest knowledge, standalone articles and practice across five areas
+
+Research peers, Agents, Bots, Crawlers and Scripts: use the research index below. The human guide is available online in the repository, separate from the offline software distribution.
+
 ## Research / 科研
 
 | Area | Focus |

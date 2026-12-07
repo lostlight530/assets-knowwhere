@@ -1,5 +1,12 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 最新知识 / Latest knowledge · December 6–7
+
+- [知识修订、历史引用与状态连续性 / Revision continuity](2026-12-07.md)
+- [知识的来源、表示与身份 / Source and representation](2026-12-06.md)
+
+原有 1–5 日主题保留下方 / Original five themes follow
+
 [全部人类阅读入口 / All human reading](../../../HUMAN.md) · [原有科研 / Research](../README.md)
 
 如何组织、标识、验证与追溯知识 / Organize, identify, validate and trace knowledge
