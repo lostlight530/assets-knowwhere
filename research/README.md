@@ -6,7 +6,7 @@
 |---|---|
 | 01 Native Knowledge | [PROV-O crosswalk](01-native-knowledge/analysis/2026-12-08.md) · [Materials](01-native-knowledge/materials/2026-12-08.json) |
 | 02 Data Adaptation | [SPDX version axes](02-data-adaptation/analysis/2026-12-08.md) · [Materials](02-data-adaptation/materials/2026-12-08.json) |
-| 03 Knowhere Integration | [Open PR #612 review](03-knowhere-integration/analysis/2026-12-08.md) · [Evidence](03-knowhere-integration/evidence/2026-12-08-evidence.json) |
+| 03 Knowhere Integration | [Merged PR #612 review](03-knowhere-integration/analysis/2026-12-08.md) · [Evidence](03-knowhere-integration/evidence/2026-12-08-evidence.json) |
 | 04 Generative Engine Optimization | [Google/Bing metric crosswalk](04-generative-engine-optimization/analysis/2026-12-08.md) · [Materials](04-generative-engine-optimization/materials/2026-12-08.json) |
 | 05 Audience & Competitive Intelligence | [Benchmark acceptance](05-audience-competitive-intelligence/analysis/2026-12-08.md) · [Materials](05-audience-competitive-intelligence/materials/2026-12-08.json) · [Case](05-audience-competitive-intelligence/cases/2026-12-08.md) · [Strategy](05-audience-competitive-intelligence/strategy/2026-12-08.md) |
 

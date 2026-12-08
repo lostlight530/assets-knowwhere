@@ -3,7 +3,7 @@
 ## December 8 research / 8 日科研
 
 - December 8: [Open upstream DOCX filename change](analysis/2026-12-08.md) · [Evidence](evidence/2026-12-08-evidence.json)
-- Scope: PR #612 is open and not merged; main remains at e42c215; CI state and author-reported tests are kept separate
+- Scope: PR #612 merged at 04:47 UTC; main is at 870cbdbc; GitHub checks and author-reported tests remain separately attributed
 
 
 ## December 6–7 research / 6–7 日科研
