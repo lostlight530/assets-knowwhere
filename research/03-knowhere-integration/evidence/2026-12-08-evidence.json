@@ -1,0 +1,109 @@
+{
+  "reviewed_on": "2026-12-08",
+  "timezone": "UTC",
+  "kind": "UPSTREAM_MAIN_AND_PR_MERGE_RECONCILIATION",
+  "knowhere": {
+    "repository": "Ontos-AI/knowhere",
+    "default_branch": "main",
+    "previous_main_head": "e42c21534ea2622307c02b7a475a743335e37e52",
+    "main_head": "870cbdbc29e4be7947adaf5713d2ace403b75258",
+    "main_head_date": "2026-12-08T04:47:15Z",
+    "latest_merged_change": {
+      "pr": 612,
+      "title": "Fix overlong DOCX asset filenames",
+      "merged_at": "2026-12-08T04:47:15Z",
+      "merge_commit": "870cbdbc29e4be7947adaf5713d2ace403b75258",
+      "base_sha": "e42c21534ea2622307c02b7a475a743335e37e52",
+      "head_sha": "738c30af883650ff57d771cfa8f501c002ada8f2"
+    }
+  },
+  "pull_request_612": {
+    "number": 612,
+    "title": "Fix overlong DOCX asset filenames",
+    "url": "https://github.com/Ontos-AI/knowhere/pull/612",
+    "state": "MERGED",
+    "merged_at": "2026-12-08T04:47:15Z",
+    "merge_commit_sha": "870cbdbc29e4be7947adaf5713d2ace403b75258",
+    "base_sha": "e42c21534ea2622307c02b7a475a743335e37e52",
+    "head_sha": "738c30af883650ff57d771cfa8f501c002ada8f2",
+    "changed_paths": [
+      "apps/worker/app/services/document_ingestion/scope_refinement.py",
+      "apps/worker/app/services/document_parser/formats/docx/asset_store.py",
+      "apps/worker/app/services/document_parser/formats/docx/image_summary_scheduler.py",
+      "apps/worker/tests/contract/test_docx_image_summary_contract.py",
+      "apps/worker/tests/contract/test_progressive_asset_origin_contract.py"
+    ],
+    "status_history": [
+      {
+        "observed_at": "2026-12-08T04:25:28Z",
+        "state": "OPEN_NOT_MERGED",
+        "pr_ci": "IN_PROGRESS"
+      },
+      {
+        "observed_at": "2026-12-08T04:47:16Z",
+        "state": "MERGED",
+        "merge_commit_sha": "870cbdbc29e4be7947adaf5713d2ace403b75258"
+      }
+    ],
+    "author_reported_verification": {
+      "production_filename_bytes_before": [
+        268,
+        260
+      ],
+      "production_filename_bytes_after": [
+        239,
+        240
+      ],
+      "targeted_linux_tests": 31,
+      "make_lint": "PASS",
+      "scoped_pyright": "PASS",
+      "repository_wide_make_check": "NOT_COMPLETED_MISSING_OR_OLDER_LOCAL_TEST_DEPENDENCIES"
+    },
+    "github_checks": {
+      "pr_ci": {
+        "run_id": 47970712135,
+        "run_number": 945,
+        "run_attempt": 2,
+        "conclusion": "SUCCESS",
+        "completed_at": "2026-12-08T04:32:36Z"
+      },
+      "codeql": {
+        "run_id": 47970712069,
+        "conclusion": "SUCCESS"
+      },
+      "secret_scan": {
+        "run_id": 47970712065,
+        "conclusion": "SUCCESS"
+      },
+      "check_names": [
+        "Lint",
+        "Typecheck",
+        "Test",
+        "CodeQL",
+        "Analyze",
+        "Gitleaks"
+      ],
+      "all_conclusion": "SUCCESS"
+    },
+    "interpretation": "Merged into main and all listed GitHub checks passed. This confirms source integration and CI, not release, deployment or live end-to-end acceptance"
+  },
+  "adjacent_plugin_release": {
+    "repository": "Ontos-AI/hipohipo-plugins",
+    "release": "v1.0.20",
+    "published_at": "2026-12-07T07:32:00Z",
+    "tag_v1_0_19_commit": "598ae3104b007123224781eedcfe592085a4e8f5",
+    "tag_v1_0_20_commit": "598ae3104b007123224781eedcfe592085a4e8f5",
+    "compare_result": "IDENTICAL_GIT_TREE",
+    "source_commit_reference": "e0559d1efe3e335612760034d774d915afea0e80",
+    "source_commit_public_api_result": "NOT_ACCESSIBLE_404",
+    "interpretation": "A new release record and artifact set are visible, but the public tag tree does not establish a source diff; the referenced source commit could not be inspected"
+  },
+  "method": "GitHub API re-read of main, merged PR metadata, changed paths, check runs and release tag comparison",
+  "status": "SOURCE_REVIEWED",
+  "limits": [
+    "No upstream PR was modified",
+    "No remote service call or live deployment was performed",
+    "PR body test claims are author-reported, not independently re-run by this task",
+    "No new Release or production deployment was verified"
+  ]
+}

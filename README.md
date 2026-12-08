@@ -54,4 +54,4 @@ The installed command is `assets-knowwhere` (alias `knowhere-assets`); Python im
 
 `python scripts/maintain.py` checks tests, generated content and the source manifest. `python scripts/build_release.py --output NEW_DIRECTORY` builds a Wheel and source ZIP. `python scripts/build_site.py --output NEW_DIRECTORY` generates the portal. Optional browser checks: `python scripts/check_ui.py --output NEW_DIRECTORY --chromium /path/to/chromium`
 
-[Agent guidance](AGENTS.md) · [Contributing](CONTRIBUTING.md) · [Maintenance](contracts/maintenance.md) · [MIT](LICENSE)
+[Agent guidance](AGENTS.md) · [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Accessibility](ACCESSIBILITY.md) · [Maintenance](contracts/maintenance.md) · [MIT](LICENSE)
