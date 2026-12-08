@@ -1,0 +1,45 @@
+name: Research proposal
+description: Propose a substantive question, source review or reproducible research increment
+title: "[Research] "
+labels: ["research"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Research area
+      options:
+        - "01 Native Knowledge"
+        - "02 Data Adaptation"
+        - "03 Knowhere Integration"
+        - "04 Generative Engine Optimization"
+        - "05 Audience and Competitive Intelligence"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: State the question and why it matters
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary sources and source identities
+      description: Link official specifications, source code, releases or original research
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method and reproducibility
+      description: Define inputs, versions, denominators, tests and execution boundaries
+    validations:
+      required: true
+  - type: textarea
+    id: counterevidence
+    attributes:
+      label: Counterexamples and limits
+      description: State what would disconfirm the conclusion and what cannot be inferred
+    validations:
+      required: true

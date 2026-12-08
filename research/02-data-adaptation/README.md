@@ -1,5 +1,11 @@
 # Data adaptation / 数据适配
 
+## December 8 research / 8 日科研
+
+- December 8: [SPDX version axes and 3.1-RC1 model review](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)
+- Scope: License List data release, stable specification, release candidate and local adapter schema are separate version axes; no parser support added
+
+
 ## December 6–7 research / 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json) · [Cases](cases/2026-12-07.md)

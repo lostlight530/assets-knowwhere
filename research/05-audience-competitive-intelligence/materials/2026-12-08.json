@@ -1,0 +1,90 @@
+{
+  "round": "2026-12-08",
+  "reviewed_on": "2026-12-08",
+  "archived_on": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "kind": "DOCUMENT_PARSING_BENCHMARK_AND_TASK_ACCEPTANCE_REVIEW",
+  "sources": [
+    {
+      "id": "OMNIDOCBENCH-REPO",
+      "url": "https://github.com/opendatalab/OmniDocBench",
+      "source_type": "Official benchmark repository",
+      "commit": "ae0617a6d15daadc7f80ccb26dfee7f25503bca3",
+      "commit_date": "2026-12-07T05:10:05Z",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Current README describes 1,651 PDF pages, 10 document types, 5 layout types and 5 language types",
+        "Current benchmark covers end-to-end parsing, layout detection, table recognition, formula recognition and text OCR",
+        "Latest observed commit adds a PaddleOCR-VL 1.8 leaderboard entry"
+      ],
+      "limits": [
+        "Leaderboard update is not a new independent model benchmark by this repository"
+      ]
+    },
+    {
+      "id": "OMNIDOCBENCH-CVPR-2025",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Ouyang_OmniDocBench_Benchmarking_Diverse_PDF_Document_Parsing_with_Comprehensive_Annotations_CVPR_2025_paper.html",
+      "source_type": "CVPR 2025 paper",
+      "published_on": "2025-06",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Original paper describes a 981-page benchmark across nine document sources/types",
+        "Annotations cover layout boxes, attributes, reading order, affiliation, text, formulas and tables",
+        "Evaluation is end-to-end and attribute-aware"
+      ],
+      "limits": [
+        "Paper dataset snapshot predates the current 1,651-page repository README"
+      ]
+    },
+    {
+      "id": "OMNIDOCBENCH-DATASET",
+      "url": "https://huggingface.co/datasets/opendatalab/OmniDocBench",
+      "source_type": "Official dataset distribution",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Dataset repository documents later data updates including 2025-09-25 changes"
+      ],
+      "limits": [
+        "No dataset download or local evaluation was performed in this round"
+      ]
+    }
+  ],
+  "observed_repository": {
+    "name": "opendatalab/OmniDocBench",
+    "default_branch": "main",
+    "head": "ae0617a6d15daadc7f80ccb26dfee7f25503bca3",
+    "head_date": "2026-12-07T05:10:05Z",
+    "latest_commit": "Merge pull request #287 from dt-yy/main — add paddle ocr vl 1.8 leaderboard"
+  },
+  "benchmark_dimensions": {
+    "current_readme_page_count": 1651,
+    "current_readme_document_types": 10,
+    "current_readme_layout_types": 5,
+    "current_readme_language_types": 5,
+    "original_paper_page_count": 981,
+    "original_paper_document_sources": 9,
+    "metrics": [
+      "Normalized Edit Distance",
+      "BLEU",
+      "METEOR",
+      "TEDS",
+      "COCO detection mAP/mAR"
+    ],
+    "evaluation_modules": [
+      "text OCR",
+      "tables",
+      "formulas",
+      "reading order",
+      "layout detection",
+      "end-to-end"
+    ]
+  },
+  "method": "Official repository snapshot and CVPR paper cross-read; design a task-specific acceptance protocol without executing a vendor or dataset benchmark",
+  "status": "SOURCE_REVIEWED",
+  "benchmark_execution": "NOT_EXECUTED",
+  "limits": [
+    "No parser was run on OmniDocBench",
+    "No vendor ranking or score comparison was performed",
+    "No real user task, pricing, latency, privacy or adoption measurement was performed"
+  ]
+}

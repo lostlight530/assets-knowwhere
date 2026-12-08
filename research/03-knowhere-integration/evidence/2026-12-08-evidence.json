@@ -1,0 +1,84 @@
+{
+  "reviewed_on": "2026-12-08",
+  "timezone": "UTC",
+  "kind": "UPSTREAM_MAIN_AND_OPEN_PR_RECONCILIATION",
+  "knowhere": {
+    "repository": "Ontos-AI/knowhere",
+    "default_branch": "main",
+    "main_head": "e42c21534ea2622307c02b7a475a743335e37e52",
+    "main_head_date": "2026-12-06T13:54:58Z",
+    "latest_merged_change": {
+      "pr": 611,
+      "title": "Return cancelled database connections to the pool",
+      "merged_at": "2026-12-06T13:54:58Z",
+      "merge_commit": "e42c21534ea2622307c02b7a475a743335e37e52"
+    }
+  },
+  "open_pull_request": {
+    "number": 612,
+    "title": "Fix overlong DOCX asset filenames",
+    "url": "https://github.com/Ontos-AI/knowhere/pull/612",
+    "state": "OPEN_NOT_MERGED",
+    "created_at": "2026-12-08T02:25:34Z",
+    "updated_at": "2026-12-08T04:25:28Z",
+    "base_sha": "e42c21534ea2622307c02b7a475a743335e37e52",
+    "head_sha": "738c30af883650ff57d771cfa8f501c002ada8f2",
+    "changed_paths": [
+      "apps/worker/app/services/document_ingestion/scope_refinement.py",
+      "apps/worker/app/services/document_parser/formats/docx/asset_store.py",
+      "apps/worker/app/services/document_parser/formats/docx/image_summary_scheduler.py",
+      "apps/worker/tests/contract/test_docx_image_summary_contract.py",
+      "apps/worker/tests/contract/test_progressive_asset_origin_contract.py"
+    ],
+    "author_reported_verification": {
+      "production_filename_bytes_before": [
+        268,
+        260
+      ],
+      "production_filename_bytes_after": [
+        239,
+        240
+      ],
+      "targeted_linux_tests": 31,
+      "make_lint": "PASS",
+      "scoped_pyright": "PASS",
+      "repository_wide_make_check": "NOT_COMPLETED_MISSING_OR_OLDER_LOCAL_TEST_DEPENDENCIES"
+    },
+    "github_checks_at_observation": {
+      "pr_ci": {
+        "run_id": 47970712135,
+        "run_number": 945,
+        "attempt": 2,
+        "status": "IN_PROGRESS"
+      },
+      "codeql": {
+        "run_id": 47970712069,
+        "conclusion": "SUCCESS"
+      },
+      "secret_scan": {
+        "run_id": 47970712065,
+        "conclusion": "SUCCESS"
+      }
+    },
+    "interpretation": "The PR proposes a byte-bounded filename fix and rewrites published references. It is not part of main and is not an accepted production capability"
+  },
+  "adjacent_plugin_release": {
+    "repository": "Ontos-AI/hipohipo-plugins",
+    "release": "v1.0.20",
+    "published_at": "2026-12-07T07:32:00Z",
+    "tag_v1_0_19_commit": "598ae3104b007123224781eedcfe592085a4e8f5",
+    "tag_v1_0_20_commit": "598ae3104b007123224781eedcfe592085a4e8f5",
+    "compare_result": "IDENTICAL_GIT_TREE",
+    "source_commit_reference": "e0559d1efe3e335612760034d774d915afea0e80",
+    "source_commit_public_api_result": "NOT_ACCESSIBLE_404",
+    "interpretation": "A new release label and release artifacts are visible, but the public tag tree does not establish a source diff; the referenced source commit could not be inspected"
+  },
+  "method": "GitHub API read of main, PR metadata, changed files, commit and Actions run summaries; separate release-tag comparison",
+  "status": "SOURCE_REVIEWED",
+  "limits": [
+    "No upstream PR was modified",
+    "No remote service call or live deployment was performed",
+    "PR body test claims are author-reported, not independently re-run",
+    "The in-progress PR CI result is not a final result"
+  ]
+}

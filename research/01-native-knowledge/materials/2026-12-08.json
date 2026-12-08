@@ -1,0 +1,61 @@
+{
+  "round": "2026-12-08",
+  "reviewed_on": "2026-12-08",
+  "archived_on": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "kind": "PROVENANCE_MODEL_CROSSWALK",
+  "baseline_commit": "543a11001a5af921e0967e2f826fc5d4282e3fdf",
+  "sources": [
+    {
+      "id": "W3C-PROV-O",
+      "url": "https://www.w3.org/TR/prov-o/",
+      "source_type": "W3C Recommendation",
+      "version": "PROV-O",
+      "published_on": "2013-04-30",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Entity, Activity and Agent are distinct provenance classes",
+        "PROV-O models usage, generation, derivation, attribution and association",
+        "qualified relations attach additional context to an influence",
+        "a Bundle is a named set of provenance descriptions"
+      ],
+      "limits": [
+        "The specification does not prove that a particular repository implements PROV-O",
+        "A provenance relation is not a cryptographic signature"
+      ]
+    },
+    {
+      "id": "LOCAL-ASSET-STORE",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/543a11001a5af921e0967e2f826fc5d4282e3fdf/knowledge_assets/assets.py",
+      "source_type": "Pinned local source",
+      "commit": "543a11001a5af921e0967e2f826fc5d4282e3fdf",
+      "blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "knowledge-asset/v1 stores title, text and source",
+        "revision is SHA-256 of canonical JSON body",
+        "citation carries namespace, asset_id, revision, source and content_sha256",
+        "source is validated as HTTPS or URN and is never fetched"
+      ],
+      "limits": [
+        "No original source byte snapshot",
+        "No explicit Activity or Agent event ledger",
+        "No authorship signature or external attestation"
+      ]
+    }
+  ],
+  "local_observation": {
+    "path": "knowledge_assets/assets.py",
+    "commit": "543a11001a5af921e0967e2f826fc5d4282e3fdf",
+    "blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+    "source_fetch": "NOT_EXECUTED_BY_RUNTIME",
+    "runtime_change": "NONE"
+  },
+  "method": "Normative vocabulary review cross-walked against the pinned local runtime source; no new runtime execution or RDF parser test",
+  "status": "SOURCE_REVIEWED",
+  "limits": [
+    "This is a conceptual crosswalk, not an implementation claim",
+    "Existing historical synthetic tests are not re-labelled as December 8 executions",
+    "No source URL was fetched by the runtime"
+  ]
+}

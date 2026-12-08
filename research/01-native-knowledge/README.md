@@ -1,5 +1,11 @@
 # Native knowledge assets / 原生知识资产
 
+## December 8 research / 8 日科研
+
+- December 8: [PROV-O provenance crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)
+- Scope: source string, content-addressed revision, activity, agent and provenance relation remain distinct; runtime unchanged
+
+
 ## December 6–7 research / 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json) · [Cases](cases/2026-12-07.md)
