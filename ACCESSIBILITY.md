@@ -4,13 +4,13 @@
 
 The project aims to make its README, research documents, contribution workflows and generated bilingual portal understandable and usable by people with different access needs. This is an ongoing commitment, not a claim of formal conformance
 
-The current portal uses semantic page landmarks, a skip link, explicit document language, visible keyboard focus and responsive layouts. The recorded browser receipt covers 36 render checks across the existing English and Chinese pages at 1440px and 375px viewports, with light and dark themes. It checks the presence of main, h1, current-page navigation, language metadata, CSS and keyboard focus on the skip link
+The current portal uses semantic page landmarks, a skip link, explicit document language and responsive layouts. The recorded browser receipt covers 36 local Chromium render checks across 12 English and Chinese pages at 1440px and 375px viewports in light mode, plus 1440px in dark mode. It uses set_content with the project stylesheet inlined and external requests blocked. The checks cover main, h1, current-page navigation, language metadata, stylesheet presence and keyboard focus on the skip link
 
 ## Verification limits
 
-The recorded checks are a local Chromium rendering receipt. They are not a WCAG conformance audit. The repository has not recorded a complete screen-reader test matrix, automated accessibility-tree audit, color-contrast measurement, browser/OS high-contrast review, 200% zoom review or mobile assistive-technology study
+The receipt is a local rendering check, not a full browser-navigation test or a WCAG conformance audit. Its navigation_roundtrip field is NOT_EXECUTED; static link tests are separate. The repository has not recorded a complete screen-reader test matrix, automated accessibility-tree audit, color-contrast measurement, browser/OS high-contrast review, 200% zoom review or mobile assistive-technology study
 
-The current evidence therefore does not establish WCAG 2.2 AA conformance or universal compatibility. Generated pages and new interactive content may introduce barriers not covered by the existing render checks
+The current evidence therefore does not establish WCAG 2.2 AA conformance or universal compatibility. The skip-link focus check does not prove that every interactive control has a visible focus indicator. Generated pages and new interactive content may introduce barriers not covered by the existing render checks
 
 ## Reporting a barrier
 
