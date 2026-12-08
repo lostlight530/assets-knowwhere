@@ -1,7 +1,6 @@
 name: Research proposal
 description: Propose a substantive question, source review or reproducible research increment
 title: "[Research] "
-labels: ["research"]
 body:
   - type: dropdown
     id: area

@@ -1,3 +1,5 @@
+# Research / 五区科研
+
 ## December 8 research / 12 月 8 日科研
 
 | Area | New evidence |
@@ -10,9 +12,9 @@
 
 The December 8 round is a source-reviewed professional research increment. It does not create a daily quota; human-facing knowledge and practice remain separately governed in HUMAN.md and the content/practice indexes
 
----
 
-# Research / 五区科研
+
+---
 
 ## Latest research / 最新科研 · December 6–7
 
