@@ -1,5 +1,7 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+[2026-12-08 — Provenance is more than a source string](2026-12-08.md) · Entity, Activity, Agent and evidence relations
+
 ## 最新知识 / Latest knowledge · December 6–7
 
 - [知识修订、历史引用与状态连续性 / Revision continuity](2026-12-07.md)

@@ -1,5 +1,7 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+[2026-12-08 — SPDX version axes](2026-12-08.md) · License List data, stable specification, release candidates and adapter schemas
+
 ## 最新知识 / Latest knowledge · December 6–7
 
 - [真实数据的版本对账与反向索引 / Reverse ownership](2026-12-07.md)

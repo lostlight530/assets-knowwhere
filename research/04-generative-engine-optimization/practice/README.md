@@ -1,5 +1,7 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+[2026-12-08 — Cross-platform GEO measurement worksheet](2026-12-08.md) · Separate eligibility, platform telemetry and fixed-query observations
+
 ## 最新实践 / Latest practice
 
 - [六问评价计算器 / Coverage calculator](2026-12-07.md) · [知识 / Content](../content/2026-12-07.md)
