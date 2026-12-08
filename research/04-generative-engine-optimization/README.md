@@ -1,5 +1,11 @@
 # GEO / 生成式信息发现
 
+## December 8 research / 8 日科研
+
+- December 8: [Google and Bing AI visibility metric crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)
+- Scope: platform eligibility, vendor telemetry and the local fixed-query panel are separate evidence planes; no live console or GEO observation was executed
+
+
 ## December 6–7 research / 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json)

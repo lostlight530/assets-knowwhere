@@ -44,3 +44,20 @@ All five dates now have classified research assets. Areas 03 and 04 December 1�
 ## December 6–7 independent research and human knowledge
 
 December 6 retrospectives were authored December 7; original human reviews and PR #43 remain intact. December 7 adds actual six-input SPDX reverse-index computation, source-sensitive digest calculation, upstream release-tree evidence, synthetic coverage arithmetic and 14 consumer-model expectations. The [five-area index](README.md) provides the independent evidence lanes and limits. No live service, GEO or adoption claim. New human practice scripts are repository knowledge assets, not package runtime or release inputs. [PR #43](https://github.com/lostlight530/assets-knowwhere/pull/43) documents earlier same-day increments; merged main verification and Pages runs 47715042380 and 47715041702 respectively.
+
+
+## December 8 independent source review / 12 月 8 日独立来源复核
+
+The December 8 increment is source review and method design, not a new runtime or live-service acceptance round
+
+| Area | New evidence | Verified boundary |
+|---|---|---|
+| 01 | [PROV-O crosswalk](01-native-knowledge/analysis/2026-12-08.md) · [Materials](01-native-knowledge/materials/2026-12-08.json) | Pinned assets.py source review; no RDF parser, event ledger or runtime migration |
+| 02 | [SPDX version-axis review](02-data-adaptation/analysis/2026-12-08.md) · [Materials](02-data-adaptation/materials/2026-12-08.json) | SPDX 3.0.1 stable reference, 3.1-RC1 pre-release and License List 3.29 data version are separated; no parser execution |
+| 03 | [Upstream PR merge reconciliation](03-knowhere-integration/analysis/2026-12-08.md) · [Evidence](03-knowhere-integration/evidence/2026-12-08-evidence.json) | Knowhere main 870cbdbc; PR #612 MERGED at 04:47 UTC; Lint, Typecheck, Test, CodeQL, Analyze and Gitleaks all SUCCESS; author-reported 31 targeted tests remain separately attributed |
+| 04 | [Platform metric crosswalk](04-generative-engine-optimization/analysis/2026-12-08.md) · [Materials](04-generative-engine-optimization/materials/2026-12-08.json) | Google and Bing documentation reviewed; no console access, live query, traffic or adoption measurement |
+| 05 | [Benchmark-to-acceptance analysis](05-audience-competitive-intelligence/analysis/2026-12-08.md) · [Materials](05-audience-competitive-intelligence/materials/2026-12-08.json) · [Protocol](05-audience-competitive-intelligence/cases/2026-12-08.md) | OmniDocBench sources reviewed; protocol is DESIGN_ONLY; no dataset download or parser benchmark |
+
+Repository-wide execution, generated-site equality, machine-discovery checks and the source manifest are delegated to the PR's native CI run. Their result must be read from the exact PR head SHA; this research note does not pre-claim a pass
+
+[Research index](README.md) · [Human reading guide](../HUMAN.md) · [Maintenance](../contracts/maintenance.md)

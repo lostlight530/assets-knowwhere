@@ -17,6 +17,19 @@ class ReleaseTests(unittest.TestCase):
                 if name.endswith('-source.zip'):
                     self.assertEqual(set(z.namelist()), set(SOURCE_FILES) | {'SHA256SUMS.txt'})
 
+    def test_release_keeps_research_and_human_publication_separate(self):
+        filenames = set(SOURCE_FILES)
+        self.assertTrue({
+            'CODE_OF_CONDUCT.md', 'SECURITY.md', 'ACCESSIBILITY.md',
+            '.github/pull_request_template.md',
+            'research/03-knowhere-integration/evidence/2026-12-08-evidence.json',
+        }.issubset(filenames))
+        self.assertFalse({
+            name for name in filenames
+            if name.startswith('research/')
+            and {'content', 'practice'}.intersection(name.split('/')[2:-1])
+        })
+
     def test_wheel_record_hashes(self):
         raw = next(v for k, v in artifacts().items() if k.endswith('.whl'))
         with zipfile.ZipFile(io.BytesIO(raw)) as z:

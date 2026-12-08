@@ -1,0 +1,85 @@
+{
+  "round": "2026-12-08",
+  "reviewed_on": "2026-12-08",
+  "archived_on": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "kind": "SPDX_VERSION_AXIS_AND_MODEL_REVIEW",
+  "baseline_commit": "543a11001a5af921e0967e2f826fc5d4282e3fdf",
+  "sources": [
+    {
+      "id": "SPDX-SPEC-3.0.1",
+      "url": "https://spdx.github.io/spdx-spec/v3.0.1/",
+      "source_type": "Published specification",
+      "version": "3.0.1",
+      "published_on": "2024-12-17",
+      "accessed_on": "2026-12-08",
+      "status": "STABLE_REFERENCE"
+    },
+    {
+      "id": "SPDX-SPEC-3.1-RC1",
+      "url": "https://github.com/spdx/spdx-spec/releases/tag/v3.1-RC1",
+      "source_type": "Official pre-release",
+      "version": "v3.1-RC1",
+      "published_on": "2026-01-24T17:54:09Z",
+      "accessed_on": "2026-12-08",
+      "status": "PRE_RELEASE_TESTING_AND_VALIDATION"
+    },
+    {
+      "id": "SPDX-3-MODEL-CHANGELOG",
+      "url": "https://github.com/spdx/spdx-3-model/blob/develop/CHANGELOG.md",
+      "source_type": "Official model changelog",
+      "version": "3.1-dev",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "RelationshipType vocabulary grew from 59 to 76 entries",
+        "Model expands into safety, hardware, service, supply chain and operations",
+        "Some properties and relationship requirements changed or were deprecated"
+      ],
+      "limits": [
+        "develop is not the stable release branch",
+        "Release candidate changes may be modified or reverted"
+      ]
+    },
+    {
+      "id": "LOCAL-ADAPTER",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/543a11001a5af921e0967e2f826fc5d4282e3fdf/knowledge_assets/bridge.py",
+      "source_type": "Pinned local source",
+      "commit": "543a11001a5af921e0967e2f826fc5d4282e3fdf",
+      "blob": "5eb96e321f54548680f23324e863491060e4277b",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Adapter reads catalog/model_catalog.csv and catalog/source_audit.csv",
+        "Adapter accepts explicit ordered CSV headers and projects a fixed field allowlist",
+        "No SPDX 3.x JSON-LD or profile parser is implemented"
+      ]
+    },
+    {
+      "id": "LICENSE-LIST-RECEIPT",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/543a11001a5af921e0967e2f826fc5d4282e3fdf/research/02-data-adaptation/materials/2026-12-07.json",
+      "source_type": "Existing local evidence receipt",
+      "commit": "543a11001a5af921e0967e2f826fc5d4282e3fdf",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Prior comparison labels the data releases 3.27, 3.28 and 3.29",
+        "Six pinned license and exception inputs were used in the prior calculation"
+      ],
+      "limits": [
+        "This receipt is about SPDX License List data, not SPDX specification schema versions"
+      ]
+    }
+  ],
+  "version_axes": {
+    "license_list_data": "3.29.0 in the existing research receipt",
+    "stable_specification": "3.0.1",
+    "specification_prerelease": "3.1-RC1",
+    "local_adapter_schema": "model-atlas-knowhere/v1",
+    "implementation_status": "No SPDX 3.x parser"
+  },
+  "method": "Official specification and release-note review cross-checked against the pinned two-CSV adapter and the existing 2026-12-07 input receipt",
+  "status": "SOURCE_REVIEWED",
+  "limits": [
+    "No SPDX parser or validator was executed",
+    "No migration or adapter format support was added",
+    "No legal conclusion is made"
+  ]
+}

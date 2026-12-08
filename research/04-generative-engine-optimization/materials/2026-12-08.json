@@ -1,0 +1,108 @@
+{
+  "round": "2026-12-08",
+  "reviewed_on": "2026-12-08",
+  "archived_on": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "kind": "PLATFORM_AI_VISIBILITY_METRIC_CROSSWALK",
+  "target": "knowhere",
+  "baseline_commit": "543a11001a5af921e0967e2f826fc5d4282e3fdf",
+  "sources": [
+    {
+      "id": "GOOGLE-AI-OPTIMIZATION",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "source_type": "Official Google Search Central guidance",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Generative AI Search features use the core Search index and ranking/quality systems",
+        "Pages need to be indexed and snippet-eligible for AI feature links",
+        "Indexing and serving are not guaranteed"
+      ],
+      "limits": [
+        "Guidance does not guarantee inclusion or citation"
+      ]
+    },
+    {
+      "id": "GOOGLE-GENAI-PERFORMANCE",
+      "url": "https://support.google.com/webmasters/answer/16984139?hl=en",
+      "source_type": "Official Search Console help",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Report includes AI Overviews and AI Mode",
+        "Metrics include clicks, impressions and CTR",
+        "Dimensions include pages, countries, dates in Pacific Time, devices and search type",
+        "Worldwide rollout noted as 2026-08-31"
+      ],
+      "limits": [
+        "Excludes Search Labs experiments and Gemini app or other non-Search products",
+        "Insufficient impressions may prevent a report from appearing"
+      ]
+    },
+    {
+      "id": "GOOGLE-GENAI-CONTROL",
+      "url": "https://support.google.com/webmasters/answer/16908024?hl=en",
+      "source_type": "Official Search Console help",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Search generative AI control governs inclusion in AI Overviews, AI Mode and listed Discover features",
+        "Default include is stated for properties without a parent override"
+      ],
+      "limits": [
+        "This control is not a general ranking signal or a control for all Google AI products"
+      ]
+    },
+    {
+      "id": "BING-AI-PERFORMANCE",
+      "url": "https://www2.bing.com/webmasters/help/ai-performance-9f8e7d6c",
+      "source_type": "Official Bing Webmaster Tools documentation",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Report surfaces include Copilot, Bing AI-generated summaries and select partners",
+        "Metrics include total citations, cited pages, average cited pages, page-level citations and grouped grounding queries",
+        "Data is refreshed daily with processing delay and is an aggregate sample, not a complete answer log"
+      ],
+      "limits": [
+        "No exact prompts or individual AI answers",
+        "Low-volume activity may not surface",
+        "Metrics are not rankings or authority"
+      ]
+    },
+    {
+      "id": "BING-WEBMASTER-GUIDELINES",
+      "url": "https://www4.bing.com/webmasters/help/webmaster-guidelines-30fba23a",
+      "source_type": "Official Bing Webmaster guidance",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "robots.txt controls crawl access, not indexing",
+        "noindex excludes URLs from Bing indexing and listed grounding surfaces",
+        "nosnippet/data-nosnippet, noarchive and nocache have distinct display or grounding effects"
+      ],
+      "limits": [
+        "Bing directive semantics must not be generalized to Google without checking Google's own documentation"
+      ]
+    },
+    {
+      "id": "LOCAL-QUERY-CORPUS",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/543a11001a5af921e0967e2f826fc5d4282e3fdf/research/04-generative-engine-optimization/observation/queries.json",
+      "source_type": "Pinned local observation design",
+      "commit": "543a11001a5af921e0967e2f826fc5d4282e3fdf",
+      "blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+      "accessed_on": "2026-12-08",
+      "claims": [
+        "Six fixed queries: four unbranded and two branded",
+        "Observation schema distinguishes actual and fixture records and records engine, mode, locale, region, session and destination roles"
+      ],
+      "limits": [
+        "This is a local query design, not actual platform telemetry"
+      ]
+    }
+  ],
+  "method": "Official platform documentation crosswalked against the repository's fixed six-query corpus and observation schema",
+  "status": "SOURCE_REVIEWED",
+  "live_console_access": "NOT_EXECUTED",
+  "live_query_observation": "NOT_EXECUTED",
+  "limits": [
+    "No Search Console or Bing Webmaster property data was accessed",
+    "No live query batch was run",
+    "No traffic, conversion, adoption or causal effect was measured"
+  ]
+}

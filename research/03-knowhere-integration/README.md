@@ -1,5 +1,11 @@
 # Knowhere integration / 技术互操作
 
+## December 8 research / 8 日科研
+
+- December 8: [Open upstream DOCX filename change](analysis/2026-12-08.md) · [Evidence](evidence/2026-12-08-evidence.json)
+- Scope: PR #612 merged at 04:47 UTC; main is at 870cbdbc; GitHub checks and author-reported tests remain separately attributed
+
+
 ## December 6–7 research / 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Evidence](evidence/2026-12-07-evidence.json)

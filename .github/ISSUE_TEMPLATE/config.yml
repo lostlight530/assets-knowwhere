@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution guidance
+    url: https://github.com/lostlight530/assets-knowwhere/blob/main/CONTRIBUTING.md
+    about: Read the contribution and evidence requirements before opening a request
+  - name: Code of Conduct
+    url: https://github.com/lostlight530/assets-knowwhere/blob/main/CODE_OF_CONDUCT.md
+    about: Review community expectations and the reporting route
+  - name: Security policy
+    url: https://github.com/lostlight530/assets-knowwhere/blob/main/SECURITY.md
+    about: Report suspected vulnerabilities through a private channel

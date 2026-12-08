@@ -1,5 +1,21 @@
 # Research / 五区科研
 
+## December 8 research / 12 月 8 日科研
+
+| Area | New evidence |
+|---|---|
+| 01 Native Knowledge | [PROV-O crosswalk](01-native-knowledge/analysis/2026-12-08.md) · [Materials](01-native-knowledge/materials/2026-12-08.json) |
+| 02 Data Adaptation | [SPDX version axes](02-data-adaptation/analysis/2026-12-08.md) · [Materials](02-data-adaptation/materials/2026-12-08.json) |
+| 03 Knowhere Integration | [Merged PR #612 review](03-knowhere-integration/analysis/2026-12-08.md) · [Evidence](03-knowhere-integration/evidence/2026-12-08-evidence.json) |
+| 04 Generative Engine Optimization | [Google/Bing metric crosswalk](04-generative-engine-optimization/analysis/2026-12-08.md) · [Materials](04-generative-engine-optimization/materials/2026-12-08.json) |
+| 05 Audience & Competitive Intelligence | [Benchmark acceptance](05-audience-competitive-intelligence/analysis/2026-12-08.md) · [Materials](05-audience-competitive-intelligence/materials/2026-12-08.json) · [Case](05-audience-competitive-intelligence/cases/2026-12-08.md) · [Strategy](05-audience-competitive-intelligence/strategy/2026-12-08.md) |
+
+The December 8 round is a source-reviewed professional research increment. It does not create a daily quota; human-facing knowledge and practice remain separately governed in HUMAN.md and the content/practice indexes
+
+
+
+---
+
 ## Latest research / 最新科研 · December 6–7
 
 December 6 reviews are separately archived December 7; December 7 findings distinguish new calculations, source reviews and synthetic tests. Historical records remain intact. Five domains remain parallel.

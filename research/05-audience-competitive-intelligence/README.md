@@ -1,5 +1,11 @@
 # Area 05 · Audience & competitive intelligence / 产品受众与竞争情报
 
+## December 8 research / 8 日科研
+
+- December 8: [Parser benchmark to product acceptance](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Acceptance protocol](cases/2026-12-08.md) · [Strategy](strategy/2026-12-08.md)
+- Scope: OmniDocBench informs parsing evaluation; retrieval, citation, operations, cost and human task completion require separate acceptance evidence
+
+
 ## December 6–7 research / 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json) · [Cases](cases/2026-12-07.md) · [Strategy](strategy/2026-12-07.md)

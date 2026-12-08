@@ -1,0 +1,47 @@
+name: Accessibility barrier
+description: Report an accessibility barrier in the repository or generated portal
+title: "[Accessibility] "
+labels: ["accessibility"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include private, medical or other sensitive information"
+  - type: input
+    id: location
+    attributes:
+      label: Page or workflow
+      description: Include the public URL or repository path
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, operating system and assistive technology
+      description: Include versions if known
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected accessible behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual barrier
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Add a screenshot or recording only if it contains no sensitive information
+    validations:
+      required: false
