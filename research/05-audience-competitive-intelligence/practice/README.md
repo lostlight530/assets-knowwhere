@@ -1,5 +1,7 @@
 # 产品受众与竞争情报 / Product intelligence — 实际应用 / Practice
 
+[2026-12-08 — Task-matched document evaluation worksheet](2026-12-08.md) · Corpus, gold evidence, hard gates, cost and reproducibility
+
 ## 最新实践 / Latest practice
 
 - [任务就绪与恢复原型 / Readiness prototype](2026-12-07.md) · [知识 / Content](../content/2026-12-07.md)

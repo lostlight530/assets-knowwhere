@@ -1,5 +1,7 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+[2026-12-08 — Measure AI visibility without mixing metrics](2026-12-08.md) · Google, Bing and independent query observations
+
 ## 最新知识 / Latest knowledge · December 6–7
 
 - [生成式发现的覆盖率、缺失与评价 / Coverage and missingness](2026-12-07.md) · [实际应用 / Practice](../practice/2026-12-07.md)

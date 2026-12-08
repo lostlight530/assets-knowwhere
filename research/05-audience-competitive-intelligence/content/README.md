@@ -1,5 +1,7 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+[2026-12-08 — From parser benchmark to task acceptance](2026-12-08.md) · Parsing, evidence, retrieval, operations and human task completion
+
 ## 最新知识 / Latest knowledge · December 6–7
 
 - [按任务选择文档智能与设计消费端 / Task-fit and readiness](2026-12-07.md) · [实际应用 / Practice](../practice/2026-12-07.md)

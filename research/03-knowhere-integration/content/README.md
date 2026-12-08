@@ -1,5 +1,7 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+[2026-12-08 — From open PR to accepted capability](2026-12-08.md) · Upstream state, filename identity and reference integrity
+
 ## 最新知识 / Latest knowledge · December 6–7
 
 - [异步取消、事务与迁移状态 / Cancellation and migration](2026-12-07.md)
