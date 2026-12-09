@@ -1,0 +1,83 @@
+{
+  "reviewed_on": "2026-12-09",
+  "timezone": "UTC",
+  "kind": "UPSTREAM_SOURCE_AND_RELEASE_READBACK",
+  "baseline_commit": "263ee1ca1dd1f47c0fbc3c196619ee95d0505d50",
+  "repository": "Ontos-AI/knowhere",
+  "previous_main": "870cbdbc29e4be7947adaf5713d2ace403b75258",
+  "main": "3a0b15682badd800e87ea4e401c16be169b30d11",
+  "main_commit_time": "2026-12-09T07:11:20Z",
+  "pull_request": {
+    "number": 616,
+    "base": "870cbdbc29e4be7947adaf5713d2ace403b75258",
+    "head": "f09168d3f0417944e755d9bc953a01a3e456faeb",
+    "merge": "3a0b15682badd800e87ea4e401c16be169b30d11",
+    "merged_at": "2026-12-09T07:11:21Z",
+    "changed_paths_count": 12,
+    "check_results": [
+      {
+        "name": "Lint",
+        "conclusion": "success"
+      },
+      {
+        "name": "Typecheck",
+        "conclusion": "success"
+      },
+      {
+        "name": "Test",
+        "conclusion": "success"
+      },
+      {
+        "name": "CodeQL",
+        "conclusion": "success"
+      },
+      {
+        "name": "Analyze",
+        "conclusion": "success"
+      },
+      {
+        "name": "Gitleaks",
+        "conclusion": "success"
+      }
+    ],
+    "run_ids": [
+      48243812617,
+      48243812691,
+      48243812605
+    ],
+    "author_reported": {
+      "scanned_book_search_seconds_approx": 20,
+      "new_passing_tests": 5,
+      "preexisting_local_postgres_failures": 6,
+      "make_check": "green"
+    }
+  },
+  "release": {
+    "tag": "v1.2.80",
+    "tag_commit": "3a0b15682badd800e87ea4e401c16be169b30d11",
+    "published_at": "2026-12-09T08:00:57Z",
+    "assets": [
+      "build-info.json",
+      "knowhere-api-v1.2.80-source.zip"
+    ],
+    "artifact_bytes": "NOT_EXECUTED",
+    "deployment": "UNKNOWN"
+  },
+  "source_behavior": {
+    "default_include_images": true,
+    "reference_only": "Image and Page image reference lines; asset_url preferred",
+    "cache_key_includes_flag": true,
+    "classic_and_agentic_assembly": true,
+    "negative_control": "download stub raises",
+    "limitation": "Reference may exist when bytes are unavailable"
+  },
+  "sdk": {
+    "python_retrieval_blob": "2ce427ed4448fe6805bb89d8d0004ff604f6bdd2",
+    "node_retrieval_types_blob": "e2393b2c232e8b72dba1999c94568f791c4dcc68",
+    "include_images": "Not present in inspected source surfaces; local wrapper does not pass it"
+  },
+  "status": "SOURCE_AND_RELEASE_REVIEWED",
+  "upstream_reexecution": "NOT_EXECUTED",
+  "live_service": "NOT_EXECUTED",
+  "latency": "NOT_MEASURED"
+}
