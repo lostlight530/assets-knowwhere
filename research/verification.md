@@ -91,3 +91,14 @@ Re-read main 6af21c75b693815fbe9ea1e4eadfd17eceaed87c after [#49](https://github
 The correction round updates existing analysis, area indexes and human navigation/content/practice without creating new research archives or changing runtime, contracts or observation inputs. The local container again failed GitHub DNS resolution, so a complete independent native checkout, local maintain/build and browser execution remain NOT_EXECUTED; isolated Python calculations were executed. Native CI must be read from the exact new head. Complete historical job/attempt and every old knowledge article review remain PARTIAL; no live acceptance or external publication claimed
 
 中文：本轮复核基于两次合并后的固定版本，补齐真实失败链、计算适用范围和区级入口；历史证据原样保留；本地全仓拉取仍受 DNS 限制，实际隔离计算与远端 CI 分别记载
+
+## Python package verification
+
+A separate Linux checkout at `fa44c7aca069809c9c531f3951e76e94b9683764` was verified on December 9, 2026 with Python 3.12.16 and Setuptools 84.2.1. This later run does not change the earlier DNS-blocked record
+
+- Built the repository's offline Wheel, a standard Wheel and sdist, and another Wheel rebuilt from the extracted sdist
+- Installed all three Wheels without dependency downloads into separate environments outside the checkout. Both CLI names were exercised. Each install prepared and activated two revisions, searched only the active revision, read the previous revision by identifier, and passed the local integrity audit (two revisions, one active head) and `pip check`
+- All three Wheels contained the same nine runtime files byte-for-byte and matched on package name, version, Python requirement, entry points and optional Knowhere dependency. The offline and standard Wheels shared a filename but differed in metadata format and license-file placement; they are not interchangeable artifacts
+- The standard sdist did not include `research/`, `docs/` or `evidence/`; it is not the repository's allowlisted research source ZIP
+
+中文：三种安装路径均在仓库外通过本地知识资产生命周期检查；标准 sdist 用于重建 Python 包，研究源码 ZIP 用于保留白名单内的材料。未安装 Knowhere 可选 SDK，未检验远端服务或其他操作系统，未向注册中心上传制品

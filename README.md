@@ -25,18 +25,37 @@ Areas 01–03 retain autonomous governance; 04–05 create external product valu
 
 ## Run / 使用
 
-Python 3.10+, no native third-party dependencies
+Python 3.10+, no third-party dependencies for the native runtime / 原生运行时不依赖第三方包
+
+### Installed CLI / 安装后使用
+
+With an existing local Wheel, install it in an isolated environment from any directory. The example needs only a text file you create, not a repository checkout / 用已有的本地 Wheel 在虚拟环境中安装，示例无需克隆仓库
+
+```sh
+python -m pip install /path/to/assets_knowwhere-0.1.0-py3-none-any.whl
+printf '%s\n' 'A local knowledge asset' > guide.txt
+assets-knowwhere --db notes.sqlite --namespace notes prepare guide --title Guide --file guide.txt --source urn:example:guide
+assets-knowwhere --db notes.sqlite --namespace notes head guide
+```
+
+On a new database, use the revision from `prepare` and generation `0` from `head`:
+
+```sh
+assets-knowwhere --db notes.sqlite --namespace notes activate guide REVISION --expected-generation 0
+assets-knowwhere --db notes.sqlite --namespace notes search knowledge
+assets-knowwhere --db notes.sqlite --namespace notes audit
+```
+
+`read guide REVISION` retrieves a specific old revision by identifier even after the active head changes. The alias is `knowhere-assets`; Python imports use `knowledge_assets` / 历史版本按修订标识读取，不随活跃版本切换而消失
+
+### Source checkout / 源码目录
 
 ```sh
 python scripts/maintain.py
 python -m examples.native_demo --db demo.sqlite
-python -m knowledge_assets --db notes.sqlite --namespace notes prepare guide --title Guide --file README.md --source urn:example:guide
-python -m knowledge_assets --db notes.sqlite --namespace notes head guide
 ```
 
-Use the returned revision and generation with `activate guide REVISION --expected-generation GENERATION`, then `search knowledge`, `read guide REVISION`, `audit` or `archive guide --expected-generation GENERATION` 
-
-The installed command is `assets-knowwhere` (alias `knowhere-assets`); Python imports use `knowledge_assets`. Model Atlas interoperability currently accepts its two explicit CSV inputs. Optional Knowhere SDK: `knowhere-python-sdk==2.2.1`
+Model Atlas interoperability takes two explicit CSV inputs; it does not import or activate data automatically. The Knowhere integration is optional and declares `knowhere-python-sdk==2.2.1` / Model Atlas 适配以两份显式 CSV 为输入；Knowhere 接入不是本地运行的前置条件
 
 ## Repository map / 全仓分类
 
@@ -52,6 +71,10 @@ The installed command is `assets-knowwhere` (alias `knowhere-assets`); Python im
 
 ## Build / 构建
 
-`python scripts/maintain.py` checks tests, generated content and the source manifest. `python scripts/build_release.py --output NEW_DIRECTORY` builds a Wheel and source ZIP. `python scripts/build_site.py --output NEW_DIRECTORY` generates the portal. Optional browser checks: `python scripts/check_ui.py --output NEW_DIRECTORY --chromium /path/to/chromium`
+`python scripts/maintain.py` checks tests, generated content and the source manifest. `python scripts/build_release.py --output NEW_DIRECTORY` builds the deterministic offline Wheel, an allowlisted research source ZIP, and their SHA-256 checksums outside the checkout. The research ZIP is not the standard Python sdist / 离线 Wheel 用于安装，研究源码 ZIP 按白名单保留材料，标准 sdist 用于重建 Python 包
+
+`python scripts/build_site.py --output NEW_DIRECTORY` generates the bilingual portal independently. Optional browser checks: `python scripts/check_ui.py --output NEW_DIRECTORY --chromium /path/to/chromium`
+
+[Package verification / Python 包验证](research/verification.md#python-package-verification) covers the offline and standard installation paths. Building these artifacts does not publish them to a registry / 本地构建不等于公开发布
 
 [Agent guidance](AGENTS.md) · [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Accessibility](ACCESSIBILITY.md) · [Maintenance](contracts/maintenance.md) · [MIT](LICENSE)

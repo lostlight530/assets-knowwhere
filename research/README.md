@@ -4,7 +4,7 @@
 
 The five existing December 8 analyses now contain separately dated follow-ups: [01 entity identity](01-native-knowledge/analysis/2026-12-08.md) · [02 cross-kind references](02-data-adaptation/analysis/2026-12-08.md) · [03 retrieval response and v1.2.80](03-knowhere-integration/analysis/2026-12-08.md) · [04 machine projection readback](04-generative-engine-optimization/analysis/2026-12-08.md) · [05 task-specific evidence delivery](05-audience-competitive-intelligence/analysis/2026-12-08.md). [02 数据回执 / Data receipt](02-data-adaptation/materials/2026-12-09-cross-kind.json) · [03 上游证据 / Upstream evidence](03-knowhere-integration/evidence/2026-12-09-evidence.json)
 
-## December 8 research / 12 月 12 月 8 日科研
+## December 8 research / 12 月 8 日科研
 
 | Area | New evidence |
 |---|---|
@@ -40,7 +40,7 @@ The five existing December 8 analyses now contain separately dated follow-ups: [
 | 04 GEO | [Research](04-generative-engine-optimization/README.md) | [Discovery and observation](04-generative-engine-optimization/contract.md) |
 | 05 Product intelligence | [Research](05-audience-competitive-intelligence/README.md) | [Research](05-audience-competitive-intelligence/contract.md) |
 
-[Architecture](architecture.md) · [Evidence](verification.md) · [Maintenance](../contracts/maintenance.md)
+[Architecture](architecture.md) · [Evidence](verification.md) · [Python package verification / Python 包验证](verification.md#python-package-verification) · [Maintenance](../contracts/maintenance.md)
 
 Historical paths and original research wording remain available at the [pre-reorganization commit](https://github.com/lostlight530/assets-knowwhere/tree/3f1729f33ca00f256ed3606a2a96988b39aee192); current area names replace native, adapter, integration, geo and intelligence respectively
 
