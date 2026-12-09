@@ -1,5 +1,9 @@
 # Data adaptation / 数据适配
 
+## December 9 follow-up / 12 月 9 日增量与复验
+
+- [Cross-kind reference join](analysis/2026-12-08.md) · [Measured receipt](materials/2026-12-09-cross-kind.json) — exact URL groups and release-qualified keys / 跨类型真实引用与版本限定连接键
+
 ## December 8 research / 8 日科研
 
 - December 8: [SPDX version axes and 3.1-RC1 model review](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)

@@ -1,5 +1,9 @@
 # GEO / 生成式信息发现
 
+## December 9 follow-up / 12 月 9 日增量与复验
+
+- [Machine projection and destination classification](analysis/2026-12-08.md) — static consistency and nine eligible official destinations / 静态投影与九个合格官方目的地，无新增观测
+
 ## December 8 research / 8 日科研
 
 - December 8: [Google and Bing AI visibility metric crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)

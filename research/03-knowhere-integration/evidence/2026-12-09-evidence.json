@@ -79,5 +79,87 @@
   "status": "SOURCE_AND_RELEASE_REVIEWED",
   "upstream_reexecution": "NOT_EXECUTED",
   "live_service": "NOT_EXECUTED",
-  "latency": "NOT_MEASURED"
+  "latency": "NOT_MEASURED",
+  "correction_history": [
+    {
+      "reviewed_on": "2026-12-09",
+      "baseline_commit": "6af21c75b693815fbe9ea1e4eadfd17eceaed87c",
+      "kind": "ATTEMPT_HISTORY_AND_SDK_IDENTITY_READBACK",
+      "preserves_original_receipt": true,
+      "pr_head": "f09168d3f0417944e755d9bc953a01a3e456faeb",
+      "ci_run": {
+        "id": 48243812617,
+        "attempts": [
+          {
+            "attempt": 1,
+            "conclusion": "failure",
+            "jobs": [
+              {
+                "id": 148097191601,
+                "name": "Test",
+                "conclusion": "failure",
+                "failed_step": "Run API tests",
+                "skipped_step": "Run worker contract tests"
+              },
+              {
+                "id": 148097191951,
+                "name": "Typecheck",
+                "conclusion": "success"
+              },
+              {
+                "id": 148097192880,
+                "name": "Lint",
+                "conclusion": "success"
+              }
+            ],
+            "root_cause": "UNKNOWN"
+          },
+          {
+            "attempt": 2,
+            "conclusion": "success",
+            "jobs": [
+              {
+                "id": 148107459964,
+                "name": "Test",
+                "conclusion": "success"
+              },
+              {
+                "id": 148107462095,
+                "name": "Typecheck",
+                "conclusion": "success"
+              },
+              {
+                "id": 148107462998,
+                "name": "Lint",
+                "conclusion": "success"
+              }
+            ]
+          }
+        ]
+      },
+      "other_runs": [
+        {
+          "id": 48243812691,
+          "attempt": 1,
+          "job": 148097191362,
+          "name": "Analyze",
+          "conclusion": "success"
+        },
+        {
+          "id": 48243812605,
+          "attempt": 1,
+          "job": 148097191359,
+          "name": "Gitleaks",
+          "conclusion": "success"
+        }
+      ],
+      "sdk_main": {
+        "python": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+        "node": "1d04d804a625d7c861e57ebbea500f0dd69a5310"
+      },
+      "author_reported_latency_scope": "Image-download cost per search on a scanned-book example; not measured end-to-end latency or guaranteed improvement",
+      "upstream_main_and_release": "UNCHANGED",
+      "live_service": "NOT_EXECUTED"
+    }
+  ]
 }
