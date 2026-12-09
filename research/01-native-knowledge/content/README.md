@@ -1,5 +1,9 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 9 日知识 / Knowledge扩展 / December 9 extension
+
+- [同一摘要与多个知识身份 / One digest, multiple identities](2026-12-08.md#december-9)
+
 [2026-12-08 — Provenance is more than a source string](2026-12-08.md) · Entity, Activity, Agent and evidence relations
 
 ## 最新知识 / Latest knowledge · December 6–7

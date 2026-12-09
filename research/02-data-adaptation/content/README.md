@@ -1,5 +1,9 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 9 日知识 / Knowledge扩展 / December 9 extension
+
+- [真实 SPDX 数据与版本连接键 / Typed and release-qualified joins](2026-12-08.md#december-9)
+
 [2026-12-08 — SPDX version axes](2026-12-08.md) · License List data, stable specification, release candidates and adapter schemas
 
 ## 最新知识 / Latest knowledge · December 6–7

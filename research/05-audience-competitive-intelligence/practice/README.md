@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 实际应用 / Practice
 
+## 12 月 9 日实践 / Practice扩展 / December 9 extension
+
+- [可运行双编码成本工具 / Runnable two-encoding calculator](2026-12-08.md#december-9) · [知识 / Content](../content/2026-12-08.md#december-9)
+
 [2026-12-08 — Task-matched document evaluation worksheet](2026-12-08.md) · Corpus, gold evidence, hard gates, cost and reproducibility
 
 ## 最新实践 / Latest practice
