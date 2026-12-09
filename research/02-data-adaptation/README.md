@@ -4,18 +4,16 @@
 
 - [Cross-kind reference join](analysis/2026-12-08.md) · [Measured receipt](materials/2026-12-09-cross-kind.json) — exact URL groups and release-qualified keys / 跨类型真实引用与版本限定连接键
 
-## December 8 research / 8 日科研
+## December 8 research / 12 月 8 日科研
 
 - December 8: [SPDX version axes and 3.1-RC1 model review](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)
 - Scope: License List data release, stable specification, release candidate and local adapter schema are separate version axes; no parser support added
 
 
-## December 6–7 research / 6–7 日科研
+## December 6–7 research / 12 月 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json) · [Cases](cases/2026-12-07.md)
 - December 6 retrospective, authored December 7: [Analysis](analysis/2026-12-06.md) · [Materials](materials/2026-12-06.json) · [Cases](cases/2026-12-06.md)
-
-Historical research and corrections remain in place; date labels do not imply execution timestamps.
 
 Existing-data-driven research: source identity, structure, transformation, quality, derived knowledge and replay
 
@@ -24,3 +22,13 @@ Existing-data-driven research: source identity, structure, transformation, quali
 Model Atlas two-CSV adapter: [bridge.py](../../knowledge_assets/bridge.py). SPDX version and link-continuity studies are standalone research
 
 [Shared evidence](../verification.md)
+
+## 12 月 1–5 日主题 / December 1–5 topics
+
+| 日期 / Date | 主题 / Topic | 研究与案例 / Research and cases |
+|---|---|---|
+| 12-01 | 许可证结构与语义 / License structure and semantics | [Analysis](analysis/2026-12-01.md) · [Materials](materials/2026-12-01.json) · [Cases](cases/2026-12-01.md) |
+| 12-02 | 例外目录与类型 / Exception catalog and types | [Analysis](analysis/2026-12-02.md) · [Materials](materials/2026-12-02.json) · [Cases](cases/2026-12-02.md) |
+| 12-03 | 条件字段完整性 / Conditional field completeness | [Analysis](analysis/2026-12-03.md) · [Materials](materials/2026-12-03.json) · [Cases](cases/2026-12-03.md) |
+| 12-04 | 版本对账与连接键 / Version reconciliation and joins | [Analysis](analysis/2026-12-04.md) · [Materials](materials/2026-12-04.json) · [Cases](cases/2026-12-04.md) |
+| 12-05 | 引用连续性与来源 / Reference continuity and provenance | [Analysis](analysis/2026-12-05.md) · [Materials](materials/2026-12-05.json) · [Cases](cases/2026-12-05.md) |

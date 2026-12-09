@@ -2,7 +2,7 @@
 
 ## 12 月 9 日独立知识扩展 / December 9 learning extensions
 
-在原有主题文章中增加可独立阅读的知识与实际案例，不要求读者先阅读科研日志 / Existing topic articles now contain new standalone learning sections; research records are optional background
+按五区主题阅读知识与实际应用 / Explore five topics through knowledge and practical applications
 
 | 区域 / Area | 知识与应用 / Knowledge and application |
 |---|---|
@@ -12,22 +12,15 @@
 | 04 | [机器知识的日期与准确性 / Correct machine records and source horizon](research/04-generative-engine-optimization/content/2026-12-08.md#december-9) · [真实静态门户核验 / Completed static publishing audit](research/04-generative-engine-optimization/practice/2026-12-08.md#december-9) |
 | 05 | [按任务选择证据交付 / Task-specific evidence delivery](research/05-audience-competitive-intelligence/content/2026-12-08.md#december-9) · [实际执行的合成成本计算工具 / Executed synthetic cost calculator](research/05-audience-competitive-intelligence/practice/2026-12-08.md#december-9) |
 
-12 月 9 日编写与验证；保留原有研究及文章日期，不将真实静态核验、实际计算与尚未执行的产品或 GEO 观测混用 / Authored and reviewed December 9; original research and article dates remain distinct from static checks, local calculations and unexecuted product or GEO observations
-
 ## December 8 knowledge and practice / 12 月 8 日知识与实践
 
-The professional research and human-facing knowledge layers are maintained independently. These works extend the five areas without implying that every research change must produce a synchronized article
-
-| Area | Independent knowledge work |
+| 区域 / Area | 主题 / Topic |
 |---|---|
 | 01 Native Knowledge | [Provenance is more than a source string](research/01-native-knowledge/content/2026-12-08.md) — entities, activities, agents and evidence relations |
 | 02 Data Adaptation | [SPDX version axes](research/02-data-adaptation/content/2026-12-08.md) — License List data, stable specification, release candidates and adapter schemas |
 | 03 Knowhere Integration | [From open PR to accepted capability](research/03-knowhere-integration/content/2026-12-08.md) — upstream state, filename identity and reference integrity |
 | 04 GEO | [Measure AI visibility without mixing metrics](research/04-generative-engine-optimization/content/2026-12-08.md) · [Cross-platform measurement worksheet](research/04-generative-engine-optimization/practice/2026-12-08.md) |
 | 05 Audience & Competitive Intelligence | [From parser benchmark to task acceptance](research/05-audience-competitive-intelligence/content/2026-12-08.md) · [Document evaluation worksheet](research/05-audience-competitive-intelligence/practice/2026-12-08.md) |
-
-These are complete human-facing explanations and reusable practice artifacts. They do not alter the runtime, adapter, upstream product or GEO observation ledger
-
 
 这里是面向人的知识与实践入口，适合第一次了解知识工程、数据适配、文档智能、生成式搜索和产品研究的读者
 
@@ -39,7 +32,7 @@ Each area can be read independently; routes are organized by question rather tha
 
 ## 最新知识与应用 / Latest knowledge and applications · 2026-12-06–07
 
-先选感兴趣的区域，优先阅读 7 日最新知识，再按需阅读 6 日背景；两天均为可独立阅读的知识作品，不是科研日志 / Choose any area; start with the newest knowledge and read December 6 for context. These are standalone works, not research logs.
+先选感兴趣的区域，优先阅读 7 日最新知识，再按需阅读 6 日背景；两天均为可独立阅读的知识作品，不是科研日志 / Choose any area; start with the newest knowledge and read December 6 for context. These are standalone works, not research logs
 
 | 区域 / Area | 12-07 最新知识 / Latest | 12-06 背景知识 / Context | 实践 / Practice |
 |---|---|---|---|
