@@ -1,0 +1,76 @@
+{
+  "reviewed_on": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "kind": "CROSS_KIND_EXACT_REFERENCE_JOIN",
+  "baseline_commit": "263ee1ca1dd1f47c0fbc3c196619ee95d0505d50",
+  "source_repository": "spdx/license-list-data",
+  "source_commit": "31ba1a50e5397e00a304dbadc76531740e89ee48",
+  "source_version": "3.29.0",
+  "inputs": [
+    {
+      "path": "json/licenses.json",
+      "git_blob": "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+      "sha256": "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+      "digest_scope": "connector-returned UTF-8; matches December 5 retained digest"
+    },
+    {
+      "path": "json/exceptions.json",
+      "git_blob": "ff15183baf7105f9b5747539950018bec7e43ada",
+      "sha256": "59ee7c150de521d635cbf9367b8cf543b8da6781ea3ac1c073d305524f84ada2",
+      "digest_scope": "connector-returned UTF-8; matches December 5 retained digest"
+    }
+  ],
+  "counts": {
+    "licenses": 740,
+    "exceptions": 86,
+    "license_urls": 910,
+    "exception_urls": 124,
+    "intersection": 4,
+    "union": 1030
+  },
+  "intersection": [
+    {
+      "url": "http://ac-archive.sourceforge.net/doc/copyright.html",
+      "license_ids": [
+        "GPL-2.0-with-autoconf-exception"
+      ],
+      "exception_ids": [
+        "Autoconf-exception-2.0"
+      ]
+    },
+    {
+      "url": "http://git.savannah.gnu.org/cgit/bison.git/tree/data/yacc.c?id=193d7c7054ba7197b0789e14965b739162319b5e#n141",
+      "license_ids": [
+        "GPL-2.0-with-bison-exception"
+      ],
+      "exception_ids": [
+        "Bison-exception-2.2"
+      ]
+    },
+    {
+      "url": "https://gcc.gnu.org/git/?p=gcc.git;a=blob;f=gcc/libgcc1.c;h=762f5143fc6eed57b6797c82710f3538aa52b40b;hb=cb143a3ce4fb417c68f5fa2691a1b1b1053dfba9#l10",
+      "license_ids": [
+        "GPL-2.0-with-GCC-exception"
+      ],
+      "exception_ids": [
+        "GCC-exception-2.0"
+      ]
+    },
+    {
+      "url": "https://github.com/maranget/hevea/blob/master/LICENSE",
+      "license_ids": [
+        "QPL-1.0-INRIA-2004"
+      ],
+      "exception_ids": [
+        "QPL-1.0-INRIA-2004-exception"
+      ]
+    }
+  ],
+  "method": "Build URL→set of typed ID separately; intersect exact URL strings; no normalization or HTTP.",
+  "status": "LOCAL_CALCULATION_VERIFIED",
+  "limits": [
+    "No HTTP liveness or legal conclusion",
+    "No adapter execution or new input format",
+    "No Model Atlas access or mutation"
+  ]
+}

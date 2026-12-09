@@ -57,7 +57,7 @@ aab2299a0627059cf51088be4f7e26b7c8c2d351af03c3153d1d9fbdbf7bd301  research/01-na
 9d5d2dd428645aa5c914b29f96877008554bd0a4b4f9c09fd1665df116c48d58  research/01-native-knowledge/analysis/2026-12-05.md
 c7aad72c51df5ba84f1216dc20653724365b7aebdb31d0bcbc8c04eaf09290c3  research/01-native-knowledge/analysis/2026-12-06.md
 fb6c2ec646cc00b408c507a299787050dbccc9b3df31f37a1f590e6d4942ed8f  research/01-native-knowledge/analysis/2026-12-07.md
-c358e4366ff3dc84fb7d71d85d15cad9cd21f7134dc30a5fbe20fbfdd249f22f  research/01-native-knowledge/analysis/2026-12-08.md
+9fc85e6ead0f5c8402bef55ba114d96239dae488566a20bacdab70fe38a0c526  research/01-native-knowledge/analysis/2026-12-08.md
 e68aeb5f0c9ced2dcc11723ebe9d43e34d298415bc836e9e575ac85224237396  research/01-native-knowledge/cases/2026-12-01.md
 c237bd532a38f6f42d9f9ad5f13eb60eb5b9cfd6226a6b03ceefe3c3611c141b  research/01-native-knowledge/cases/2026-12-02.md
 f31b1c8b37bc33e2853fd32fb22b341b6779432c0e963174ed80db4877654cc1  research/01-native-knowledge/cases/2026-12-03.md
@@ -83,7 +83,7 @@ da3000cd564a0fb5517c48aca1192fb95ca36d376eaa5913b5b7bf4f0f9527ae  research/02-da
 abf451cce007ac92314cdee22b753eee88f0407ee9f9d094eb765c2801823212  research/02-data-adaptation/analysis/2026-12-05.md
 e9d32b6931e75258ad877c4a5cbb7a6956d0905fc96be5f9ef6f206845944cf5  research/02-data-adaptation/analysis/2026-12-06.md
 34db95bb9d6f3d16bc0e898041faeba73b14132887cd2322ef657e5d02237657  research/02-data-adaptation/analysis/2026-12-07.md
-ca61bc9b942abfaa0d5aaf1d002c030d47ecc0230d3f07b05202598e51b46b8b  research/02-data-adaptation/analysis/2026-12-08.md
+509420a6b180573699c03e1d2f5bb65da74f6c4704f53a1bb59a7b6c075c13ad  research/02-data-adaptation/analysis/2026-12-08.md
 7c4c09c855086bb0c8409b47e9bfe87a7e270cedc1e44850d07c0c7f9af52c0a  research/02-data-adaptation/cases/2026-12-01.md
 33e4197f08ca06f03457f95659a2461077531e15562ca765254db19dd47e2a4e  research/02-data-adaptation/cases/2026-12-02.md
 81245dd1fdd2f6e97397611fbd8f2baba79cb8ea32793cd05b6b5decef9f67c3  research/02-data-adaptation/cases/2026-12-03.md
@@ -101,6 +101,7 @@ e05b2d2127f457894e3013af0a905c306765ad4bf9b7874cc968c48bd7fef1f3  research/02-da
 94f0d2950ee7c9758b171e324b2938cc9f20ff469699e8c3cb651d56e4d3e736  research/02-data-adaptation/materials/2026-12-06.json
 2310b6696e89aa34f04b2a39e3f1b1ebe8429b6bbdee8dbd55dcf8739897965b  research/02-data-adaptation/materials/2026-12-07.json
 cd7161130ef8ac2af94096c796079f3cda3cb0ba7ac62e52594f3758ec630f98  research/02-data-adaptation/materials/2026-12-08.json
+5875ffb20dbdf25b85909d682040b5fdc10bec5bcb909a43a545149b3b47cb2d  research/02-data-adaptation/materials/2026-12-09-cross-kind.json
 44669f6d2bbd3a4e27b163e820fbee0fc78eaa56368f6898c16825ee51913859  research/03-knowhere-integration/README.md
 6d59e577ac0964b62f71d0054b54aab424cd310f350087b4318a758477b79e4a  research/03-knowhere-integration/analysis/2026-12-01.md
 1c9cf21bd652e21ee25dc403cb61956b7794cd8b21973e70bb14bb0f90b0582f  research/03-knowhere-integration/analysis/2026-12-02.md
@@ -109,7 +110,7 @@ cd7161130ef8ac2af94096c796079f3cda3cb0ba7ac62e52594f3758ec630f98  research/02-da
 70f8ef6f35fc07f583f88768ee8616fe22f995a4ba30abf3ab315ec2338cf160  research/03-knowhere-integration/analysis/2026-12-05.md
 cb4329e7659a4a1e8650a948f502fb42123637a093c6cc7074ebdf4ef95ca73f  research/03-knowhere-integration/analysis/2026-12-06.md
 7c4ccbd255f608e11b0653f7e06c79ccf48f1b82f8b5fd6485d96e99471f2775  research/03-knowhere-integration/analysis/2026-12-07.md
-3983c8c2794a33fd35d14ff6b03a9f1b4256f9ccdc75a8366b81eaf4ac95ac2d  research/03-knowhere-integration/analysis/2026-12-08.md
+581ef27d2ba71c3f2041ede6f30d1aafc6b290806ef8ef9a1f8f898fd7cfec01  research/03-knowhere-integration/analysis/2026-12-08.md
 e74c64285a459476b00d53c460b906caa794f032c51aacfa1b5e5f236c7ba659  research/03-knowhere-integration/contract.md
 feccd802bdbcdeaa0f3b1a6c6735e16eb5c89ac18d2d75e48efb7574d97962d8  research/03-knowhere-integration/evidence/2026-12-01-evidence.json
 521265acbbbe766941905aa5da1c55cbb8192ca8a03747735d47941d097f012b  research/03-knowhere-integration/evidence/2026-12-02-evidence.json
@@ -119,6 +120,7 @@ c537b463d8e7b4cabc7406994117ee4c41809e26d432052676f7dfd1b2d7fb04  research/03-kn
 7ee3486aeaa20b4076fb242acda6e9ca961a1c74fdb712e5da56fd4d086760f6  research/03-knowhere-integration/evidence/2026-12-06-evidence.json
 0ce13726a4de92ca0004e202945f3971605ad3091f7d8abaeea195f443580d12  research/03-knowhere-integration/evidence/2026-12-07-evidence.json
 9f44c929527c9e03ec4dd3f5c05ced0c5953a9f0207ff52a4e0421485d06add2  research/03-knowhere-integration/evidence/2026-12-08-evidence.json
+1ad01c8f5a216940a2f17465c50156d29d7d2eac29ed269eefe9d2779303850a  research/03-knowhere-integration/evidence/2026-12-09-evidence.json
 f53a7c1b94e648b06cced10f7d2e143fc4f0cb4d6f6ccfd5a105037fc6c4b269  research/03-knowhere-integration/experiments/replay_pdf_geometry_20261204.py
 501c131d9a79480692ff8efe27ac1856d9c85553983256c472ab7b906b5514e2  research/04-generative-engine-optimization/README.md
 88624029fabc3bb8428b78be0ed40803b7310cc8bdcff80200b09d592c3d35d0  research/04-generative-engine-optimization/analysis/2026-12-01.md
@@ -128,7 +130,7 @@ a1e8c6b25c08dbd390c122d7bca1da5da4b23f9c78c3b23d11f95f211ce5f1fc  research/04-ge
 fe444f8629dd66461da5048e96f28a515115cdd2e16941545666e49cb9c0f9f4  research/04-generative-engine-optimization/analysis/2026-12-05.md
 a68a1e20d616aa0329e72530cd693901f3edf0aa118d01810ae7a2a7a36eb398  research/04-generative-engine-optimization/analysis/2026-12-06.md
 05b2b0f2dba0cfb9325415e6421f3e5737183b2471810b36f07323e2131f4d0a  research/04-generative-engine-optimization/analysis/2026-12-07.md
-456314703f5b89d276eae87379c720855e9a922c2a9135237c6bef7c920b11b0  research/04-generative-engine-optimization/analysis/2026-12-08.md
+11ff3cd4185ebed61c287435c98245e05605c9fabc9eae3f3d0fe9eeb147da75  research/04-generative-engine-optimization/analysis/2026-12-08.md
 e9cc30177cd6ea3b214e88ad1fb30650e1ee4101f749f3de3e979fb34b68dd74  research/04-generative-engine-optimization/contract.md
 4c95d885f5461430706fff1a65c0f8d3e71114ce97c3740496793787b48eea94  research/04-generative-engine-optimization/materials/2026-12-01.json
 c87abffa27be898f7a55166ee16e8c504e9ff42ba60905abfd20741dfc1ab9fc  research/04-generative-engine-optimization/materials/2026-12-02.json
@@ -153,7 +155,7 @@ ddfbc6c05ed999eb545a195fe1f948080165b20f3abb44c816dfbb90b17863ab  research/05-au
 6221860db6b390a0290a6ddee05def38bf03e1b5632433b36284613e12267c8d  research/05-audience-competitive-intelligence/analysis/2026-12-05.md
 11aec9e54d6c977757711a6659a32ca888b5e647e2e057449f1f34f451c1eba7  research/05-audience-competitive-intelligence/analysis/2026-12-06.md
 33eacfb3990586ecc2d51b100bbb90ade76d1a4184beefe32b2c2aaeee294078  research/05-audience-competitive-intelligence/analysis/2026-12-07.md
-ea39516fdfddea1516c63a2fb80cd3ef2df1b5b77f4421d1bf03ec721ffe43a5  research/05-audience-competitive-intelligence/analysis/2026-12-08.md
+4103045615a02e0a9fd78d5b48642a62686374de7a7fbee49ea8927cf1e9a660  research/05-audience-competitive-intelligence/analysis/2026-12-08.md
 28f6980a2ea2cf091921e3574ab6c72a9ac3b418fd0e4a643d4837601519e6db  research/05-audience-competitive-intelligence/cases/2026-12-01.md
 a9d13386b1bd6c26306e34b169d08cf8a5a825d372178a59857649feca2e47b5  research/05-audience-competitive-intelligence/cases/2026-12-02.md
 fbede07858c6235d83199f81fc2545f42b3a5ecd4333cece55086cace344c38b  research/05-audience-competitive-intelligence/cases/2026-12-03.md
@@ -180,10 +182,10 @@ fab2d77bb3f01cb2abc30d685a18e3e88ba17fe8bf0203cfbd424d6b56adfd96  research/05-au
 8118ecba5e2ae8eb31ad21f114088915126ecf4a43fc8a407a76c74709efab40  research/05-audience-competitive-intelligence/strategy/2026-12-06.md
 873efd59787848e79035641876a835bd08618fe2d4caf6057b221087679ba253  research/05-audience-competitive-intelligence/strategy/2026-12-07.md
 f947c4ee32042368e40f3d67431b086f2356ebda5f735f71f2a853d44a70e4d6  research/05-audience-competitive-intelligence/strategy/2026-12-08.md
-9de3640879210de3da98110085d080365866b18189d6d26246eb1cfcd4c55989  research/README.md
+f2ef3b1b631f0eb91d565edb652461b3542ca86590bd042465730413d58f6ac6  research/README.md
 b4eceec4fa925a80b8c9e781a33349fc2b9d058878dad6a0dcb5604198445294  research/architecture.md
-efdb3e3f4a9bd97c701205af7e580a898a5d22d8b9c8fb1230605879947f4ffc  research/verification.md
-adb7896d726e0c5e71ea6076b3aa31be35a957b7dbea0539e45908d40cb662fb  scripts/build_release.py
+856b93d69d83e1906df9c99a6ad92df50be4e36b46f825697b441e2d66546c38  research/verification.md
+d9d46aeebb83e6a47502960da1d1b54b0f66146b6c4d9eb36f4e5108b32f0ad5  scripts/build_release.py
 0d8dd452257e8c038462c2919d7472b0e921c9c7c055e334615aaef7daed74f3  scripts/build_site.py
 f1ed5a7a007a071e0f3e48433671c9b8c67643c754ed8db21d9d2458b5fe19cd  scripts/check_ui.py
 f51eea0113265670b955cf8d70a848a6c51e0f20eb9af011d460c2f1f6d9493f  scripts/discovery.py

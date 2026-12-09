@@ -1,5 +1,9 @@
 # Research / 五区科研
 
+## December 9 follow-up / 12 月 9 日独立科研增量
+
+The five existing December 8 analyses now contain separately dated follow-ups: [01 entity identity](01-native-knowledge/analysis/2026-12-08.md) · [02 cross-kind references](02-data-adaptation/analysis/2026-12-08.md) · [03 retrieval response and v1.2.80](03-knowhere-integration/analysis/2026-12-08.md) · [04 machine projection readback](04-generative-engine-optimization/analysis/2026-12-08.md) · [05 task-specific evidence delivery](05-audience-competitive-intelligence/analysis/2026-12-08.md). New structured receipts only for the real dataset join and upstream delta. No automatic human-content synchronization or remote acceptance claim
+
 ## December 8 research / 12 月 8 日科研
 
 | Area | New evidence |

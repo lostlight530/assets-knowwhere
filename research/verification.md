@@ -61,3 +61,18 @@ The December 8 increment is source review and method design, not a new runtime o
 Repository-wide execution, generated-site equality, machine-discovery checks and the source manifest are delegated to the PR's native CI run. Their result must be read from the exact PR head SHA; this research note does not pre-claim a pass
 
 [Research index](README.md) · [Human reading guide](../HUMAN.md) · [Maintenance](../contracts/maintenance.md)
+
+## December 9 follow-up / 12 月 9 日独立验证
+
+Baseline main 263ee1ca1dd1f47c0fbc3c196619ee95d0505d50; original historical receipts and their dates remain unchanged. API-visible history before this change: 129 main-reachable commits (100 + 29), 48 merged PRs, 256 workflow runs (207 native success, 37 Pages success, 12 Pages cancelled), no GitHub Release. Latest native run [48001374974](https://github.com/lostlight530/assets-knowwhere/actions/runs/48001374974) recorded successful Python 3.10/3.11/3.12 jobs 147257048517, 147257049095 and 147257048836, including maintain, release build, wheel install and CLI. Pages run [48001373085](https://github.com/lostlight530/assets-knowwhere/actions/runs/48001373085) recorded successful build/report/deploy jobs 147257048310, 147257252391, 147257252550. Those are December 8 executions, not re-execution today; historical run counts do not enumerate every attempt or deleted log
+
+| Area | New actual review | Boundary |
+|---|---|---|
+| 01 | Two isolated Python identity assertions and PROV-DM review | No SQLite replay or RDF conformance |
+| 02 | [Two pinned SPDX inputs and four cross-kind URLs](02-data-adaptation/materials/2026-12-09-cross-kind.json); SHA-256 matches retained receipt | No link liveness or parser |
+| 03 | [PR #616, exact checks, v1.2.80 tag](03-knowhere-integration/evidence/2026-12-09-evidence.json) | No deployment or live SDK |
+| 04 | 16 records, 18 associations, six source projections and entity equality | Static readback; no crawl/query or console |
+| 05 | Five executed base64 length assertions; task and transport scenario | Synthetic, no provider benchmark |
+
+Local container could not resolve github.com; full independent checkout, local maintain, browser and release replay were not executed. Branch-specific native CI and final main readback must be evaluated against their exact head separately; this record does not pre-claim a pass. No remote service, GEO observation, growth or adoption measurement
+
