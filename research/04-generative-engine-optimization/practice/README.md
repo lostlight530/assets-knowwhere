@@ -1,6 +1,6 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
-## 12 月 9 日实践 / Practice扩展 / December 9 extension
+## 12 月 9 日实践扩展 / December 9 practice extensions
 
 - [已填写门户核验与目标分类 / Completed portal audit and target roles](2026-12-08.md#december-9) · [知识 / Content](../content/2026-12-08.md#december-9)
 
@@ -13,7 +13,7 @@
 
 [全部人类阅读入口 / All human reading](../../../HUMAN.md) · [本区知识 / Area knowledge](../content/README.md)
 
-以下案例包含已整理的工作表、可直接阅读的成果和明确标注的示意或教学模型；原始研究、真实历史证据与尚未进行的用户或厂商试验分别标明 / These cases contain completed worksheets, readable deliverables and labeled illustrative or teaching models; historical evidence and unexecuted user or provider trials remain distinct
+选择任务，打开案例与配套知识 / Choose a task, open its case and background reading
 
 | 我想完成什么 / Task | 案例 / Case | 背景知识 / Background |
 |---|---|---|

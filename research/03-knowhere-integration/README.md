@@ -4,18 +4,16 @@
 
 - [v1.2.80 evidence delivery](analysis/2026-12-08.md) · [Evidence](evidence/2026-12-09-evidence.json) — PR #616 attempt history, release and SDK boundaries / 图片证据、失败重试、发布及 SDK 边界
 
-## December 8 research / 8 日科研
+## December 8 research / 12 月 8 日科研
 
 - December 8: [Open upstream DOCX filename change](analysis/2026-12-08.md) · [Evidence](evidence/2026-12-08-evidence.json)
 - Scope: PR #612 merged at 04:47 UTC; at that December 8 readback main was at 870cbdbc; GitHub checks and author-reported tests remain separately attributed
 
 
-## December 6–7 research / 6–7 日科研
+## December 6–7 research / 12 月 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Evidence](evidence/2026-12-07-evidence.json)
 - December 6 retrospective, authored December 7: [Analysis](analysis/2026-12-06.md) · [Evidence](evidence/2026-12-06-evidence.json)
-
-Historical research and corrections remain in place; date labels do not imply execution timestamps.
 
 Independent technical studies of Knowhere interfaces, deployment, retrieval scope, parsing, cancellation and evidence
 

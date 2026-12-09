@@ -4,18 +4,16 @@
 
 - [Entity identity and PROV constraints](analysis/2026-12-08.md) — same digest, distinct logical keys; separate SQLite teaching counterexample / 实体身份与特化约束，独立夹具不是运行时验收
 
-## December 8 research / 8 日科研
+## December 8 research / 12 月 8 日科研
 
 - December 8: [PROV-O provenance crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)
 - Scope: source string, content-addressed revision, activity, agent and provenance relation remain distinct; runtime unchanged
 
 
-## December 6–7 research / 6–7 日科研
+## December 6–7 research / 12 月 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json) · [Cases](cases/2026-12-07.md)
 - December 6 retrospective, authored December 7: [Analysis](analysis/2026-12-06.md) · [Materials](materials/2026-12-06.json) · [Cases](cases/2026-12-06.md)
-
-Historical research and corrections remain in place; date labels do not imply execution timestamps.
 
 Knowledge identity, provenance, organization, quality and lifecycle; source-attributed records and applications
 
@@ -24,3 +22,13 @@ Knowledge identity, provenance, organization, quality and lifecycle; source-attr
 Baseline: [six records](materials/baseline.json). December 1–5: SKOS, DCAT, DQV, SHACL and RDF/RDFC/PROV. Runtime: [assets.py](../../knowledge_assets/assets.py)
 
 [Shared evidence](../verification.md)
+
+## 12 月 1–5 日主题 / December 1–5 topics
+
+| 日期 / Date | 主题 / Topic | 研究与案例 / Research and cases |
+|---|---|---|
+| 12-01 | 概念身份、词表与标签 / Concept identity, vocabularies and labels | [Analysis](analysis/2026-12-01.md) · [Materials](materials/2026-12-01.json) · [Cases](cases/2026-12-01.md) |
+| 12-02 | DCAT 数据集系列与修订 / DCAT series and revisions | [Analysis](analysis/2026-12-02.md) · [Materials](materials/2026-12-02.json) · [Cases](cases/2026-12-02.md) |
+| 12-03 | 质量测量与适用分母 / Quality measurements and denominators | [Analysis](analysis/2026-12-03.md) · [Materials](materials/2026-12-03.json) · [Cases](cases/2026-12-03.md) |
+| 12-04 | SHACL 图约束与报告 / SHACL constraints and reports | [Analysis](analysis/2026-12-04.md) · [Materials](materials/2026-12-04.json) · [Cases](cases/2026-12-04.md) |
+| 12-05 | RDF 身份、来源与引用 / RDF identity, provenance and citations | [Analysis](analysis/2026-12-05.md) · [Materials](materials/2026-12-05.json) · [Cases](cases/2026-12-05.md) |

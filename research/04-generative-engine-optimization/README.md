@@ -4,18 +4,16 @@
 
 - [Machine projection and destination classification](analysis/2026-12-08.md) — static consistency and nine eligible official destinations / 静态投影与九个合格官方目的地，无新增观测
 
-## December 8 research / 8 日科研
+## December 8 research / 12 月 8 日科研
 
 - December 8: [Google and Bing AI visibility metric crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)
 - Scope: platform eligibility, vendor telemetry and the local fixed-query panel are separate evidence planes; no live console or GEO observation was executed
 
 
-## December 6–7 research / 6–7 日科研
+## December 6–7 research / 12 月 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json)
 - December 6 retrospective, authored December 7: [Analysis](analysis/2026-12-06.md) · [Materials](materials/2026-12-06.json)
-
-Historical research and corrections remain in place; date labels do not imply execution timestamps.
 
 Accurate discovery and understanding of Knowhere for humans and machines
 

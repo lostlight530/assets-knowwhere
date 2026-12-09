@@ -2,9 +2,9 @@
 
 ## December 9 follow-up / 12 月 9 日独立科研增量
 
-The five existing December 8 analyses now contain separately dated follow-ups: [01 entity identity](01-native-knowledge/analysis/2026-12-08.md) · [02 cross-kind references](02-data-adaptation/analysis/2026-12-08.md) · [03 retrieval response and v1.2.80](03-knowhere-integration/analysis/2026-12-08.md) · [04 machine projection readback](04-generative-engine-optimization/analysis/2026-12-08.md) · [05 task-specific evidence delivery](05-audience-competitive-intelligence/analysis/2026-12-08.md). New structured receipts only for the real dataset join and upstream delta. No automatic human-content synchronization or remote acceptance claim
+The five existing December 8 analyses now contain separately dated follow-ups: [01 entity identity](01-native-knowledge/analysis/2026-12-08.md) · [02 cross-kind references](02-data-adaptation/analysis/2026-12-08.md) · [03 retrieval response and v1.2.80](03-knowhere-integration/analysis/2026-12-08.md) · [04 machine projection readback](04-generative-engine-optimization/analysis/2026-12-08.md) · [05 task-specific evidence delivery](05-audience-competitive-intelligence/analysis/2026-12-08.md). [02 数据回执 / Data receipt](02-data-adaptation/materials/2026-12-09-cross-kind.json) · [03 上游证据 / Upstream evidence](03-knowhere-integration/evidence/2026-12-09-evidence.json)
 
-## December 8 research / 12 月 8 日科研
+## December 8 research / 12 月 12 月 8 日科研
 
 | Area | New evidence |
 |---|---|
@@ -14,7 +14,7 @@ The five existing December 8 analyses now contain separately dated follow-ups: [
 | 04 Generative Engine Optimization | [Google/Bing metric crosswalk](04-generative-engine-optimization/analysis/2026-12-08.md) · [Materials](04-generative-engine-optimization/materials/2026-12-08.json) |
 | 05 Audience & Competitive Intelligence | [Benchmark acceptance](05-audience-competitive-intelligence/analysis/2026-12-08.md) · [Materials](05-audience-competitive-intelligence/materials/2026-12-08.json) · [Case](05-audience-competitive-intelligence/cases/2026-12-08.md) · [Strategy](05-audience-competitive-intelligence/strategy/2026-12-08.md) |
 
-The December 8 round is a source-reviewed professional research increment. It does not create a daily quota; human-facing knowledge and practice remain separately governed in HUMAN.md and the content/practice indexes
+12 月 8 日证据来自规范、源码与平台文档复核 / December 8 evidence comes from standards, source code and platform documentation
 
 
 
@@ -22,7 +22,7 @@ The December 8 round is a source-reviewed professional research increment. It do
 
 ## Latest research / 最新科研 · December 6–7
 
-December 6 reviews are separately archived December 7; December 7 findings distinguish new calculations, source reviews and synthetic tests. Historical records remain intact. Five domains remain parallel.
+12 月 6 日回顾在 12 月 7 日归档；12 月 7 日包括新计算、源码复核及合成测试 / December 6 retrospectives were archived on December 7; December 7 includes calculations, source reviews and synthetic tests
 
 | Area | Dec 7 | Dec 6 retrospective |
 |---|---|---|

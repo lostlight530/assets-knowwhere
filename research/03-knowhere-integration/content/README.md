@@ -1,6 +1,6 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
-## 12 月 9 日知识 / Knowledge扩展 / December 9 extension
+## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
 - [图片引用、字节及缓存身份 / Image references and cache identity](2026-12-08.md#december-9)
 
@@ -11,13 +11,11 @@
 - [异步取消、事务与迁移状态 / Cancellation and migration](2026-12-07.md)
 - [从测试通过理解技术事实 / Test oracles](2026-12-06.md)
 
-原有 1–5 日主题保留下方 / Original five themes follow
-
 [全部人类阅读入口 / All human reading](../../../HUMAN.md) · [原有科研 / Research](../README.md)
 
 理解文档系统的接口、执行与失败恢复 / Understand document-system interfaces, execution and recovery
 
-每篇均可独立阅读；按感兴趣的问题选择，不要求依次完成所有轮次 / Each article stands alone; choose the topic you need rather than completing every round in order
+按问题选择阅读主题 / Choose a reading topic by question
 
 | 主题 / Topic | 阅读收获 / What you will learn | 文章 / Article |
 |---|---|---|
@@ -29,4 +27,4 @@
 
 ## 进一步阅读 / Explore further
 
-原始科研及证据保留在本区 [科研入口 / research entry](../README.md)，不是开始阅读知识文章的前置条件 / The original research and evidence remain independently available and are not prerequisites for reading the articles
+[本区专业研究与证据 / Research and evidence](../README.md)

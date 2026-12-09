@@ -4,30 +4,28 @@
 
 - [Task-specific evidence delivery](analysis/2026-12-08.md) — transport-encoding counterexample and acceptance boundaries / 传输编码反例与任务验收边界
 
-## December 8 research / 8 日科研
+## December 8 research / 12 月 8 日科研
 
 - December 8: [Parser benchmark to product acceptance](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Acceptance protocol](cases/2026-12-08.md) · [Strategy](strategy/2026-12-08.md)
 - Scope: OmniDocBench informs parsing evaluation; retrieval, citation, operations, cost and human task completion require separate acceptance evidence
 
 
-## December 6–7 research / 6–7 日科研
+## December 6–7 research / 12 月 6–7 日科研
 
 - December 7: [Analysis](analysis/2026-12-07.md) · [Materials](materials/2026-12-07.json) · [Cases](cases/2026-12-07.md) · [Strategy](strategy/2026-12-07.md)
 - December 6 retrospective, authored December 7: [Analysis](analysis/2026-12-06.md) · [Materials](materials/2026-12-06.json) · [Cases](cases/2026-12-06.md) · [Strategy](strategy/2026-12-06.md)
 
-Historical research and corrections remain in place; date labels do not imply execution timestamps.
-
-**External product, industry and competitive intelligence for Knowhere** — independent product research for the team, developers, prospective users and agents.
+**External product, industry and competitive intelligence for Knowhere** — independent product research for the team, developers, prospective users and agents
 
 [Research contract](contract.md) · [Area 03 evidence](../03-knowhere-integration/analysis/2026-12-05.md) · [Area 04 discovery](../04-generative-engine-optimization/contract.md) · [Official product](https://github.com/Ontos-AI/knowhere)
 
 ## Current findings / 当前研究要点 · 2026-12-05
 
-[December 5 decision brief](analysis/2026-12-05.md) · [Sources and fixture results](materials/2026-12-05.json) · [UC17–UC20](cases/2026-12-05.md) · [Strategy](strategy/2026-12-05.md). Document output sharding versus readable snapshot/full archive recovery; evidence readiness and consumer identity. Source inspection and 28 synthetic cases, no live service.
+[December 5 decision brief](analysis/2026-12-05.md) · [Sources and fixture results](materials/2026-12-05.json) · [UC17–UC20](cases/2026-12-05.md) · [Strategy](strategy/2026-12-05.md). Document output sharding versus readable snapshot/full archive recovery; evidence readiness and consumer identity. Source inspection and 28 synthetic cases, no live service
 
 ## Previous findings / 上轮研究要点 · 2026-12-04
 
-[December 4 decision brief](analysis/2026-12-04.md) · [Sources](materials/2026-12-04.json) · [Cases](cases/2026-12-04.md) · [Strategy](strategy/2026-12-04.md): Reducto operation-specific alternatives and pricing, future default change distinguished from current state, mixed-media evidence readiness design. Earlier findings below remain dated December 3.
+[December 4 decision brief](analysis/2026-12-04.md) · [Sources](materials/2026-12-04.json) · [Cases](cases/2026-12-04.md) · [Strategy](strategy/2026-12-04.md): Reducto operation-specific alternatives and pricing, future default change distinguished from current state, mixed-media evidence readiness design. Earlier findings below remain dated December 3
 
 | Finding | Decision relevance |
 |---|---|
@@ -51,7 +49,7 @@ Historical research and corrections remain in place; date labels do not imply ex
 | Decide what to investigate next | [Strategy](strategy/2026-12-04.md) | Candidate priorities, counterevidence and evidence required to change a judgment |
 | Verify a claim | [December 2](materials/2026-12-02.json) · [December 3](materials/2026-12-03.json) · [December 4](materials/2026-12-04.json) | Pinned source or dated public page, claim type and review limitations |
 
-Read the analysis for a decision, materials for its evidence and cases for a possible acceptance procedure. A new reader or Bot may use the sources to reach a different supported conclusion. These are not prescribed product recommendations or official roadmap decisions.
+Read the analysis for a decision, materials for its evidence and cases for a possible acceptance procedure. A new reader or Bot may use the sources to reach a different supported conclusion. These are not prescribed product recommendations or official roadmap decisions
 
 中文：按具体任务直接进入选型、体验、商业成本、策略及原始证据，不要求读者先读完整研究历史；独立判断可以被反证修正
 
@@ -71,10 +69,10 @@ The two original rounds were expanded on December 3. A later same-day revision u
 
 ### December 4 independent decision update
 
-[Current analysis](analysis/2026-12-04.md) and [source inventory](materials/2026-12-04.json) extend the Reducto study to typed full/URL results, SDK version continuity, retention and deletion scope, published operating rates and four selected public issue objects. [UC08–UC16](cases/2026-12-04.md) cover task economics, mixed-media readiness, evidence custody, versioned integration and deletion-state decisions. [Strategy](strategy/2026-12-04.md) prioritizes matched-task acceptance and counterevidence. Earlier findings retain their original review dates. No user trial, paid operation, defect reproduction, outreach or growth observation.
+[Current analysis](analysis/2026-12-04.md) and [source inventory](materials/2026-12-04.json) extend the Reducto study to typed full/URL results, SDK version continuity, retention and deletion scope, published operating rates and four selected public issue objects. [UC08–UC16](cases/2026-12-04.md) cover task economics, mixed-media readiness, evidence custody, versioned integration and deletion-state decisions. [Strategy](strategy/2026-12-04.md) prioritizes matched-task acceptance and counterevidence. Earlier findings retain their original review dates. No user trial, paid operation, defect reproduction, outreach or growth observation
 
 中文：补足产品、开发者及 Agent 的独立决策路径
 
 ### Same-day evidence interface deepening
 
-[Analysis](analysis/2026-12-04.md) compares Azure Document Intelligence v4, Reducto and Knowhere at the evidence response boundary. [UC13–UC16](cases/2026-12-04.md) cover Unicode offsets, geometry, original pages, merged cells and evidence handoff. The [material ledger](materials/2026-12-04.json) records 20 executed synthetic consumer assertions; [strategy](strategy/2026-12-04.md) adds task-specific acceptance gates. This is not a vendor service benchmark.
+[Analysis](analysis/2026-12-04.md) compares Azure Document Intelligence v4, Reducto and Knowhere at the evidence response boundary. [UC13–UC16](cases/2026-12-04.md) cover Unicode offsets, geometry, original pages, merged cells and evidence handoff. The [material ledger](materials/2026-12-04.json) records 20 executed synthetic consumer assertions; [strategy](strategy/2026-12-04.md) adds task-specific acceptance gates. This is not a vendor service benchmark
