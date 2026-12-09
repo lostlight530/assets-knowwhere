@@ -1,5 +1,19 @@
 # 人类阅读指南 / Human reading guide
 
+## 12 月 9 日独立知识扩展 / December 9 learning extensions
+
+在原有主题文章中增加可独立阅读的知识与实际案例，不要求读者先阅读科研日志 / Existing topic articles now contain new standalone learning sections; research records are optional background
+
+| 区域 / Area | 知识与应用 / Knowledge and application |
+|---|---|
+| 01 | [同一摘要与多个知识身份 / One digest, multiple identities](research/01-native-knowledge/content/2026-12-08.md) |
+| 02 | [真实 SPDX 数据与连接键 / Typed joins with real SPDX data](research/02-data-adaptation/content/2026-12-08.md) |
+| 03 | [图片引用、字节及缓存身份 / Image references, bytes and cache identity](research/03-knowhere-integration/content/2026-12-08.md) |
+| 04 | [机器知识的日期与准确性 / Correct machine records and source horizon](research/04-generative-engine-optimization/content/2026-12-08.md) · [真实静态门户核验 / Completed static publishing audit](research/04-generative-engine-optimization/practice/2026-12-08.md) |
+| 05 | [按任务选择证据交付 / Task-specific evidence delivery](research/05-audience-competitive-intelligence/content/2026-12-08.md) · [实际执行的合成成本计算工具 / Executed synthetic cost calculator](research/05-audience-competitive-intelligence/practice/2026-12-08.md) |
+
+12 月 9 日编写与验证；保留原有研究及文章日期，不将真实静态核验、实际计算与尚未执行的产品或 GEO 观测混用 / Authored and reviewed December 9; original research and article dates remain distinct from static checks, local calculations and unexecuted product or GEO observations
+
 ## December 8 knowledge and practice / 12 月 8 日知识与实践
 
 The professional research and human-facing knowledge layers are maintained independently. These works extend the five areas without implying that every research change must produce a synchronized article
