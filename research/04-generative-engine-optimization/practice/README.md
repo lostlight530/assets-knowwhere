@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 12 月 9 日实践 / Practice扩展 / December 9 extension
+
+- [已填写门户核验与目标分类 / Completed portal audit and target roles](2026-12-08.md#december-9) · [知识 / Content](../content/2026-12-08.md#december-9)
+
 [2026-12-08 — Cross-platform GEO measurement worksheet](2026-12-08.md) · Separate eligibility, platform telemetry and fixed-query observations
 
 ## 最新实践 / Latest practice

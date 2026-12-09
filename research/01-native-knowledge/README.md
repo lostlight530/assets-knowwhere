@@ -1,5 +1,9 @@
 # Native knowledge assets / 原生知识资产
 
+## December 9 follow-up / 12 月 9 日增量与复验
+
+- [Entity identity and PROV constraints](analysis/2026-12-08.md) — same digest, distinct logical keys; separate SQLite teaching counterexample / 实体身份与特化约束，独立夹具不是运行时验收
+
 ## December 8 research / 8 日科研
 
 - December 8: [PROV-O provenance crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)

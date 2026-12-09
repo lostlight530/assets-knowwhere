@@ -76,3 +76,18 @@ Baseline main 263ee1ca1dd1f47c0fbc3c196619ee95d0505d50; original historical rece
 
 Local container could not resolve github.com; full independent checkout, local maintain, browser and release replay were not executed. Branch-specific native CI and final main readback must be evaluated against their exact head separately; this record does not pre-claim a pass. No remote service, GEO observation, growth or adoption measurement
 
+## December 9 correction review / 12 月 9 日对应纠错与独立复验
+
+Re-read main 6af21c75b693815fbe9ea1e4eadfd17eceaed87c after [#49](https://github.com/lostlight530/assets-knowwhere/pull/49) and [#50](https://github.com/lostlight530/assets-knowwhere/pull/50), both merged. Baseline contained 285 blobs and 329 Git Tree entries. The 264 visible run records and final [native run 48301908114](https://github.com/lostlight530/assets-knowwhere/actions/runs/48301908114) / [Pages run 48301906057](https://github.com/lostlight530/assets-knowwhere/actions/runs/48301906057) are prior round evidence, not new executions. Original result and date are retained
+
+| Area | Independent result and correction |
+|---|---|
+| 01 | W3C PROV-DM component 5 re-read; local Python digest and composite-key replay, in-memory SQLite teaching fixture 3 rows / 1 revision; no AssetStore replay |
+| 02 | Same pinned two SPDX blobs, alternate sorting/grouping algorithm: 1125 occurrences, 1030 distinct groups, identical four cross-kind pairs; release-qualified keys and array position clarified |
+| 03 | Exact upstream PR head, failed CI attempt 1 and successful attempt 2 recorded in existing evidence; root cause UNKNOWN; SDK main identities recorded |
+| 04 | Static projection repeated; 16 records, 18 associations and six sources match, 13 registered destinations comprise nine eligible official and four context entries; no live GEO |
+| 05 | Five Base64 checks, eight original worksheet controls and five additional encoding controls executed locally; later binary counterexample qualifies overhead conclusion; no vendor test |
+
+The correction round updates existing analysis, area indexes and human navigation/content/practice without creating new research archives or changing runtime, contracts or observation inputs. The local container again failed GitHub DNS resolution, so a complete independent native checkout, local maintain/build and browser execution remain NOT_EXECUTED; isolated Python calculations were executed. Native CI must be read from the exact new head. Complete historical job/attempt and every old knowledge article review remain PARTIAL; no live acceptance or external publication claimed
+
+中文：本轮复核基于两次合并后的固定版本，补齐真实失败链、计算适用范围和区级入口；历史证据原样保留；本地全仓拉取仍受 DNS 限制，实际隔离计算与远端 CI 分别记载

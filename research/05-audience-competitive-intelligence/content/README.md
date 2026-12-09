@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 12 月 9 日知识 / Knowledge扩展 / December 9 extension
+
+- [任务与编码成本反例 / Task and transport-encoding counterexample](2026-12-08.md#december-9) · [实际应用 / Practice](../practice/2026-12-08.md#december-9)
+
 [2026-12-08 — From parser benchmark to task acceptance](2026-12-08.md) · Parsing, evidence, retrieval, operations and human task completion
 
 ## 最新知识 / Latest knowledge · December 6–7

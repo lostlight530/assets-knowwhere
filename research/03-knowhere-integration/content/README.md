@@ -1,5 +1,9 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+## 12 月 9 日知识 / Knowledge扩展 / December 9 extension
+
+- [图片引用、字节及缓存身份 / Image references and cache identity](2026-12-08.md#december-9)
+
 [2026-12-08 — From open PR to accepted capability](2026-12-08.md) · Upstream state, filename identity and reference integrity
 
 ## 最新知识 / Latest knowledge · December 6–7
