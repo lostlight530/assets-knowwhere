@@ -1,8 +1,8 @@
 # GEO / 生成式信息发现
 
-## December 9 follow-up / 12 月 9 日增量与复验
+## December 9 research / 12 月 9 日独立科研
 
-- [Machine projection and destination classification](analysis/2026-12-08.md) — static consistency and nine eligible official destinations / 静态投影与九个合格官方目的地，无新增观测
+[Machine discovery projection](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-09.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-09.json) · [Registry review](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/2026-12-09.json) · [Observation state](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/2026-12-09.json) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-09.md) · [Practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-09.md)
 
 ## December 8 research / 12 月 8 日科研
 

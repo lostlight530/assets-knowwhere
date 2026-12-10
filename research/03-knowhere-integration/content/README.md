@@ -2,7 +2,7 @@
 
 ## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
-- [图片引用、字节及缓存身份 / Image references and cache identity](2026-12-08.md#december-9)
+- [图片引用、字节及缓存身份 / Image references and cache identity](2026-12-09.md)
 
 [2026-12-08 — From open PR to accepted capability](2026-12-08.md) · Upstream state, filename identity and reference integrity
 
