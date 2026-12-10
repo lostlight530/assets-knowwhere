@@ -2,7 +2,7 @@
 
 ## December 10 research / 12 月 10 日科研
 
-- [Answer accuracy and evidence readiness](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md) · [Strategy](strategy/2026-12-10.md) · [Practice](practice/2026-12-10.md)
+- [Answer accuracy and evidence readiness](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/05-audience-competitive-intelligence/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/05-audience-competitive-intelligence/materials/2026-12-10.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/05-audience-competitive-intelligence/cases/2026-12-10.md) · [Strategy](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/05-audience-competitive-intelligence/strategy/2026-12-10.md) · [Practice](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/05-audience-competitive-intelligence/practice/2026-12-10.md)
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 

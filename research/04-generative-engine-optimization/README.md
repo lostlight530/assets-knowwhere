@@ -2,7 +2,7 @@
 
 ## December 10 research / 12 月 10 日科研
 
-- [Fixed-panel destination classification](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Registry snapshot](registry/snapshots/2026-12-10.json) · [Fixture record](observation/2026-12-10-fixture.json) · [Fixture evidence](observation/fixtures/2026-12-10-evidence.json)
+- [Fixed-panel destination classification](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/materials/2026-12-10.json) · [Registry snapshot](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/registry/snapshots/2026-12-10.json) · [Fixture record](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/observation/2026-12-10-fixture.json) · [Fixture evidence](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/observation/fixtures/2026-12-10-evidence.json)
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 

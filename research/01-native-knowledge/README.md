@@ -2,7 +2,7 @@
 
 ## December 10 research / 12 月 10 日科研
 
-- [Citation text and revision identity](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md)
+- [Citation text and revision identity](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/01-native-knowledge/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/01-native-knowledge/materials/2026-12-10.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/01-native-knowledge/cases/2026-12-10.md)
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 
@@ -10,7 +10,7 @@
 
 ## December 8 research / 12 月 8 日科研
 
-- December 8: [PROV-O provenance crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](cases/2026-12-08.md)
+- December 8: [PROV-O provenance crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-08.md)
 - Scope: source string, content-addressed revision, activity, agent and provenance relation remain distinct; runtime unchanged
 
 

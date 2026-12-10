@@ -2,7 +2,7 @@
 
 ## December 10 research / 12 月 10 日科研
 
-- [SPDX optional-field three-state counts](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md) · [Replay](experiments/replay_fsf_flag_20261210.py)
+- [SPDX optional-field three-state counts](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/materials/2026-12-10.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/cases/2026-12-10.md) · [Replay](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/experiments/replay_fsf_flag_20261210.py)
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 
@@ -10,7 +10,7 @@
 
 ## December 8 research / 12 月 8 日科研
 
-- December 8: [SPDX version axes and 3.1-RC1 model review](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](cases/2026-12-08.md)
+- December 8: [SPDX version axes and 3.1-RC1 model review](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-08.md)
 - Scope: License List data release, stable specification, release candidate and local adapter schema are separate version axes; no parser support added
 
 

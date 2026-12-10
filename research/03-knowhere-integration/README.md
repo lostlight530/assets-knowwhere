@@ -2,7 +2,7 @@
 
 ## December 10 research / 12 月 10 日科研
 
-- [Scoped SDK call boundary](analysis/2026-12-10.md) · [Evidence](evidence/2026-12-10-evidence.json) · [Replay](experiments/replay_sdk_boundary_20261210.py)
+- [Scoped SDK call boundary](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/03-knowhere-integration/analysis/2026-12-10.md) · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/03-knowhere-integration/evidence/2026-12-10-evidence.json) · [Replay](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/03-knowhere-integration/experiments/replay_sdk_boundary_20261210.py)
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 
