@@ -1,5 +1,9 @@
 # GEO / 生成式信息发现
 
+## December 10 research / 12 月 10 日科研
+
+- [Fixed-panel destination classification](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Registry snapshot](registry/snapshots/2026-12-10.json) · [Fixture record](observation/2026-12-10-fixture.json) · [Fixture evidence](observation/fixtures/2026-12-10-evidence.json)
+
 ## December 9 follow-up / 12 月 9 日增量与复验
 
 - [Machine projection and destination classification](analysis/2026-12-08.md) — static consistency and nine eligible official destinations / 静态投影与九个合格官方目的地，无新增观测

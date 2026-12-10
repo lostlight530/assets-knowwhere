@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 实际应用 / Practice
 
+## 12 月 10 日实践 / December 10 practice
+
+- [用八道题验收文档证据 / An eight-task evidence acceptance worksheet](2026-12-10.md) · [知识 / Content](../content/2026-12-10.md)
+
 ## 12 月 9 日实践扩展 / December 9 practice extensions
 
 - [可运行双编码成本工具 / Runnable two-encoding calculator](2026-12-08.md#december-9) · [知识 / Content](../content/2026-12-08.md#december-9)

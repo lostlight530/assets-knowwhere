@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 12 月 10 日实践 / December 10 practice
+
+- [四条链接，怎样做一次可复核的分类 / Four destinations, one reproducible classification](2026-12-10.md) · [知识 / Content](../content/2026-12-10.md)
+
 ## 12 月 9 日实践扩展 / December 9 practice extensions
 
 - [已填写门户核验与目标分类 / Completed portal audit and target roles](2026-12-08.md#december-9) · [知识 / Content](../content/2026-12-08.md#december-9)

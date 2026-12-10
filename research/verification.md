@@ -118,3 +118,16 @@ Read-only history cutoff: `2026-12-10T01:52Z`; reviewed main `37e257e972970b420f
 | Human navigation / 人类知识导航 | From HUMAN.md and the maintained Content/Practice trees: validated 437 local Markdown link occurrences, including 33 checked Markdown fragments, across 64 documents and indexes. This does not test third-party URLs or certify learning outcomes / 检查 64 份文档及索引中的 437 处本地 Markdown 链接，包括 33 处锚点；不等于外部链接巡检或学习效果验证 |
 
 Upstream service acceptance, real GEO measurements and product/user outcomes remain outside this run. Historic cancellation, skipped steps and execution scope remain intact / 远端服务验收、真实 GEO 观测与产品使用效果不计入本轮，保留历史取消、跳过与执行范围
+
+
+## December 10 five-area evidence / 12 月 10 日五区证据
+
+| Area | Research record | Required supporting record | Execution boundary |
+|---|---|---|---|
+| 01 Native Knowledge | [Analysis](01-native-knowledge/analysis/2026-12-10.md) | [Materials](01-native-knowledge/materials/2026-12-10.json) · [Cases](01-native-knowledge/cases/2026-12-10.md) | Python 3.13.5, 9/9 Unicode and locator assertions passed; no AssetStore resolver |
+| 02 Data Adaptation | [Analysis](02-data-adaptation/analysis/2026-12-10.md) | [Materials](02-data-adaptation/materials/2026-12-10.json) · [Cases](02-data-adaptation/cases/2026-12-10.md) · [Replay](02-data-adaptation/experiments/replay_fsf_flag_20261210.py) | Pinned SPDX source read and counts verified: 740 unique IDs; Python replay script supplied |
+| 03 Knowhere Integration | [Analysis](03-knowhere-integration/analysis/2026-12-10.md) | [Evidence](03-knowhere-integration/evidence/2026-12-10-evidence.json) · [Replay](03-knowhere-integration/experiments/replay_sdk_boundary_20261210.py) | Python 3.13.5, 8/8 wrapper-contract assertions passed against the pinned function body; no SDK or service call |
+| 04 GEO | [Analysis](04-generative-engine-optimization/analysis/2026-12-10.md) | [Materials](04-generative-engine-optimization/materials/2026-12-10.json) · [Registry snapshot](04-generative-engine-optimization/registry/snapshots/2026-12-10.json) · [Fixture record](04-generative-engine-optimization/observation/2026-12-10-fixture.json) · [Fixture evidence](04-generative-engine-optimization/observation/fixtures/2026-12-10-evidence.json) | Python 3.13.5, 5/5 local classification assertions passed; fixture excluded from actual GEO coverage |
+| 05 Product Intelligence | [Analysis](05-audience-competitive-intelligence/analysis/2026-12-10.md) | [Materials](05-audience-competitive-intelligence/materials/2026-12-10.json) · [Cases](05-audience-competitive-intelligence/cases/2026-12-10.md) · [Strategy](05-audience-competitive-intelligence/strategy/2026-12-10.md) | Python 3.13.5, 3/3 synthetic aggregate assertions passed; no vendor or user trial |
+
+Human-facing entries remain indexed in [HUMAN.md](../HUMAN.md). The five area records preserve the distinction between source review, local fixture execution, remote SDK acceptance and live platform observation.

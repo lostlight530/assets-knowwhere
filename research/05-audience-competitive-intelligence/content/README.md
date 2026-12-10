@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 12 月 10 日知识扩展 / December 10 knowledge extension
+
+- [选文档工具时，为什么不能只看答对率 / Why answer accuracy is not enough when choosing a document tool](2026-12-10.md) · [实践 / Practice](../practice/2026-12-10.md) · [专业研究 / Research](../analysis/2026-12-10.md)
+
 ## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
 - [任务与编码成本反例 / Task and transport-encoding counterexample](2026-12-08.md#december-9) · [实际应用 / Practice](../practice/2026-12-08.md#december-9)

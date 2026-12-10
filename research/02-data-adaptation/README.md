@@ -1,5 +1,9 @@
 # Data adaptation / 数据适配
 
+## December 10 research / 12 月 10 日科研
+
+- [SPDX optional-field three-state counts](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md) · [Replay](experiments/replay_fsf_flag_20261210.py)
+
 ## December 9 follow-up / 12 月 9 日增量与复验
 
 - [Cross-kind reference join](analysis/2026-12-08.md) · [Measured receipt](materials/2026-12-09-cross-kind.json) — exact URL groups and release-qualified keys / 跨类型真实引用与版本限定连接键

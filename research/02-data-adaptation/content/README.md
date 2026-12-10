@@ -1,5 +1,9 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 10 日知识扩展 / December 10 knowledge extension
+
+- [593 个空白为什么不是 593 个否定 / Why 593 missing values are not 593 negative labels](2026-12-10.md) · [专业研究 / Research](../analysis/2026-12-10.md)
+
 ## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
 - [真实 SPDX 数据与版本连接键 / Typed and release-qualified joins](2026-12-08.md#december-9)

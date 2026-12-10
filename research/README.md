@@ -4,13 +4,13 @@
 
 GitHub research records; these additions are not part of the current offline source package / 下列增量在 GitHub 查看，不属于当前离线源码包
 
-| Area / 区域 | Research / 专业记录 |
-|---|---|
-| 01 | [引文、规范化与修订身份 / Citation text, normalization and revision identity](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-10.md) |
-| 02 | [SPDX 可选标记的三态数据 / SPDX optional flags are three-state data](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-10.md) |
-| 03 | [限定范围的 SDK 调用实际传什么 / What crosses the scoped SDK call boundary](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-10.md) |
-| 04 | [固定查询面板的目的地分类对照 / Destination classification as a fixed-panel control](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-10.md) |
-| 05 | [答案正确率与证据就绪验收 / Answer accuracy and evidence-ready task acceptance](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-10.md) |
+| Area / 区域 | Research / 专业记录 | Supporting records / 支撑记录 |
+|---|---|---|
+| 01 | [引文、规范化与修订身份](01-native-knowledge/analysis/2026-12-10.md) | [Materials](01-native-knowledge/materials/2026-12-10.json) · [Cases](01-native-knowledge/cases/2026-12-10.md) · [Content](01-native-knowledge/content/2026-12-10.md) |
+| 02 | [SPDX 可选标记的三态数据](02-data-adaptation/analysis/2026-12-10.md) | [Materials](02-data-adaptation/materials/2026-12-10.json) · [Cases](02-data-adaptation/cases/2026-12-10.md) · [Experiment](02-data-adaptation/experiments/replay_fsf_flag_20261210.py) · [Content](02-data-adaptation/content/2026-12-10.md) |
+| 03 | [限定范围的 SDK 调用实际传什么](03-knowhere-integration/analysis/2026-12-10.md) | [Evidence](03-knowhere-integration/evidence/2026-12-10-evidence.json) · [Experiment](03-knowhere-integration/experiments/replay_sdk_boundary_20261210.py) · [Content](03-knowhere-integration/content/2026-12-10.md) |
+| 04 | [固定查询面板的目的地分类对照](04-generative-engine-optimization/analysis/2026-12-10.md) | [Materials](04-generative-engine-optimization/materials/2026-12-10.json) · [Registry snapshot](04-generative-engine-optimization/registry/snapshots/2026-12-10.json) · [Observation fixture](04-generative-engine-optimization/observation/2026-12-10-fixture.json) · [Content](04-generative-engine-optimization/content/2026-12-10.md) · [Practice](04-generative-engine-optimization/practice/2026-12-10.md) |
+| 05 | [答案正确率与证据就绪验收](05-audience-competitive-intelligence/analysis/2026-12-10.md) | [Materials](05-audience-competitive-intelligence/materials/2026-12-10.json) · [Cases](05-audience-competitive-intelligence/cases/2026-12-10.md) · [Strategy](05-audience-competitive-intelligence/strategy/2026-12-10.md) · [Content](05-audience-competitive-intelligence/content/2026-12-10.md) · [Practice](05-audience-competitive-intelligence/practice/2026-12-10.md) |
 
 
 ## December 9 follow-up / 12 月 9 日独立科研增量

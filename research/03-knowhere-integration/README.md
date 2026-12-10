@@ -1,5 +1,9 @@
 # Knowhere integration / 技术互操作
 
+## December 10 research / 12 月 10 日科研
+
+- [Scoped SDK call boundary](analysis/2026-12-10.md) · [Evidence](evidence/2026-12-10-evidence.json) · [Replay](experiments/replay_sdk_boundary_20261210.py)
+
 ## December 9 follow-up / 12 月 9 日增量与复验
 
 - [v1.2.80 evidence delivery](analysis/2026-12-08.md) · [Evidence](evidence/2026-12-09-evidence.json) — PR #616 attempt history, release and SDK boundaries / 图片证据、失败重试、发布及 SDK 边界

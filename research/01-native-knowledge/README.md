@@ -1,5 +1,9 @@
 # Native knowledge assets / 原生知识资产
 
+## December 10 research / 12 月 10 日科研
+
+- [Citation text and revision identity](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md)
+
 ## December 9 follow-up / 12 月 9 日增量与复验
 
 - [Entity identity and PROV constraints](analysis/2026-12-08.md) — same digest, distinct logical keys; separate SQLite teaching counterexample / 实体身份与特化约束，独立夹具不是运行时验收

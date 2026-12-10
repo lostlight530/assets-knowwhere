@@ -1,0 +1,69 @@
+{
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "kind": "LOCAL_SCOPED_SDK_CALL_BOUNDARY_REPLAY",
+  "baseline_commit": "54ae5c42be195c9e24709f42ed01163182b4f3d2",
+  "source": {
+    "repository": "lostlight530/assets-knowwhere",
+    "path": "knowledge_assets/sdk.py",
+    "blob": "00fe3cb0daef651396ee82465d57911aec703342",
+    "sdk_version": "2.2.1"
+  },
+  "valid_call": {
+    "input": {
+      "namespace": "scope",
+      "terms": "page",
+      "document_ids": [
+        "B",
+        "A",
+        "B"
+      ],
+      "top_k": 3
+    },
+    "captured_call": {
+      "namespace": "scope",
+      "query": "page",
+      "include_document_ids": [
+        "B",
+        "A"
+      ],
+      "top_k": 3,
+      "use_agentic": false
+    },
+    "return_value": "The supplied spy object"
+  },
+  "negative_control": {
+    "input_document_ids": [],
+    "result": "AssetError before client invocation",
+    "client_call_count_after_rejection": 1
+  },
+  "response_cases": [
+    {
+      "case": "empty-result",
+      "client_response": [],
+      "wrapper_return": "same list object",
+      "client_call_count": 1
+    },
+    {
+      "case": "timeout",
+      "client_exception": "TimeoutError",
+      "wrapper_behavior": "same exception object propagated",
+      "client_call_count": 1
+    }
+  ],
+  "assertions": {
+    "total": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "execution": {
+    "runtime": "Python 3.13.5",
+    "method": "Pinned query_existing function body replayed in an isolated package; AssetError dependency stubbed; no SDK or remote service import",
+    "result": "PASS"
+  },
+  "limits": [
+    "No installed Knowhere SDK or HTTP request was used",
+    "No remote service, authentication, quota or transport retry was tested",
+    "A recording client proves the wrapper call contract only"
+  ]
+}

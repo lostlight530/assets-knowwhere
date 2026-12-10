@@ -1,0 +1,58 @@
+{
+  "round": "2026-12-10",
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "kind": "SPDX_OPTIONAL_BOOLEAN_THREE_STATE_REPLAY",
+  "baseline_commit": "54ae5c42be195c9e24709f42ed01163182b4f3d2",
+  "source": {
+    "repository": "spdx/license-list-data",
+    "commit": "31ba1a50e5397e00a304dbadc76531740e89ee48",
+    "version": "3.29.0",
+    "path": "json/licenses.json",
+    "git_blob": "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+    "bytes": 339359,
+    "sha256": "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+    "digest_scope": "Pinned source file UTF-8 bytes"
+  },
+  "field": "isFsfLibre",
+  "counts": {
+    "all_license_rows": {
+      "true": 127,
+      "false": 20,
+      "missing": 593,
+      "total": 740,
+      "unique_license_ids": 740
+    },
+    "nondeprecated_license_rows": {
+      "true": 109,
+      "false": 20,
+      "missing": 579,
+      "total": 708
+    },
+    "deprecated_rows_removed": {
+      "true": 18,
+      "false": 0,
+      "missing": 14,
+      "total": 32
+    }
+  },
+  "derived": {
+    "all_field_coverage": "147/740 = 19.864864...%",
+    "nondeprecated_field_coverage": "129/708 = 18.220338...%",
+    "explicitly_labeled_true_share": "127/147 = 86.394557...%",
+    "incorrect_false_count_if_missing_defaults_false": 613
+  },
+  "method": "Count field presence and boolean value on the pinned license array; repeat after filtering isDeprecatedLicenseId=true; compare by licenseId",
+  "execution": {
+    "source_readback": "COMPLETED",
+    "exact_source_count_replay": "COMPLETED",
+    "replay_runtime": "JavaScript V8 against the pinned UTF-8 source returned by GitHub",
+    "python_replay_script": "PROVIDED; not executed in this session",
+    "result": "PASS"
+  },
+  "limits": [
+    "No exceptions.json population inferred",
+    "No SPDX parser or Model Atlas adapter executed",
+    "No license interpretation or legal conclusion"
+  ]
+}

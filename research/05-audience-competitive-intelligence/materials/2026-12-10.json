@@ -1,0 +1,146 @@
+{
+  "round": "2026-12-10",
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "kind": "ANSWER_ACCURACY_AND_EVIDENCE_READY_TASK_ACCEPTANCE",
+  "baseline_commit": "54ae5c42be195c9e24709f42ed01163182b4f3d2",
+  "sources": [
+    {
+      "id": "OMNIDOCBENCH",
+      "url": "https://github.com/opendatalab/OmniDocBench",
+      "source_type": "Official document parsing benchmark repository",
+      "role": "Parsing evaluation context; does not supply the synthetic task outcomes"
+    },
+    {
+      "id": "KNOWHERE-PR-616",
+      "url": "https://github.com/Ontos-AI/knowhere/pull/616",
+      "source_type": "Upstream retrieval evidence-delivery change",
+      "role": "Illustrates that evidence delivery is task-dependent"
+    }
+  ],
+  "synthetic_task_fixture": [
+    {
+      "id": "T1",
+      "cohort": "text",
+      "answer_correct": true,
+      "evidence_ready": true,
+      "accepted": true
+    },
+    {
+      "id": "T2",
+      "cohort": "text",
+      "answer_correct": true,
+      "evidence_ready": true,
+      "accepted": true
+    },
+    {
+      "id": "T3",
+      "cohort": "text",
+      "answer_correct": true,
+      "evidence_ready": false,
+      "accepted": false
+    },
+    {
+      "id": "T4",
+      "cohort": "text",
+      "answer_correct": false,
+      "evidence_ready": true,
+      "accepted": false
+    },
+    {
+      "id": "V1",
+      "cohort": "visual",
+      "answer_correct": true,
+      "evidence_ready": true,
+      "accepted": true
+    },
+    {
+      "id": "V2",
+      "cohort": "visual",
+      "answer_correct": true,
+      "evidence_ready": false,
+      "accepted": false
+    },
+    {
+      "id": "V3",
+      "cohort": "visual",
+      "answer_correct": true,
+      "evidence_ready": false,
+      "accepted": false
+    },
+    {
+      "id": "V4",
+      "cohort": "visual",
+      "answer_correct": false,
+      "evidence_ready": true,
+      "accepted": false
+    }
+  ],
+  "aggregates": {
+    "text": {
+      "n": 4,
+      "correct": 3,
+      "accepted": 2,
+      "correct_but_not_evidence_ready": 1,
+      "answer_accuracy": 0.75,
+      "acceptance_rate": 0.5
+    },
+    "visual": {
+      "n": 4,
+      "correct": 3,
+      "accepted": 1,
+      "correct_but_not_evidence_ready": 2,
+      "answer_accuracy": 0.75,
+      "acceptance_rate": 0.25
+    }
+  },
+  "partial_availability_fixture": [
+    {
+      "id": "P1",
+      "evaluable": true,
+      "answer_correct": true,
+      "evidence_ready": true,
+      "accepted": true
+    },
+    {
+      "id": "P2",
+      "evaluable": true,
+      "answer_correct": true,
+      "evidence_ready": false,
+      "accepted": false
+    },
+    {
+      "id": "P3",
+      "evaluable": true,
+      "answer_correct": false,
+      "evidence_ready": true,
+      "accepted": false
+    },
+    {
+      "id": "P4",
+      "evaluable": false,
+      "answer_correct": null,
+      "evidence_ready": null,
+      "accepted": null
+    }
+  ],
+  "partial_availability_aggregates": {
+    "planned": 4,
+    "evaluable": 3,
+    "accepted": 1,
+    "coverage": "3/4",
+    "accepted_among_evaluable": "1/3",
+    "unavailable": 1
+  },
+  "execution": {
+    "runtime": "Python 3.13.5",
+    "checks": 3,
+    "result": "PASS",
+    "scope": "Synthetic binary task and availability arithmetic only"
+  },
+  "limits": [
+    "No parser or provider was run",
+    "No real user task or adoption data was collected",
+    "The cohort difference is constructed by the fixture and is not a vendor comparison"
+  ]
+}

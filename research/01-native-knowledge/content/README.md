@@ -1,5 +1,9 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 10 日知识扩展 / December 10 knowledge extension
+
+- [引用一段话，怎么找到当时那一版 / How a quotation stays attached to its original revision](2026-12-10.md) · [专业研究 / Research](../analysis/2026-12-10.md)
+
 ## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
 - [同一摘要与多个知识身份 / One digest, multiple identities](2026-12-08.md#december-9)

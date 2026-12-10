@@ -1,5 +1,9 @@
 # Area 05 · Audience & competitive intelligence / 产品受众与竞争情报
 
+## December 10 research / 12 月 10 日科研
+
+- [Answer accuracy and evidence readiness](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md) · [Strategy](strategy/2026-12-10.md) · [Practice](practice/2026-12-10.md)
+
 ## December 9 follow-up / 12 月 9 日增量与复验
 
 - [Task-specific evidence delivery](analysis/2026-12-08.md) — transport-encoding counterexample and acceptance boundaries / 传输编码反例与任务验收边界
