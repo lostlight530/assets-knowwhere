@@ -2,7 +2,7 @@
 
 ## 12 月 9 日实践扩展 / December 9 practice extensions
 
-- [可运行双编码成本工具 / Runnable two-encoding calculator](2026-12-08.md#december-9) · [知识 / Content](../content/2026-12-08.md#december-9)
+- [可运行双编码成本工具 / Runnable two-encoding calculator](2026-12-09.md) · [知识 / Content](../content/2026-12-09.md)
 
 [2026-12-08 — Task-matched document evaluation worksheet](2026-12-08.md) · Corpus, gold evidence, hard gates, cost and reproducibility
 

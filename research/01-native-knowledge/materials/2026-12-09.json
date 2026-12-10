@@ -1,0 +1,65 @@
+{
+  "round": "2026-12-09",
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "historical_baseline": "263ee1ca1dd1f47c0fbc3c196619ee95d0505d50",
+  "archive_source": {
+    "commit": "c4fb0ba504a14656ca72c0f86ced1a3a96ea4169",
+    "path": "research/01-native-knowledge/analysis/2026-12-08.md"
+  },
+  "sources": [
+    {
+      "id": "PROV-DM",
+      "version": "W3C Recommendation 2013-04-30",
+      "url": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/#component5",
+      "scope": "specialization and alternate entities"
+    },
+    {
+      "id": "PROV-CONSTRAINTS",
+      "version": "W3C Recommendation 2013-04-30",
+      "url": "https://www.w3.org/TR/2013/REC-prov-constraints-20130430/",
+      "scope": "consistency of modeled provenance"
+    },
+    {
+      "id": "native-assets",
+      "commit": "263ee1ca1dd1f47c0fbc3c196619ee95d0505d50",
+      "path": "knowledge_assets/assets.py",
+      "git_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542"
+    }
+  ],
+  "fixture": {
+    "body": {
+      "schema": "knowledge-asset/v1",
+      "title": "Guide",
+      "text": "same",
+      "source": "urn:example:v1"
+    },
+    "canonicalization": "sorted compact UTF-8 JSON",
+    "revision": "1b6d6a08a68d9af09b5444160a13342759ab6358a3ea6199980bc4de78a2398f",
+    "keys": [
+      [
+        "alpha",
+        "a"
+      ],
+      [
+        "alpha",
+        "b"
+      ],
+      [
+        "beta",
+        "a"
+      ]
+    ]
+  },
+  "recheck": {
+    "executed_on": "2026-12-10",
+    "runtime": "Python 3.13.5",
+    "rows": 3,
+    "distinct_revision_digests": 1,
+    "duplicate_composite_key_rejected": true,
+    "method": "in-memory SQLite teaching table and canonical body SHA-256",
+    "status": "PASS",
+    "native_assetstore": "NOT_EXECUTED",
+    "prov_reasoner": "NOT_EXECUTED"
+  }
+}

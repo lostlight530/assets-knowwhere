@@ -1,0 +1,41 @@
+{
+  "round": "2026-12-09",
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "record_kind": "PUBLIC_PROTOCOL_REVIEW_NOT_OBSERVATION_ROW",
+  "historical_commit": "263ee1ca1dd1f47c0fbc3c196619ee95d0505d50",
+  "queries_blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+  "schema_blob": "68688b8da446cc42ef5a66c5fce462fa4e6d736b",
+  "entities_blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+  "planned_query_ids": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06"
+  ],
+  "query_counts": {
+    "unbranded": 4,
+    "branded": 2,
+    "total": 6
+  },
+  "registry_destinations": {
+    "total": 13,
+    "eligible_official": 9,
+    "context": 4
+  },
+  "actual_observation_status": "NOT_EXECUTED",
+  "new_actual_observation_rows": 0,
+  "actual_attempts_in_this_recheck": 0,
+  "private_ledger": "NOT_ACCESSED",
+  "citation_rate": null,
+  "mention_rate": null,
+  "adoption": "NOT_MEASURED",
+  "static_recheck": "STATIC_READBACK_VERIFIED",
+  "limits": [
+    "Not an OBSERVED, FAILED or BLOCKED observation record",
+    "No actual engine response, console data or private ledger accessed",
+    "No public raw observation content"
+  ]
+}

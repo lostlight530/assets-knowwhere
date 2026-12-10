@@ -118,3 +118,17 @@ Read-only history cutoff: `2026-12-10T01:52Z`; reviewed main `37e257e972970b420f
 | Human navigation / 人类知识导航 | From HUMAN.md and the maintained Content/Practice trees: validated 437 local Markdown link occurrences, including 33 checked Markdown fragments, across 64 documents and indexes. This does not test third-party URLs or certify learning outcomes / 检查 64 份文档及索引中的 437 处本地 Markdown 链接，包括 33 处锚点；不等于外部链接巡检或学习效果验证 |
 
 Upstream service acceptance, real GEO measurements and product/user outcomes remain outside this run. Historic cancellation, skipped steps and execution scope remain intact / 远端服务验收、真实 GEO 观测与产品使用效果不计入本轮，保留历史取消、跳过与执行范围
+
+## December 9 standalone archive and independent recheck / 12 月 9 日独立科研复核
+
+Archive and recheck: 2026-12-10 (Asia/Shanghai); baseline c4fb0ba504a14656ca72c0f86ced1a3a96ea4169. Historical December 9 research and execution dates remain distinct from the new archive and recheck date.
+
+| Area | Research record | Recheck |
+|---|---|---|
+| 01 | [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-09.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-09.md) | Python 3.13.5: 3 composite-key rows, 1 digest; duplicate rejected in teaching table |
+| 02 | [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-09.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-09.md) | Full pinned SPDX input arrays read through connector: 740/86 objects, 997/128 occurrences, 1030 distinct URLs, 4 shared groups; raw-file Python replay supplied, not executed against full files locally |
+| 03 | [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-09.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-09.md) | Pinned Python SDK and local wrapper source readback; offline AST replay supplied, full local SDK replay and live API not executed |
+| 04 | [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-09.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-09.md) | 16/16 records, 18/18 source associations, 6/6 repository projections, entity equality; no actual GEO rows |
+| 05 | [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-09.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-09.md) | Python 3.13.5 independently verified five Base64 lengths and three paired transport scenarios; no vendor measurement |
+
+[Registry version record](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/2026-12-09.json) · [Observation protocol and execution state](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/2026-12-09.json). No private observation ledger or external service was accessed. Local repository checkout blocked by DNS; native CI is a separate verification path. New dated files are not added to the offline source allowlist.

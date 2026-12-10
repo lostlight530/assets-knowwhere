@@ -2,7 +2,7 @@
 
 ## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
-- [真实 SPDX 数据与版本连接键 / Typed and release-qualified joins](2026-12-08.md#december-9)
+- [真实 SPDX 数据与版本连接键 / Typed and release-qualified joins](2026-12-09.md)
 
 [2026-12-08 — SPDX version axes](2026-12-08.md) · License List data, stable specification, release candidates and adapter schemas
 

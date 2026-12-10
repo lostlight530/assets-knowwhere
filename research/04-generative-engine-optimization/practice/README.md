@@ -2,7 +2,7 @@
 
 ## 12 月 9 日实践扩展 / December 9 practice extensions
 
-- [已填写门户核验与目标分类 / Completed portal audit and target roles](2026-12-08.md#december-9) · [知识 / Content](../content/2026-12-08.md#december-9)
+- [已填写门户核验与目标分类 / Completed portal audit and target roles](2026-12-09.md) · [知识 / Content](../content/2026-12-09.md)
 
 [2026-12-08 — Cross-platform GEO measurement worksheet](2026-12-08.md) · Separate eligibility, platform telemetry and fixed-query observations
 
