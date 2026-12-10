@@ -2,7 +2,7 @@
 
 ## December 10 research / 12 月 10 日科研
 
-- [Fixed-panel destination classification](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Registry snapshot](registry/snapshots/2026-12-10.json) · [Fixture record](observation/2026-12-10-fixture.json) · [Fixture evidence](observation/fixtures/2026-12-10-evidence.json)
+- [Fixed-panel destination classification](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/materials/2026-12-10.json) · [Registry snapshot](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/registry/snapshots/2026-12-10.json) · [Fixture record](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/observation/2026-12-10-fixture.json) · [Fixture evidence](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/observation/fixtures/2026-12-10-evidence.json)
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 
@@ -34,3 +34,9 @@ Accurate discovery and understanding of Knowhere for humans and machines
 - [2026-12-03 analysis](analysis/2026-12-03.md) · [Materials](materials/2026-12-03.json)
 - [2026-12-04 analysis](analysis/2026-12-04.md) · [Materials](materials/2026-12-04.json)
 - [2026-12-05 analysis](analysis/2026-12-05.md) · [Materials](materials/2026-12-05.json)
+
+## Record cadence and current window / 记录周期与当前窗口
+
+Daily / 日度: `analysis`, `materials`, `content`, `practice` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
+
+As needed / 按需: [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md), [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数

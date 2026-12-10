@@ -79,3 +79,11 @@ Each area can be read independently; routes are organized by question rather tha
 [原有五区科研 / Research index](research/README.md) · [软件使用 / Software](README.md) · [历史证据 / Evidence](research/verification.md)
 
 本指南仅组织已存在的人类阅读资产；不替代科研合同、运行接口或机器发现注册表 / This guide organizes existing human reading assets and does not replace research contracts, runtime interfaces or machine-discovery registries
+
+## Reading cadence / 阅读归档
+
+Each area retains one reading entry per logical date. Areas 04 and 05 also retain one practice entry per date. These are separate human-facing works, not copies of experiment or registry records
+
+五区每天各有一份阅读文档，04、05 每天各有一份实践；人类阅读与科研证据、实验周期不是同一层
+
+A dated Markdown reading or worksheet is the daily owner. Existing companion scripts are supporting assets, not a second daily record / 日期对应的 Markdown 文章或工作表是日度主文件，已有辅助脚本不另计一份日度记录

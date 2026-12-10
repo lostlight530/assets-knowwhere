@@ -2,7 +2,7 @@
 
 ## December 10 research / 12 月 10 日科研
 
-- [Citation text and revision identity](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md)
+- [Citation text and revision identity](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/01-native-knowledge/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/01-native-knowledge/materials/2026-12-10.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/01-native-knowledge/cases/2026-12-10.md)
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 
@@ -10,7 +10,7 @@
 
 ## December 8 research / 12 月 8 日科研
 
-- December 8: [PROV-O provenance crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](cases/2026-12-08.md)
+- December 8: [PROV-O provenance crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-08.md)
 - Scope: source string, content-addressed revision, activity, agent and provenance relation remain distinct; runtime unchanged
 
 
@@ -36,3 +36,7 @@ Baseline: [six records](materials/baseline.json). December 1–5: SKOS, DCAT, DQ
 | 12-03 | 质量测量与适用分母 / Quality measurements and denominators | [Analysis](analysis/2026-12-03.md) · [Materials](materials/2026-12-03.json) · [Cases](cases/2026-12-03.md) |
 | 12-04 | SHACL 图约束与报告 / SHACL constraints and reports | [Analysis](analysis/2026-12-04.md) · [Materials](materials/2026-12-04.json) · [Cases](cases/2026-12-04.md) |
 | 12-05 | RDF 身份、来源与引用 / RDF identity, provenance and citations | [Analysis](analysis/2026-12-05.md) · [Materials](materials/2026-12-05.json) · [Cases](cases/2026-12-05.md) |
+
+## Record cadence and current window / 记录周期与当前窗口
+
+Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录

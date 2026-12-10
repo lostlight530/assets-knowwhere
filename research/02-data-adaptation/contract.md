@@ -45,3 +45,9 @@ A label-only change can produce a different bundle `release_id` without changing
 Keep approved input identities, validated bundles and retained local release directories according to the operator's retention policy; private source CSVs remain with their owner. No automatic upstream sync, reverse projection, history purge or retention schedule is implemented. If publication is interrupted, inspect the `.publish-lock`, retained releases and current pointer before deciding recovery; do not blindly remove a lock or invent an automatic repair guarantee.
 
 Input-schema changes require an explicit adapter contract review before adoption. Preserve current/historical identity separation and fail-closed behavior. Native runtime changes follow [Native contract](../01-native-knowledge/contract.md); optional remote plans follow [Integration contract](../03-knowhere-integration/contract.md), the separate integration contract.
+
+## Record cadence / 记录周期
+
+Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
+
+As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数

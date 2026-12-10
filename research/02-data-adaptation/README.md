@@ -2,7 +2,7 @@
 
 ## December 10 research / 12 月 10 日科研
 
-- [SPDX optional-field three-state counts](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md) · [Replay](experiments/replay_fsf_flag_20261210.py)
+- [SPDX optional-field three-state counts](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/materials/2026-12-10.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/cases/2026-12-10.md) · [Replay](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/experiments/replay_fsf_flag_20261210.py)
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 
@@ -10,7 +10,7 @@
 
 ## December 8 research / 12 月 8 日科研
 
-- December 8: [SPDX version axes and 3.1-RC1 model review](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](cases/2026-12-08.md)
+- December 8: [SPDX version axes and 3.1-RC1 model review](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-08.md)
 - Scope: License List data release, stable specification, release candidate and local adapter schema are separate version axes; no parser support added
 
 
@@ -36,3 +36,9 @@ Model Atlas two-CSV adapter: [bridge.py](../../knowledge_assets/bridge.py). SPDX
 | 12-03 | 条件字段完整性 / Conditional field completeness | [Analysis](analysis/2026-12-03.md) · [Materials](materials/2026-12-03.json) · [Cases](cases/2026-12-03.md) |
 | 12-04 | 版本对账与连接键 / Version reconciliation and joins | [Analysis](analysis/2026-12-04.md) · [Materials](materials/2026-12-04.json) · [Cases](cases/2026-12-04.md) |
 | 12-05 | 引用连续性与来源 / Reference continuity and provenance | [Analysis](analysis/2026-12-05.md) · [Materials](materials/2026-12-05.json) · [Cases](cases/2026-12-05.md) |
+
+## Record cadence and current window / 记录周期与当前窗口
+
+Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
+
+As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数

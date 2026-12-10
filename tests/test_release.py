@@ -1,9 +1,12 @@
 import csv
 import hashlib
 import io
+import posixpath
+import re
 import base64
 import unittest
 import zipfile
+from urllib.parse import unquote, urlsplit
 from scripts.build_release import artifacts, SOURCE_FILES
 
 class ReleaseTests(unittest.TestCase):
@@ -29,6 +32,29 @@ class ReleaseTests(unittest.TestCase):
             if name.startswith('research/')
             and {'content', 'practice'}.intersection(name.split('/')[2:-1])
         })
+
+    def test_source_zip_relative_markdown_targets_exist(self):
+        raw = artifacts()['assets-knowwhere-source.zip']
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
+            paths = set(z.namelist())
+            dirs = {'.'}
+            for name in paths:
+                parent = posixpath.dirname(name)
+                while parent and parent not in dirs:
+                    dirs.add(parent)
+                    parent = posixpath.dirname(parent)
+            missing = []
+            for name in sorted(paths):
+                if not name.endswith('.md'):
+                    continue
+                for target in re.findall(r'\]\(([^)\s]+)\)', z.read(name).decode('utf-8')):
+                    url = urlsplit(target)
+                    if url.scheme or url.netloc or not url.path or url.path.startswith('/'):
+                        continue
+                    resolved = posixpath.normpath(posixpath.join(posixpath.dirname(name), unquote(url.path)))
+                    if resolved not in paths and resolved not in dirs:
+                        missing.append(f'{name} -> {target}')
+            self.assertFalse(missing, '\n'.join(missing))
 
     def test_wheel_record_hashes(self):
         raw = next(v for k, v in artifacts().items() if k.endswith('.whl'))
