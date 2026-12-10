@@ -102,3 +102,19 @@ A separate Linux checkout at `fa44c7aca069809c9c531f3951e76e94b9683764` was veri
 - The standard sdist did not include `research/`, `docs/` or `evidence/`; it is not the repository's allowlisted research source ZIP
 
 中文：三种安装路径均在仓库外通过本地知识资产生命周期检查；标准 sdist 用于重建 Python 包，研究源码 ZIP 用于保留白名单内的材料。未安装 Knowhere 可选 SDK，未检验远端服务或其他操作系统，未向注册中心上传制品
+
+## December 10 evidence continuity / 12 月 10 日证据连续性复核
+
+Read-only history cutoff: `2026-12-10T01:52Z`; reviewed main `37e257e972970b420f46e4f6d3beb8bdd2c0c948`, before this documentation increment. Initial commit `e685295cf82bb5480104f7898dd6de433bc268f3` was committed on 2026-11-30 at 22:34:19 +08:00. Exact main contains 149 reachable commits; the previous 129-commit baseline remains valid for its own cutoff. GitHub returned 53 merged PRs, no open PR and no published GitHub Release; the Git remote advertised no tags. These observations do not replace the earlier source and execution receipts
+
+历史截面以上述截止时间及精确 main 为准；149 个可达提交与 53 个已合并 PR 不是研究轮次；本仓没有返回公开 GitHub Release，Git 远端也未列出标签；本地制品和上游 Knowhere Release 另计
+
+| Evidence / 证据 | Checked result / 实际结果 |
+|---|---|
+| Workflow inventory / 运行清单 | 277 distinct visible Run IDs: 223 successful native-verification runs, 42 successful Pages runs and 12 cancelled Pages runs; all reported attempt 1. This is the returned inventory, not evidence about deleted or inaccessible runs / 277 个不同 Run ID：原生验证成功 223 次，Pages 成功 42 次、取消 12 次；可见记录均为首次尝试，不推断已删除或不可访问历史 |
+| Cancellation boundary / 取消发生在哪一步 | Reviewed all 12 cancelled Pages runs at job level: 4 had a successful build but cancelled deployment, and 8 had cancelled build jobs. [47990151698](https://github.com/lostlight530/assets-knowwhere/actions/runs/47990151698) job 147220332541 was cancelled at deploy after successful build; [47072598600](https://github.com/lostlight530/assets-knowwhere/actions/runs/47072598600) job 144135564945 was cancelled during Jekyll build and skipped artifact upload. Cause not established / 12 次取消均查过任务级记录，其中 4 次构建成功但部署取消、8 次构建任务取消；取消原因未知 |
+| Exact prior main run / 上次主线运行 | [48329998854](https://github.com/lostlight530/assets-knowwhere/actions/runs/48329998854), attempt 1, Python 3.10/3.11/3.12 jobs 148395521171, 148395521553, 148395521899 all passed maintain, release build, offline Wheel installation and CLI help; [48329997909](https://github.com/lostlight530/assets-knowwhere/actions/runs/48329997909) recorded successful build and deploy. The hosted matrix is prior execution, not a rerun by this review / 远端矩阵是已有运行，不计作本次本地重跑；部署回执不证明索引或引用 |
+| Independent local replay / 独立本地复验 | Python 3.12.16 completed 69 tests, deterministic generated site, machine discovery and source-manifest checks. Two builds in separate output directories of this same checkout produced byte-identical source ZIP, Wheel and output manifest. The optional local browser process was blocked at launch by a missing Chromium binary; no viewport result is claimed / 69 项测试、静态生成、机器发现和清单通过；同一环境两次构建逐字节一致；浏览器缺少可执行文件，未得到视口结果 |
+| Human navigation / 人类知识导航 | From HUMAN.md and the maintained Content/Practice trees: validated 437 local Markdown link occurrences, including 33 checked Markdown fragments, across 64 documents and indexes. This does not test third-party URLs or certify learning outcomes / 检查 64 份文档及索引中的 437 处本地 Markdown 链接，包括 33 处锚点；不等于外部链接巡检或学习效果验证 |
+
+Upstream service acceptance, real GEO measurements and product/user outcomes remain outside this run. Historic cancellation, skipped steps and execution scope remain intact / 远端服务验收、真实 GEO 观测与产品使用效果不计入本轮，保留历史取消、跳过与执行范围
