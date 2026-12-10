@@ -36,3 +36,7 @@ Baseline: [six records](materials/baseline.json). December 1–5: SKOS, DCAT, DQ
 | 12-03 | 质量测量与适用分母 / Quality measurements and denominators | [Analysis](analysis/2026-12-03.md) · [Materials](materials/2026-12-03.json) · [Cases](cases/2026-12-03.md) |
 | 12-04 | SHACL 图约束与报告 / SHACL constraints and reports | [Analysis](analysis/2026-12-04.md) · [Materials](materials/2026-12-04.json) · [Cases](cases/2026-12-04.md) |
 | 12-05 | RDF 身份、来源与引用 / RDF identity, provenance and citations | [Analysis](analysis/2026-12-05.md) · [Materials](materials/2026-12-05.json) · [Cases](cases/2026-12-05.md) |
+
+## Record cadence and current window / 记录周期与当前窗口
+
+Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录

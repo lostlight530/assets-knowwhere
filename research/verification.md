@@ -141,3 +141,11 @@ Human-facing entries remain indexed in [HUMAN.md](https://github.com/lostlight53
 - Scope / 范围: preserve the cancelled run and the earlier historical census. No generated-site, runtime, release membership, live SDK, platform-query or adoption change is claimed
 
 中文：精确基线的测试、静态站点与机器发现通过，但旧清单与六份索引不符；源码包内的 75 处包外引用改走 GitHub，不扩大白名单。两份案例保留 12 月 8 日轮次，注明 12 月 10 日提交。Pages 在上传阶段取消，原因未知，不与本地清单失败混为一谈
+
+## Cadence reconciliation / 周期口径对账
+
+The [current index](README.md#daily-and-ten-day-index--日度与十天周期索引) supersedes the earlier 260-position coverage accounting: 21 daily directories × 10 logical dates = 210/210 dated positions at `ae00e5437fed5213542fcb1eb6eaeac2ce653370`. This verifies file presence, not scientific acceptance. The five cycle owners link existing evidence; prior dates, negative states and cancellation receipts remain as observed
+
+04 registry evidence is static; the 9th is a protocol review and the 10th is a fixture, neither is a live engine observation. An unavailable observation, missing measurement or optional replay is not counted as a daily debt
+
+中文：新分母只含 21 个日度目录，十天 210/210。五个周期记录保留证据引用和执行日期，不重跑旧研究；04 注册表是静态核验，观测记录不含已证实的真实引擎结果

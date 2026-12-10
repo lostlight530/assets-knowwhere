@@ -80,3 +80,9 @@ The two original rounds were expanded on December 3. A later same-day revision u
 ### Same-day evidence interface deepening
 
 [Analysis](analysis/2026-12-04.md) compares Azure Document Intelligence v4, Reducto and Knowhere at the evidence response boundary. [UC13–UC16](cases/2026-12-04.md) cover Unicode offsets, geometry, original pages, merged cells and evidence handoff. The [material ledger](materials/2026-12-04.json) records 20 executed synthetic consumer assertions; [strategy](strategy/2026-12-04.md) adds task-specific acceptance gates. This is not a vendor service benchmark
+
+## Record cadence and current window / 记录周期与当前窗口
+
+Daily / 日度: `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
+
+As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数

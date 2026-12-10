@@ -68,3 +68,19 @@ Historical paths and original research wording remain available at the [pre-reor
 ## Round coverage / 轮次覆盖
 
 December 1–5 classified coverage: 01/02 materials, analysis, cases; 03 analysis and evidence; 04 materials and analysis; 05 materials, analysis, cases, strategy. December 1 Area 05 is a December 5 retrospective; historical archives in 03/04 retain actual review dates. Future increments follow findings, not mandatory daily file counts
+
+## Daily and ten-day index / 日度与十天周期索引
+
+| Area / 区域 | Daily, one record per directory / 日度每目录一份 | As-needed, one record per ten-day cycle / 按需每十天一份 |
+|---|---|---|
+| 01 | `analysis`, `materials`, `cases`, `content` | None / 无 |
+| 02 | `analysis`, `materials`, `cases`, `content` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) |
+| 03 | `analysis`, `evidence`, `content` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) |
+| 04 | `analysis`, `materials`, `content`, `practice` | [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md), [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) |
+| 05 | `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) |
+
+December 1–10: 210/210 distinct daily directory/date positions were present at [the readback baseline](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/README.md). The previous 260-position view counted five on-demand directories as daily and is superseded for coverage accounting. The five cycle owners above index historical sources, not five new runs
+
+12 月 1–10 日在固定回读版本上有 210/210 个日度目录×日期归档。旧 260 格口径把五个按需目录当日度，现不再用于完成统计；上表五个周期入口整理旧证据，不是五次新执行
+
+A dated Markdown reading or worksheet is the daily owner. Existing companion scripts are supporting assets, not a second daily record / 日期对应的 Markdown 文章或工作表是日度主文件，已有辅助脚本不另计一份日度记录

@@ -1,0 +1,86 @@
+test_comparison_denominator (test_adapter_links_20261205.LinkReplayTests.test_comparison_denominator) ... ok
+test_ownership_and_duplicates (test_adapter_links_20261205.LinkReplayTests.test_ownership_and_duplicates) ... ok
+test_reject_duplicate_and_missing (test_adapter_links_20261205.LinkReplayTests.test_reject_duplicate_and_missing) ... ok
+test_backend_explicit_no_fallback (test_assets.AssetTests.test_backend_explicit_no_fallback) ... ok
+test_concurrent_writers (test_assets.AssetTests.test_concurrent_writers) ... ok
+test_conflict_and_aba (test_assets.AssetTests.test_conflict_and_aba) ... ok
+test_corrupt_candidate_old_head (test_assets.AssetTests.test_corrupt_candidate_old_head) ... ok
+test_geo_query_and_target_separation (test_assets.AssetTests.test_geo_query_and_target_separation) ... ok
+test_invalid_input (test_assets.AssetTests.test_invalid_input) ... ok
+test_projection_and_binding (test_assets.AssetTests.test_projection_and_binding) ... ok
+test_ready_and_history (test_assets.AssetTests.test_ready_and_history) ... ok
+test_relative_store_path_survives_working_directory_change (test_assets.AssetTests.test_relative_store_path_survives_working_directory_change) ... ok
+test_scope (test_assets.AssetTests.test_scope) ... ok
+test_store_open_modes_are_explicit_and_non_creating (test_assets.AssetTests.test_store_open_modes_are_explicit_and_non_creating) ... ok
+test_extended_csv_contract (test_atlas_boundary.AtlasBoundaryTests.test_extended_csv_contract) ... ok
+test_no_core_imports (test_atlas_boundary.AtlasBoundaryTests.test_no_core_imports) ... ok
+test_cli_invalid_inputs_are_nonzero_and_dont_create_output (test_bridge.BridgeTests.test_cli_invalid_inputs_are_nonzero_and_dont_create_output) ... ok
+test_deterministic_and_minimal (test_bridge.BridgeTests.test_deterministic_and_minimal) ... ok
+test_different_content_cannot_reuse_release_label (test_bridge.BridgeTests.test_different_content_cannot_reuse_release_label) ... ok
+test_input_symlink_refused (test_bridge.BridgeTests.test_input_symlink_refused) ... ok
+test_label_only_change_preserves_text_identity (test_bridge.BridgeTests.test_label_only_change_preserves_text_identity) ... ok
+test_multiple_namespaces_remain_independent (test_bridge.BridgeTests.test_multiple_namespaces_remain_independent) ... ok
+test_nonpublic_url_or_inconsistent_source_fails (test_bridge.BridgeTests.test_nonpublic_url_or_inconsistent_source_fails) ... ok
+test_path_injection_and_forged_status_fails (test_bridge.BridgeTests.test_path_injection_and_forged_status_fails) ... ok
+test_release_citations_and_idempotency (test_bridge.BridgeTests.test_release_citations_and_idempotency) ... ok
+test_sdk_plan_requires_explicit_entries_and_never_uploads (test_bridge.BridgeTests.test_sdk_plan_requires_explicit_entries_and_never_uploads) ... ok
+test_tampered_next_release_never_publishes (test_bridge.BridgeTests.test_tampered_next_release_never_publishes) ... ok
+test_audit_rejects_invisible_facts_corrupt_sources_and_routes (test_discovery.DiscoveryTests.test_audit_rejects_invisible_facts_corrupt_sources_and_routes) ... ok
+test_audit_uses_trusted_base_and_alternate_is_only_equivalent_page (test_discovery.DiscoveryTests.test_audit_uses_trusted_base_and_alternate_is_only_equivalent_page) ... ok
+test_bad_public_base_leaves_no_output (test_discovery.DiscoveryTests.test_bad_public_base_leaves_no_output) ... ok
+test_machine_catalog_and_visible_pages_share_pinned_facts (test_discovery.DiscoveryTests.test_machine_catalog_and_visible_pages_share_pinned_facts) ... ok
+test_publisher_urls_do_not_impersonate_official_target (test_discovery.DiscoveryTests.test_publisher_urls_do_not_impersonate_official_target) ... ok
+test_script_checker_is_offline_and_rejects_corrupt_identity (test_discovery.DiscoveryTests.test_script_checker_is_offline_and_rejects_corrupt_identity) ... ok
+test_script_checker_rejects_missing_or_inconsistent_public_assets (test_discovery.DiscoveryTests.test_script_checker_rejects_missing_or_inconsistent_public_assets) ... ok
+test_classification_fixtures_against_actual_classifier (test_geo_measurement_20261205.GeoMeasurementRound.test_classification_fixtures_against_actual_classifier) ... ok
+test_group_and_denominators_without_real_observations (test_geo_measurement_20261205.GeoMeasurementRound.test_group_and_denominators_without_real_observations) ... ok
+test_pinned_history_not_latest_and_remote_identity_is_separate (test_integration_20261205.IntegrationRoundTests.test_pinned_history_not_latest_and_remote_identity_is_separate) ... ok
+test_remote_error_propagates_once_and_scope_is_fixed (test_integration_20261205.IntegrationRoundTests.test_remote_error_propagates_once_and_scope_is_fixed) ... ok
+test_committed_fixtures (test_intelligence_handoff_20261205.HandoffResearchTests.test_committed_fixtures) ... ok
+test_fixture_receipt_and_scope (test_intelligence_handoff_20261205.HandoffResearchTests.test_fixture_receipt_and_scope) ... ok
+test_independent_boundary_checks (test_intelligence_handoff_20261205.HandoffResearchTests.test_independent_boundary_checks) ... ok
+test_native_cli_requires_existing_store_except_preparation (test_interfaces.V1Tests.test_native_cli_requires_existing_store_except_preparation) ... ok
+test_observation (test_interfaces.V1Tests.test_observation) ... ok
+test_query_rejects_unscoped (test_interfaces.V1Tests.test_query_rejects_unscoped) ... ok
+test_query_scope (test_interfaces.V1Tests.test_query_scope) ... ok
+test_site_deterministic (test_interfaces.V1Tests.test_site_deterministic) ... ok
+test_site_explicit_base (test_interfaces.V1Tests.test_site_explicit_base) ... ok
+test_geo_target_only (test_merge.MergeTests.test_geo_target_only) ... ok
+test_identity_separate_from_geo (test_merge.MergeTests.test_identity_separate_from_geo) ... ok
+test_native_projection_requires_activation (test_merge.MergeTests.test_native_projection_requires_activation) ... ok
+test_graph_shape_counterexamples (test_native_identity_20261205.NativeIdentityRound.test_graph_shape_counterexamples) ... ok
+test_source_and_history_identity (test_native_identity_20261205.NativeIdentityRound.test_source_and_history_identity) ... ok
+test_all_pages_and_links (test_quality.QualityTests.test_all_pages_and_links) ... ok
+test_first_five_research_rounds (test_quality.QualityTests.test_first_five_research_rounds) ... ok
+test_fixture_exclusion_and_readback (test_quality.QualityTests.test_fixture_exclusion_and_readback) ... ok
+test_grouping_and_unknown_rank (test_quality.QualityTests.test_grouping_and_unknown_rank) ... ok
+test_invalid_and_corrupt_evidence (test_quality.QualityTests.test_invalid_and_corrupt_evidence) ... ok
+test_readonly_audit (test_quality.QualityTests.test_readonly_audit) ... ok
+test_repository_layout_and_current_references (test_quality.QualityTests.test_repository_layout_and_current_references) ... ok
+test_safe_url_classification (test_quality.QualityTests.test_safe_url_classification) ... ok
+test_explicit_record_is_not_activated (test_records.RecordTests.test_explicit_record_is_not_activated) ... ok
+test_public_native_materials_lifecycle (test_records.RecordTests.test_public_native_materials_lifecycle) ... ok
+test_unknown_fields_and_invalid_identity_rejected (test_records.RecordTests.test_unknown_fields_and_invalid_identity_rejected) ... ok
+test_project_identity_and_compatibility (test_release.ReleaseTests.test_project_identity_and_compatibility) ... ok
+test_release_keeps_research_and_human_publication_separate (test_release.ReleaseTests.test_release_keeps_research_and_human_publication_separate) ... ok
+test_repeat_bytes_and_source_allowlist (test_release.ReleaseTests.test_repeat_bytes_and_source_allowlist) ... ok
+test_source_zip_relative_markdown_targets_exist (test_release.ReleaseTests.test_source_zip_relative_markdown_targets_exist) ... ok
+test_wheel_record_hashes (test_release.ReleaseTests.test_wheel_record_hashes) ... ok
+test_explicit_connection_disables_hidden_sdk_retries (test_sdk_policy.SDKPolicyTests.test_explicit_connection_disables_hidden_sdk_retries) ... ok
+test_unreviewed_sdk_is_rejected_before_client_creation (test_sdk_policy.SDKPolicyTests.test_unreviewed_sdk_is_rejected_before_client_creation) ... ok
+
+----------------------------------------------------------------------
+Ran 70 tests in 1.488s
+
+OK
+{
+  "local_tests": "PASS",
+  "generated_site": "PASS",
+  "machine_discovery": "PASS",
+  "source_manifest": "PASS",
+  "upstream": "NOT_CHECKED_BY_THIS_COMMAND",
+  "live_service": "NOT_EXECUTED",
+  "geo_observations": "NOT_EXECUTED_BY_THIS_COMMAND",
+  "growth_outcomes": "NOT_MEASURED",
+  "release": "NOT_EXECUTED"
+}

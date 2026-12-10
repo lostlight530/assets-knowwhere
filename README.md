@@ -11,6 +11,8 @@ Research peers, Agents, Bots, Crawlers and Scripts: use the research index below
 
 ## Research / 科研
 
+See the [daily and ten-day record matrix](contracts/maintenance.md#daily-and-ten-day-records--日度与十天周期) for the two publication cadences / 日度与十天按需记录分开，见维护矩阵
+
 | Area | Focus |
 |---|---|
 | [01 Native knowledge](research/01-native-knowledge/README.md) | Knowledge identity, organization, lifecycle and application / 原生知识 |

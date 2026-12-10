@@ -36,3 +36,9 @@ Independent technical studies of Knowhere interfaces, deployment, retrieval scop
 - [2026-12-05 analysis](analysis/2026-12-05.md) · [Evidence](evidence/2026-12-05-evidence.json)
 
 [Optional PDF geometry replay](experiments/replay_pdf_geometry_20261204.py) · December 5 actual reconstruction: 11/11 matching rows
+
+## Record cadence and current window / 记录周期与当前窗口
+
+Daily / 日度: `analysis`, `evidence`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
+
+As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数

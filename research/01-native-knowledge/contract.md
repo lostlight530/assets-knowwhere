@@ -38,3 +38,7 @@ The four-field record is asset_id, title, text, source; namespace is separate. I
 Stale generation requires fresh head inspection. Corrupt candidates or eligible active content fail rather than substitute versions. Each operation owns a transaction; multi-command workflows are not atomic. Backups require an SQLite-consistent operator-managed method. Current implementation is single-host SQLite on a trusted filesystem; namespace is a retrieval scope, not tenant ACL. No built-in migration, backup/restore, purge or retention scheduler. Digests establish integrity, not source truth; [remote bindings](../03-knowhere-integration/contract.md) retain separate evidence
 
 中文：显式输入、不可变版本、受控激活、历史引用与只读审计；本地状态由原生内核自主维护
+
+## Record cadence / 记录周期
+
+Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录

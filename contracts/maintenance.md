@@ -2,7 +2,7 @@
 
 ## Research and ownership
 
-The five areas maintain their own contracts and research assets; [architecture](../research/architecture.md) defines their relationships. Use the [research index](../research/README.md) to locate materials, analysis, cases, experiments and evidence. Research increment size follows substantive findings, not quotas
+The five areas maintain their own contracts and research assets; [architecture](../research/architecture.md) defines their relationships. Use the [research index](../research/README.md) to locate materials, analysis, cases, experiments and evidence. Research depth follows the evidence; archive cadence follows the classification below
 
 ## Evidence and review
 
@@ -19,3 +19,23 @@ Repository traffic, owner-controlled activity, GEO observations, integration acc
 - Chinese maintained prose uses line breaks or semicolons; historical evidence remains verbatim
 
 [Evidence index](../research/verification.md) · [Contribution workflow](../CONTRIBUTING.md)
+
+## Daily and ten-day records / 日度与十天周期
+
+| Area / 区域 | Daily, one record per directory / 日度每目录一份 | As-needed, one record per ten-day cycle / 按需每十天一份 |
+|---|---|---|
+| 01 | `analysis`, `materials`, `cases`, `content` | None / 无 |
+| 02 | `analysis`, `materials`, `cases`, `content` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) |
+| 03 | `analysis`, `evidence`, `content` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) |
+| 04 | `analysis`, `materials`, `content`, `practice` | [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md), [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) |
+| 05 | `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) |
+
+Use Asia/Shanghai logical dates. The first reconciled ten-day window is December 1–10 inclusive. For each subsequent ten-day window, use one owning record per listed as-needed area and category when there is material evidence; append within it instead of creating daily siblings. Empty or unexecuted work is not upgraded into a result
+
+Daily archive presence is not execution or acceptance. The dated record identifies the logical research date; preserve actual collection, execution, review and filing dates separately. Historical receipts, scripts, failures and registry sources remain available and do not multiply the cycle count
+
+逻辑日期用北京时间，首个对账周期为 12 月 1–10 日（含首尾）。后续每十天，按需类有实质材料才启用对应周期记录，同一周期只维护这一份，不拆成日文件。未执行或无有效结果不写成完成
+
+日度文件存在不代表执行或验收。逻辑日期与实际采集、执行、复核和归档时间分别保留；历史回执、脚本、失败和正式注册表原样留存，不重复计周期
+
+A dated Markdown reading or worksheet is the daily owner. Existing companion scripts are supporting assets, not a second daily record / 日期对应的 Markdown 文章或工作表是日度主文件，已有辅助脚本不另计一份日度记录

@@ -27,3 +27,9 @@ Shared contracts, reproducible tests, source manifests and deterministic builds 
 [Five-area index](README.md) · [Verification and historical evidence](verification.md) · [Previous architecture and dated research navigation](https://github.com/lostlight530/assets-knowwhere/blob/3f1729f33ca00f256ed3606a2a96988b39aee192/research/architecture.md)
 
 中文：五区平行研究、自主治理、显式互操作、证据驱动验证及开放知识传播
+
+## Record cadence / 记录周期
+
+The [daily and ten-day record matrix](../contracts/maintenance.md#daily-and-ten-day-records--日度与十天周期) applies across both knowledge layers. Daily research and human records remain distinct; experiments, registry readbacks and observation records are maintained on demand in one owning record per applicable ten-day window. This does not change registry source files, runtime behavior or authority
+
+两层独立记录，日度各对应一份；实验、注册表核对与观测按需十天每类一份，不改变正式注册表、运行时或权限边界
