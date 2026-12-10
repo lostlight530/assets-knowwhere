@@ -10,7 +10,7 @@
 
 ## December 8 research / 12 月 8 日科研
 
-- December 8: [PROV-O provenance crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)
+- December 8: [PROV-O provenance crosswalk](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](cases/2026-12-08.md)
 - Scope: source string, content-addressed revision, activity, agent and provenance relation remain distinct; runtime unchanged
 
 
