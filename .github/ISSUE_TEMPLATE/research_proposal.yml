@@ -14,11 +14,21 @@ body:
         - "05 Audience and Competitive Intelligence"
     validations:
       required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Contribution layer
+      options:
+        - "Professional research"
+        - "Human-facing knowledge or practice"
+        - "Shared explanation or tooling"
+    validations:
+      required: true
   - type: textarea
     id: question
     attributes:
       label: Research question
-      description: State the question and why it matters
+      description: State the question, why it matters and the existing owning path or record if known
     validations:
       required: true
   - type: textarea
@@ -32,7 +42,7 @@ body:
     id: method
     attributes:
       label: Method and reproducibility
-      description: Define inputs, versions, denominators, tests and execution boundaries
+      description: Define proposed inputs, versions, denominators and checks; separate planned work from what has already been observed or executed
     validations:
       required: true
   - type: textarea
