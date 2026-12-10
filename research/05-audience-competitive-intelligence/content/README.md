@@ -6,7 +6,7 @@
 
 ## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
-- [任务与编码成本反例 / Task and transport-encoding counterexample](2026-12-08.md#december-9) · [实际应用 / Practice](../practice/2026-12-08.md#december-9)
+- [任务与编码成本反例 / Task and transport-encoding counterexample](2026-12-09.md) · [实际应用 / Practice](../practice/2026-12-09.md)
 
 [2026-12-08 — From parser benchmark to task acceptance](2026-12-08.md) · Parsing, evidence, retrieval, operations and human task completion
 

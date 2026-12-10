@@ -6,7 +6,7 @@
 
 ## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
-- [同一摘要与多个知识身份 / One digest, multiple identities](2026-12-08.md#december-9)
+- [同一摘要与多个知识身份 / One digest, multiple identities](2026-12-09.md)
 
 [2026-12-08 — Provenance is more than a source string](2026-12-08.md) · Entity, Activity, Agent and evidence relations
 

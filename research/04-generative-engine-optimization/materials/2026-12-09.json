@@ -1,0 +1,30 @@
+{
+  "round": "2026-12-09",
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "263ee1ca1dd1f47c0fbc3c196619ee95d0505d50",
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "kind": "FIRST_PARTY_GUIDANCE",
+      "scope": "Google Search only; source reviewed in historical December 9 analysis",
+      "historical_reviewed_on": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.80",
+      "tag_commit": "3a0b15682badd800e87ea4e401c16be169b30d11",
+      "scope": "Released source; not deployed-service acceptance"
+    }
+  ],
+  "registry_review": "../registry/2026-12-09.json",
+  "observation_protocol_review": "../observation/2026-12-09.json",
+  "recheck": {
+    "method": "Independent parsed-object comparison",
+    "records": "16/16",
+    "source_associations": "18/18",
+    "repository_projection": "6/6",
+    "entity_projection": "EQUAL"
+  },
+  "live_geo": "NOT_EXECUTED",
+  "growth": "NOT_MEASURED"
+}

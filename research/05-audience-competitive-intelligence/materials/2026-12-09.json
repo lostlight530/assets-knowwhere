@@ -1,0 +1,72 @@
+{
+  "round": "2026-12-09",
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/pull/616",
+      "head": "f09168d3f0417944e755d9bc953a01a3e456faeb",
+      "merge": "3a0b15682badd800e87ea4e401c16be169b30d11",
+      "kind": "UPSTREAM_AUTHOR_REPORT",
+      "reported_image_download_seconds_approx": 20,
+      "scope": "scanned-book search example; not total latency"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.80",
+      "tag_commit": "3a0b15682badd800e87ea4e401c16be169b30d11",
+      "scope": "released source, not deployment"
+    }
+  ],
+  "fixture": {
+    "images": 20,
+    "raw_bytes_each": 262144,
+    "reference_bytes_each": 100,
+    "opened": [
+      0,
+      5,
+      20
+    ]
+  },
+  "recheck": {
+    "executed_on": "2026-12-10",
+    "runtime": "JavaScript",
+    "base64_lengths": [
+      {
+        "raw": 3,
+        "encoded": 4
+      },
+      {
+        "raw": 4,
+        "encoded": 8
+      },
+      {
+        "raw": 1024,
+        "encoded": 1368
+      },
+      {
+        "raw": 262144,
+        "encoded": 349528
+      },
+      {
+        "raw": 1048576,
+        "encoded": 1398104
+      }
+    ],
+    "eager_base64_bytes": 6990560,
+    "deferred_same_encoding_bytes": [
+      2000,
+      1749640,
+      6992560
+    ],
+    "deferred_raw_binary_bytes": [
+      2000,
+      1312720,
+      5244880
+    ],
+    "status": "SYNTHETIC_MODEL_RECALCULATED"
+  },
+  "limits": [
+    "No actual network payload, latency, billing, adoption or vendor comparison",
+    "Excludes compression, framing, caching, retries and permission failures"
+  ]
+}

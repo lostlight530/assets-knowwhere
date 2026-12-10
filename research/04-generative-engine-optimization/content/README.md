@@ -6,7 +6,7 @@
 
 ## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
-- [机器知识日期与官方目标分类 / Machine source horizon and target roles](2026-12-08.md#december-9) · [实际应用 / Practice](../practice/2026-12-08.md#december-9)
+- [机器知识日期与官方目标分类 / Machine source horizon and target roles](2026-12-09.md) · [实际应用 / Practice](../practice/2026-12-09.md)
 
 [2026-12-08 — Measure AI visibility without mixing metrics](2026-12-08.md) · Google, Bing and independent query observations
 

@@ -6,7 +6,7 @@
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 
-- [Entity identity and PROV constraints](analysis/2026-12-08.md) — same digest, distinct logical keys; separate SQLite teaching counterexample / 实体身份与特化约束，独立夹具不是运行时验收
+[Entity identity and PROV relations](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-09.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-09.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-09.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-09.md)
 
 ## December 8 research / 12 月 8 日科研
 

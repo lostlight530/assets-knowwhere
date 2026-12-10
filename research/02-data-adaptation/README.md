@@ -6,7 +6,7 @@
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 
-- [Cross-kind reference join](analysis/2026-12-08.md) · [Measured receipt](materials/2026-12-09-cross-kind.json) — exact URL groups and release-qualified keys / 跨类型真实引用与版本限定连接键
+[Exact cross-kind reference joins / 跨类型精确引用连接](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-09.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-09-cross-kind.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-09.md) · [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/replay_cross_kind_20261209.py) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-09.md)
 
 ## December 8 research / 12 月 8 日科研
 

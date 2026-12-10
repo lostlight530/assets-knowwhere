@@ -1,0 +1,47 @@
+{
+  "round": "2026-12-09",
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "historical_commit": "263ee1ca1dd1f47c0fbc3c196619ee95d0505d50",
+  "catalog_checked_on": "2026-12-01",
+  "registry": {
+    "capabilities.json": "a3730750d24b3c2908636e7ef8e6e26a1f47aab4",
+    "sources.json": "cc47af90cedbe5141cbf3ed132978a1519e9ce8c",
+    "entities.json": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+    "practices.json": "a0e6869ebe917803b941ebf3aaae352b6b856706"
+  },
+  "generated": {
+    "docs/knowhere.json": "6205b6e7fb7244434236920f3ba1c98dcdd50b9d",
+    "docs/sources.json": "11ac1081e81e7acf57bae12e1ed460f06067c4b6",
+    "docs/entities.json": "55ef8536601547ae6fd080e44cdf4a33b02085f0"
+  },
+  "recheck": {
+    "method": "Read pinned Git blobs, compare record structures after stripping source enrichment; check each enriched commit, blob and pinned URL; README fallback; compare repository map and entity document",
+    "records_equal": 16,
+    "records_total": 16,
+    "source_associations_equal": 18,
+    "source_associations_total": 18,
+    "repositories_equal": 6,
+    "repositories_total": 6,
+    "entity_projection_equal": true,
+    "practice_sources": 18,
+    "practices_reviewed_on": "2026-12-05",
+    "destination_categories": {
+      "primary_target": 3,
+      "target_ecosystem": 6,
+      "owner_context": 1,
+      "related_context": 3
+    },
+    "status": "STATIC_READBACK_VERIFIED"
+  },
+  "negative_controls": [
+    "Whole registry envelope is not the projected repositories object",
+    "README fallback when file map has no README entry"
+  ],
+  "upstream_release": "v1.2.80",
+  "authority_changes": "NONE",
+  "limits": [
+    "No full upstream re-audit",
+    "No publication or live visibility claim"
+  ]
+}

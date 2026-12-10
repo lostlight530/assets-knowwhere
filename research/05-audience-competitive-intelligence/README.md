@@ -6,7 +6,7 @@
 
 ## December 9 follow-up / 12 月 9 日增量与复验
 
-- [Task-specific evidence delivery](analysis/2026-12-08.md) — transport-encoding counterexample and acceptance boundaries / 传输编码反例与任务验收边界
+[Evidence delivery economics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-09.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-09.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-09.md) · [Strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-09.md) · [Experiment](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/replay_delivery_cost_20261209.py) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-09.md) · [Practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-09.md)
 
 ## December 8 research / 12 月 8 日科研
 
