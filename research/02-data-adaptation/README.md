@@ -10,7 +10,7 @@
 
 ## December 8 research / 12 月 8 日科研
 
-- December 8: [SPDX version axes and 3.1-RC1 model review](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json)
+- December 8: [SPDX version axes and 3.1-RC1 model review](analysis/2026-12-08.md) · [Materials](materials/2026-12-08.json) · [Case](cases/2026-12-08.md)
 - Scope: License List data release, stable specification, release candidate and local adapter schema are separate version axes; no parser support added
 
 
