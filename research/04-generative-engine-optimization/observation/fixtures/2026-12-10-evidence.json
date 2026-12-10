@@ -1,0 +1,34 @@
+{
+  "fixture_id": "destination-classification-2026-12-10",
+  "kind": "FIXTURE",
+  "baseline_commit": "54ae5c42be195c9e24709f42ed01163182b4f3d2",
+  "query_id": "Q05",
+  "query_corpus_blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+  "registry_entities_blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+  "classifier_blob": "00e422480d19fc8ac5b0205276e18739a6b5883c",
+  "destinations": [
+    {
+      "url": "https://github.com/Ontos-AI/knowhere?utm_source=example",
+      "role": "reference",
+      "classification": "primary_target"
+    },
+    {
+      "url": "https://github.com/Ontos-AI",
+      "role": "citation",
+      "classification": "owner_context"
+    },
+    {
+      "url": "https://hipohipo.ai/",
+      "role": "citation",
+      "classification": "related_context"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/issues/616",
+      "role": "citation",
+      "classification": "other"
+    }
+  ],
+  "method": "Run URL normalization and exact registry matching against synthetic URL literals; do not follow links or query an external engine",
+  "live_platform_observation": false,
+  "coverage_ledger_write": false
+}

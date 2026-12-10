@@ -1,0 +1,82 @@
+{
+  "round": "2026-12-10",
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "kind": "UNICODE_QUOTE_IDENTITY_AND_REVISION_LOCATOR",
+  "baseline_commit": "54ae5c42be195c9e24709f42ed01163182b4f3d2",
+  "sources": [
+    {
+      "id": "W3C-TEXT-QUOTE-SELECTOR",
+      "url": "https://www.w3.org/TR/annotation-model/#text-quote-selector",
+      "source_type": "W3C Web Annotation Data Model",
+      "scope": "Exact quote text and optional prefix/suffix context for locating quoted text"
+    },
+    {
+      "id": "UNICODE-TR15",
+      "url": "https://www.unicode.org/reports/tr15/",
+      "source_type": "Unicode Standard Annex #15",
+      "scope": "Unicode normalization forms and comparison transformations"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "precomposed-cafe",
+      "text": "café",
+      "code_points": [
+        "U+0063",
+        "U+0061",
+        "U+0066",
+        "U+00E9"
+      ],
+      "utf8_bytes": 5,
+      "sha256": "850f7dc43910ff890f8879c0ed26fe697c93a067ad93a7d50f466a7028a9bf4e"
+    },
+    {
+      "id": "decomposed-cafe",
+      "text": "café",
+      "code_points": [
+        "U+0063",
+        "U+0061",
+        "U+0066",
+        "U+0065",
+        "U+0301"
+      ],
+      "utf8_bytes": 6,
+      "sha256": "81ef060bcd98adc7824eb5c1ada83c32491b16018e11e79f00ab9d09e04b015a"
+    }
+  ],
+  "comparison": {
+    "normalization_form": "NFC",
+    "raw_byte_identity": false,
+    "normalized_string_equality": true
+  },
+  "locator": {
+    "text": "📄 A result follows. B result follows.",
+    "quote": "result",
+    "occurrences": [
+      {
+        "occurrence": 1,
+        "code_point_offset": 4,
+        "utf8_byte_offset": 7
+      },
+      {
+        "occurrence": 2,
+        "code_point_offset": 22,
+        "utf8_byte_offset": 25
+      }
+    ],
+    "selected_occurrence": 2,
+    "disambiguating_context": "B "
+  },
+  "execution": {
+    "runtime": "Python 3.13.5",
+    "assertions": 9,
+    "result": "PASS",
+    "scope": "Synthetic Unicode identity and quote-locator controls; no document store or AssetStore resolver"
+  },
+  "limits": [
+    "Normalization is a comparison rule, not revision identity",
+    "Offsets are valid only for the exact text representation and declared unit",
+    "No resolver, source fetch or runtime change"
+  ]
+}

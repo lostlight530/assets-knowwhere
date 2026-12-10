@@ -1,6 +1,10 @@
 # Area 05 · Audience & competitive intelligence / 产品受众与竞争情报
 
-## December 9 research / 12 月 9 日独立科研
+## December 10 research / 12 月 10 日科研
+
+- [Answer accuracy and evidence readiness](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md) · [Strategy](strategy/2026-12-10.md) · [Practice](practice/2026-12-10.md)
+
+## December 9 follow-up / 12 月 9 日增量与复验
 
 [Evidence delivery economics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-09.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-09.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-09.md) · [Strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-09.md) · [Experiment](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/replay_delivery_cost_20261209.py) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-09.md) · [Practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-09.md)
 

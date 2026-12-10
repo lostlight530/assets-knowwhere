@@ -1,6 +1,10 @@
 # Knowhere integration / 技术互操作
 
-## December 9 research / 12 月 9 日独立科研
+## December 10 research / 12 月 10 日科研
+
+- [Scoped SDK call boundary](analysis/2026-12-10.md) · [Evidence](evidence/2026-12-10-evidence.json) · [Replay](experiments/replay_sdk_boundary_20261210.py)
+
+## December 9 follow-up / 12 月 9 日增量与复验
 
 [Image evidence delivery and compatibility / 图片证据交付与兼容性](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-09.md) · [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-09-evidence.json) · [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/replay_sdk_surface_20261209.py) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-09.md)
 

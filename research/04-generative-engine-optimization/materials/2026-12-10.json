@@ -1,0 +1,73 @@
+{
+  "round": "2026-12-10",
+  "reviewed_on": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "kind": "FIXED_QUERY_CORPUS_AND_DESTINATION_CLASSIFIER_CONTROL",
+  "baseline_commit": "54ae5c42be195c9e24709f42ed01163182b4f3d2",
+  "inputs": {
+    "query_corpus": {
+      "path": "research/04-generative-engine-optimization/observation/queries.json",
+      "blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+      "sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+      "count": 6,
+      "kinds": {
+        "unbranded": 4,
+        "branded": 2
+      },
+      "locales": {
+        "en": 3,
+        "zh-CN": 3
+      }
+    },
+    "entity_registry": {
+      "path": "research/04-generative-engine-optimization/registry/entities.json",
+      "blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+      "sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+      "count": 13,
+      "scopes": {
+        "primary_target": 3,
+        "target_ecosystem": 6,
+        "related_context": 3,
+        "owner_context": 1
+      }
+    },
+    "classifier": {
+      "path": "scripts/geo_ledger.py",
+      "blob": "00e422480d19fc8ac5b0205276e18739a6b5883c"
+    }
+  },
+  "cases": [
+    {
+      "url": "https://github.com/Ontos-AI/knowhere?utm_source=example",
+      "role": "reference",
+      "classification": "primary_target"
+    },
+    {
+      "url": "https://github.com/Ontos-AI",
+      "role": "citation",
+      "classification": "owner_context"
+    },
+    {
+      "url": "https://hipohipo.ai/",
+      "role": "citation",
+      "classification": "related_context"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/issues/616",
+      "role": "citation",
+      "classification": "other"
+    }
+  ],
+  "execution": {
+    "runtime": "Python 3.13.5",
+    "assertions": 5,
+    "result": "PASS",
+    "scope": "Local classifier fixture only; no live engine or platform request"
+  },
+  "live_observation": {
+    "actual_rows_written": 0,
+    "search_console_access": "NOT_ACCESSED",
+    "external_engine_queries": "NOT_EXECUTED",
+    "real_geo_coverage": "UNCHANGED"
+  }
+}

@@ -1,6 +1,10 @@
 # GEO / 生成式信息发现
 
-## December 9 research / 12 月 9 日独立科研
+## December 10 research / 12 月 10 日科研
+
+- [Fixed-panel destination classification](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Registry snapshot](registry/snapshots/2026-12-10.json) · [Fixture record](observation/2026-12-10-fixture.json) · [Fixture evidence](observation/fixtures/2026-12-10-evidence.json)
+
+## December 9 follow-up / 12 月 9 日增量与复验
 
 [Machine discovery projection](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-09.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-09.json) · [Registry review](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/2026-12-09.json) · [Observation state](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/2026-12-09.json) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-09.md) · [Practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-09.md)
 

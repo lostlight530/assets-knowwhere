@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+## 12 月 10 日知识扩展 / December 10 knowledge extension
+
+- [产品被提到、被链接、被引用是三件事 / A product mention, a link and a citation are different](2026-12-10.md) · [实践 / Practice](../practice/2026-12-10.md) · [专业研究 / Research](../analysis/2026-12-10.md)
+
 ## 12 月 9 日知识扩展 / December 9 knowledge extensions
 
 - [机器知识日期与官方目标分类 / Machine source horizon and target roles](2026-12-09.md) · [实际应用 / Practice](../practice/2026-12-09.md)

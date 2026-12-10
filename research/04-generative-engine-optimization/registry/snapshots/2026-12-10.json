@@ -1,0 +1,34 @@
+{
+  "snapshot_date": "2026-12-10",
+  "baseline_commit": "54ae5c42be195c9e24709f42ed01163182b4f3d2",
+  "query_corpus": {
+    "path": "../observation/queries.json",
+    "blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+    "sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+    "count": 6,
+    "unbranded": 4,
+    "branded": 2
+  },
+  "entity_registry": {
+    "path": "entities.json",
+    "blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+    "sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+    "count": 13,
+    "scope_counts": {
+      "primary_target": 3,
+      "target_ecosystem": 6,
+      "related_context": 3,
+      "owner_context": 1
+    }
+  },
+  "source_registry": {
+    "path": "sources.json",
+    "blob": "cc47af90cedbe5141cbf3ed132978a1519e9ce8c"
+  },
+  "classifier": {
+    "path": "../../../scripts/geo_ledger.py",
+    "blob": "00e422480d19fc8ac5b0205276e18739a6b5883c"
+  },
+  "destination_classification_fixture": "../observation/fixtures/2026-12-10-evidence.json",
+  "registry_mutation": "NONE"
+}

@@ -1,6 +1,10 @@
 # Native knowledge assets / 原生知识资产
 
-## December 9 research / 12 月 9 日独立科研
+## December 10 research / 12 月 10 日科研
+
+- [Citation text and revision identity](analysis/2026-12-10.md) · [Materials](materials/2026-12-10.json) · [Cases](cases/2026-12-10.md)
+
+## December 9 follow-up / 12 月 9 日增量与复验
 
 [Entity identity and PROV relations](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-09.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-09.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-09.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-09.md)
 
