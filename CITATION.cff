@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use assets-knowwhere, please cite the archived release below"
+title: "assets-knowwhere"
+type: software
+authors:
+  - family-names: "lostlight530"
+    orcid: "https://orcid.org/0009-0001-3617-0832"
+    website: "https://github.com/lostlight530"
+repository-code: "https://github.com/lostlight530/assets-knowwhere"
+version: "v0.1.0"
+date-released: "2026-12-10"
+doi: "10.5281/zenodo.25039827"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25039826"
+    description: "Concept DOI for this repository's Zenodo versions"
