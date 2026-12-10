@@ -1,5 +1,16 @@
 # 人类阅读指南 / Human reading guide
 
+## 从研究证据到实际使用 / December 10 reading and applications
+
+| 区域 / Area | 文章与实践 / Reading and practice |
+|---|---|
+| 01 | [引用一段话，怎么找到当时那一版 / How a quotation stays attached to its original revision](research/01-native-knowledge/content/2026-12-10.md) |
+| 02 | [593 个空白为什么不是 593 个否定 / Why 593 missing values are not 593 negative labels](research/02-data-adaptation/content/2026-12-10.md) |
+| 03 | [产品有个新开关，为什么我的客户端用不到 / Why an upstream switch may not reach your client](research/03-knowhere-integration/content/2026-12-10.md) |
+| 04 | [产品被提到、被链接、被引用是三件事 / A product mention, a link and a citation are different](research/04-generative-engine-optimization/content/2026-12-10.md) · [实践 / Practice](research/04-generative-engine-optimization/practice/2026-12-10.md) |
+| 05 | [选文档工具时，为什么不能只看答对率 / Why answer accuracy is not enough when choosing a document tool](research/05-audience-competitive-intelligence/content/2026-12-10.md) · [实践 / Practice](research/05-audience-competitive-intelligence/practice/2026-12-10.md) |
+
+
 ## 12 月 9 日独立知识扩展 / December 9 learning extensions
 
 按五区主题阅读知识与实际应用 / Explore five topics through knowledge and practical applications

@@ -1,5 +1,18 @@
 # Research / 五区科研
 
+## 12 月 10 日独立研究 / December 10 research
+
+GitHub research records; these additions are not part of the current offline source package / 下列增量在 GitHub 查看，不属于当前离线源码包
+
+| Area / 区域 | Research / 专业记录 |
+|---|---|
+| 01 | [引文、规范化与修订身份 / Citation text, normalization and revision identity](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-10.md) |
+| 02 | [SPDX 可选标记的三态数据 / SPDX optional flags are three-state data](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-10.md) |
+| 03 | [限定范围的 SDK 调用实际传什么 / What crosses the scoped SDK call boundary](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-10.md) |
+| 04 | [固定查询面板的目的地分类对照 / Destination classification as a fixed-panel control](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-10.md) |
+| 05 | [答案正确率与证据就绪验收 / Answer accuracy and evidence-ready task acceptance](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-10.md) |
+
+
 ## December 9 follow-up / 12 月 9 日独立科研增量
 
 The five existing December 8 analyses now contain separately dated follow-ups: [01 entity identity](01-native-knowledge/analysis/2026-12-08.md) · [02 cross-kind references](02-data-adaptation/analysis/2026-12-08.md) · [03 retrieval response and v1.2.80](03-knowhere-integration/analysis/2026-12-08.md) · [04 machine projection readback](04-generative-engine-optimization/analysis/2026-12-08.md) · [05 task-specific evidence delivery](05-audience-competitive-intelligence/analysis/2026-12-08.md). [02 数据回执 / Data receipt](02-data-adaptation/materials/2026-12-09-cross-kind.json) · [03 上游证据 / Upstream evidence](03-knowhere-integration/evidence/2026-12-09-evidence.json)
