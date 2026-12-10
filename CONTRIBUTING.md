@@ -13,6 +13,12 @@ Choose the relevant [research area](research/README.md), identify a substantive 
 
 Keep the five areas independently governed. Distinguish source material, derived analysis, human-facing knowledge, software behavior and external product acceptance. Pin source versions and commits, preserve denominators and negative results, and label synthetic examples or unexecuted work honestly
 
+In a contribution or review, name the changed area, knowledge layer and owning path. For an existing record use the [cadence matrix](contracts/maintenance.md#daily-and-ten-day-records--日度与十天周期) to find its daily or on-demand ten-day owner; a companion artifact is not another record. A proposed change does not imply an observation, execution or accepted result
+
+Review at an exact revision and name the evidence actually checked. Separate contributor readback, independent review and any actual replay; a merged PR is not independent acceptance. If the change is visible on GitHub only, do not imply it was included in the allowlisted source ZIP or wheel
+
+中文：提案和复核注明区域、层级、主文件及日度或按需周期归属；只报告实际检查，合并不代表独立验收，GitHub 可见不等于进入源码包或 Wheel
+
 Do not add files merely to fill a date. Prefer a substantive correction or extension in the authoritative location, preserve earlier evidence and avoid duplicating historical records
 
 ## Changes and verification
