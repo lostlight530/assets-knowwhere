@@ -1,0 +1,145 @@
+{
+  "round": "2026-12-11",
+  "reviewed_on": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "kind": "FIXED_PANEL_MISSING_OUTCOME_CONTROL",
+  "baseline_commit": "4860e3de8f9707e7e26ed268507b83953106edac",
+  "inputs": {
+    "query_corpus": {
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/4860e3de8f9707e7e26ed268507b83953106edac/research/04-generative-engine-optimization/observation/queries.json",
+      "path": "research/04-generative-engine-optimization/observation/queries.json",
+      "blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+      "ids": [
+        "Q01",
+        "Q02",
+        "Q03",
+        "Q04",
+        "Q05",
+        "Q06"
+      ],
+      "unbranded": 4,
+      "branded": 2,
+      "locales": {
+        "en": 3,
+        "zh-CN": 3
+      }
+    },
+    "external_sources": [
+      {
+        "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights?hl=en",
+        "published_on": "2026-12-01",
+        "retrieval_kind": "public primary documentation excerpt",
+        "claim": "Property-level impression share concerns generative Search responses for a semantic query group; banded for groups over 100 impressions and gradually rolled out"
+      },
+      {
+        "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
+        "retrieval_kind": "public primary documentation excerpt",
+        "claim": "Platform guidance defines attribution in terms of links supporting generated information"
+      }
+    ]
+  },
+  "fixture": {
+    "actual_engine_responses": false,
+    "values": {
+      "0": "observed no official citation",
+      "1": "observed official citation",
+      "unknown": "outcome unavailable"
+    },
+    "a": [
+      1,
+      1,
+      0,
+      0,
+      null,
+      null
+    ],
+    "b": [
+      1,
+      null,
+      1,
+      1,
+      0,
+      0
+    ],
+    "sensitivity_endpoint": "binary completion of missing fixture outcomes only"
+  },
+  "derived": {
+    "batches": [
+      {
+        "valid": 4,
+        "hits": 2,
+        "possible": [
+          2,
+          3,
+          4
+        ],
+        "completions": 4
+      },
+      {
+        "valid": 5,
+        "hits": 3,
+        "possible": [
+          3,
+          4
+        ],
+        "completions": 2
+      }
+    ],
+    "partition_by_query_kind": {
+      "branded": [
+        {
+          "observed": 0,
+          "hits": 0,
+          "possible": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "observed": 2,
+          "hits": 0,
+          "possible": [
+            0
+          ]
+        }
+      ],
+      "unbranded": [
+        {
+          "observed": 4,
+          "hits": 2,
+          "possible": [
+            2
+          ]
+        },
+        {
+          "observed": 3,
+          "hits": 3,
+          "possible": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "paired_completions": 8,
+    "possible_b_minus_a_hits": [
+      -1,
+      0,
+      1,
+      2
+    ]
+  },
+  "execution": {
+    "checked_utc": "2026-12-11T09:20:19.699Z",
+    "method": "Enumerated all binary assignments in JavaScript against pinned corpus query IDs and kinds",
+    "scope": "offline calculation over retrieved manifest and synthetic numbers",
+    "result": "PASS"
+  },
+  "live_observation": {
+    "actual_rows_written": 0,
+    "status": "NOT_EXECUTED",
+    "search_console": "NOT_ACCESSED",
+    "cycle_records_created": 0
+  }
+}
