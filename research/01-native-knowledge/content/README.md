@@ -1,5 +1,9 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 11 日知识扩展 / December 11 knowledge extension
+
+- [为什么看起来一样的文字却搜不到 / Why visually identical text may not match](2026-12-11.md) · [专业研究 / Research](../analysis/2026-12-11.md)
+
 ## 12 月 10 日知识扩展 / December 10 knowledge extension
 
 - [引用一段话，怎么找到当时那一版 / How a quotation stays attached to its original revision](2026-12-10.md) · [专业研究 / Research](../analysis/2026-12-10.md)
