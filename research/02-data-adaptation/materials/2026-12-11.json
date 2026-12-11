@@ -1,0 +1,132 @@
+{
+  "round": "2026-12-11",
+  "reviewed_on": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "4860e3de8f9707e7e26ed268507b83953106edac",
+  "kind": "SPDX_JOINT_LABEL_COVERAGE",
+  "source": {
+    "repository": "spdx/license-list-data",
+    "commit": "31ba1a50e5397e00a304dbadc76531740e89ee48",
+    "path": "json/licenses.json",
+    "git_blob": "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+    "version": "3.29.0",
+    "previous_receipt_sha256": "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+    "previous_receipt_bytes": 339359
+  },
+  "rows": 740,
+  "unique_license_ids": 740,
+  "columns": [
+    "deprecation",
+    "isOsiApproved",
+    "isFsfLibre_or_missing",
+    "count"
+  ],
+  "nonzero_cells": [
+    [
+      "active",
+      true,
+      "missing",
+      74
+    ],
+    [
+      "active",
+      false,
+      "missing",
+      505
+    ],
+    [
+      "active",
+      true,
+      true,
+      63
+    ],
+    [
+      "deprecated",
+      false,
+      true,
+      9
+    ],
+    [
+      "deprecated",
+      true,
+      true,
+      9
+    ],
+    [
+      "active",
+      false,
+      false,
+      16
+    ],
+    [
+      "active",
+      false,
+      true,
+      46
+    ],
+    [
+      "active",
+      true,
+      false,
+      4
+    ],
+    [
+      "deprecated",
+      false,
+      "missing",
+      10
+    ],
+    [
+      "deprecated",
+      true,
+      "missing",
+      4
+    ]
+  ],
+  "derived": {
+    "all_osi_true": [
+      72,
+      4,
+      78,
+      154
+    ],
+    "all_osi_false": [
+      55,
+      16,
+      515,
+      586
+    ],
+    "active_osi_true": [
+      63,
+      4,
+      74,
+      141
+    ],
+    "active_osi_false": [
+      46,
+      16,
+      505,
+      567
+    ],
+    "known_disagreement": [
+      59,
+      147
+    ],
+    "active_known_disagreement": [
+      50,
+      129
+    ]
+  },
+  "execution": {
+    "source_readback": "COMPLETED",
+    "runtime": "JavaScript V8",
+    "grouping": "COMPLETED",
+    "sha256_recomputed": false,
+    "python_replay": "NOT_EXECUTED"
+  },
+  "limits": [
+    "No legal interpretation",
+    "No Model Atlas sync or runtime change",
+    "No causal missingness assumption"
+  ]
+}
