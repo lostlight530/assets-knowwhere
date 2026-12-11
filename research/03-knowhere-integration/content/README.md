@@ -1,5 +1,9 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+## 12 月 11 日知识扩展 / December 11 knowledge extension
+
+- [PDF 已解析，为什么还搜不到 / Why a parsed PDF may still be missing from search](2026-12-11.md) · [专业研究 / Research](../analysis/2026-12-11.md)
+
 ## 12 月 10 日知识扩展 / December 10 knowledge extension
 
 - [产品有个新开关，为什么我的客户端用不到 / Why an upstream switch may not reach your client](2026-12-10.md) · [专业研究 / Research](../analysis/2026-12-10.md)
