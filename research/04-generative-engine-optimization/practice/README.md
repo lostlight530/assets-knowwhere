@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 12 月 11 日实践 / December 11 practice
+
+- [六问面板的缺失与趋势 / Missing answers and trends](2026-12-11.md) · [知识 / Reading](../content/2026-12-11.md)
+
 ## 12 月 10 日实践 / December 10 practice
 
 - [四条链接，怎样做一次可复核的分类 / Four destinations, one reproducible classification](2026-12-10.md) · [知识 / Content](../content/2026-12-10.md)
