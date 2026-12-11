@@ -1,5 +1,19 @@
 # Research / 五区科研
 
+## 12 月 11 日独立研究 / December 11 research
+
+本轮专业记录收录于 GitHub，不扩展离线源码包或 Wheel / Read these new records on GitHub; they do not expand the offline source package or wheel
+
+| Area / 区域 | Research / 专业记录 | Supporting records / 支撑记录 |
+|---|---|---|
+| 01 | [Unicode equivalence and lexical retrieval / Unicode 等价关系与词法检索](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-11.md) | [Materials / 材料](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-11.json) · [Case / 案例](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-11.md) |
+| 02 | [Conditional label coverage and selection bias / 条件标记覆盖与选择偏差](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-11.md) | [Materials / 材料](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-11.json) · [Case / 案例](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-11.md) |
+| 03 | [Bound the data read by a lexical compiler / 用实际读取的字段约束词法编译负载](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-11.md) | [Evidence / 证据](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-11-evidence.json) |
+| 04 | [When six GEO queries cannot establish a trend / 六问面板何时不能判断趋势](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-11.md) | [Materials / 材料](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-11.json) |
+| 05 | [Citation replay after a document revision / 文档修订后的引用复验](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-11.md) | [Materials / 材料](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-11.json) · [Case / 案例](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-11.md) · [Strategy / 策略](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-11.md) |
+
+12 月 11–20 日已有按需周期主记录 / On-demand cycle records opened for December 11–20: [02 experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md) · [03 experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-11--2026-12-20.md)
+
 ## 12 月 10 日独立研究 / December 10 research
 
 GitHub research records; these additions are not part of the current offline source package / 下列增量在 GitHub 查看，不属于当前离线源码包

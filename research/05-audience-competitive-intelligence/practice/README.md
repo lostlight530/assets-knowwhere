@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 实际应用 / Practice
 
+## 12 月 11 日实践 / December 11 practice
+
+- [用一条政策引用测试跨版本复验 / Test citation replay with one policy sentence](2026-12-11.md) · [阅读 / Reading](../content/2026-12-11.md)
+
 ## 12 月 10 日实践 / December 10 practice
 
 - [用八道题验收文档证据 / An eight-task evidence acceptance worksheet](2026-12-10.md) · [知识 / Content](../content/2026-12-10.md)

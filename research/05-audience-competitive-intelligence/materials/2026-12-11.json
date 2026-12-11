@@ -1,0 +1,103 @@
+{
+  "round": "2026-12-11",
+  "reviewed_on": "2026-12-11",
+  "review_completed_at_utc": "2026-12-11T09:20:28.613Z",
+  "timezone": "Asia/Shanghai",
+  "kind": "CITATION_REPLAY_AFTER_DOCUMENT_REVISIONS",
+  "baseline_commit": "4860e3de8f9707e7e26ed268507b83953106edac",
+  "sources": [
+    {
+      "id": "W3C-ANNOTATION",
+      "url": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/#text-quote-selector",
+      "version": "W3C Recommendation 2017-02-23",
+      "source_type": "Normative public standard",
+      "role": "Distinguishes exact quote and surrounding context from positional selection; §4.3 describes representation State; project acceptance classifications are not claimed to be standard terms"
+    },
+    {
+      "id": "AZURE-PROJECTIONS",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-how-to-define-index-projections#content-lifecycle",
+      "version": "Live vendor guide, read 2026-12-11",
+      "source_type": "Official vendor documentation",
+      "role": "Documents projected chunk key updates and deletion detection conditions; not a deployed verification"
+    },
+    {
+      "id": "KNOWHERE-616",
+      "url": "https://github.com/Ontos-AI/knowhere/pull/616",
+      "version": "3a0b15682badd800e87ea4e401c16be169b30d11",
+      "source_type": "Merged upstream pull request",
+      "role": "Documents retrieval image reference versus image payload choice; does not establish revision-pinned replay"
+    }
+  ],
+  "fixture_origin": "Synthetic ASCII plaintext, not vendor data",
+  "fixture_original": {
+    "revision": "r1",
+    "text": "Policy: limit 20.",
+    "exact": "limit 20",
+    "start": 8,
+    "end": 16,
+    "prefix": "Policy: ",
+    "suffix": "."
+  },
+  "fixture_results": [
+    {
+      "id": "F1",
+      "candidate_revision": "r1",
+      "text": "Policy: limit 20.",
+      "expected": "VERIFIED_ORIGINAL",
+      "status": "VERIFIED_ORIGINAL",
+      "relocation_candidate_count": null
+    },
+    {
+      "id": "F2",
+      "candidate_revision": "r2",
+      "text": "Header. Policy: limit 20.",
+      "expected": "RELOCATED_CANDIDATE",
+      "status": "RELOCATED_CANDIDATE",
+      "relocation_candidate_count": 1
+    },
+    {
+      "id": "F3",
+      "candidate_revision": "r2",
+      "text": "Policy: limit 20. Policy: limit 20.",
+      "expected": "AMBIGUOUS",
+      "status": "AMBIGUOUS",
+      "relocation_candidate_count": 2
+    },
+    {
+      "id": "F4",
+      "candidate_revision": "r2",
+      "text": "Policy: limit 30.",
+      "expected": "NOT_FOUND",
+      "status": "NOT_FOUND",
+      "relocation_candidate_count": 0
+    },
+    {
+      "id": "F5",
+      "candidate_revision": "r1",
+      "text": "Policy: limit 30.",
+      "expected": "REVISION_INTEGRITY_MISMATCH",
+      "status": "REVISION_INTEGRITY_MISMATCH",
+      "relocation_candidate_count": null
+    },
+    {
+      "id": "F6",
+      "candidate_revision": "r1",
+      "text": null,
+      "expected": "UNAVAILABLE",
+      "status": "UNAVAILABLE",
+      "relocation_candidate_count": null
+    }
+  ],
+  "execution": {
+    "status": "PASS",
+    "runtime": "JavaScript",
+    "cases": 6,
+    "scope": "Deterministic local fixture only; no provider was called"
+  },
+  "not_measured": [
+    "live API behavior",
+    "vendor performance",
+    "user adoption",
+    "reader permissions on a real archive"
+  ]
+}
