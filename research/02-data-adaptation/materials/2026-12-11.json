@@ -128,5 +128,15 @@
     "No legal interpretation",
     "No Model Atlas sync or runtime change",
     "No causal missingness assumption"
-  ]
+  ],
+  "independent_recheck": {
+    "date": "2026-12-11",
+    "timezone": "Asia/Shanghai",
+    "runtime": "Python 3.12.16",
+    "method": "Read official pinned raw JSON, recalculated byte identity, grouped by all three dimensions with collections.Counter and matched the original table",
+    "sha256": "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+    "bytes": 339359,
+    "unique_license_ids": 740,
+    "matching_nonzero_cells": 10
+  }
 }
