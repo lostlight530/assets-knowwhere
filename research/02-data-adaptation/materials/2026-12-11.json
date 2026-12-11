@@ -118,6 +118,7 @@
     ]
   },
   "execution": {
+    "scope": "INITIAL_V8_READBACK_BEFORE_INDEPENDENT_RECHECK",
     "source_readback": "COMPLETED",
     "runtime": "JavaScript V8",
     "grouping": "COMPLETED",
@@ -130,6 +131,7 @@
     "No causal missingness assumption"
   ],
   "independent_recheck": {
+    "status": "PASS",
     "date": "2026-12-11",
     "timezone": "Asia/Shanghai",
     "runtime": "Python 3.12.16",
