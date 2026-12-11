@@ -1,0 +1,121 @@
+{
+  "reviewed_on": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "kind": "PINNED_UPSTREAM_SOURCE_REVIEW_AND_LOCAL_FORMULA_CONTROL",
+  "upstream": {
+    "repository": "Ontos-AI/knowhere",
+    "commit": "fade7ecde67f43ad61cf289c036d8df78af61aee",
+    "merged_at_utc": "2026-12-11T03:48:35Z",
+    "release": "v1.2.84",
+    "released_at_utc": "2026-12-11T03:50:15Z",
+    "tag_ref_commit": "fade7ecde67f43ad61cf289c036d8df78af61aee",
+    "pull_request": "https://github.com/Ontos-AI/knowhere/pull/623",
+    "release_url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.84",
+    "scope": "Three selected source files within the 22-file diff",
+    "files": [
+      {
+        "path": "packages/shared-python/shared/services/retrieval/lexical/input_budget.py",
+        "blob": "4cb74f03350f27c0da7a44bedae6c6f5010f6fbe",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/fade7ecde67f43ad61cf289c036d8df78af61aee/packages/shared-python/shared/services/retrieval/lexical/input_budget.py"
+      },
+      {
+        "path": "packages/shared-python/shared/services/retrieval/lexical/worker.py",
+        "blob": "13051a29cef628edc990a0c0c886c98958478191",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/fade7ecde67f43ad61cf289c036d8df78af61aee/packages/shared-python/shared/services/retrieval/lexical/worker.py"
+      },
+      {
+        "path": "apps/api/tests/contract/test_lexical_input_budget_contract.py",
+        "blob": "7f24f6907db3e6f7c99d5a3556d719674009f910",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/fade7ecde67f43ad61cf289c036d8df78af61aee/apps/api/tests/contract/test_lexical_input_budget_contract.py"
+      }
+    ]
+  },
+  "fixture": {
+    "executed_at_utc": "2026-12-11T09:19:40.201Z",
+    "runtime": "JavaScript, local calculation; no Python worker or database imported",
+    "scope": "One hypothetical chunk row; all other selected field lengths are zero in the fixture; literal text and JSON strings use UTF-8 lengths, not PostgreSQL rendering",
+    "logical_limit": 32768,
+    "working_limit": 131072,
+    "working_formula": "4096 + 4 * text_utf8_bytes + 64 * json_utf8_bytes",
+    "native_chunk_fields": [
+      "chunk_id",
+      "section_id",
+      "chunk_type",
+      "content",
+      "sort_order",
+      "source_chunk_path",
+      "file_path",
+      "chunk_metadata"
+    ],
+    "metadata_scoring": "compact explicit JSON fixture; not an estimate of persisted JSONB formatting",
+    "structural_checks": {
+      "projection_budget_same_names": true,
+      "raw_reads_bounded": true,
+      "negative_control_not_projected": true,
+      "assigned_branch_separate": true
+    },
+    "cases": [
+      {
+        "name": "compact",
+        "text": 6,
+        "json": 2,
+        "unused": 0,
+        "logical": 8,
+        "working": 4248,
+        "decision": "ADMIT"
+      },
+      {
+        "name": "large unused legacy",
+        "text": 6,
+        "json": 2,
+        "unused": 114688,
+        "logical": 8,
+        "working": 4248,
+        "decision": "ADMIT"
+      },
+      {
+        "name": "large selected text",
+        "text": 32770,
+        "json": 2,
+        "unused": 0,
+        "logical": 32772,
+        "working": 135304,
+        "decision": "REJECT_LOGICAL"
+      },
+      {
+        "name": "small logical but heavy metadata",
+        "text": 6,
+        "json": 3011,
+        "unused": 0,
+        "logical": 3017,
+        "working": 196824,
+        "decision": "REJECT_WORKING"
+      }
+    ],
+    "checks_passed": 8
+  },
+  "upstream_checks": {
+    "source_only": "GitHub check-run conclusions observed on the pinned merge head, not independently reproduced",
+    "production_deploy_ecs": {
+      "id": 149729144238,
+      "conclusion": "success"
+    },
+    "staging_deploy_ecs": {
+      "id": 149728935138,
+      "conclusion": "skipped"
+    }
+  },
+  "statuses": {
+    "source_review": "OBSERVED",
+    "offline_formula_control": "PASS",
+    "upstream_author_report": "NOT_REPRODUCED",
+    "knowhere_service_acceptance": "NOT_EXECUTED",
+    "sdk_runtime_acceptance": "NOT_EXECUTED",
+    "memory_peak_measurement": "NOT_EXECUTED"
+  },
+  "limits": [
+    "Threshold 32768 mirrors the upstream test fixture; not a default or production setting.",
+    "The simplified fixture models one row and the admission formula, not DB, OpenSearch, parser, archive writer, or SDK behavior.",
+    "Production ECS job success does not attest a named endpoint, loaded dataset, response quality, or installed package."
+  ]
+}

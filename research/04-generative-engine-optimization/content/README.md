@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+## 12 月 11 日知识 / December 11 reading
+
+- [六问面板的缺失与趋势 / Missing answers and trends](2026-12-11.md) · [实践 / Practice](../practice/2026-12-11.md) · [专业研究 / Research](../analysis/2026-12-11.md)
+
 ## 12 月 10 日知识扩展 / December 10 knowledge extension
 
 - [产品被提到、被链接、被引用是三件事 / A product mention, a link and a citation are different](2026-12-10.md) · [实践 / Practice](../practice/2026-12-10.md) · [专业研究 / Research](../analysis/2026-12-10.md)

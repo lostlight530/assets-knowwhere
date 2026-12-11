@@ -1,0 +1,173 @@
+{
+  "round": "2026-12-11",
+  "reviewed_on": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "4860e3de8f9707e7e26ed268507b83953106edac",
+  "kind": "UNICODE_TOKEN_EQUIVALENCE_EXTRACTED_FUNCTION_REPLAY",
+  "sources": [
+    {
+      "path": "knowledge_assets/assets.py",
+      "git_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+      "commit": "4860e3de8f9707e7e26ed268507b83953106edac"
+    },
+    {
+      "url": "https://www.unicode.org/reports/tr15/tr15-58.html",
+      "kind": "normative annex",
+      "revision": 58
+    }
+  ],
+  "execution": {
+    "runtime": "Python 3.13.5",
+    "unicode_database": "15.1.0",
+    "scope": "manually transcribed exact tokenizer expression; extracted function only; local replay executed",
+    "whole_store": "NOT_EXECUTED"
+  },
+  "pairs": [
+    [
+      "café",
+      "café",
+      [
+        "café"
+      ],
+      [
+        "cafe"
+      ],
+      0
+    ],
+    [
+      "Straße",
+      "STRASSE",
+      [
+        "strasse"
+      ],
+      [
+        "strasse"
+      ],
+      1
+    ],
+    [
+      "ＡＩ",
+      "AI",
+      [
+        "ａｉ"
+      ],
+      [
+        "ai"
+      ],
+      0
+    ],
+    [
+      "知识",
+      "知识",
+      [
+        "知",
+        "识"
+      ],
+      [
+        "知",
+        "识"
+      ],
+      2
+    ],
+    [
+      "𠮷",
+      "吉",
+      [
+        "𠮷"
+      ],
+      [
+        "吉"
+      ],
+      0
+    ],
+    [
+      "ＡＩ",
+      "ＡＩ",
+      [
+        "ａｉ"
+      ],
+      [
+        "ａｉ"
+      ],
+      1
+    ]
+  ],
+  "columns": [
+    "left",
+    "right",
+    "left_tokens",
+    "right_tokens",
+    "distinct_overlap"
+  ],
+  "normalization_examples": [
+    [
+      "café",
+      [
+        "cafe"
+      ],
+      [
+        "café"
+      ],
+      [
+        "café"
+      ]
+    ],
+    [
+      "ＡＩ",
+      [
+        "ａｉ"
+      ],
+      [
+        "ａｉ"
+      ],
+      [
+        "ai"
+      ]
+    ],
+    [
+      "①",
+      [
+        "①"
+      ],
+      [
+        "①"
+      ],
+      [
+        "1"
+      ]
+    ],
+    [
+      "1",
+      [
+        "1"
+      ],
+      [
+        "1"
+      ],
+      [
+        "1"
+      ]
+    ]
+  ],
+  "normalization_columns": [
+    "input",
+    "raw_tokens",
+    "NFC_tokens",
+    "NFKC_tokens"
+  ],
+  "limits": [
+    "Synthetic strings, not corpus recall",
+    "No native store execution",
+    "No changes to revision or index contract"
+  ],
+  "independent_recheck": {
+    "date": "2026-12-11",
+    "timezone": "Asia/Shanghai",
+    "runtime": "Python 3.12.16",
+    "unicode_database": "15.0.0",
+    "method": "Extracted the function from the pinned Python source AST and compared outputs with the original receipt",
+    "matched_pair_rows": 6,
+    "matched_normalization_rows": 4,
+    "whole_store": "NOT_EXECUTED"
+  }
+}

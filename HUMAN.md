@@ -1,5 +1,15 @@
 # 人类阅读指南 / Human reading guide
 
+## 12 月 11 日知识与实践 / December 11 reading and practice
+
+| 区域 / Area | 阅读与应用 / Reading and practice |
+|---|---|
+| 01 | [为什么看起来一样的文字却搜不到 / Why visually identical text may not match](research/01-native-knowledge/content/2026-12-11.md) |
+| 02 | [为什么有数据的样本不一定代表全体 / Why complete cases may not represent the population](research/02-data-adaptation/content/2026-12-11.md) |
+| 03 | [PDF 已解析，为什么还搜不到 / Why a parsed PDF may still be missing from search](research/03-knowhere-integration/content/2026-12-11.md) |
+| 04 | [搜索周报上升了吗？先找回少掉的那两道题 / Before calling it a search win, find the missing questions](research/04-generative-engine-optimization/content/2026-12-11.md) · [实践 / Practice](research/04-generative-engine-optimization/practice/2026-12-11.md) |
+| 05 | [为什么更新后的链接不能替代旧引用 / Why an updated link cannot replace an old citation](research/05-audience-competitive-intelligence/content/2026-12-11.md) · [实践 / Practice](research/05-audience-competitive-intelligence/practice/2026-12-11.md) |
+
 ## 从研究证据到实际使用 / December 10 reading and applications
 
 | 区域 / Area | 文章与实践 / Reading and practice |
