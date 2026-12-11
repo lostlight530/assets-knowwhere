@@ -159,5 +159,15 @@
     "Synthetic strings, not corpus recall",
     "No native store execution",
     "No changes to revision or index contract"
-  ]
+  ],
+  "independent_recheck": {
+    "date": "2026-12-11",
+    "timezone": "Asia/Shanghai",
+    "runtime": "Python 3.12.16",
+    "unicode_database": "15.0.0",
+    "method": "Extracted the function from the pinned Python source AST and compared outputs with the original receipt",
+    "matched_pair_rows": 6,
+    "matched_normalization_rows": 4,
+    "whole_store": "NOT_EXECUTED"
+  }
 }
