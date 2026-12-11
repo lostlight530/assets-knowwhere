@@ -1,5 +1,9 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 11 日知识扩展 / December 11 knowledge extension
+
+- [为什么有数据的样本不一定代表全体 / Why complete cases may not represent the population](2026-12-11.md) · [专业研究 / Research](../analysis/2026-12-11.md)
+
 ## 12 月 10 日知识扩展 / December 10 knowledge extension
 
 - [593 个空白为什么不是 593 个否定 / Why 593 missing values are not 593 negative labels](2026-12-10.md) · [专业研究 / Research](../analysis/2026-12-10.md)
