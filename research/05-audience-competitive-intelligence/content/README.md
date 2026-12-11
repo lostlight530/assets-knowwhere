@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 12 月 11 日阅读 / December 11 reading
+
+- [为什么更新后的链接不能替代旧引用 / Why an updated link cannot replace an old citation](2026-12-11.md) · [实践 / Practice](../practice/2026-12-11.md)
+
 ## 12 月 10 日知识扩展 / December 10 knowledge extension
 
 - [选文档工具时，为什么不能只看答对率 / Why answer accuracy is not enough when choosing a document tool](2026-12-10.md) · [实践 / Practice](../practice/2026-12-10.md) · [专业研究 / Research](../analysis/2026-12-10.md)
