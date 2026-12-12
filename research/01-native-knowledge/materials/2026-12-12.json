@@ -1,0 +1,102 @@
+{
+  "schema": "knowhere-provenance-material/v1",
+  "logical_date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "reviewed_on": "2026-12-12",
+  "standard": {
+    "name": "W3C PROV-O",
+    "status": "W3C Recommendation",
+    "published": "2013-04-30",
+    "url": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+    "core_classes": [
+      "prov:Entity",
+      "prov:Activity",
+      "prov:Agent"
+    ],
+    "relations": [
+      "prov:used",
+      "prov:wasGeneratedBy",
+      "prov:wasAssociatedWith",
+      "prov:wasDerivedFrom",
+      "prov:wasAttributedTo"
+    ]
+  },
+  "repository_case": {
+    "repository": "lostlight530/assets-knowwhere",
+    "commit": "cfd4dee591fe9acca6492d2bbb1f85af9e32d4ea",
+    "parent": "a9fc258aef94711e3c9bef5d3877c7b6273f6d8f",
+    "tree": "d46e8141bedf0239b752e370dd387090ea00a6cd",
+    "author_login": "lostlight530",
+    "committer_login": "web-flow",
+    "signature": {
+      "verified": true,
+      "reason": "valid"
+    }
+  },
+  "workflow_run": {
+    "id": 48959357067,
+    "event": "push",
+    "head_sha": "cfd4dee591fe9acca6492d2bbb1f85af9e32d4ea",
+    "attempt": 1,
+    "actor": "lostlight530",
+    "started_at": "2026-12-12T09:44:48Z",
+    "updated_at": "2026-12-12T09:45:05Z",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 150584719846,
+        "name": "test (3.11)",
+        "conclusion": "success"
+      },
+      {
+        "id": 150584720007,
+        "name": "test (3.12)",
+        "conclusion": "success"
+      },
+      {
+        "id": 150584720073,
+        "name": "test (3.10)",
+        "conclusion": "success"
+      }
+    ],
+    "steps": [
+      "python scripts/maintain.py",
+      "python scripts/build_release.py --output $RUNNER_TEMP/assets-release",
+      "isolated wheel install",
+      "assets-knowwhere --help"
+    ]
+  },
+  "mapping": {
+    "commit": {
+      "prov_class": "prov:Entity",
+      "basis": "Git object API"
+    },
+    "parent": {
+      "prov_class": "prov:Entity",
+      "relation": "prov:wasDerivedFrom"
+    },
+    "tree": {
+      "prov_class": "prov:Entity",
+      "relation": "commit references root tree"
+    },
+    "workflow_run": {
+      "prov_class": "prov:Activity",
+      "relation": "run checked out exact head_sha"
+    },
+    "actor": {
+      "prov_class": "prov:Agent",
+      "basis": "GitHub workflow run actor field"
+    }
+  },
+  "limits": [
+    "PROV-O supplies a model, not proof that a self-declared activity happened",
+    "Git author/committer fields and GitHub actor identify platform metadata, not independently verified human identity",
+    "The run verifies the exact commit; it does not establish every historical activity that produced that commit",
+    "No provenance graph was added to the native SQLite runtime"
+  ],
+  "source_urls": [
+    "https://api.github.com/repos/lostlight530/assets-knowwhere/commits/cfd4dee591fe9acca6492d2bbb1f85af9e32d4ea",
+    "https://api.github.com/repos/lostlight530/assets-knowwhere/actions/runs/48959357067",
+    "https://github.com/lostlight530/assets-knowwhere/actions/runs/48959357067"
+  ]
+}

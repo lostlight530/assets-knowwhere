@@ -1,0 +1,48 @@
+{
+  "schema": "audience-product-material/v1",
+  "logical_date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "publisher": "Microsoft Learn",
+    "title": "Define Index Projections - Foundry IQ (Azure AI Search)",
+    "url": "https://learn.microsoft.com/azure/search/index-projections-concept-intro",
+    "facts": {
+      "one_to_many_parent_child_projection": true,
+      "generated_child_key_components": [
+        "random hash",
+        "parent document key",
+        "enrichment annotation path"
+      ],
+      "hash_changes_when_parent_updated": true,
+      "remaining_child_keys_may_change_when_source_shortened": true,
+      "parent_delete_requires": "dataDeletionDetectionPolicy on the data source",
+      "without_policy": "explicit child-document deletion may be required"
+    }
+  },
+  "user_jobs": [
+    {
+      "job": "current retrieval",
+      "acceptance": "current content, freshness and source locator"
+    },
+    {
+      "job": "historical citation replay",
+      "acceptance": "exact source revision and evidence locator can be retrieved"
+    },
+    {
+      "job": "index maintenance",
+      "acceptance": "key churn, orphaned chunks and deletion propagation are observable"
+    }
+  ],
+  "architecture_options": [
+    "retrieval-only projection",
+    "retrieval plus immutable versioned archive",
+    "archive-first with retrieval projection"
+  ],
+  "limits": [
+    "Documentation review only; no Azure tenant or live index was accessed",
+    "No pricing or market-share comparison",
+    "Behavior applies to the documented Azure AI Search index-projection path, not every search product",
+    "No vendor ranking or Knowhere product-fit conclusion"
+  ]
+}

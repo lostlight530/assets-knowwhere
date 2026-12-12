@@ -1,0 +1,61 @@
+{
+  "schema": "knowhere-upstream-evidence/v1",
+  "logical_date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "reviewed_on": "2026-12-12",
+  "repository": "Ontos-AI/knowhere",
+  "pull_requests": [
+    {
+      "number": 546,
+      "url": "https://github.com/Ontos-AI/knowhere/pull/546",
+      "title": "Return source byte sizes and recover verified file uploads",
+      "state": "closed",
+      "merged": true,
+      "base": "main",
+      "head": "feat/wangbinqi/brain-sharing-provider",
+      "head_sha": "61f677268e947a0b8614d6b56e2e2c1ae31d5c51",
+      "merged_at": "2026-11-14T08:11:04Z",
+      "merge_commit_sha": "d3bfac9d37c5d47be40c18eecaece6014a82ee35",
+      "commits": 11,
+      "changed_files": 53,
+      "reported_tests": {
+        "focused": 32,
+        "scope": "selected API, worker and shared contracts; PostgreSQL used for API and worker contracts",
+        "attribution": "PR body; not independently executed in this repository"
+      },
+      "staging_acceptance": [
+        "real S3 conditional PUT",
+        "checksum-enabled HEAD",
+        "broker interruption",
+        "file and URL result-size checks"
+      ]
+    },
+    {
+      "number": 539,
+      "url": "https://github.com/Ontos-AI/knowhere/pull/539",
+      "title": "Keep usable search results during progressive publication",
+      "state": "open",
+      "merged": false,
+      "base": "staging",
+      "head": "fix/wangbinqi/keep-progressive-search-results",
+      "head_sha": "04b1318dda45194bf48cd4db3edc65f2c0abf6b1",
+      "created_at": "2026-11-10T16:13:53Z",
+      "updated_at": "2026-11-10T16:13:53Z",
+      "reported_tests": {
+        "focused_final": 50,
+        "broader_regression_before_final_cleanup": 152,
+        "scope": "local PostgreSQL and OpenSearch concurrency contracts",
+        "attribution": "PR body; not independently executed in this repository"
+      }
+    }
+  ],
+  "service_acceptance": "NOT_EXECUTED",
+  "sdk_execution": "NOT_EXECUTED",
+  "deployment_identity": "UNKNOWN",
+  "limits": [
+    "Merged source is not proof of a deployed service version",
+    "PR-reported test counts are author-provided evidence",
+    "PR #539 targets staging and remains open; it is not a main-branch capability",
+    "No credentials, endpoint, SDK call, upload or query was used"
+  ]
+}
