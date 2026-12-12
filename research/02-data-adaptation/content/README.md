@@ -1,5 +1,9 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 12 日知识扩展 / December 12 knowledge extension
+
+- [许可证目录更新时，什么才是可靠的连接键？ / What is a reliable join key when a license catalog changes?](2026-12-12.md) · [专业研究 / Research](../analysis/2026-12-12.md)
+
 ## 12 月 11 日知识扩展 / December 11 knowledge extension
 
 - [为什么有数据的样本不一定代表全体 / Why complete cases may not represent the population](2026-12-11.md) · [专业研究 / Research](../analysis/2026-12-11.md)

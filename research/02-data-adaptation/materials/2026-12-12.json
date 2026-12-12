@@ -1,0 +1,231 @@
+{
+  "round": "2026-12-12",
+  "reviewed_on": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "d0e74f3578a9f26bf91d7c6827fa8f5bfd1a3d53",
+  "kind": "SPDX_FORMAL_RELEASE_VS_UNTAGGED_MAIN_DATA_EVOLUTION",
+  "source": {
+    "repository": "spdx/license-list-data",
+    "path": "json/licenses.json",
+    "formal_release_baseline": {
+      "tag": "v3.29.0",
+      "tag_object_sha": "76c9a79bb7d2bf851143b76b3935a4d7cbaa644b",
+      "commit": "31ba1a50e5397e00a304dbadc76531740e89ee48",
+      "version": "3.29.0",
+      "release_date": "2026-09-16T00:00:00Z",
+      "git_blob": "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+      "utf8_bytes": 339359,
+      "sha256": "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a"
+    },
+    "current_main_build": {
+      "commit": "cc4fe1ac462bd3ad3c81a07234baf7d9541ee871",
+      "commit_date": "2026-11-25T23:43:02Z",
+      "license_list_version": "4103e93",
+      "release_date": "2026-11-25T00:00:00Z",
+      "git_blob": "3b3812e1bb7f9956a1574fb66daf00a9599b1478",
+      "utf8_bytes": 342397,
+      "sha256": "d3373f4dde781043d94f33da9b2ef27a9c61a998fb3f541abe3f97fdac08b042",
+      "formal_release_tag_confirmed": false
+    },
+    "latest_published_release_at_readback": {
+      "tag": "v3.29.0",
+      "published_at": "2026-09-16T17:49:27Z"
+    }
+  },
+  "repository_compare": {
+    "base": "31ba1a50e5397e00a304dbadc76531740e89ee48",
+    "head": "cc4fe1ac462bd3ad3c81a07234baf7d9541ee871",
+    "status": "ahead",
+    "ahead_by": 11,
+    "behind_by": 0,
+    "changed_files": 300,
+    "semantic_review_scope": "json/licenses.json only; whole-repository compare counts are not a semantic audit of all 300 files"
+  },
+  "rows": 745,
+  "unique_license_ids": 745,
+  "field": "isFsfLibre",
+  "overall_field_presence": {
+    "true": 127,
+    "false": 20,
+    "missing": 598,
+    "total": 745
+  },
+  "nondeprecated_field_presence": {
+    "true": 109,
+    "false": 20,
+    "missing": 584,
+    "total": 713
+  },
+  "deprecated_rows_removed": {
+    "true": 18,
+    "false": 0,
+    "missing": 14,
+    "total": 32
+  },
+  "nonzero_cells": [
+    [
+      "active",
+      true,
+      "missing",
+      74
+    ],
+    [
+      "active",
+      false,
+      "missing",
+      510
+    ],
+    [
+      "active",
+      true,
+      true,
+      63
+    ],
+    [
+      "deprecated",
+      false,
+      true,
+      9
+    ],
+    [
+      "deprecated",
+      true,
+      true,
+      9
+    ],
+    [
+      "active",
+      false,
+      false,
+      16
+    ],
+    [
+      "active",
+      false,
+      true,
+      46
+    ],
+    [
+      "active",
+      true,
+      false,
+      4
+    ],
+    [
+      "deprecated",
+      false,
+      "missing",
+      10
+    ],
+    [
+      "deprecated",
+      true,
+      "missing",
+      4
+    ]
+  ],
+  "derived": {
+    "all_osi_true": [
+      72,
+      4,
+      78,
+      154
+    ],
+    "all_osi_false": [
+      55,
+      16,
+      520,
+      591
+    ],
+    "nondeprecated_osi_true": [
+      63,
+      4,
+      74,
+      141
+    ],
+    "nondeprecated_osi_false": [
+      46,
+      16,
+      510,
+      572
+    ],
+    "known_disagreement": [
+      59,
+      147
+    ],
+    "nondeprecated_known_disagreement": [
+      50,
+      129
+    ],
+    "all_osi_true_fsf_coverage": "76/154 = 49.35%",
+    "all_osi_false_fsf_coverage": "71/591 = 12.01%",
+    "nondeprecated_osi_true_fsf_coverage": "67/141 = 47.52%",
+    "nondeprecated_osi_false_fsf_coverage": "62/572 = 10.84%",
+    "all_population_coverage_gap_percentage_points": "37.34",
+    "nondeprecated_coverage_gap_percentage_points": "36.68"
+  },
+  "source_delta": {
+    "added_license_ids": [
+      "BaKoMa",
+      "BSD-3-Clause-pos-unchanged",
+      "HPND-X11",
+      "MIT-kdevelop-ideal",
+      "PDL-Japan-1.0"
+    ],
+    "removed_license_ids": [],
+    "added_rows_all": {
+      "isDeprecatedLicenseId": false,
+      "isOsiApproved": false,
+      "isFsfLibre": "missing"
+    },
+    "existing_740_rows_field_changes": {
+      "licenseId": 0,
+      "name": 0,
+      "detailsUrl": 0,
+      "isDeprecatedLicenseId": 0,
+      "isOsiApproved": 0,
+      "isFsfLibre": 0,
+      "referenceNumber": 739,
+      "seeAlso": 3
+    },
+    "seeAlso_changes": [
+      {
+        "license_id": "Community-Spec-1.0",
+        "added": "https://github.com/CommunitySpecification/Community_Specification/blob/V1.0/1._Community_Specification_License-v1.md"
+      },
+      {
+        "license_id": "EPICS",
+        "added": "https://epics-controls.org/licensing/"
+      },
+      {
+        "license_id": "TCL",
+        "added": "https://core.tcl-lang.org/tcl/artifact/4e9de7724f48cff19005312340a7f21ac741b94b"
+      }
+    ]
+  },
+  "execution": {
+    "source_readback_window": {
+      "start": "2026-12-12T15:31:34+08:00",
+      "end": "2026-12-12T15:32:39+08:00",
+      "timezone": "Asia/Shanghai"
+    },
+    "retrieval_routes": [
+      "GitHub Contents API",
+      "raw.githubusercontent.com"
+    ],
+    "raw_and_contents_bytes_identical_for_both_refs": true,
+    "sha256_recomputed": "PASS",
+    "prior_v3_29_0_digest_control": "PASS",
+    "runtime": "JavaScript V8",
+    "grouping_and_field_comparison": "PASS",
+    "independent_python_replay": "NOT_EXECUTED"
+  },
+  "limits": [
+    "The 4103e93 main build is not identified as a new formal SPDX release",
+    "No legal interpretation of any license",
+    "No assumption that OSI approval and FSF freedom labels are semantically interchangeable",
+    "Missing is not false; no missingness mechanism is inferred",
+    "The 300-file repository diff was not semantically reviewed file by file",
+    "No SPDX parser, Model Atlas adapter, Model Atlas synchronization, or native runtime change was executed"
+  ]
+}
