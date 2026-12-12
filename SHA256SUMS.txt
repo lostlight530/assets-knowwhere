@@ -75,7 +75,7 @@ b4e5000f054892db5788b1f8e81520955b495520ec8f8bb224f7bd10ce89956c  research/01-na
 86ee3573308cba016753a851b092201a8eaec31f919dedf6f4bc652e348f5d87  research/01-native-knowledge/materials/2026-12-07.json
 445c8ba409b62fc1031e76d4f28e1d67138c7ff6609e6d1240420ed889f5a7c4  research/01-native-knowledge/materials/2026-12-08.json
 25d40daec199f6f10920251106ec6003c2a592b40e69d30ac743fd10aacd90d3  research/01-native-knowledge/materials/baseline.json
-f383cb214ec48e00719cc8fc0fc8f707ed8d8a079ea309391e4281e4ac169a8e  research/02-data-adaptation/README.md
+b2eade364295c7980a44705cbfd03c53d82f39bccc5a37ae86d2c9782ef3f547  research/02-data-adaptation/README.md
 8db183d252c451dc19f97835cc37b7359d8ce416fc1823958d6dfad25dbaef6f  research/02-data-adaptation/analysis/2026-12-01.md
 3e0caf00d2e055fa1c80a3a2cc324eb09be7f373526252ddded2416e610cbe69  research/02-data-adaptation/analysis/2026-12-02.md
 57cc41e2b5d531d50e68f6258d0e9bba5ce5c4c4850a1a418b7f9028bdcfbb83  research/02-data-adaptation/analysis/2026-12-03.md

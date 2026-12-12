@@ -2,11 +2,11 @@
 
 ## December 12 research / 12 月 12 日科研
 
-- [SPDX untagged main-build evolution and conditional coverage](analysis/2026-12-12.md) · [Materials](materials/2026-12-12.json) · [Case](cases/2026-12-12.md) · [Human reading](content/2026-12-12.md) · [Active cycle](experiments/cycle-2026-12-11--2026-12-20.md)
+- [SPDX untagged main-build evolution and conditional coverage](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/analysis/2026-12-12.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/materials/2026-12-12.json) · [Case](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/cases/2026-12-12.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/content/2026-12-12.md) · [Active cycle](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md)
 
 ## December 11 follow-up / 12 月 11 日增量与复验
 
-- [Conditional label coverage and selection bias](analysis/2026-12-11.md) · [Materials](materials/2026-12-11.json) · [Case](cases/2026-12-11.md) · [Human reading](content/2026-12-11.md) · [Active cycle](experiments/cycle-2026-12-11--2026-12-20.md)
+- [Conditional label coverage and selection bias](https://github.com/lostlight530/assets-knowwhere/blob/d0e74f3578a9f26bf91d7c6827fa8f5bfd1a3d53/research/02-data-adaptation/analysis/2026-12-11.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/d0e74f3578a9f26bf91d7c6827fa8f5bfd1a3d53/research/02-data-adaptation/materials/2026-12-11.json) · [Case](https://github.com/lostlight530/assets-knowwhere/blob/d0e74f3578a9f26bf91d7c6827fa8f5bfd1a3d53/research/02-data-adaptation/cases/2026-12-11.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/d0e74f3578a9f26bf91d7c6827fa8f5bfd1a3d53/research/02-data-adaptation/content/2026-12-11.md) · [Active cycle](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md)
 
 ## December 10 research / 12 月 10 日科研
 
