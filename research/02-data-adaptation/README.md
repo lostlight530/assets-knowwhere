@@ -1,5 +1,13 @@
 # Data adaptation / 数据适配
 
+## December 12 research / 12 月 12 日科研
+
+- [SPDX untagged main-build evolution and conditional coverage](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/analysis/2026-12-12.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/materials/2026-12-12.json) · [Case](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/cases/2026-12-12.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/content/2026-12-12.md) · [Active cycle](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md)
+
+## December 11 follow-up / 12 月 11 日增量与复验
+
+- [Conditional label coverage and selection bias](https://github.com/lostlight530/assets-knowwhere/blob/d0e74f3578a9f26bf91d7c6827fa8f5bfd1a3d53/research/02-data-adaptation/analysis/2026-12-11.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/d0e74f3578a9f26bf91d7c6827fa8f5bfd1a3d53/research/02-data-adaptation/materials/2026-12-11.json) · [Case](https://github.com/lostlight530/assets-knowwhere/blob/d0e74f3578a9f26bf91d7c6827fa8f5bfd1a3d53/research/02-data-adaptation/cases/2026-12-11.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/d0e74f3578a9f26bf91d7c6827fa8f5bfd1a3d53/research/02-data-adaptation/content/2026-12-11.md) · [Active cycle](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md)
+
 ## December 10 research / 12 月 10 日科研
 
 - [SPDX optional-field three-state counts](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/materials/2026-12-10.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/cases/2026-12-10.md) · [Replay](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/02-data-adaptation/experiments/replay_fsf_flag_20261210.py)
@@ -41,4 +49,4 @@ Model Atlas two-CSV adapter: [bridge.py](../../knowledge_assets/bridge.py). SPDX
 
 Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
 
-As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
+As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
