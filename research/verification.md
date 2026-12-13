@@ -149,3 +149,11 @@ The [current index](README.md#daily-and-ten-day-index--日度与十天周期索�
 04 registry evidence is static; the 9th is a protocol review and the 10th is a fixture, neither is a live engine observation. An unavailable observation, missing measurement or optional replay is not counted as a daily debt
 
 中文：新分母只含 21 个日度目录，十天 210/210。五个周期记录保留证据引用和执行日期，不重跑旧研究；04 注册表是静态核验，观测记录不含已证实的真实引擎结果
+
+## December 13 source and historical continuity review / 12 月 13 日全史与科研复核
+
+Initial main `06d306db402320bb53a803f204600ffc048c9766`, tree `2176c7e5c33a8cc5c809a61b3e381d58ea0fa7ff`; logical date Asia/Shanghai. API readback before branch changes: 186 main-reachable commits (100+86), origin `e685295cf82bb5480104f7898dd6de433bc268f3` 2026-11-30T14:34:19Z; 79 merged PRs, no open PR; 409 unique run IDs, native 326 success/3 failure, Pages 58 success/22 cancelled. One published GitHub release v0.1.0, no uploaded assets in release metadata. These are run IDs, not all attempts or experiments.
+
+[Exact main native run 48983532217](https://github.com/lostlight530/assets-knowwhere/actions/runs/48983532217), attempt 1, 2026-12-12T14:07:20Z–14:07:38Z, jobs 150661658692/150661658858/150661658888: three Python versions, all maintain/build/wheel/CLI steps passed; 3.11 log 70 tests. [Pages run 48983530887](https://github.com/lostlight530/assets-knowwhere/actions/runs/48983530887), same head, build/report/deploy jobs successful. [Failed branch run 48983955578](https://github.com/lostlight530/assets-knowwhere/actions/runs/48983955578), head a9fee99deb89e1144502a9c2cff8a325a00a8419, failed source ZIP relative-link test (70 tests, one failure in inspected 3.11 log); other matrix jobs cancelled, package steps skipped. Not a main failure. Preserve history; use absolute GitHub links for GitHub-only assets in allowlisted indexes.
+
+[Five-area research](README.md) · [Human works](https://github.com/lostlight530/assets-knowwhere/blob/main/HUMAN.md). New source review and static projection check, fresh SPDX V8 grouping, independent Python aggregate arithmetic and five synthetic acceptance assertions. Local full checkout blocked by DNS; no new local native suite or browser run. Exact proposed-head CI must be read separately; this note does not pre-claim success. No live SDK, GEO query, adoption or release operation.

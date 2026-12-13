@@ -1,5 +1,13 @@
 # GEO / 生成式信息发现
 
+## December 13 research / 12 月 13 日科研
+
+Claim projection and freshness / 声明投影与新鲜度 — [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-13.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-13.json) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-13.md) · [Practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-13.md)
+
+## December 12 research / 12 月 12 日科研
+
+[Analysis](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/04-generative-engine-optimization/analysis/2026-12-12.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/04-generative-engine-optimization/materials/2026-12-12.json) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/04-generative-engine-optimization/content/2026-12-12.md) · [Practice](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/04-generative-engine-optimization/practice/2026-12-12.md)
+
 ## December 10 research / 12 月 10 日科研
 
 - [Fixed-panel destination classification](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/materials/2026-12-10.json) · [Registry snapshot](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/registry/snapshots/2026-12-10.json) · [Fixture record](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/observation/2026-12-10-fixture.json) · [Fixture evidence](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/04-generative-engine-optimization/observation/fixtures/2026-12-10-evidence.json)

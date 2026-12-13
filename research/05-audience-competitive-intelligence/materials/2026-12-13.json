@@ -1,0 +1,53 @@
+{
+  "logical_date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "review_cutoff": "2026-12-13T15:35:40+08:00",
+  "baseline_main": "06d306db402320bb53a803f204600ffc048c9766",
+  "kind": "PUBLIC_DOCUMENTATION_INTERFACE_COMPARISON",
+  "sources": [
+    {
+      "publisher": "AWS",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-test-retrieve.html",
+      "facts": [
+        "Retrieve returns relevant source chunks",
+        "document source location and metadata",
+        "optional reranking"
+      ]
+    },
+    {
+      "publisher": "AWS",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-test-retrieve-generate.html",
+      "facts": [
+        "answer spans and retrieved references",
+        "source chunk content, metadata and location"
+      ]
+    },
+    {
+      "publisher": "AWS",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-managed-test-config.html",
+      "facts": [
+        "metadata filters",
+        "page-number metadata in specified PDF/vector-store configuration"
+      ]
+    },
+    {
+      "publisher": "assets-knowwhere",
+      "path": "research/03-knowhere-integration/contract.md",
+      "ref": "06d306db402320bb53a803f204600ffc048c9766",
+      "facts": [
+        "explicit document IDs",
+        "local and remote citations distinct",
+        "binding does not prove version equivalence"
+      ]
+    }
+  ],
+  "method": "public documentation review and task-derived hypotheses",
+  "actual_user_feedback": "NOT_ACQUIRED",
+  "live_benchmark": "NOT_EXECUTED",
+  "pricing": "NOT_ACQUIRED",
+  "limits": [
+    "interface comparison only",
+    "no tenant configuration asserted",
+    "no ranking or adoption claim"
+  ]
+}

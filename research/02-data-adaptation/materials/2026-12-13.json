@@ -1,0 +1,84 @@
+{
+  "logical_date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "review_cutoff": "2026-12-13T15:35:40+08:00",
+  "baseline_main": "06d306db402320bb53a803f204600ffc048c9766",
+  "kind": "SPDX_MISSINGNESS_IDENTIFICATION_BOUNDS",
+  "source": {
+    "repository": "spdx/license-list-data",
+    "commit": "cc4fe1ac462bd3ad3c81a07234baf7d9541ee871",
+    "path": "json/licenses.json",
+    "blob": "3b3812e1bb7f9956a1574fb66daf00a9599b1478",
+    "build": "4103e93",
+    "formal_release": false,
+    "retained_sha256_from_dec12": "d3373f4dde781043d94f33da9b2ef27a9c61a998fb3f541abe3f97fdac08b042"
+  },
+  "fresh_readback": {
+    "rows": 745,
+    "unique_ids": 745,
+    "fsf_true": 127,
+    "fsf_false": 20,
+    "missing": 598,
+    "grouping": "V8; ten groups matched prior counts",
+    "sha256_recomputed": false
+  },
+  "bounds": [
+    {
+      "population": "all",
+      "unequal": 59,
+      "missing": 598,
+      "total": 745,
+      "lower_numerator": 59,
+      "upper_numerator": 657,
+      "lower_pct": 7.919463087248322,
+      "upper_pct": 88.18791946308725
+    },
+    {
+      "population": "nondeprecated",
+      "unequal": 50,
+      "missing": 584,
+      "total": 713,
+      "lower_numerator": 50,
+      "upper_numerator": 634,
+      "lower_pct": 7.012622720897616,
+      "upper_pct": 88.92005610098177
+    },
+    {
+      "population": "osi_true",
+      "unequal": 4,
+      "missing": 78,
+      "total": 154,
+      "lower_numerator": 4,
+      "upper_numerator": 82,
+      "lower_pct": 2.5974025974025974,
+      "upper_pct": 53.246753246753244
+    },
+    {
+      "population": "osi_false",
+      "unequal": 55,
+      "missing": 520,
+      "total": 591,
+      "lower_numerator": 55,
+      "upper_numerator": 575,
+      "lower_pct": 9.306260575296108,
+      "upper_pct": 97.29272419627749
+    }
+  ],
+  "assumption": "all absent values hypothetically binary, no additional constraints",
+  "limits": [
+    "not estimates or confidence intervals",
+    "not semantic or legal equivalence",
+    "no Model Atlas or parser execution",
+    "Python source replay NOT_EXECUTED"
+  ],
+  "independent_arithmetic": {
+    "runtime": "Python standard library Fraction",
+    "checked_before": "2026-12-13T15:38:12+08:00",
+    "bounds_matched": 4,
+    "uniform_completion_counts": [
+      137,
+      579
+    ],
+    "source_retrieval": "NOT_EXECUTED"
+  }
+}

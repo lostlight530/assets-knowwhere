@@ -1,0 +1,33 @@
+{
+  "logical_date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "review_cutoff": "2026-12-13T15:35:40+08:00",
+  "baseline_main": "06d306db402320bb53a803f204600ffc048c9766",
+  "kind": "SOURCE_DERIVED_LOST_ACK_RECONCILIATION",
+  "source": {
+    "path": "knowledge_assets/assets.py",
+    "blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+    "test_path": "tests/test_assets.py",
+    "test_blob": "06adc603fa8f71b9185db53610a6a71f4740d824",
+    "test_name": "test_conflict_and_aba"
+  },
+  "findings": [
+    "generation check precedes same-revision no-op",
+    "archive uses null head and preserves stored revisions",
+    "matching state does not attribute a prior request"
+  ],
+  "historical_ci": {
+    "run_id": 48983532217,
+    "attempt": 1,
+    "head": "06d306db402320bb53a803f204600ffc048c9766",
+    "job_id": 150661658858,
+    "tests": 70,
+    "conclusion": "success",
+    "executed_utc": "2026-12-12T14:07:20Z"
+  },
+  "execution": {
+    "source_review": "COMPLETED",
+    "native_replay_today": "NOT_EXECUTED",
+    "reason": "local checkout DNS failure; historical CI is not a new run"
+  }
+}

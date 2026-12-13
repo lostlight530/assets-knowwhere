@@ -1,0 +1,42 @@
+{
+  "logical_date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "review_cutoff": "2026-12-13T15:35:40+08:00",
+  "baseline_main": "06d306db402320bb53a803f204600ffc048c9766",
+  "kind": "STATIC_CLAIM_PROJECTION_AND_FRESHNESS",
+  "registry": {
+    "capabilities_blob": "a3730750d24b3c2908636e7ef8e6e26a1f47aab4",
+    "sources_blob": "cc47af90cedbe5141cbf3ed132978a1519e9ce8c",
+    "entities_blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+    "queries_blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b"
+  },
+  "generated": {
+    "path": "docs/knowhere.json",
+    "blob": "6205b6e7fb7244434236920f3ba1c98dcdd50b9d"
+  },
+  "static_check": {
+    "capabilities_matched": 11,
+    "capabilities_expected": 11,
+    "source_associations_resolved": 11,
+    "source_repository_projections": 6,
+    "source_projection_equal": true,
+    "entities_equal": true,
+    "queries": 6,
+    "unbranded": 4,
+    "branded": 2,
+    "destinations": {
+      "primary": 3,
+      "ecosystem": 6,
+      "owner": 1,
+      "related": 3
+    }
+  },
+  "upstream": {
+    "pinned": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+    "readback": "0cce209154a6cae3640749b4ca639afa64dd0063"
+  },
+  "registry_mutation": "NONE",
+  "live_observation": "NOT_EXECUTED",
+  "private_ledger": "NOT_ACCESSED",
+  "adoption": "NOT_MEASURED"
+}

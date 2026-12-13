@@ -1,5 +1,9 @@
 # Data adaptation / 数据适配
 
+## December 13 research / 12 月 13 日科研
+
+Missingness identification bounds / 缺失识别区间 — [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-13.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-13.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-13.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-13.md)
+
 ## December 12 research / 12 月 12 日科研
 
 - [SPDX untagged main-build evolution and conditional coverage](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/analysis/2026-12-12.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/materials/2026-12-12.json) · [Case](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/cases/2026-12-12.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/content/2026-12-12.md) · [Active cycle](https://github.com/lostlight530/assets-knowwhere/blob/bf93f2bd33f79e87259a57c8f60eb23299d06910/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md)
