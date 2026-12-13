@@ -38,5 +38,30 @@
   "registry_mutation": "NONE",
   "live_observation": "NOT_EXECUTED",
   "private_ledger": "NOT_ACCESSED",
-  "adoption": "NOT_MEASURED"
+  "adoption": "NOT_MEASURED",
+  "followup_projection": {
+    "reviewed_on": "2026-12-13",
+    "baseline_main": "4d56ce429fd30a91cec2189e5e9b7f3e4c5e411a",
+    "capabilities": {
+      "matched": 11,
+      "expected": 11,
+      "source_associations": 11
+    },
+    "pitfalls": {
+      "matched": 5,
+      "expected": 5,
+      "source_associations": 7
+    },
+    "total_records": 16,
+    "total_source_associations": 18,
+    "pitfall_ids": [
+      "retry-boundary",
+      "local-id-not-scope",
+      "language-parity",
+      "query-side-effects",
+      "mineru-discrepancy"
+    ],
+    "method": "Exact ID, non-source fields and one-to-one source repository/path/commit/blob/URL mapping from pinned registry to generated JSON",
+    "scope": "static projection only; no provider, live observation or source freshness revalidation"
+  }
 }

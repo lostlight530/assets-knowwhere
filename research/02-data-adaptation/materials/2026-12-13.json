@@ -80,5 +80,36 @@
       579
     ],
     "source_retrieval": "NOT_EXECUTED"
+  },
+  "followup_arithmetic_receipt": {
+    "executed_at_utc": "2026-12-13T07:59:52.503297+00:00",
+    "python": "3.13.5",
+    "input": "retained grouped counts, not raw source",
+    "bounds_assertions": 4,
+    "uniform_completion_assertions": 2,
+    "rounded_intervals": [
+      [
+        "7.92",
+        "88.19"
+      ],
+      [
+        "7.01",
+        "88.92"
+      ],
+      [
+        "2.60",
+        "53.25"
+      ],
+      [
+        "9.31",
+        "97.29"
+      ]
+    ],
+    "uniform_completion_counts": [
+      137,
+      579
+    ],
+    "original_execution_receipt": "Prior text reports an earlier execution; original standalone receipt not independently available in this follow-up. The later actual replay does not establish the earlier timestamp.",
+    "source_retrieval": "NOT_EXECUTED"
   }
 }
