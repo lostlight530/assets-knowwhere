@@ -1,0 +1,37 @@
+{
+  "logical_date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "review_cutoff": "2026-12-13T15:35:40+08:00",
+  "baseline_main": "06d306db402320bb53a803f204600ffc048c9766",
+  "kind": "UPSTREAM_BYOK_SOURCE_REVIEW",
+  "repository": "Ontos-AI/knowhere",
+  "main": "0cce209154a6cae3640749b4ca639afa64dd0063",
+  "pr": {
+    "number": 624,
+    "merged": true,
+    "base": "main",
+    "head": "2d86e1b2b9e5205d753b73e1083f3d1b7d5670d7",
+    "merged_at": "2026-12-12T09:56:33Z",
+    "changed_files": 16,
+    "author_reported_tests": 63,
+    "excluded": "HEIC; cached image lacks pillow_heif"
+  },
+  "source_files": [
+    {
+      "path": "packages/shared-python/shared/services/ai/byok_validation.py",
+      "blob": "7d1a5eb499f7bc997587fa5969f9752b270fa55d"
+    },
+    {
+      "path": "packages/shared-python/shared/services/ai/byok_provider_error.py",
+      "blob": "54100320be7a4596210c77c0ba394301cd50b551"
+    }
+  ],
+  "sdk_main": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+  "verification": {
+    "source": "READ",
+    "transport_details": "PR_REPORTED",
+    "upstream_tests": "AUTHOR_REPORTED",
+    "live_service": "NOT_EXECUTED",
+    "sdk": "NOT_EXECUTED"
+  }
+}
