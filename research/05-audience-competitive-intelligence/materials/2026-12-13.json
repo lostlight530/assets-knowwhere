@@ -49,5 +49,16 @@
     "interface comparison only",
     "no tenant configuration asserted",
     "no ranking or adoption claim"
-  ]
+  ],
+  "followup_documentation_correction": {
+    "reviewed_on": "2026-12-13",
+    "source": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_agent-runtime_RetrieveAndGenerate.html",
+    "support_boundary": "RetrieveAndGenerate cannot be used with Bedrock Managed Knowledge Bases; use AgenticRetrieveStream or Retrieve for managed knowledge bases.",
+    "configuration_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-build-managed.html",
+    "managed_vs_customer_managed_distinct": true,
+    "page_metadata_conditions": "PDF with OpenSearch Serverless or Aurora vector store; no-chunking excluded; do not generalize to managed datastore.",
+    "guardrail_scope_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-test-retrieve.html",
+    "guardrail_scope": "Documented input and generated response guardrails do not apply to retrieved references.",
+    "limits": "Documentation review only; no live AWS or Knowhere execution."
+  }
 }
