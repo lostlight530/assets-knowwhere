@@ -1,5 +1,13 @@
 # Native knowledge assets / 原生知识资产
 
+## December 13 research / 12 月 13 日科研
+
+Lost acknowledgment and CAS / 回执丢失与代际 CAS — [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-13.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-13.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-13.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-13.md)
+
+## December 12 research / 12 月 12 日科研
+
+[Analysis](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/01-native-knowledge/analysis/2026-12-12.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/01-native-knowledge/materials/2026-12-12.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/01-native-knowledge/cases/2026-12-12.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/01-native-knowledge/content/2026-12-12.md)
+
 ## December 10 research / 12 月 10 日科研
 
 - [Citation text and revision identity](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/01-native-knowledge/analysis/2026-12-10.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/01-native-knowledge/materials/2026-12-10.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/01-native-knowledge/cases/2026-12-10.md)

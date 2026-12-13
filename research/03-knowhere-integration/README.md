@@ -1,5 +1,13 @@
 # Knowhere integration / 技术互操作
 
+## December 13 research / 12 月 13 日科研
+
+BYOK error semantics / BYOK 失败语义 — [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-13.md) · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-13-evidence.json) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-13.md)
+
+## December 12 research / 12 月 12 日科研
+
+[Analysis](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/03-knowhere-integration/analysis/2026-12-12.md) · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/03-knowhere-integration/evidence/2026-12-12-evidence.json) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/06d306db402320bb53a803f204600ffc048c9766/research/03-knowhere-integration/content/2026-12-12.md)
+
 ## December 10 research / 12 月 10 日科研
 
 - [Scoped SDK call boundary](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/03-knowhere-integration/analysis/2026-12-10.md) · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/03-knowhere-integration/evidence/2026-12-10-evidence.json) · [Replay](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/03-knowhere-integration/experiments/replay_sdk_boundary_20261210.py)

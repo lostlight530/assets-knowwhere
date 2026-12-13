@@ -1,5 +1,25 @@
 # 人类阅读指南 / Human reading guide
 
+## December 13 knowledge and practice / 12 月 13 日知识与实践
+
+| Area / 区域 | Reading and practice / 阅读与应用 |
+|---|---|
+| 01 | [A saved version is not a receipt / 版本已保存不等于操作已成功](research/01-native-knowledge/content/2026-12-13.md) |
+| 02 | [What missing labels allow us to know / 缺失标签与可识别范围](research/02-data-adaptation/content/2026-12-13.md) |
+| 03 | [Retry is a decision / 重试是一项判断](research/03-knowhere-integration/content/2026-12-13.md) |
+| 04 | [A correct product card can be stale / 正确产品卡也可能需要更新](research/04-generative-engine-optimization/content/2026-12-13.md) · [Practice / 实践](research/04-generative-engine-optimization/practice/2026-12-13.md) |
+| 05 | [Choosing by assurance / 按证据保障选型](research/05-audience-competitive-intelligence/content/2026-12-13.md) · [Practice / 实践](research/05-audience-competitive-intelligence/practice/2026-12-13.md) |
+
+## December 12 knowledge and practice / 12 月 12 日知识与实践
+
+| Area / 区域 | Reading and practice / 阅读与应用 |
+|---|---|
+| 01 | [Reading / 阅读](research/01-native-knowledge/content/2026-12-12.md) |
+| 02 | [Reading / 阅读](research/02-data-adaptation/content/2026-12-12.md) |
+| 03 | [Reading / 阅读](research/03-knowhere-integration/content/2026-12-12.md) |
+| 04 | [Reading / 阅读](research/04-generative-engine-optimization/content/2026-12-12.md) · [Practice / 实践](research/04-generative-engine-optimization/practice/2026-12-12.md) |
+| 05 | [Reading / 阅读](research/05-audience-competitive-intelligence/content/2026-12-12.md) · [Practice / 实践](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
+
 ## 12 月 11 日知识与实践 / December 11 reading and practice
 
 | 区域 / Area | 阅读与应用 / Reading and practice |

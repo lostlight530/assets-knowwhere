@@ -70,5 +70,15 @@
     "not semantic or legal equivalence",
     "no Model Atlas or parser execution",
     "Python source replay NOT_EXECUTED"
-  ]
+  ],
+  "independent_arithmetic": {
+    "runtime": "Python standard library Fraction",
+    "checked_before": "2026-12-13T15:38:12+08:00",
+    "bounds_matched": 4,
+    "uniform_completion_counts": [
+      137,
+      579
+    ],
+    "source_retrieval": "NOT_EXECUTED"
+  }
 }
