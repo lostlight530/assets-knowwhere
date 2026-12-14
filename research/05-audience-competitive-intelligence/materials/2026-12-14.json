@@ -1,0 +1,30 @@
+{
+  "logical_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "baseline_main": "d97d0c1dd50746e5e252d54046f262196a9e5a3d",
+  "sources": [
+    "https://docs.opensearch.org/3.10/search-plugins/search-pipelines/score-ranker-processor/",
+    "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/retrievers/rrf-retriever",
+    "https://github.com/Ontos-AI/knowhere/pull/628"
+  ],
+  "formula": [
+    "1/(k+1)",
+    "2/(k+5)"
+  ],
+  "k": [
+    0,
+    1,
+    2,
+    3,
+    60
+  ],
+  "winner": [
+    "single",
+    "single",
+    "single",
+    "tie",
+    "consensus"
+  ],
+  "negative_window": 4,
+  "verification": "Synthetic rank arithmetic and official documentation; no product benchmark, installation or adoption measurement"
+}

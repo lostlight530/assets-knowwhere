@@ -1,0 +1,52 @@
+{
+  "logical_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "baseline_main": "d97d0c1dd50746e5e252d54046f262196a9e5a3d",
+  "source": [
+    {
+      "url": "https://github.com/spdx/license-list-data/blob/31ba1a50e5397e00a304dbadc76531740e89ee48/json/licenses.json",
+      "blob": "79ca1b1f6792d599d4fc680782e1f81f5923b636",
+      "rows": 740
+    },
+    {
+      "url": "https://github.com/spdx/license-list-data/blob/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/json/licenses.json",
+      "blob": "3b3812e1bb7f9956a1574fb66daf00a9599b1478",
+      "rows": 745
+    }
+  ],
+  "exact_id_join": {
+    "correct": 740,
+    "new": 5,
+    "removed": 0
+  },
+  "ordinal_join": {
+    "matched": 740,
+    "correct": 1,
+    "wrong": 739
+  },
+  "negative_examples": [
+    [
+      547,
+      "0BSD",
+      "GPL-1.0-only"
+    ],
+    [
+      622,
+      "3D-Slicer-1.0",
+      "RSCPL"
+    ],
+    [
+      225,
+      "Frameworx-1.0",
+      "Frameworx-1.0"
+    ]
+  ],
+  "new_ids": [
+    "BaKoMa",
+    "BSD-3-Clause-pos-unchanged",
+    "HPND-X11",
+    "MIT-kdevelop-ideal",
+    "PDL-Japan-1.0"
+  ],
+  "verification": "V8 selected JSON comparison; no adapter, legal determination or raw-byte digest"
+}

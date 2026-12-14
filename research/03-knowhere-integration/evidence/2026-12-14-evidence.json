@@ -1,0 +1,91 @@
+{
+  "logical_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "baseline_main": "d97d0c1dd50746e5e252d54046f262196a9e5a3d",
+  "source": "https://github.com/Ontos-AI/knowhere/pull/628",
+  "upstream_commit": "84a2d4645fa4d0e0afbd529853ac68c3778c174d",
+  "release": {
+    "name": "v1.2.87",
+    "id": 481273765,
+    "published_at": "2026-12-14T07:56:29Z"
+  },
+  "merged_at": "2026-12-14T07:21:53Z",
+  "files": {
+    "visual": "51926c3dc7a47376e327065808325916e8ec8195",
+    "fixture": "72de12135deac5d3be1297cfd3a43a8b3e9d96ee"
+  },
+  "input": {
+    "lexical": [
+      "both",
+      "words-second",
+      "words-third"
+    ],
+    "visual": [
+      "page-only",
+      "both"
+    ]
+  },
+  "old": [
+    [
+      "both",
+      0.07337387625595
+    ],
+    [
+      "words-second",
+      0.04838709677419
+    ],
+    [
+      "words-third",
+      0.04761904761905
+    ],
+    [
+      "page-only",
+      0.02459016393443
+    ]
+  ],
+  "new": [
+    [
+      "both",
+      1.5
+    ],
+    [
+      "page-only",
+      1
+    ],
+    [
+      "words-second",
+      0.5
+    ],
+    [
+      "words-third",
+      0.3333333333333333
+    ]
+  ],
+  "verification": "Offline source-derived arithmetic only; neither SDK nor hosted service executed",
+  "source_replay": {
+    "base_commit": "d732bafbf0fde37862a9322e1760b677ffa47fb0",
+    "old_visual": {
+      "path": "packages/shared-python/shared/services/retrieval/search/visual_discovery.py",
+      "blob": "6d7018b036e5cf8c4cdabff0f9439adc2dd765ff",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/d732bafbf0fde37862a9322e1760b677ffa47fb0/packages/shared-python/shared/services/retrieval/search/visual_discovery.py#L741-L761"
+    },
+    "old_constants": {
+      "path": "packages/shared-python/shared/services/retrieval/scoring/knowhere_hybrid.py",
+      "blob": "9b9ddd429a63f39a75faf74357fb7f396c2ea2d7",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/d732bafbf0fde37862a9322e1760b677ffa47fb0/packages/shared-python/shared/services/retrieval/scoring/knowhere_hybrid.py#L19-L22"
+    },
+    "current_visual": {
+      "path": "packages/shared-python/shared/services/retrieval/search/visual_discovery.py",
+      "blob": "51926c3dc7a47376e327065808325916e8ec8195",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/84a2d4645fa4d0e0afbd529853ac68c3778c174d/packages/shared-python/shared/services/retrieval/search/visual_discovery.py#L739-L748"
+    },
+    "current_fixture": {
+      "path": "apps/api/tests/unit/test_additive_visual_discovery.py",
+      "blob": "72de12135deac5d3be1297cfd3a43a8b3e9d96ee",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/84a2d4645fa4d0e0afbd529853ac68c3778c174d/apps/api/tests/unit/test_additive_visual_discovery.py#L95-L128"
+    },
+    "rank_numbering": "1-based within each frozen channel; sum only contributions from channels containing the object",
+    "old_formula": "3/(60 + lexical rank) + 1.5/(60 + visual rank) for present channels",
+    "new_formula": "1/rank for each present channel"
+  }
+}
