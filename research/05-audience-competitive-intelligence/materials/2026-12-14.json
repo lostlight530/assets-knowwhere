@@ -26,5 +26,35 @@
     "consensus"
   ],
   "negative_window": 4,
-  "verification": "Synthetic rank arithmetic and official documentation; no product benchmark, installation or adoption measurement"
+  "verification": "Synthetic rank arithmetic and official documentation; no product benchmark, installation or adoption measurement",
+  "reported_ingestion_case": {
+    "issue": 618,
+    "url": "https://github.com/Ontos-AI/knowhere/issues/618",
+    "opened_at": "2026-12-09T17:48:05Z",
+    "closed_at": "2026-12-10T03:15:14Z",
+    "reported_confirmed_start_page": 2,
+    "reported_extracted_page": 3,
+    "reported_entries_discarded": 23,
+    "fix": {
+      "pr": 619,
+      "url": "https://github.com/Ontos-AI/knowhere/pull/619",
+      "merged_at": "2026-12-10T03:15:13Z",
+      "commit": "dc4fdd25103342f9533eb1b552e655b1c1ff8498",
+      "upstream_reported_staging_pages": 58,
+      "upstream_reported_worker_tests_passed": 70,
+      "independent_staging_execution": "NOT_EXECUTED"
+    },
+    "synthetic_gate": {
+      "executed_at": "2026-12-14T11:12:36.160134Z",
+      "python": "3.13.5",
+      "combinations": 162,
+      "matched": 162,
+      "counts": {
+        "ACCEPT": 4,
+        "REJECT": 122,
+        "UNRESOLVED": 36
+      },
+      "recipe": "../practice/2026-12-14.md"
+    }
+  }
 }
