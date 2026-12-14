@@ -1,0 +1,31 @@
+{
+  "logical_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "baseline_main": "d97d0c1dd50746e5e252d54046f262196a9e5a3d",
+  "method": "Pinned production AssetStore methods with in-memory SQLite and substituted _tx only",
+  "run_utc": "2026-12-14T09:17:56.183644Z",
+  "source": {
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/d97d0c1dd50746e5e252d54046f262196a9e5a3d/knowledge_assets/assets.py",
+    "blob": "5f3479de38fa8117d25aac67512fc01d56d8b542"
+  },
+  "fixture": {
+    "asset_id": "release",
+    "title": "Readback",
+    "text": "evidence filename",
+    "source": "urn:fixture:readback",
+    "namespaces": [
+      "scope-a",
+      "scope-b"
+    ]
+  },
+  "revision": "559e0fb3e189b6fe25d41551350a66a8a2296247bc1c962de67deadba33cc745",
+  "content_sha256": "6fb7d35b12acd57ae6849674375b4ec7bf58806b7a0934550d20b904b0078376",
+  "controls": [
+    "equal revision",
+    "distinct citations",
+    "only active scope searchable",
+    "wrong asset read rejected"
+  ],
+  "passed": 4,
+  "boundary": "Not disk persistence, access security, or a live deployment"
+}

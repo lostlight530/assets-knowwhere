@@ -1,5 +1,15 @@
 # 人类阅读指南 / Human reading guide
 
+## December 14 / 12 月 14 日
+
+| Area | Topic / 主题 | Records / 记录 |
+|---|---|---|
+| 01 | A digest is not an address / 摘要不是地址 | [content](research/01-native-knowledge/content/2026-12-14.md) |
+| 02 | A complete join can pair the wrong objects / 全量匹配也能配错主体 | [content](research/02-data-adaptation/content/2026-12-14.md) |
+| 03 | Rank fusion moves the cutoff, not the evidence / 融合改写截断，不改写证据 | [content](research/03-knowhere-integration/content/2026-12-14.md) |
+| 04 | The sitemap and agent index have different populations / 站点地图与智能体索引各有对象 | [content](research/04-generative-engine-optimization/content/2026-12-14.md) · [practice](research/04-generative-engine-optimization/practice/2026-12-14.md) |
+| 05 | Specialist evidence versus cross-channel consensus / 专门通道与跨通道一致性的选型 | [content](research/05-audience-competitive-intelligence/content/2026-12-14.md) · [practice](research/05-audience-competitive-intelligence/practice/2026-12-14.md) |
+
 ## December 13 knowledge and practice / 12 月 13 日知识与实践
 
 | Area / 区域 | Reading and practice / 阅读与应用 |

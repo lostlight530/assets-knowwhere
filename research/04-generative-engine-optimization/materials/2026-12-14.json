@@ -1,0 +1,32 @@
+{
+  "logical_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "baseline_main": "d97d0c1dd50746e5e252d54046f262196a9e5a3d",
+  "sources": [
+    {
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/d97d0c1dd50746e5e252d54046f262196a9e5a3d/docs/sitemap.xml",
+      "blob": "b696b0f8d2d1cbb1de4414df8beb179a7a8a88e5"
+    },
+    {
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/d97d0c1dd50746e5e252d54046f262196a9e5a3d/docs/llms.txt",
+      "blob": "5da82a9cf8de040086f767951bf6781419405922"
+    }
+  ],
+  "sitemap": {
+    "html": 14,
+    "self_canonical": 14,
+    "en": 7,
+    "zh_CN": 7
+  },
+  "agent_index_markdown_targets": 7,
+  "sitemap_only": 12,
+  "shared": 2,
+  "agent_index_only": 5,
+  "union": 19,
+  "registry_queries": {
+    "count": 6,
+    "blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+    "unchanged": true
+  },
+  "live_geo": "NOT_EXECUTED"
+}
