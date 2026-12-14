@@ -48,5 +48,56 @@
     "MIT-kdevelop-ideal",
     "PDL-Japan-1.0"
   ],
-  "verification": "V8 selected JSON comparison; no adapter, legal determination or raw-byte digest"
+  "verification": "V8 selected JSON comparison; no adapter, legal determination or raw-byte digest",
+  "byte_and_key_drift_readback": {
+    "observed_at": "2026-12-14T11:11:41.505Z",
+    "runtime": "V8",
+    "method": "fresh Contents and raw text equality; UTF-8 SHA-256 recomputation with abc known-answer control; exact licenseId join",
+    "inputs": [
+      {
+        "commit": "31ba1a50e5397e00a304dbadc76531740e89ee48",
+        "bytes": 339359,
+        "sha256": "47d1cc681abe31166b342b6cc4aab13a6ba8ea5c48794697fe3bf8b1dbaf509a",
+        "raw_contents_equal": true
+      },
+      {
+        "commit": "cc4fe1ac462bd3ad3c81a07234baf7d9541ee871",
+        "bytes": 342397,
+        "sha256": "d3373f4dde781043d94f33da9b2ef27a9c61a998fb3f541abe3f97fdac08b042",
+        "raw_contents_equal": true
+      }
+    ],
+    "shared": 740,
+    "reference_number_delta": {
+      "positive": 368,
+      "negative": 371,
+      "zero": 1,
+      "distinct": 563,
+      "min": -728,
+      "max": 738,
+      "unchanged_id": "Frameworx-1.0"
+    },
+    "new_id_numbers": [
+      [
+        "BaKoMa",
+        708
+      ],
+      [
+        "BSD-3-Clause-pos-unchanged",
+        104
+      ],
+      [
+        "HPND-X11",
+        3
+      ],
+      [
+        "MIT-kdevelop-ideal",
+        374
+      ],
+      [
+        "PDL-Japan-1.0",
+        589
+      ]
+    ]
+  }
 }

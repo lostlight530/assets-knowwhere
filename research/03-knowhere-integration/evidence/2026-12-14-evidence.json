@@ -87,5 +87,34 @@
     "rank_numbering": "1-based within each frozen channel; sum only contributions from channels containing the object",
     "old_formula": "3/(60 + lexical rank) + 1.5/(60 + visual rank) for present channels",
     "new_formula": "1/rank for each present channel"
+  },
+  "tie_control": {
+    "executed_at": "2026-12-14T11:11:08.657084Z",
+    "python": "3.13.5",
+    "method": "isolated Fraction score and stable sort; no upstream runtime invocation",
+    "source": "https://github.com/Ontos-AI/knowhere/blob/84a2d4645fa4d0e0afbd529853ac68c3778c174d/packages/shared-python/shared/services/retrieval/search/visual_discovery.py#L735-L762",
+    "input": {
+      "lexical": [
+        "L"
+      ],
+      "visual": [
+        "V"
+      ]
+    },
+    "scores": {
+      "L": "1",
+      "V": "1"
+    },
+    "lexical_first": [
+      "L",
+      "V"
+    ],
+    "counterfactual_visual_first": [
+      "V",
+      "L"
+    ],
+    "top_k": 1,
+    "source_policy": "lexical keys inserted before visual, stable score sort",
+    "limits": "counterfactual reversal not observed nondeterminism"
   }
 }

@@ -28,5 +28,27 @@
     "blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
     "unchanged": true
   },
-  "live_geo": "NOT_EXECUTED"
+  "live_geo": "NOT_EXECUTED",
+  "bilingual_static_recheck": {
+    "completed_at": "2026-12-14T11:12:09.026Z",
+    "commit": "0a87e27cd14ba5b03bf4948c59bedf81ff10c15b",
+    "method": "read 14 HTML files from GitHub at pinned commit; inspect exact generated tags and parse JSON-LD",
+    "pages": 14,
+    "pairs": 7,
+    "checks": [
+      "html lang",
+      "self canonical",
+      "two hreflang URLs",
+      "visible language switch",
+      "JSON-LD inLanguage"
+    ],
+    "passed": 70,
+    "total": 70,
+    "per_language": {
+      "en": 35,
+      "zh-CN": 35
+    },
+    "live_geo": "NOT_EXECUTED",
+    "browser": "NOT_EXECUTED"
+  }
 }

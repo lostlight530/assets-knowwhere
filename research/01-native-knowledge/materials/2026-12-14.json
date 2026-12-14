@@ -27,5 +27,38 @@
     "wrong asset read rejected"
   ],
   "passed": 4,
-  "boundary": "Not disk persistence, access security, or a live deployment"
+  "boundary": "Not disk persistence, access security, or a live deployment",
+  "disk_lifecycle_replay": {
+    "executed_at": "2026-12-14T11:11:08.657084Z",
+    "source_commit": "0a87e27cd14ba5b03bf4948c59bedf81ff10c15b",
+    "source_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+    "source_sha256": "9d5893397b3cd4528af1df79c36ffe26ca3b0f18c3d11173bfc28b3198f7ba31",
+    "source_identity_check": "git hash-object and SHA-1 Git blob envelope matched",
+    "python": "3.13.5",
+    "sqlite": "3.46.1",
+    "database": "temporary disk SQLite; two sequential handles; production transactions unmodified",
+    "revision_a": "c076ead3c0eb963521a706c69483f5cc0491057e4a4aa810b8703a8ab25a9614",
+    "revision_b": "7a7737d266458981da7c909b54b3b0fec5f0bec2640fc4aa0d98e07e1d423a88",
+    "generations": [
+      0,
+      1,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5
+    ],
+    "checks_passed": 12,
+    "checks_total": 12,
+    "stale_generation_1": "REJECTED",
+    "archive_readback": {
+      "search": 0,
+      "revisions": 2,
+      "active": 0,
+      "audit": "PASS"
+    },
+    "recipe": "../cases/2026-12-14.md",
+    "limits": "single-process sequential interleaving; no crash recovery or multi-process load"
+  }
 }
