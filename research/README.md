@@ -129,13 +129,17 @@ December 1–5 classified coverage: 01/02 materials, analysis, cases; 03 analysi
 
 ## Daily and ten-day index / 日度与十天周期索引
 
-| Area / 区域 | Daily, one record per directory / 日度每目录一份 | As-needed, one record per ten-day cycle / 按需每十天一份 |
-|---|---|---|
-| 01 | `analysis`, `materials`, `cases`, `content` | None / 无 |
-| 02 | `analysis`, `materials`, `cases`, `content` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) |
-| 03 | `analysis`, `evidence`, `content` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) |
-| 04 | `analysis`, `materials`, `content`, `practice` | [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md), [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) |
-| 05 | `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) |
+| Area / 区域 | Daily, one per directory / 日度每目录一份 | Dec 1–15 / 日度归档 | Dec 1–10 cycle owners / 周期主记录 | Dec 11–20 cycle owners as of Dec 15 / 截至 15 日 |
+|---|---|---:|---|---|
+| 01 | `analysis`, `materials`, `cases`, `content` | 60/60 | None / 无 | None / 无 |
+| 02 | `analysis`, `materials`, `cases`, `content` | 60/60 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md) |
+| 03 | `analysis`, `evidence`, `content` | 45/45 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53/research/03-knowhere-integration/experiments/cycle-2026-12-11--2026-12-20.md) |
+| 04 | `analysis`, `materials`, `content`, `practice` | 60/60 | [observation](https://github.com/lostlight530/assets-knowwhere/blob/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) · [registry](https://github.com/lostlight530/assets-knowwhere/blob/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md) | [registry](https://github.com/lostlight530/assets-knowwhere/blob/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53/research/04-generative-engine-optimization/registry/cycle-2026-12-11--2026-12-20.md) · observation not opened / 观测未建档 |
+| 05 | `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` | 90/90 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-11--2026-12-20.md) |
+
+At the [December 15 Git tree](https://github.com/lostlight530/assets-knowwhere/tree/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53), **315/315** directory/date positions are present: 210 for Dec 1–10 and 105 for Dec 11–15; 210 research records and 105 human readings/worksheets. The first window indexes five cycle owners. In the second, four on-demand owners are present; Area 04 has a registry owner, but no separate observation owner is present. This is archive coverage, not a count of executions, valid live observations or acceptances
+
+按上述固定 Git Tree 核对，12 月 1–15 日 315/315 个日度位置齐全，科研 210 份、人类内容与实践 105 份；首周期五类已有主记录，第二周期截至 15 日已有四类，04 有注册表主记录，未见独立观测主记录；归档不等于实际执行、有效观测或验收
 
 December 1–10: 210/210 distinct daily directory/date positions were present at [the readback baseline](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/research/README.md). The previous 260-position view counted five on-demand directories as daily and is superseded for coverage accounting. The five cycle owners above index historical sources, not five new runs
 
