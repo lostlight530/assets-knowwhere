@@ -25,10 +25,12 @@ Repository traffic, owner-controlled activity, GEO observations, integration acc
 | Area / 区域 | Daily, one record per directory / 日度每目录一份 | As-needed, one record per ten-day cycle / 按需每十天一份 |
 |---|---|---|
 | 01 | `analysis`, `materials`, `cases`, `content` | None / 无 |
-| 02 | `analysis`, `materials`, `cases`, `content` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) |
-| 03 | `analysis`, `evidence`, `content` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) |
-| 04 | `analysis`, `materials`, `content`, `practice` | [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md), [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) |
-| 05 | `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) |
+| 02 | `analysis`, `materials`, `cases`, `content` | `experiments` |
+| 03 | `analysis`, `evidence`, `content` | `experiments` |
+| 04 | `analysis`, `materials`, `content`, `practice` | `registry`, `observation` |
+| 05 | `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` | `experiments` |
+
+For actual cycle owners and dated coverage, see the [research index](../research/README.md#daily-and-ten-day-index--日度与十天周期索引) / 各周期主记录与截至日期的覆盖情况统一由科研索引维护
 
 Use Asia/Shanghai logical dates. The first reconciled ten-day window is December 1–10 inclusive. For each subsequent ten-day window, use one owning record per listed as-needed area and category when there is material evidence; append within it instead of creating daily siblings. Empty or unexecuted work is not upgraded into a result
 
