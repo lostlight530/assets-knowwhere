@@ -1,0 +1,42 @@
+{
+  "round": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "base_commit": "4cf27f29a097ad37787337d4011192b37b17480e",
+  "standard": "https://www.rfc-editor.org/rfc/rfc9309.html#section-2.3",
+  "inputs": [
+    {
+      "path": "docs/sitemap.xml",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/4cf27f29a097ad37787337d4011192b37b17480e/docs/sitemap.xml",
+      "git_blob": "b696b0f8d2d1cbb1de4414df8beb179a7a8a88e5"
+    },
+    {
+      "path": "docs/llms.txt",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/4cf27f29a097ad37787337d4011192b37b17480e/docs/llms.txt",
+      "git_blob": "5da82a9cf8de040086f767951bf6781419405922"
+    },
+    {
+      "path": "docs/robots-template.txt",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/4cf27f29a097ad37787337d4011192b37b17480e/docs/robots-template.txt",
+      "git_blob": "c457aca8cf38ba65911b3e4eb5b6aeedf25097d4"
+    }
+  ],
+  "execution": {
+    "performed_utc": "2026-12-15T02:18:52.219Z",
+    "method": "Extract XML locations and explicit Markdown links, deduplicate URL literals and group by scheme and authority",
+    "sitemap": 14,
+    "index": 7,
+    "union": 19,
+    "targets_by_origin": {
+      "https://lostlight530.github.io": 18,
+      "https://github.com": 1
+    },
+    "lookup_controls": {
+      "project_path_not_root": "https://lostlight530.github.io/assets-knowwhere/robots.txt",
+      "pages_origin_root": "https://lostlight530.github.io/robots.txt",
+      "external_origin_root": "https://github.com/robots.txt"
+    }
+  },
+  "live_robots": "NOT_CHECKED",
+  "live_geo": "NOT_EXECUTED",
+  "observed_rows_added": 0
+}

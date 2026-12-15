@@ -1,0 +1,35 @@
+{
+  "run_utc": "2026-12-15T02:18:50.382161+00:00",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "old_citation": {
+    "namespace": "scope",
+    "asset_id": "policy",
+    "revision": "9c5ee11ff8bb65cacfe2ee0b06586e7d67533a25f413b9fcbed4d11d8be1c642",
+    "source": "urn:fixture:blue",
+    "content_sha256": "0aab2d484c7c163502fe5c9ddb9319c97a84e242afea1a0d31225451ae0c2aea"
+  },
+  "new_citation": {
+    "namespace": "scope",
+    "asset_id": "policy",
+    "revision": "02f4581052b2416798b3aa040235e0499d5f95559842f8135d57e88ed7db353c",
+    "source": "urn:fixture:green",
+    "content_sha256": "971e743a85c55ce0555ce9b7b82171afb019354e11ef536dd4d2bf203697d528"
+  },
+  "autocommit_control_saw_different_revisions": true,
+  "writer_generation": 2,
+  "next_blue_query_hits": 0,
+  "explicit_old_read": "blue bridge",
+  "audit": "PASS",
+  "logical_date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "baseline_main": "4cf27f29a097ad37787337d4011192b37b17480e",
+  "source": {
+    "url": "https://github.com/lostlight530/assets-knowwhere/blob/4cf27f29a097ad37787337d4011192b37b17480e/knowledge_assets/assets.py",
+    "git_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+    "sha256": "9d5893397b3cd4528af1df79c36ffe26ca3b0f18c3d11173bfc28b3198f7ba31"
+  },
+  "reference_url": "https://sqlite.org/isolation.html",
+  "method": "Temporary disk SQLite manually put in WAL mode, one reader and separately committed writer; a one-shot hydration hook controls ordering but does not change production transaction logic; raw autocommit control.",
+  "limits": "Controlled fixture; no product default journal-mode claim, multi-process performance, crash recovery, or cross-call snapshot promise."
+}

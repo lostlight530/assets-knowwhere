@@ -1,0 +1,25 @@
+{
+  "round": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "kind": "DOCUMENT_RETRIEVAL_AUTHORITY_COMPARISON",
+  "baseline_commit": "4cf27f29a097ad37787337d4011192b37b17480e",
+  "sources": [
+    {
+      "id": "AZURE-ACCESS-OVERVIEW",
+      "url": "https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview",
+      "source_type": "Official service documentation",
+      "identity": "Document-level access control; documented 2026-10-01 API",
+      "role": "Separates supported permission enforcement from application-managed string filtering"
+    },
+    {
+      "id": "BEDROCK-RETRIEVAL-FILTER",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_RetrievalFilter.html",
+      "source_type": "Official API documentation",
+      "identity": "RetrievalFilter reference",
+      "role": "Establishes metadata filtering, not the complete authority chain"
+    }
+  ],
+  "scope": "Documentation review and locally replayed synthetic evaluation rubric",
+  "vendor_execution": "NOT_EXECUTED",
+  "limits": ["No tenant or real user data", "No product ranking, adoption, or permission guarantees"]
+}

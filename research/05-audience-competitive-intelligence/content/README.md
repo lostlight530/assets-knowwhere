@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## December 15 / 12 月 15 日
+
+- [Reader authorization / 读者授权](2026-12-15.md) · [Companion / 配套](../practice/2026-12-15.md)
+
 ## 12 月 11 日阅读 / December 11 reading
 
 - [为什么更新后的链接不能替代旧引用 / Why an updated link cannot replace an old citation](2026-12-11.md) · [实践 / Practice](../practice/2026-12-11.md)
