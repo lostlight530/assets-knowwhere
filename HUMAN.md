@@ -1,5 +1,15 @@
 # 人类阅读指南 / Human reading guide
 
+## December 15 / 12 月 15 日
+
+| Area | Topic / 主题 | Records / 记录 |
+|---|---|---|
+| 01 | A search uses one edition / 一次搜索只用一个版本 | [content](research/01-native-knowledge/content/2026-12-15.md) |
+| 02 | Versioned case-folding keys / 折叠键的规则版本 | [content](research/02-data-adaptation/content/2026-12-15.md) |
+| 03 | Visual scores are not page citations / 视觉分数不是页码证明 | [content](research/03-knowhere-integration/content/2026-12-15.md) |
+| 04 | Crawler policy belongs to the origin / 抓取策略归源站 | [content](research/04-generative-engine-optimization/content/2026-12-15.md) · [practice](research/04-generative-engine-optimization/practice/2026-12-15.md) |
+| 05 | Search filtering is not access control / 检索筛选不等于授权 | [content](research/05-audience-competitive-intelligence/content/2026-12-15.md) · [practice](research/05-audience-competitive-intelligence/practice/2026-12-15.md) |
+
 ## December 14 / 12 月 14 日
 
 | Area | Topic / 主题 | Records / 记录 |

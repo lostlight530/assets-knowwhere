@@ -1,0 +1,170 @@
+{
+  "logical_date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "computed_at_utc": "2026-12-15T02:19:11.590724+00:00",
+  "baseline_main": "4cf27f29a097ad37787337d4011192b37b17480e",
+  "inputs": [
+    {
+      "version": "16.0.0",
+      "url": "https://www.unicode.org/Public/16.0.0/ucd/CaseFolding.txt",
+      "bytes": 86092,
+      "sha256": "6f1f9c588eb4a5c718d9e8f93b782685e5c7fec872cf05e8e6878053599e09bb",
+      "rows": 1590,
+      "statuses": {
+        "C": 1453,
+        "T": 2,
+        "F": 104,
+        "S": 31
+      },
+      "default_full": 1557,
+      "default_simple": 1484,
+      "turkic_overrides": 2
+    },
+    {
+      "version": "17.0.0",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/CaseFolding.txt",
+      "bytes": 87539,
+      "sha256": "ff8d8fefbf123574205085d6714c36149eb946d717a0c585c27f0f4ef58c4183",
+      "rows": 1618,
+      "statuses": {
+        "C": 1481,
+        "T": 2,
+        "F": 104,
+        "S": 31
+      },
+      "default_full": 1585,
+      "default_simple": 1512,
+      "turkic_overrides": 2
+    }
+  ],
+  "default_full_join": {
+    "shared": 1557,
+    "added": [
+      [
+        "16EA0",
+        "16EBB"
+      ],
+      [
+        "16EA1",
+        "16EBC"
+      ],
+      [
+        "16EA2",
+        "16EBD"
+      ],
+      [
+        "16EA3",
+        "16EBE"
+      ],
+      [
+        "16EA4",
+        "16EBF"
+      ],
+      [
+        "16EA5",
+        "16EC0"
+      ],
+      [
+        "16EA6",
+        "16EC1"
+      ],
+      [
+        "16EA7",
+        "16EC2"
+      ],
+      [
+        "16EA8",
+        "16EC3"
+      ],
+      [
+        "16EA9",
+        "16EC4"
+      ],
+      [
+        "16EAA",
+        "16EC5"
+      ],
+      [
+        "16EAB",
+        "16EC6"
+      ],
+      [
+        "16EAC",
+        "16EC7"
+      ],
+      [
+        "16EAD",
+        "16EC8"
+      ],
+      [
+        "16EAE",
+        "16EC9"
+      ],
+      [
+        "16EAF",
+        "16ECA"
+      ],
+      [
+        "16EB0",
+        "16ECB"
+      ],
+      [
+        "16EB1",
+        "16ECC"
+      ],
+      [
+        "16EB2",
+        "16ECD"
+      ],
+      [
+        "16EB3",
+        "16ECE"
+      ],
+      [
+        "16EB4",
+        "16ECF"
+      ],
+      [
+        "16EB5",
+        "16ED0"
+      ],
+      [
+        "16EB6",
+        "16ED1"
+      ],
+      [
+        "16EB7",
+        "16ED2"
+      ],
+      [
+        "16EB8",
+        "16ED3"
+      ],
+      [
+        "A7CE",
+        "A7CF"
+      ],
+      [
+        "A7D2",
+        "A7D3"
+      ],
+      [
+        "A7D4",
+        "A7D5"
+      ]
+    ],
+    "removed": [],
+    "changed": []
+  },
+  "controls": {
+    "U+00DF": {
+      "default_full": "0073 0073",
+      "default_simple": "identity"
+    },
+    "U+0049": {
+      "default_full": "0069",
+      "turkic": "0131"
+    }
+  },
+  "scope": "Data-only replay, no runtime or Model Atlas upgrade"
+}
