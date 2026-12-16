@@ -1,5 +1,6 @@
 import json
 import html
+import re
 import tempfile
 import unittest
 from html.parser import HTMLParser
@@ -96,6 +97,28 @@ class DiscoveryTests(unittest.TestCase):
                 path = site / file
                 path.write_text(mutate(path.read_text(encoding='utf-8')), encoding='utf-8')
                 self.assertEqual(audit_site(site, base)['status'], 'FAILED')
+
+    def test_route_metadata_must_be_active_and_unique(self):
+        from scripts.discovery import audit_site
+        base = 'https://example.org/reference/'
+        with tempfile.TemporaryDirectory() as d:
+            site = Path(d) / 'site'
+            build(site, base)
+            path = site / 'knowhere.html'
+            original = path.read_text(encoding='utf-8')
+            canon = re.search(r'<link rel="canonical"[^>]+>', original).group()
+            alternate = re.search(r'<link rel="alternate" hreflang="en"[^>]+>', original).group()
+            cases = {
+                'body canonical': original.replace(canon, '').replace('</body>', canon + '</body>'),
+                'template canonical': original.replace(canon, '<template>' + canon + '</template>'),
+                'duplicate language': original.replace(alternate, alternate * 2),
+                'empty language': original.replace(alternate, alternate + '<link rel="alternate" hreflang="">'),
+            }
+            self.assertEqual(audit_site(site, base)['status'], 'PASS')
+            for name, page in cases.items():
+                with self.subTest(name=name):
+                    path.write_text(page, encoding='utf-8')
+                    self.assertIn('knowhere.html: canonical/language route mismatch', audit_site(site, base)['issues'])
 
     def test_audit_uses_trusted_base_and_alternate_is_only_equivalent_page(self):
         from scripts.discovery import audit_site

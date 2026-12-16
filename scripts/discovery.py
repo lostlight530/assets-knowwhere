@@ -127,7 +127,7 @@ class FactPage(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag == 'link':
+        if tag == 'link' and self.stack and self.stack[-1][0] == 'head':
             self.links.append(attrs)
         hidden = (any(item[1] for item in self.stack) or tag in {'head', 'script', 'style', 'template'}
                   or 'hidden' in attrs or attrs.get('aria-hidden') == 'true'
@@ -180,8 +180,8 @@ def audit_site(directory, base=None):
                 page = FactPage()
                 page.feed((root / route).read_text(encoding='utf-8'))
                 canon = [x.get('href') for x in page.links if x.get('rel') == 'canonical']
-                alternate = {(x.get('hreflang'), x.get('href')) for x in page.links if x.get('rel') == 'alternate' and x.get('hreflang')}
-                if canon != [base + route] or alternate != {('en', base + stem + '.html'), ('zh-CN', base + 'zh/' + stem + '.html')}:
+                alternate = [(x.get('hreflang'), x.get('href')) for x in page.links if x.get('rel') == 'alternate' and 'hreflang' in x]
+                if canon != [base + route] or sorted(alternate, key=lambda pair: pair[0]) != [('en', base + stem + '.html'), ('zh-CN', base + 'zh/' + stem + '.html')]:
                     issues.append(route + ': canonical/language route mismatch')
                 if stem == 'knowhere':
                     for row in expected['capabilities'] + expected['pitfalls']:
