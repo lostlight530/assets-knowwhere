@@ -1,0 +1,25 @@
+{
+  "round": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "kind": "RECOVERY_AND_EVIDENCE_PORTABILITY",
+  "baseline_commit": "c6a78ca39a53161bac3f3e241de9cab3035ad2d9",
+  "sources": [
+    {
+      "id": "SQLITE-ONLINE-BACKUP",
+      "url": "https://sqlite.org/backup.html",
+      "source_type": "Official SQLite documentation",
+      "identity": "Online Backup API section observed 2026-12-16",
+      "role": "Engine-native database snapshot scope"
+    },
+    {
+      "id": "POSTGRES18-PGDUMP",
+      "url": "https://www.postgresql.org/docs/18/app-pgdump.html",
+      "source_type": "Official PostgreSQL documentation",
+      "identity": "PostgreSQL 18 pg_dump Description observed 2026-12-16",
+      "role": "Logical database export boundary and shared objects excluded"
+    }
+  ],
+  "scope": "Primary-document review and Python sqlite3 positive and missing-citation controls",
+  "vendor_execution": "NOT_EXECUTED",
+  "limits": ["No PostgreSQL or Knowhere service call", "No live citation-open test", "Synthetic collection and only bounded local SQLite replay"]
+}

@@ -1,5 +1,15 @@
 # 人类阅读指南 / Human reading guide
 
+## December 16 / 12 月 16 日
+
+| Area | Topic / 主题 | Records / 记录 |
+|---|---|---|
+| 01 | An intact backup can still be stale / 备份完整不等于备份够新 | [content](research/01-native-knowledge/content/2026-12-16.md) |
+| 02 | How compatibility normalization changes a join key / 兼容规范化如何改变连接键 | [content](research/02-data-adaptation/content/2026-12-16.md) |
+| 03 | A stronger duplicate does not change hydration mode / 更高置信度的重复项不改变装载模式 | [content](research/03-knowhere-integration/content/2026-12-16.md) |
+| 04 | Route metadata presence versus validity / 路由元数据的存在与有效性 | [content](research/04-generative-engine-optimization/content/2026-12-16.md) · [practice](research/04-generative-engine-optimization/practice/2026-12-16.md) |
+| 05 | Recovery and evidence portability / 恢复与证据可迁移性 | [content](research/05-audience-competitive-intelligence/content/2026-12-16.md) · [practice](research/05-audience-competitive-intelligence/practice/2026-12-16.md) |
+
 ## December 15 / 12 月 15 日
 
 | Area | Topic / 主题 | Records / 记录 |
