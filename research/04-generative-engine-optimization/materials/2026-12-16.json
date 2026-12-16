@@ -1,0 +1,53 @@
+{
+  "round": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "base_commit": "3af0a4c373eea00b0dbf947c9b270e539b7c12bf",
+  "base_tree": "94ec4a424d5a134431ccd4d1309881d0242bf046",
+  "inputs": [
+    {
+      "path": "docs/knowhere.html",
+      "git_blob": "55de8dc4f61c5767a38cdcc2f494c1d876c10928",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/3af0a4c373eea00b0dbf947c9b270e539b7c12bf/docs/knowhere.html"
+    },
+    {
+      "path": "scripts/discovery.py",
+      "git_blob": "5cb3e62eab59068abf1d369e169d93bfdd82a9d4",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/3af0a4c373eea00b0dbf947c9b270e539b7c12bf/scripts/discovery.py"
+    },
+    {
+      "path": "scripts/build_site.py",
+      "git_blob": "d4d582dc4663325caea475a8d732a337223c0296",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/3af0a4c373eea00b0dbf947c9b270e539b7c12bf/scripts/build_site.py"
+    }
+  ],
+  "proposal": {
+    "head": "c777d8982e7392068c4ccd9dfa3d8a059e17ac7b",
+    "pr": "https://github.com/lostlight530/assets-knowwhere/pull/88",
+    "merge_commit": "c6a78ca39a53161bac3f3e241de9cab3035ad2d9"
+  },
+  "execution": {
+    "performed_before_utc": "2026-12-16T05:53:43Z",
+    "runtime": "Python 3.12.16",
+    "scope": "temporary offline generated publication and one English route; no service access",
+    "baseline": {
+      "control": "PASS",
+      "body_canonical": "PASS",
+      "template_canonical": "PASS",
+      "duplicate_language": "PASS",
+      "empty_language": "PASS"
+    },
+    "correction": {
+      "control": "PASS",
+      "body_canonical": "FAILED",
+      "template_canonical": "FAILED",
+      "duplicate_language": "FAILED",
+      "empty_language": "FAILED"
+    },
+    "first_attempt": {
+      "status": "FAILED",
+      "reason": "Build API required a nonexistent destination; retry used a new directory inside the temporary directory"
+    }
+  },
+  "live_geo": "NOT_EXECUTED",
+  "observed_rows_added": 0
+}

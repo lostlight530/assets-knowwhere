@@ -1,0 +1,92 @@
+{
+  "logical_date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "computed_at_utc": "2026-12-16T05:54:22.931060+00:00",
+  "baseline_main": "3af0a4c373eea00b0dbf947c9b270e539b7c12bf",
+  "source": {
+    "url": "https://www.unicode.org/Public/17.0.0/ucd/NormalizationTest.txt",
+    "unicode_version": "17.0.0",
+    "bytes": 2827429,
+    "sha256": "5019ffd530751a741900c849c0e010332f142a3612234639bd200b82138a87db"
+  },
+  "counts": {
+    "rows": 20034,
+    "parts": {
+      "@Part0": 45,
+      "@Part1": 17086,
+      "@Part2": 1936,
+      "@Part3": 194,
+      "@Part4": 735,
+      "@Part5": 38
+    },
+    "different_columns_rows": 3868,
+    "distinct_nfc": 19090,
+    "distinct_nfkc": 17031,
+    "many_to_one_nfkc_buckets": 596,
+    "max_nfc_bucket": 20
+  },
+  "older_runtime_control": {
+    "python": "3.12.16",
+    "unicode_version": "15.0.0",
+    "source_column_mismatch_rows_by_form": {
+      "NFKC": 175,
+      "NFC": 138
+    },
+    "first_examples": [
+      {
+        "form": "NFKC",
+        "source": [
+          42993
+        ],
+        "expected": [
+          83
+        ],
+        "actual": [
+          42993
+        ]
+      },
+      {
+        "form": "NFKC",
+        "source": [
+          117974
+        ],
+        "expected": [
+          65
+        ],
+        "actual": [
+          117974
+        ]
+      },
+      {
+        "form": "NFKC",
+        "source": [
+          117975
+        ],
+        "expected": [
+          66
+        ],
+        "actual": [
+          117975
+        ]
+      },
+      {
+        "form": "NFKC",
+        "source": [
+          117976
+        ],
+        "expected": [
+          67
+        ],
+        "actual": [
+          117976
+        ]
+      }
+    ]
+  },
+  "controls": {
+    "fullwidth_A": "distinct NFC, shared NFKC",
+    "fi_ligature": "distinct NFC, shared NFKC",
+    "composed_e_acute": "same NFC as combining sequence"
+  },
+  "limits": "Conformance corpus, not deployment data. Compared official columns; older runtime an intentional version-skew control, not Unicode 17 conformance certification."
+}

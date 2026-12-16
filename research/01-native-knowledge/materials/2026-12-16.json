@@ -1,0 +1,99 @@
+{
+  "logical_date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "run_utc": "2026-12-16T05:54:17.714244+00:00",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "wal_bytes_before_copy": 12392,
+  "source_db_file_sha256_equal_before_after_commit": true,
+  "checkpoint_result_after_copy": [
+    0,
+    0,
+    0
+  ],
+  "initial_revision": "baedb69d784f7c1fd20081b3f035634fcd57317e1328c2ed7cd2200643c286ea",
+  "expected_latest_revision": "b8b287c295c829f841d56497e91b526f284d3d0e2e91f471b03fe670424bad6c",
+  "live": {
+    "head": {
+      "revision": "b8b287c295c829f841d56497e91b526f284d3d0e2e91f471b03fe670424bad6c",
+      "generation": 2
+    },
+    "audit": {
+      "status": "PASS",
+      "namespace": "demo",
+      "revisions": 2,
+      "heads": 1,
+      "active": 1,
+      "issues": [],
+      "scope": "local snapshot integrity only"
+    },
+    "sqlite_integrity": "ok",
+    "target_exact_read": "calibration procedures",
+    "latest_query_hits": 1
+  },
+  "db_file_only": {
+    "head": {
+      "revision": "baedb69d784f7c1fd20081b3f035634fcd57317e1328c2ed7cd2200643c286ea",
+      "generation": 1
+    },
+    "audit": {
+      "status": "PASS",
+      "namespace": "demo",
+      "revisions": 1,
+      "heads": 1,
+      "active": 1,
+      "issues": [],
+      "scope": "local snapshot integrity only"
+    },
+    "sqlite_integrity": "ok",
+    "target_exact_read": "Missing or corrupt revision",
+    "latest_query_hits": 0
+  },
+  "sqlite_backup": {
+    "head": {
+      "revision": "b8b287c295c829f841d56497e91b526f284d3d0e2e91f471b03fe670424bad6c",
+      "generation": 2
+    },
+    "audit": {
+      "status": "PASS",
+      "namespace": "demo",
+      "revisions": 2,
+      "heads": 1,
+      "active": 1,
+      "issues": [],
+      "scope": "local snapshot integrity only"
+    },
+    "sqlite_integrity": "ok",
+    "target_exact_read": "calibration procedures",
+    "latest_query_hits": 1
+  },
+  "post_checkpoint_db_file_only": {
+    "head": {
+      "revision": "b8b287c295c829f841d56497e91b526f284d3d0e2e91f471b03fe670424bad6c",
+      "generation": 2
+    },
+    "audit": {
+      "status": "PASS",
+      "namespace": "demo",
+      "revisions": 2,
+      "heads": 1,
+      "active": 1,
+      "issues": [],
+      "scope": "local snapshot integrity only"
+    },
+    "sqlite_integrity": "ok",
+    "target_exact_read": "calibration procedures",
+    "latest_query_hits": 1
+  },
+  "plan_frozen_utc": "2026-12-16T05:54:17Z",
+  "baseline_main": "3af0a4c373eea00b0dbf947c9b270e539b7c12bf",
+  "runtime_git_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+  "runtime_sha256": "9d5893397b3cd4528af1df79c36ffe26ca3b0f18c3d11173bfc28b3198f7ba31",
+  "method": "One controlled temporary SQLite WAL run with a keeper connection; DB-file-only negative control before checkpoint, sqlite3.Connection.backup and post-checkpoint correction controls; explicit SQL integrity, AssetStore.audit/head/read/search on each restored copy",
+  "references": [
+    "https://sqlite.org/wal.html",
+    "https://sqlite.org/backup.html"
+  ],
+  "retention": "Logical outputs only; no database artifact retained",
+  "limitations": "Manually enabled WAL; no performance, production backup, sudden power loss, or independent execution claim."
+}

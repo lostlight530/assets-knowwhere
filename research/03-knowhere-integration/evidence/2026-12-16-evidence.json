@@ -1,0 +1,134 @@
+{
+  "research_date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "upstream": {
+    "tag": "v1.2.87",
+    "commit": "84a2d4645fa4d0e0afbd529853ac68c3778c174d",
+    "sources": [
+      {
+        "path": "packages/shared-python/shared/services/retrieval/hydration/path.py",
+        "blob": "2993035f1b3a6acb3d43674b741543e2da04d680",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/84a2d4645fa4d0e0afbd529853ac68c3778c174d/packages/shared-python/shared/services/retrieval/hydration/path.py#L30-L50"
+      }
+    ]
+  },
+  "execution": {
+    "executed_at_utc": "2026-12-16T05:54:18.055794+00:00",
+    "python": "3.12.16",
+    "passed": 4
+  },
+  "method": "Run pinned source planning block in a Python function accepting path_selections; return outline_paths, chunk_paths, confidence_by_path, mode_by_path, in that order",
+  "inputs": [
+    [
+      {
+        "path": "heading",
+        "confidence": 0.2,
+        "hydrate_mode": "outline"
+      },
+      {
+        "path": "heading",
+        "confidence": 0.9,
+        "hydrate_mode": "chunks"
+      }
+    ],
+    [
+      {
+        "path": "heading",
+        "confidence": 0.9,
+        "hydrate_mode": "chunks"
+      },
+      {
+        "path": "heading",
+        "confidence": 0.2,
+        "hydrate_mode": "outline"
+      }
+    ],
+    [
+      {
+        "path": " ",
+        "confidence": 1,
+        "hydrate_mode": "outline"
+      },
+      {
+        "path": "next",
+        "confidence": 0.1,
+        "hydrate_mode": " SHALLOW "
+      }
+    ],
+    [
+      {
+        "path": "first",
+        "confidence": 0.4,
+        "hydrate_mode": "outline"
+      },
+      {
+        "path": "second",
+        "confidence": 0.3,
+        "hydrate_mode": "chunks"
+      },
+      {
+        "path": "first",
+        "confidence": 0.1,
+        "hydrate_mode": "table_only"
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      [
+        "heading"
+      ],
+      [],
+      {
+        "heading": 0.9
+      },
+      {
+        "heading": "outline"
+      }
+    ],
+    [
+      [],
+      [
+        "heading"
+      ],
+      {
+        "heading": 0.9
+      },
+      {
+        "heading": "chunks"
+      }
+    ],
+    [
+      [],
+      [
+        "next"
+      ],
+      {
+        "next": 0.1
+      },
+      {
+        "next": "shallow"
+      }
+    ],
+    [
+      [
+        "first"
+      ],
+      [
+        "second"
+      ],
+      {
+        "first": 0.4,
+        "second": 0.3
+      },
+      {
+        "first": "outline",
+        "second": "chunks"
+      }
+    ]
+  ],
+  "limits": [
+    "No slash-containing fixture; normalizer stub not reached",
+    "No SQL, database, SDK or network execution"
+  ]
+}

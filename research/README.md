@@ -1,5 +1,19 @@
 # Research / 五区科研
 
+## December 16 / 12 月 16 日
+
+| Area | Topic / 主题 | Records / 记录 |
+|---|---|---|
+| 01 | An intact backup can still be stale / 备份完整不等于备份够新 | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/materials/2026-12-16.json) · [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/analysis/2026-12-16.md) · [cases](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/cases/2026-12-16.md) · [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/content/2026-12-16.md) |
+| 02 | How compatibility normalization changes a join key / 兼容规范化如何改变连接键 | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/materials/2026-12-16.json) · [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/analysis/2026-12-16.md) · [cases](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/cases/2026-12-16.md) · [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/content/2026-12-16.md) |
+| 03 | A stronger duplicate does not change hydration mode / 更高置信度的重复项不改变装载模式 | [evidence](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/evidence/2026-12-16-evidence.json) · [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/analysis/2026-12-16.md) · [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/content/2026-12-16.md) |
+| 04 | Route metadata presence versus validity / 路由元数据的存在与有效性 | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-16.json) · [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-16.md) · [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/content/2026-12-16.md) · [practice](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-16.md) |
+| 05 | Recovery and evidence portability / 恢复与证据可迁移性 | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-16.json) · [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-16.md) · [cases](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-16.md) · [strategy](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-16.md) · [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-16.md) · [practice](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-16.md) |
+
+Through December 16 the date/owner audit covers 336/336 positions: 224 research records and 112 human readings or worksheets. The four existing second-window owners remain; no live GEO observation was performed or added today. This count is archival coverage rather than execution or adoption
+
+截至 12 月 16 日，日度名录核对 336/336 个位置，科研 224 份，人类阅读与工作表 112 份；第二周期仍有四类既有主记录，今天未执行或增加有效 GEO 观测，归档量不等于执行或采用
+
 ## December 15 / 12 月 15 日
 
 | Area | Topic / 主题 | Records / 记录 |
