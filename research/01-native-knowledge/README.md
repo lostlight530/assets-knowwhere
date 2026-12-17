@@ -1,5 +1,7 @@
 # Native knowledge assets / 原生知识资产
 
+[按日期定位科研证据 / Find evidence by date](#dated-evidence-index) · [五区科研入口 / Research across all five areas](../README.md)
+
 ## December 13 research / 12 月 13 日科研
 
 Lost acknowledgment and CAS / 回执丢失与代际 CAS — [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-13.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-13.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-13.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-13.md)
@@ -48,3 +50,31 @@ Baseline: [six records](materials/baseline.json). December 1–5: SKOS, DCAT, DQ
 ## Record cadence and current window / 记录周期与当前窗口
 
 Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
+
+## Dated evidence index
+
+日度分析、材料与复验按北京时间日期对应。相对链接随当前检出版本；标有「Git」的材料只在仓库查阅，并固定至本次核对版本
+
+Select a logical date (Asia/Shanghai), then read the analysis and match it against material, evidence or case. Relative links follow the checked-out revision; links marked “Git” pin repository-only records to the reviewed revision. These are archive locations, not execution counts
+
+| Date / 日期 | Analysis / 分析 | Materials / 材料 | Cases / 案例 |
+|---|---|---|---|
+| 2026-12-17 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/analysis/2026-12-17.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/materials/2026-12-17.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-17.md) |
+| 2026-12-16 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/analysis/2026-12-16.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/materials/2026-12-16.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-16.md) |
+| 2026-12-15 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/analysis/2026-12-15.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/materials/2026-12-15.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-15.md) |
+| 2026-12-14 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/analysis/2026-12-14.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/materials/2026-12-14.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-14.md) |
+| 2026-12-13 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/analysis/2026-12-13.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/materials/2026-12-13.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-13.md) |
+| 2026-12-12 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/analysis/2026-12-12.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/materials/2026-12-12.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-12.md) |
+| 2026-12-11 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/analysis/2026-12-11.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/materials/2026-12-11.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-11.md) |
+| 2026-12-10 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/analysis/2026-12-10.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/materials/2026-12-10.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-10.md) |
+| 2026-12-09 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/analysis/2026-12-09.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/materials/2026-12-09.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-09.md) |
+| 2026-12-08 | [analysis](analysis/2026-12-08.md) | [materials](materials/2026-12-08.json) | [cases · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/01-native-knowledge/cases/2026-12-08.md) |
+| 2026-12-07 | [analysis](analysis/2026-12-07.md) | [materials](materials/2026-12-07.json) | [cases](cases/2026-12-07.md) |
+| 2026-12-06 | [analysis](analysis/2026-12-06.md) | [materials](materials/2026-12-06.json) | [cases](cases/2026-12-06.md) |
+| 2026-12-05 | [analysis](analysis/2026-12-05.md) | [materials](materials/2026-12-05.json) | [cases](cases/2026-12-05.md) |
+| 2026-12-04 | [analysis](analysis/2026-12-04.md) | [materials](materials/2026-12-04.json) | [cases](cases/2026-12-04.md) |
+| 2026-12-03 | [analysis](analysis/2026-12-03.md) | [materials](materials/2026-12-03.json) | [cases](cases/2026-12-03.md) |
+| 2026-12-02 | [analysis](analysis/2026-12-02.md) | [materials](materials/2026-12-02.json) | [cases](cases/2026-12-02.md) |
+| 2026-12-01 | [analysis](analysis/2026-12-01.md) | [materials](materials/2026-12-01.json) | [cases](cases/2026-12-01.md) |
+
+[面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/README.md)

@@ -1,5 +1,9 @@
 # 人类阅读指南 / Human reading guide
 
+这里先按任务找文章和实践。若要核对结论、输入或实际是否执行，从[五区科研入口](research/README.md#research-routes-by-audience--两类受众怎么走)按区域和日期找分析及证据
+
+Choose a question to read or try below. To verify a conclusion, inspect inputs, or determine whether an exercise ran, use the [research entry point](research/README.md#research-routes-by-audience--两类受众怎么走) to find analysis and evidence by area and date
+
 ## 按实际问题阅读 / Read by your task
 
 | 我想了解 / I want to understand | 直接开始 / Start here | 进一步学习 / Next step |
