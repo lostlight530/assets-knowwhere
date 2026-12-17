@@ -1,6 +1,6 @@
 # Agent guidance
 
-Start with [research](research/README.md) and the relevant area contract. For changes follow [maintenance](contracts/maintenance.md)
+Start at the [research index](research/README.md#research-routes-by-audience--两类受众怎么走), read the relevant area contract, and select a date to locate its analysis and evidence, and the case or replay when applicable. Check fixed source identities and actual replay scope before treating a finding as verified. For changes follow [maintenance](contracts/maintenance.md)
 
 - Lead with findings, evidence, technical judgment and reusable applications
 - Areas 01–03 retain autonomous governance; 04–05 pursue Knowhere's external product value through independent inquiry
@@ -9,7 +9,7 @@ Start with [research](research/README.md) and the relevant area contract. For ch
 - Use explicit inputs and authorization for external operations; protect credentials and private data
 - Maintain authoritative sources, regenerate outputs and run applicable checks
 
-中文：以科研发现与实际价值为中心，五区独立发展，按需阅读契约；维护真实证据、执行授权及生成物一致性
+中文：先查科研索引和区域合同，再按日期定位分析、证据与适用复验；用固定来源和实际执行范围判断结论；五区独立发展，维护真实证据、执行授权及生成物一致性
 
 ## Research cadence / 科研周期
 

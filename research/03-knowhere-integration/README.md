@@ -1,5 +1,7 @@
 # Knowhere integration / 技术互操作
 
+[按日期定位科研证据 / Find evidence by date](#dated-evidence-index) · [五区科研入口 / Research across all five areas](../README.md)
+
 ## December 13 research / 12 月 13 日科研
 
 BYOK error semantics / BYOK 失败语义 — [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-13.md) · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-13-evidence.json) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-13.md)
@@ -50,3 +52,31 @@ Independent technical studies of Knowhere interfaces, deployment, retrieval scop
 Daily / 日度: `analysis`, `evidence`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
 
 As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
+
+## Dated evidence index
+
+日度分析、材料与复验按北京时间日期对应。相对链接随当前检出版本；标有「Git」的材料只在仓库查阅，并固定至本次核对版本
+
+Select a logical date (Asia/Shanghai), then read the analysis and match it against material, evidence or case. Relative links follow the checked-out revision; links marked “Git” pin repository-only records to the reviewed revision. These are archive locations, not execution counts
+
+| Date / 日期 | Analysis / 分析 | Evidence / 证据 |
+|---|---|---|
+| 2026-12-17 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/analysis/2026-12-17.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/evidence/2026-12-17-evidence.json) |
+| 2026-12-16 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/analysis/2026-12-16.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/evidence/2026-12-16-evidence.json) |
+| 2026-12-15 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/analysis/2026-12-15.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/evidence/2026-12-15-evidence.json) |
+| 2026-12-14 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/analysis/2026-12-14.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/evidence/2026-12-14-evidence.json) |
+| 2026-12-13 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/analysis/2026-12-13.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/evidence/2026-12-13-evidence.json) |
+| 2026-12-12 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/analysis/2026-12-12.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/evidence/2026-12-12-evidence.json) |
+| 2026-12-11 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/analysis/2026-12-11.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/evidence/2026-12-11-evidence.json) |
+| 2026-12-10 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/analysis/2026-12-10.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/evidence/2026-12-10-evidence.json) |
+| 2026-12-09 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/f0cbf86763c34e015af9fd7c8ef258bf06402112/research/03-knowhere-integration/analysis/2026-12-09.md) | [evidence](evidence/2026-12-09-evidence.json) |
+| 2026-12-08 | [analysis](analysis/2026-12-08.md) | [evidence](evidence/2026-12-08-evidence.json) |
+| 2026-12-07 | [analysis](analysis/2026-12-07.md) | [evidence](evidence/2026-12-07-evidence.json) |
+| 2026-12-06 | [analysis](analysis/2026-12-06.md) | [evidence](evidence/2026-12-06-evidence.json) |
+| 2026-12-05 | [analysis](analysis/2026-12-05.md) | [evidence](evidence/2026-12-05-evidence.json) |
+| 2026-12-04 | [analysis](analysis/2026-12-04.md) | [evidence](evidence/2026-12-04-evidence.json) |
+| 2026-12-03 | [analysis](analysis/2026-12-03.md) | [evidence](evidence/2026-12-03-evidence.json) |
+| 2026-12-02 | [analysis](analysis/2026-12-02.md) | [evidence](evidence/2026-12-02-evidence.json) |
+| 2026-12-01 | [analysis](analysis/2026-12-01.md) | [evidence](evidence/2026-12-01-evidence.json) |
+
+[面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/README.md)
