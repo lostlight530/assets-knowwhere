@@ -207,3 +207,11 @@ Daily ownership: 21 directories × 14 dates = 294/294 unique positions; first cy
 - [05 task acceptance](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-14.json): reported #618/#619 ingestion chain and 162 synthetic decision controls
 
 中文：全史 Run ID 与三个失败日志分别对账，保留取消与跳过事实；本轮原生磁盘复验、真实数据字节校验、融合平局、双语路由及公开产品需求分别记录实际证据，沿用现有日度与周期主记录
+
+## December 17 pinned maintenance replay / 12 月 17 日固定版本复核
+
+Baseline after [PR #90](https://github.com/lostlight530/assets-knowwhere/pull/90): commit `808f2e7e01b67a315b8ea7c8bc8c10b47c333099`, tree `ef1328ba87f78d8995e3cdc82c504df442e536ac`; all 474 file blob identities matched the local replay tree. History readback through the initial commit `e685295cf82bb5480104f7898dd6de433bc268f3`: 200 main-reachable commits, 90 merged PR records, one release and no open PR at capture. The accessible Actions listing retained 459 distinct run IDs as read on December 17: 365 verification successes, three verification failures, 69 Pages successes and 22 Pages cancellations. This is a visible run census, not a historical logs or artifact replay
+
+[Verification 49982023806](https://github.com/lostlight530/assets-knowwhere/actions/runs/49982023806) and [Pages 49982022155](https://github.com/lostlight530/assets-knowwhere/actions/runs/49982022155) were successful at the baseline, not runs launched by this replay. The December 1–16 baseline has 336 classified positions. The Area 02 December 9 materials owner is the suffixed `2026-12-09-cross-kind.json`; date-only filename matching would undercount one. There are four second-window owners, with no independent GEO observation owner. No register, private ledger or historical receipt was overwritten
+
+中文：远端拓扑、旧运行回执与实际本地复核分开；21 类日度归档按目录和逻辑日期识别，不靠文件名必须等于日期这一假设；12 月 9 日资料的带后缀文件是反例；未采集 GEO，不把静态验证纳入有效观测
