@@ -1,5 +1,10 @@
 # 人类阅读指南 / Human reading guide
 
+## December 17 / 12 月 17 日
+
+- 03 [The same retrieval plan can produce a different answer / 相同检索计划也可能交付不同答案](research/03-knowhere-integration/content/2026-12-17.md)
+- 05 [A version label is not a delivery receipt / 版本号不是交付回执](research/05-audience-competitive-intelligence/content/2026-12-17.md) · [Acceptance exercise / 验收练习](research/05-audience-competitive-intelligence/practice/2026-12-17.md)
+
 ## December 16 / 12 月 16 日
 
 | Area | Topic / 主题 | Records / 记录 |

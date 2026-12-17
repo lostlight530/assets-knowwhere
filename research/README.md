@@ -141,6 +141,15 @@ Historical paths and original research wording remain available at the [pre-reor
 
 December 1–5 classified coverage: 01/02 materials, analysis, cases; 03 analysis and evidence; 04 materials and analysis; 05 materials, analysis, cases, strategy. December 1 Area 05 is a December 5 retrospective; historical archives in 03/04 retain actual review dates. Future increments follow findings, not mandatory daily file counts
 
+## December 17 bounded increment / 12 月 17 日按需增量
+
+- 03: [path and assembly source comparison](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-17.md) · [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-17-evidence.json)
+- 05: [delivery-surface comparison](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-17.md) · [acceptance exercise](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-17.md)
+
+Seven additional daily positions (03: three; 05: four), for **343/357** positions through December 17 after this increment. The 336 positions through December 16 are unchanged. Remaining December 17 positions have no new record in this increment; second-window owners remain four; no live GEO observations were collected
+
+本轮 03 增三处、05 增四处，截至 17 日共 343/357；不补空位，不改周期主记录，04 未采集真实 GEO 观测
+
 ## Daily and ten-day index / 日度与十天周期索引
 
 | Area / 区域 | Daily, one per directory / 日度每目录一份 | Dec 1–16 / 日度归档 | Dec 1–10 cycle owners / 周期主记录 | Dec 11–20 cycle owners as of Dec 16 / 截至 16 日 |

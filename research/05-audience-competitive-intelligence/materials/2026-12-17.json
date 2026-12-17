@@ -1,0 +1,33 @@
+{
+  "logical_date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "executed_at_utc": "2026-12-17T06:13:44.076194Z",
+  "python": "3.12.16",
+  "source_pr": "https://github.com/lostlight530/assets-knowwhere/pull/90",
+  "before": "3f62fcbb75cbe6afce9686df0473cf70ca7e844f",
+  "after": "808f2e7e01b67a315b8ea7c8bc8c10b47c333099",
+  "source_zip_members": [
+    211,
+    211
+  ],
+  "source_changed_members": [
+    "SHA256SUMS.txt",
+    "research/README.md"
+  ],
+  "source_zip_sha256": [
+    "4d6f088a32cf8de6bbec0bf85fa498a793fc04e696480886ad684f4ff7910f82",
+    "689d224c01cb8560a7449059791ac811a56b1a4547a13d4084ace440b010b245"
+  ],
+  "wheel_members": [
+    14,
+    14
+  ],
+  "wheel_sha256": [
+    "dad78b3941d09283ce037f43b06e756688d88a83927c8914720e319669cb68d9",
+    "dad78b3941d09283ce037f43b06e756688d88a83927c8914720e319669cb68d9"
+  ],
+  "git_diff_paths": 14,
+  "site_changed_paths": 0,
+  "candidate_builds_on_after": 2,
+  "execution_scope": "local deterministic build; no package published; no product or adoption measurement"
+}

@@ -1,0 +1,54 @@
+{
+  "logical_date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "verified_utc": "2026-12-17T06:14:30.315339Z",
+  "evidence_kind": "pinned_source_readback_and_offline_AST",
+  "python": "3.12.16",
+  "release": {
+    "url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.93",
+    "published_at": "2026-12-17T03:59:27Z"
+  },
+  "sources": [
+    {
+      "tag": "v1.2.87",
+      "commit": "84a2d4645fa4d0e0afbd529853ac68c3778c174d",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/84a2d4645fa4d0e0afbd529853ac68c3778c174d/packages/shared-python/shared/services/retrieval/hydration/path.py",
+      "git_blob": "2993035f1b3a6acb3d43674b741543e2da04d680",
+      "sha256": "62cade6a592ba0541ac6d77106ed7a09d9aed545b451d63ac31c55f943a5f5bc"
+    },
+    {
+      "tag": "v1.2.87",
+      "commit": "84a2d4645fa4d0e0afbd529853ac68c3778c174d",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/84a2d4645fa4d0e0afbd529853ac68c3778c174d/packages/shared-python/shared/services/retrieval/hydration/result_assembly.py",
+      "git_blob": "0f2d709ecea22cf8d8c11f44383c369634949051",
+      "sha256": "c314222563cb1fbf8883e37278f159d3e50691dbd5a0b49693a553f38f9d14eb"
+    },
+    {
+      "tag": "v1.2.93",
+      "commit": "4df765bc2a4d65c50c4b3b831640ee99d7244e40",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/4df765bc2a4d65c50c4b3b831640ee99d7244e40/packages/shared-python/shared/services/retrieval/hydration/path.py",
+      "git_blob": "2993035f1b3a6acb3d43674b741543e2da04d680",
+      "sha256": "62cade6a592ba0541ac6d77106ed7a09d9aed545b451d63ac31c55f943a5f5bc"
+    },
+    {
+      "tag": "v1.2.93",
+      "commit": "4df765bc2a4d65c50c4b3b831640ee99d7244e40",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/4df765bc2a4d65c50c4b3b831640ee99d7244e40/packages/shared-python/shared/services/retrieval/hydration/result_assembly.py",
+      "git_blob": "1a16700a4a649e3cf0048b67b4aca476efe935bf",
+      "sha256": "979c49387f5bac2779347057f9083f284a3887de28c09a66a6b6bc0b25da3214"
+    }
+  ],
+  "method": "Recompute Git blobs over UTF-8 file bytes, compare path.py byte-for-byte, and count direct named ast.Call nodes only inside assemble_retrieval_results",
+  "calls_by_tag": {
+    "v1.2.87": {
+      "_select_unreplaced_hits": 1,
+      "promote_scopes_on_read": 1
+    },
+    "v1.2.93": {
+      "_select_unreplaced_hits": 0,
+      "promote_scopes_on_read": 0
+    }
+  },
+  "sdk": "NOT_EXECUTED",
+  "live_service": "NOT_EXECUTED"
+}
