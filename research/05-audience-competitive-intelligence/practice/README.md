@@ -1,5 +1,13 @@
 # 产品受众与竞争情报 / Product intelligence — 实际应用 / Practice
 
+## 12 月 12–17 日实践 / December 12–17 practice
+
+- 12-17 · [Verify the artifact your recipient needs / 核验接收方真正需要的产物](2026-12-17.md) · [读物 / Reading](../content/2026-12-17.md)
+- 12-16 · [采购试用：做一次可退出演练 / Buyer worksheet: rehearse an exit](2026-12-16.md) · [读物 / Reading](../content/2026-12-16.md)
+- 12-14 · [Specialist evidence versus cross-channel consensus / 专门通道与跨通道一致性的选型](2026-12-14.md) · [读物 / Reading](../content/2026-12-14.md)
+- 12-13 · [Evidence acceptance decision worksheet / 证据验收决策工作表](2026-12-13.md) · [读物 / Reading](../content/2026-12-13.md)
+- 12-12 · [Calculate whether historical citation replay pays for itself / 计算历史引用复验是否值得投入](2026-12-12.md) · [读物 / Reading](../content/2026-12-12.md)
+
 ## December 15 / 12 月 15 日
 
 - [Reader authorization / 读者授权](2026-12-15.md) · [Companion / 配套](../content/2026-12-15.md)
@@ -18,7 +26,7 @@
 
 [2026-12-08 — Task-matched document evaluation worksheet](2026-12-08.md) · Corpus, gold evidence, hard gates, cost and reproducibility
 
-## 最新实践 / Latest practice
+## 基础实践 / Foundational practice
 
 - [任务就绪与恢复原型 / Readiness prototype](2026-12-07.md) · [知识 / Content](../content/2026-12-07.md)
 - [证据交接验收 / Evidence handoff](2026-12-06.md) · [知识 / Content](../content/2026-12-06.md)

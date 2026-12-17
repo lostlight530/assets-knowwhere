@@ -1,5 +1,14 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 12–17 日阅读 / December 12–17 readings
+
+- 12-17 · [Finding a page is not finding a supporting passage / 搜到一个页面不等于找到能支撑答案的段落](2026-12-17.md)
+- 12-16 · [The handbook backup opens. Is it the right edition? / 手册备份打不开才算失败吗？](2026-12-16.md)
+- 12-15 · [Why an old citation may be the right one / 旧引用为什么不一定错](2026-12-15.md)
+- 12-14 · [A digest is not an address / 摘要不是地址](2026-12-14.md)
+- 12-13 · [A saved version is not a receipt / 版本已保存，不等于你的操作已成功](2026-12-13.md)
+- 12-12 · [Who changed this knowledge, and how can I check? / 谁改了这份知识，我怎么核对？](2026-12-12.md)
+
 ## 12 月 11 日知识扩展 / December 11 knowledge extension
 
 - [为什么看起来一样的文字却搜不到 / Why visually identical text may not match](2026-12-11.md) · [专业研究 / Research](../analysis/2026-12-11.md)
@@ -14,7 +23,7 @@
 
 [2026-12-08 — Provenance is more than a source string](2026-12-08.md) · Entity, Activity, Agent and evidence relations
 
-## 最新知识 / Latest knowledge · December 6–7
+## 基础与进阶阅读 / Foundation and follow-up reading · December 6–7
 
 - [知识修订、历史引用与状态连续性 / Revision continuity](2026-12-07.md)
 - [知识的来源、表示与身份 / Source and representation](2026-12-06.md)

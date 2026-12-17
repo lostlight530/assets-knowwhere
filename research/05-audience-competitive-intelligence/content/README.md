@@ -1,5 +1,13 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 12 月 12–17 日阅读 / December 12–17 readings
+
+- 12-17 · [A version label is not a delivery receipt / 版本号不是交付回执](2026-12-17.md) · [动手 / Try](../practice/2026-12-17.md)
+- 12-16 · [搬家后，证据还找得回来吗 / Can readers still find the evidence after a move?](2026-12-16.md) · [动手 / Try](../practice/2026-12-16.md)
+- 12-14 · [Specialist evidence versus cross-channel consensus / 专门通道与跨通道一致性的选型](2026-12-14.md) · [动手 / Try](../practice/2026-12-14.md)
+- 12-13 · [Choosing document intelligence by assurance / 按证据保障要求选择文档智能](2026-12-13.md) · [动手 / Try](../practice/2026-12-13.md)
+- 12-12 · [Can you still cite the document you read last month? / 上个月读过的文件，现在还能作为引用吗？](2026-12-12.md) · [动手 / Try](../practice/2026-12-12.md)
+
 ## December 15 / 12 月 15 日
 
 - [Reader authorization / 读者授权](2026-12-15.md) · [Companion / 配套](../practice/2026-12-15.md)
@@ -18,7 +26,7 @@
 
 [2026-12-08 — From parser benchmark to task acceptance](2026-12-08.md) · Parsing, evidence, retrieval, operations and human task completion
 
-## 最新知识 / Latest knowledge · December 6–7
+## 基础与进阶阅读 / Foundation and follow-up reading · December 6–7
 
 - [按任务选择文档智能与设计消费端 / Task-fit and readiness](2026-12-07.md) · [实际应用 / Practice](../practice/2026-12-07.md)
 - [产品证据与可复用验收 / Evidence acceptance](2026-12-06.md) · [实际应用 / Practice](../practice/2026-12-06.md)
