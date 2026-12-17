@@ -63,8 +63,8 @@ e471dce790c5e502268ea4166815d497eeabe3726fe3232bc1e751ad63d4b048  research/01-na
 d584f5290194d673eed776dd794be7135dc9774d7ae7b653e9159268c326ff73  research/01-native-knowledge/cases/2026-12-03.md
 70e891aa0df6cbe48fff03e134eac7684573a9c8fe8e790a191a0b0fbc73c210  research/01-native-knowledge/cases/2026-12-04.md
 550517b49c95ddae273fb8cdb339c9d223fd8018a0e4ca998d285f909a1487b6  research/01-native-knowledge/cases/2026-12-05.md
-5941465f08d3f5e5094a54dc4094fd833e8a6ad455b5cf5011cb65d2178ee9c1  research/01-native-knowledge/cases/2026-12-06.md
-c4e3b29fd6bb8ba0bef0481865330760eb578f7cdd77e56b82574f74461a99a7  research/01-native-knowledge/cases/2026-12-07.md
+54ed02077bdb712170b20160e0bd72e9caa10158af9c471840b564d241ab6182  research/01-native-knowledge/cases/2026-12-06.md
+e8f65799a3ec6d7accac7281c0d1f8032c59b2e48217da1e1dde419fbc350723  research/01-native-knowledge/cases/2026-12-07.md
 824ec54f035077e3a5b0ba8610f0f395ad7cd87ef1d835103facdfb27810673e  research/01-native-knowledge/contract.md
 96a5b2ed71786cb25430bb170d5aecd771a653df3aaf409a5986a38ff37dace0  research/01-native-knowledge/materials/2026-12-01.json
 9d5cc14fca12e02fe01d3328745c3f8b15ec91c0729e857aef352a645dd0afba  research/01-native-knowledge/materials/2026-12-02.json
@@ -89,7 +89,7 @@ d13077e4c344bc3103e7aac76969550793bd33da2276978de39fdad4aaff7d33  research/02-da
 5264848ea21c03b62033f61925e72a1a73aa27ad9593bfc43d0634a7a5b6267d  research/02-data-adaptation/cases/2026-12-03.md
 1a2cce47d53bc0b4a4f6e0e97dfe320e81b71051816899e1ca9f8e63660e62f5  research/02-data-adaptation/cases/2026-12-04.md
 e7a85c49eafb26f307f8b2692411968ee481572262d3e5fe2e963c805ef6a419  research/02-data-adaptation/cases/2026-12-05.md
-cf50e5d51dc1ae0366032db7e55a90a7b700decd92b4d216f88dc60d3ff5920f  research/02-data-adaptation/cases/2026-12-06.md
+77d0cbf859e42fe62b1d476d95296beb463ff94d85318bcc6b4df3ff83357551  research/02-data-adaptation/cases/2026-12-06.md
 1fbdda593661656a94e8d472f2331984106777395db887eedca9c080d7f3fb67  research/02-data-adaptation/cases/2026-12-07.md
 a823527b999b5ac76b58f3f658bf8b84f3e14051b46d8290a449f66682d7c1a9  research/02-data-adaptation/contract.md
 aa0e54aa960cb54fd357d298f6ea982e085a3b11e6fc1aba086ad3e31be406fc  research/02-data-adaptation/experiments/replay_links_20261205.py
@@ -161,7 +161,7 @@ d48dbbe8197040f6abdd540efc9350f17f55fdfb90d5b694f2fcd39fa0a9d5ae  research/05-au
 e17b80db0f0f5204a0399b56a69da1ce32989c66e68fe7d4303492a0de4fe898  research/05-audience-competitive-intelligence/cases/2026-12-03.md
 817050a8510fa5c77f7b6461cfe22f0c71b08d8628087a41a1e734f6b252e6f3  research/05-audience-competitive-intelligence/cases/2026-12-04.md
 c21f5d50f0faa92190baf996301f08cc3c68fce04742df06c4f733cc7fb84f78  research/05-audience-competitive-intelligence/cases/2026-12-05.md
-4d52b860fa8a495463bc952851845b457677d52c5b202b7b22d139989af93da2  research/05-audience-competitive-intelligence/cases/2026-12-06.md
+b898ee57406bbf7fa0c6483b56313b70bab3a5dc158f2057b54c41e8b6d8054e  research/05-audience-competitive-intelligence/cases/2026-12-06.md
 dd2cda00b1cfb824e1aede8340c0f587c9fce90af332d587924c981d346449a1  research/05-audience-competitive-intelligence/cases/2026-12-07.md
 573dd6aeb295d7273f69cb629eedaee2cd8283e0b5881aac0abbe3de7759334d  research/05-audience-competitive-intelligence/cases/2026-12-08.md
 a026f0af792156fc42c5046b17bef70d061f1d139ee3d733e77309c47919db8e  research/05-audience-competitive-intelligence/contract.md
@@ -179,7 +179,7 @@ c1c9683beb19c30909cf08fb861ae9c576727d4df557c9c5b3cd6bd4f5cd5ba0  research/05-au
 9c9b8262419e43eae390f8a2e8cae06c6123679de330368da0027753fbaa4bb2  research/05-audience-competitive-intelligence/strategy/2026-12-03.md
 49cead3a0892d28e0f01924e3588957d4a24fd11f9ab0a123e941707090dea57  research/05-audience-competitive-intelligence/strategy/2026-12-04.md
 ff07e4a7abba0455cceb23acdd28e8614bbfabdcfa52ce2f50fbd85a2dc904a8  research/05-audience-competitive-intelligence/strategy/2026-12-05.md
-7ca0f5a7a5bb8170d979db9725e83c23a8ab274e9ac91becbe29b7eabbaea6bc  research/05-audience-competitive-intelligence/strategy/2026-12-06.md
+a2036e49c65cab8ad7310656e2fad6bc1fe2c82933f64dfb4e6fd1653b2bef1b  research/05-audience-competitive-intelligence/strategy/2026-12-06.md
 d51e99e3860ed259696ef5b5a7ccc7448717d7937f46ac2c652476e3c60362b9  research/05-audience-competitive-intelligence/strategy/2026-12-07.md
 1df9b9db26d6f0cdb67932ea297987e80b74e179109829ab8850f65cd4257675  research/05-audience-competitive-intelligence/strategy/2026-12-08.md
 dbf94bcfdda917eb6cda3df7c64cf7e4d71d69f5285c433e80ac05adc3d943e3  research/README.md
