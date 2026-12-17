@@ -1,5 +1,14 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+## 12 月 12–17 日阅读 / December 12–17 readings
+
+- 12-17 · [发布前检查：同一份链接清单也会挂错证据 / Catch citations attached to the wrong claim](2026-12-17.md) · [动手 / Try](../practice/2026-12-17.md)
+- 12-16 · [给两种语言的同一篇文章指路 / Help readers find the right language edition](2026-12-16.md) · [动手 / Try](../practice/2026-12-16.md)
+- 12-15 · [robots.txt 放哪，谁说了算 / Where robots.txt belongs and who controls it](2026-12-15.md) · [动手 / Try](../practice/2026-12-15.md)
+- 12-14 · [The sitemap and agent index have different populations / 站点地图与智能体索引各有对象](2026-12-14.md) · [动手 / Try](../practice/2026-12-14.md)
+- 12-13 · [A correct product card can still be out of date / 正确生成的产品卡也可能需要更新](2026-12-13.md) · [动手 / Try](../practice/2026-12-13.md)
+- 12-12 · [Did more people find us, or did more test questions get answered? / 被更多人看见，还是测试题答得更多？](2026-12-12.md) · [动手 / Try](../practice/2026-12-12.md)
+
 ## 12 月 11 日知识 / December 11 reading
 
 - [六问面板的缺失与趋势 / Missing answers and trends](2026-12-11.md) · [实践 / Practice](../practice/2026-12-11.md) · [专业研究 / Research](../analysis/2026-12-11.md)
@@ -14,7 +23,7 @@
 
 [2026-12-08 — Measure AI visibility without mixing metrics](2026-12-08.md) · Google, Bing and independent query observations
 
-## 最新知识 / Latest knowledge · December 6–7
+## 基础与进阶阅读 / Foundation and follow-up reading · December 6–7
 
 - [生成式发现的覆盖率、缺失与评价 / Coverage and missingness](2026-12-07.md) · [实际应用 / Practice](../practice/2026-12-07.md)
 - [引用与声明支持 / Claim support](2026-12-06.md) · [实际应用 / Practice](../practice/2026-12-06.md)

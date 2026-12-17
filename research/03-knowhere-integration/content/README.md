@@ -1,5 +1,13 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+## 12 月 12–17 日阅读 / December 12–17 readings
+
+- 12-17 · [The same retrieval plan can produce a different answer / 相同检索计划也可能交付不同答案](2026-12-17.md)
+- 12-16 · [先定读提纲还是正文，再处理重复项 / Choose summary or detail before deduplicating](2026-12-16.md)
+- 12-14 · [Rank fusion moves the cutoff, not the evidence / 融合改写截断，不改写证据](2026-12-14.md)
+- 12-13 · [Retry is a decision, not a reflex / 重试是一项判断，不是条件反射](2026-12-13.md)
+- 12-12 · [Uploaded does not always mean searchable / 上传成功，不代表已经能搜索](2026-12-12.md)
+
 ## 12 月 15 日知识扩展 / December 15 knowledge extension
 
 - [视觉检索分数不是页码证明 / A visual hit score is not a page citation](2026-12-15.md) · [专业研究 / Research](../analysis/2026-12-15.md)
@@ -18,7 +26,7 @@
 
 [2026-12-08 — From open PR to accepted capability](2026-12-08.md) · Upstream state, filename identity and reference integrity
 
-## 最新知识 / Latest knowledge · December 6–7
+## 基础与进阶阅读 / Foundation and follow-up reading · December 6–7
 
 - [异步取消、事务与迁移状态 / Cancellation and migration](2026-12-07.md)
 - [从测试通过理解技术事实 / Test oracles](2026-12-06.md)

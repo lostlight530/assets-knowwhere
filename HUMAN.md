@@ -1,5 +1,21 @@
 # 人类阅读指南 / Human reading guide
 
+## 按实际问题阅读 / Read by your task
+
+| 我想了解 / I want to understand | 直接开始 / Start here | 进一步学习 / Next step |
+|---|---|---|
+| 怎样把知识保存得可追溯 / Preserve traceable knowledge | [概念与词表 / Concepts](research/01-native-knowledge/content/2026-12-01.md) | [身份与来源 / Identity and provenance](research/01-native-knowledge/content/2026-12-05.md) |
+| 为什么同一数据有不同统计比例 / Why one dataset yields different ratios | [条件完整性 / Conditional completeness](research/02-data-adaptation/content/2026-12-03.md) | [数据质量 / Quality](research/01-native-knowledge/content/2026-12-03.md) |
+| 如何只查询选定文档 / Search selected documents | [操作知识 / Worked article](research/04-generative-engine-optimization/practice/2026-12-02.md) | [接口语义 / Scope semantics](research/03-knowhere-integration/content/2026-12-03.md) |
+| 如何建设有价值的技术网站 / Build a useful technical site | [GEO 知识 / GEO concepts](research/04-generative-engine-optimization/content/2026-12-01.md) | [门户案例 / Portal case](research/04-generative-engine-optimization/practice/2026-12-04.md) · [效果评价 / Evaluation](research/04-generative-engine-optimization/practice/2026-12-05.md) |
+| 怎样选择文档智能产品 / Choose document intelligence | [产品层次 / Product layers](research/05-audience-competitive-intelligence/content/2026-12-01.md) | [选型 / Selection](research/05-audience-competitive-intelligence/practice/2026-12-01.md) · [费用 / Budget](research/05-audience-competitive-intelligence/practice/2026-12-03.md) |
+| 怎样理解文档证据与任务恢复 / Understand evidence and recovery | [证据接口 / Evidence interfaces](research/05-audience-competitive-intelligence/content/2026-12-04.md) | [交接原型 / Handoff prototype](research/05-audience-competitive-intelligence/practice/2026-12-05.md) · [租约 / Leases](research/03-knowhere-integration/content/2026-12-02.md) |
+| 备份能打开，就代表恢复完成吗 / Is an openable backup current? | [完整性与新鲜度 / Integrity and freshness](research/01-native-knowledge/content/2026-12-16.md) | [标题命中与正文证据 / Titles versus evidence](research/01-native-knowledge/content/2026-12-17.md) |
+| 怎样保留旧编码又让新版能搜到 / Preserve old labels and find new aliases | [兼容键和原键 / Compatibility and original keys](research/02-data-adaptation/content/2026-12-16.md) | [语言标签迁移 / Language tag migration](research/02-data-adaptation/content/2026-12-17.md) |
+| 同样的检索计划，升级后会不会换引用 / Can upgrades change citations? | [定位视觉证据 / Locate visual evidence](research/03-knowhere-integration/content/2026-12-15.md) | [分层验证升级 / Verify an upgrade in layers](research/03-knowhere-integration/content/2026-12-17.md) |
+| 来源都在，但有没有给错声明 / Does each claim have the right source? | [按声明核对 / Check per claim](research/04-generative-engine-optimization/content/2026-12-17.md) | [运行负面对照 / Run the negative control](research/04-generative-engine-optimization/practice/2026-12-17.md) |
+| 该不该投入历史复验／怎么交付给离线读者 / Invest in replay or hand off offline? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
+
 ## December 17 / 12 月 17 日
 
 | Area / 区域 | What to read or try / 阅读与实践 |
@@ -15,8 +31,8 @@
 | Area | Topic / 主题 | Records / 记录 |
 |---|---|---|
 | 01 | An intact backup can still be stale / 备份完整不等于备份够新 | [content](research/01-native-knowledge/content/2026-12-16.md) |
-| 02 | How compatibility normalization changes a join key / 兼容规范化如何改变连接键 | [content](research/02-data-adaptation/content/2026-12-16.md) |
-| 03 | A stronger duplicate does not change hydration mode / 更高置信度的重复项不改变装载模式 | [content](research/03-knowhere-integration/content/2026-12-16.md) |
+| 02 | Make search forgiving without merging records / 让搜索宽容，不让身份误合并 | [content](research/02-data-adaptation/content/2026-12-16.md) |
+| 03 | 先定读提纲还是正文，再处理重复项 / Choose summary or detail before deduplicating | [content](research/03-knowhere-integration/content/2026-12-16.md) |
 | 04 | Route metadata presence versus validity / 路由元数据的存在与有效性 | [content](research/04-generative-engine-optimization/content/2026-12-16.md) · [practice](research/04-generative-engine-optimization/practice/2026-12-16.md) |
 | 05 | Recovery and evidence portability / 恢复与证据可迁移性 | [content](research/05-audience-competitive-intelligence/content/2026-12-16.md) · [practice](research/05-audience-competitive-intelligence/practice/2026-12-16.md) |
 
@@ -111,11 +127,11 @@ Start here to learn about knowledge engineering, data adaptation, document intel
 
 Each area can be read independently; routes are organized by question rather than research date; December 1–5 identify research rounds and the original human articles were independently written and expanded on December 6; new December 6–7 knowledge works were authored December 7
 
-## 最新知识与应用 / Latest knowledge and applications · 2026-12-06–07
+## 基础知识与应用 / Foundational reading and applications · 2026-12-06–07
 
-先选感兴趣的区域，优先阅读 7 日最新知识，再按需阅读 6 日背景；两天均为可独立阅读的知识作品，不是科研日志 / Choose any area; start with the newest knowledge and read December 6 for context. These are standalone works, not research logs
+6–7 日提供五区背景与入门实例，按任务选择即可 / December 6–7 offers background and introductory examples across the five areas
 
-| 区域 / Area | 12-07 最新知识 / Latest | 12-06 背景知识 / Context | 实践 / Practice |
+| 区域 / Area | 12-07 阅读 / Reading | 12-06 背景知识 / Context | 实践 / Practice |
 |---|---|---|---|
 | 01 | [知识修订、历史引用与状态连续性 / Revision continuity](research/01-native-knowledge/content/2026-12-07.md) | [知识的来源、表示与身份 / Source and representation](research/01-native-knowledge/content/2026-12-06.md) | — |
 | 02 | [真实数据的版本对账与反向索引 / Reverse ownership](research/02-data-adaptation/content/2026-12-07.md) | [数据质量、覆盖率与分母 / Quality denominators](research/02-data-adaptation/content/2026-12-06.md) | — |
@@ -128,21 +144,22 @@ Each area can be read independently; routes are organized by question rather tha
 | 区域 / Area | 你可以学到什么 / What you can learn | 阅读 / Read |
 |---|---|---|
 | 原生知识 / Native knowledge | 如何组织、标识、验证与追溯知识 / Organize, identify, validate and trace knowledge | [知识文章 / Content](research/01-native-knowledge/content/README.md) |
-| 数据适配 / Data adaptation | 用真实 SPDX 数据学习数据工程与统计 / Learn data engineering and statistics from SPDX | [知识文章 / Content](research/02-data-adaptation/content/README.md) |
+| 数据适配 / Data adaptation | 用 SPDX、Unicode 和 IANA 实例理解对账、统计与规则版本 / Learn reconciliation, statistics and rule versions through SPDX, Unicode and IANA examples | [知识文章 / Content](research/02-data-adaptation/content/README.md) |
 | 技术互操作 / Technical integration | 理解文档系统的接口、执行与失败恢复 / Understand document-system interfaces, execution and recovery | [知识文章 / Content](research/03-knowhere-integration/content/README.md) |
 | 生成式信息发现 / GEO | 理解生成式搜索、准确发现与公开知识建设 / Understand generative discovery and useful publishing | [知识文章 / Content](research/04-generative-engine-optimization/content/README.md) · [实践 / Practice](research/04-generative-engine-optimization/practice/README.md) |
 | 产品受众与竞争情报 / Product intelligence | 理解文档智能市场、产品任务、成本及体验 / Understand document intelligence, task fit, costs and experience | [知识文章 / Content](research/05-audience-competitive-intelligence/content/README.md) · [实践 / Practice](research/05-audience-competitive-intelligence/practice/README.md) |
 
-## 按实际问题阅读 / Read by your task
+## 12 月 1–5 日基础归档 / December 1–5 foundation archive
 
-| 我想了解 / I want to understand | 直接开始 / Start here | 进一步学习 / Next step |
-|---|---|---|
-| 怎样把知识保存得可追溯 / Preserve traceable knowledge | [概念与词表 / Concepts](research/01-native-knowledge/content/2026-12-01.md) | [身份与来源 / Identity and provenance](research/01-native-knowledge/content/2026-12-05.md) |
-| 为什么同一数据有不同统计比例 / Why one dataset yields different ratios | [条件完整性 / Conditional completeness](research/02-data-adaptation/content/2026-12-03.md) | [数据质量 / Quality](research/01-native-knowledge/content/2026-12-03.md) |
-| 如何只查询选定文档 / Search selected documents | [操作知识 / Worked article](research/04-generative-engine-optimization/practice/2026-12-02.md) | [接口语义 / Scope semantics](research/03-knowhere-integration/content/2026-12-03.md) |
-| 如何建设有价值的技术网站 / Build a useful technical site | [GEO 知识 / GEO concepts](research/04-generative-engine-optimization/content/2026-12-01.md) | [门户案例 / Portal case](research/04-generative-engine-optimization/practice/2026-12-04.md) · [效果评价 / Evaluation](research/04-generative-engine-optimization/practice/2026-12-05.md) |
-| 怎样选择文档智能产品 / Choose document intelligence | [产品层次 / Product layers](research/05-audience-competitive-intelligence/content/2026-12-01.md) | [选型 / Selection](research/05-audience-competitive-intelligence/practice/2026-12-01.md) · [费用 / Budget](research/05-audience-competitive-intelligence/practice/2026-12-03.md) |
-| 怎样理解文档证据与任务恢复 / Understand evidence and recovery | [证据接口 / Evidence interfaces](research/05-audience-competitive-intelligence/content/2026-12-04.md) | [交接原型 / Handoff prototype](research/05-audience-competitive-intelligence/practice/2026-12-05.md) · [租约 / Leases](research/03-knowhere-integration/content/2026-12-02.md) |
+这些日期标识研究轮次，文章的实际编写时间以各页为准 / Dates identify research rounds; individual pages retain their writing dates
+
+| 日期 / Date | 01 阅读 | 02 阅读 | 03 阅读 | 04 阅读 | 04 实践 | 05 阅读 | 05 实践 |
+|---|---|---|---|---|---|---|---|
+| 12-01 | [阅读 / Read](research/01-native-knowledge/content/2026-12-01.md) | [阅读 / Read](research/02-data-adaptation/content/2026-12-01.md) | [阅读 / Read](research/03-knowhere-integration/content/2026-12-01.md) | [阅读 / Read](research/04-generative-engine-optimization/content/2026-12-01.md) | [实践 / Try](research/04-generative-engine-optimization/practice/2026-12-01.md) | [阅读 / Read](research/05-audience-competitive-intelligence/content/2026-12-01.md) | [实践 / Try](research/05-audience-competitive-intelligence/practice/2026-12-01.md) |
+| 12-02 | [阅读 / Read](research/01-native-knowledge/content/2026-12-02.md) | [阅读 / Read](research/02-data-adaptation/content/2026-12-02.md) | [阅读 / Read](research/03-knowhere-integration/content/2026-12-02.md) | [阅读 / Read](research/04-generative-engine-optimization/content/2026-12-02.md) | [实践 / Try](research/04-generative-engine-optimization/practice/2026-12-02.md) | [阅读 / Read](research/05-audience-competitive-intelligence/content/2026-12-02.md) | [实践 / Try](research/05-audience-competitive-intelligence/practice/2026-12-02.md) |
+| 12-03 | [阅读 / Read](research/01-native-knowledge/content/2026-12-03.md) | [阅读 / Read](research/02-data-adaptation/content/2026-12-03.md) | [阅读 / Read](research/03-knowhere-integration/content/2026-12-03.md) | [阅读 / Read](research/04-generative-engine-optimization/content/2026-12-03.md) | [实践 / Try](research/04-generative-engine-optimization/practice/2026-12-03.md) | [阅读 / Read](research/05-audience-competitive-intelligence/content/2026-12-03.md) | [实践 / Try](research/05-audience-competitive-intelligence/practice/2026-12-03.md) |
+| 12-04 | [阅读 / Read](research/01-native-knowledge/content/2026-12-04.md) | [阅读 / Read](research/02-data-adaptation/content/2026-12-04.md) | [阅读 / Read](research/03-knowhere-integration/content/2026-12-04.md) | [阅读 / Read](research/04-generative-engine-optimization/content/2026-12-04.md) | [实践 / Try](research/04-generative-engine-optimization/practice/2026-12-04.md) | [阅读 / Read](research/05-audience-competitive-intelligence/content/2026-12-04.md) | [实践 / Try](research/05-audience-competitive-intelligence/practice/2026-12-04.md) |
+| 12-05 | [阅读 / Read](research/01-native-knowledge/content/2026-12-05.md) | [阅读 / Read](research/02-data-adaptation/content/2026-12-05.md) | [阅读 / Read](research/03-knowhere-integration/content/2026-12-05.md) | [阅读 / Read](research/04-generative-engine-optimization/content/2026-12-05.md) | [实践 / Try](research/04-generative-engine-optimization/practice/2026-12-05.md) | [阅读 / Read](research/05-audience-competitive-intelligence/content/2026-12-05.md) | [实践 / Try](research/05-audience-competitive-intelligence/practice/2026-12-05.md) |
 
 ## 想继续深入 / Further reading
 

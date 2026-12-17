@@ -1,5 +1,14 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 12 月 12–17 日实践 / December 12–17 practice
+
+- 12-17 · [逐段对照来源，别只数链接 / Check sources per claim, not by totals alone](2026-12-17.md) · [读物 / Reading](../content/2026-12-17.md)
+- 12-16 · [Bilingual route acceptance card / 双语路由发布清单](2026-12-16.md) · [读物 / Reading](../content/2026-12-16.md)
+- 12-15 · [把 URL 交给正确的源站负责人 / Route each URL to the correct origin owner](2026-12-15.md) · [读物 / Reading](../content/2026-12-15.md)
+- 12-14 · [The sitemap and agent index have different populations / 站点地图与智能体索引各有对象](2026-12-14.md) · [读物 / Reading](../content/2026-12-14.md)
+- 12-13 · [Audit a machine-facing product card / 实操：复核机器可读产品卡](2026-12-13.md) · [读物 / Reading](../content/2026-12-13.md)
+- 12-12 · [Separate platform reach from fixed-panel answers / 分开平台触达与固定问题面板](2026-12-12.md) · [读物 / Reading](../content/2026-12-12.md)
+
 ## 12 月 11 日实践 / December 11 practice
 
 - [六问面板的缺失与趋势 / Missing answers and trends](2026-12-11.md) · [知识 / Reading](../content/2026-12-11.md)
@@ -14,7 +23,7 @@
 
 [2026-12-08 — Cross-platform GEO measurement worksheet](2026-12-08.md) · Separate eligibility, platform telemetry and fixed-query observations
 
-## 最新实践 / Latest practice
+## 基础实践 / Foundational practice
 
 - [六问评价计算器 / Coverage calculator](2026-12-07.md) · [知识 / Content](../content/2026-12-07.md)
 - [逐声明引用验收 / Claim review](2026-12-06.md) · [知识 / Content](../content/2026-12-06.md)

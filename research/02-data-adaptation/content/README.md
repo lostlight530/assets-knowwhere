@@ -1,8 +1,16 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 12–17 日阅读 / December 12–17 readings
+
+- 12-17 · [What to keep when a language code changes / 语言代码变更时保留什么](2026-12-17.md)
+- 12-16 · [Make search forgiving without merging records / 让搜索宽容，不让身份误合并](2026-12-16.md)
+- 12-15 · [The invisible version in a text matching key / 文本匹配键里看不见的版本](2026-12-15.md)
+- 12-14 · [A complete join can pair the wrong objects / 全量匹配也能配错主体](2026-12-14.md)
+- 12-13 · [What missing labels allow us to know / 缺失标签到底让我们知道多少](2026-12-13.md)
+
 ## 12 月 12 日知识扩展 / December 12 knowledge extension
 
-- [许可证目录更新时，什么才是可靠的连接键？ / What is a reliable join key when a license catalog changes?](2026-12-12.md) · [专业研究 / Research](../analysis/2026-12-12.md)
+- [Why an adapter should not guess the data version / 为什么适配程序不能猜数据版本？](2026-12-12.md) · [专业研究 / Research](../analysis/2026-12-12.md)
 
 ## 12 月 11 日知识扩展 / December 11 knowledge extension
 
@@ -18,7 +26,7 @@
 
 [2026-12-08 — SPDX version axes](2026-12-08.md) · License List data, stable specification, release candidates and adapter schemas
 
-## 最新知识 / Latest knowledge · December 6–7
+## 基础与进阶阅读 / Foundation and follow-up reading · December 6–7
 
 - [真实数据的版本对账与反向索引 / Reverse ownership](2026-12-07.md)
 - [数据质量、覆盖率与分母 / Quality denominators](2026-12-06.md)
