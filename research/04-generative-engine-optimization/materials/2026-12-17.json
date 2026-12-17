@@ -1,0 +1,44 @@
+{
+  "round": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "base_commit": "7a5c51e08feeee843b8efcbc286310f6583532a7",
+  "executed_utc": "2026-12-17T06:20:29.696312+00:00",
+  "inputs": [
+    {
+      "path": "docs/knowhere.json",
+      "sha256": "62efd75e61cf811d9b33f7e25330a9da014b481c89fafdf641655566e7d6adc1"
+    },
+    {
+      "path": "docs/knowhere.md",
+      "sha256": "8d548724f8e46dc42b3e8fdfd8f2643e452daf5a004abac3ca5e93b684fa3e64"
+    },
+    {
+      "path": "docs/zh/knowhere.md",
+      "sha256": "cf7e5b9c7decbd5beca8e7c24ac5dadd55263da6c2400918c67aa4eec33760b2"
+    }
+  ],
+  "positive_controls": {
+    "docs/knowhere.md": {
+      "matching_sections": 16,
+      "source_associations": 18,
+      "distinct_source_urls": 17
+    },
+    "docs/zh/knowhere.md": {
+      "matching_sections": 16,
+      "source_associations": 18,
+      "distinct_source_urls": 17
+    }
+  },
+  "negative_control": {
+    "kind": "in_memory_source_multiset_swap",
+    "section_ids": [
+      "document-memory",
+      "ingestion-completion"
+    ],
+    "global_multiset_unchanged": true,
+    "mismatched_sections": 2
+  },
+  "live_geo": "NOT_EXECUTED",
+  "adoption": "NOT_EXECUTED",
+  "observed_records_added": 0
+}

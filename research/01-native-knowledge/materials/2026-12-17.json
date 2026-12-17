@@ -1,0 +1,112 @@
+{
+  "logical_date": "2026-12-17",
+  "executed_at_utc": "2026-12-17T06:20:25.623585+00:00",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "source_ref": "7a5c51e08feeee843b8efcbc286310f6583532a7",
+  "source_url": "https://github.com/lostlight530/assets-knowwhere/blob/7a5c51e08feeee843b8efcbc286310f6583532a7/knowledge_assets/assets.py",
+  "source_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+  "scope": "actual local SQLite native API; synthetic data; no upstream or user benchmark",
+  "namespace": "probe",
+  "query": "sensor alarm",
+  "controls": [
+    [
+      "a-index",
+      "Manual",
+      "Battery replacement schedule"
+    ],
+    [
+      "b-body",
+      "Manual",
+      "The sensor raises an alarm"
+    ],
+    [
+      "c-repeat",
+      "Manual",
+      "sensor sensor sensor"
+    ]
+  ],
+  "treatment": {
+    "asset": "a-index",
+    "title": "Sensor alarm",
+    "source": "urn:fixture:a-index"
+  },
+  "columns": [
+    "asset_id",
+    "overlap_score",
+    "revision_sha256"
+  ],
+  "before": [
+    [
+      "b-body",
+      2,
+      "791723bf8fe3ad14d2727bcc62ead0f4b641d169f3ded666f707b635140c3496"
+    ],
+    [
+      "c-repeat",
+      1,
+      "f56baadf843aa138c3a0a523770b394f5f469dc735a7294e55e3f28b6b151fb5"
+    ]
+  ],
+  "after": [
+    [
+      "a-index",
+      2,
+      "256af15b8bd34ecaf51864c2af4c18c9a605b07cde1b573a086c490bc500fd58"
+    ],
+    [
+      "b-body",
+      2,
+      "791723bf8fe3ad14d2727bcc62ead0f4b641d169f3ded666f707b635140c3496"
+    ],
+    [
+      "c-repeat",
+      1,
+      "f56baadf843aa138c3a0a523770b394f5f469dc735a7294e55e3f28b6b151fb5"
+    ]
+  ],
+  "limit1_before": [
+    [
+      "b-body",
+      2,
+      "791723bf8fe3ad14d2727bcc62ead0f4b641d169f3ded666f707b635140c3496"
+    ]
+  ],
+  "limit1_after": [
+    [
+      "a-index",
+      2,
+      "256af15b8bd34ecaf51864c2af4c18c9a605b07cde1b573a086c490bc500fd58"
+    ]
+  ],
+  "limit1_after_excluding_title_only_asset": [
+    [
+      "b-body",
+      2,
+      "791723bf8fe3ad14d2727bcc62ead0f4b641d169f3ded666f707b635140c3496"
+    ]
+  ],
+  "old_citation": {
+    "namespace": "probe",
+    "asset_id": "a-index",
+    "revision": "48a0ab730f7bea25b6eed84caf58d75e0f9241de32f462673ca04599a63b5507",
+    "source": "urn:fixture:a-index",
+    "content_sha256": "6b17d71508e08614043bcdd1904f205ac329dd400940272ce0735bd850a8a571"
+  },
+  "new_citation": {
+    "namespace": "probe",
+    "asset_id": "a-index",
+    "revision": "256af15b8bd34ecaf51864c2af4c18c9a605b07cde1b573a086c490bc500fd58",
+    "source": "urn:fixture:a-index",
+    "content_sha256": "6b17d71508e08614043bcdd1904f205ac329dd400940272ce0735bd850a8a571"
+  },
+  "audit": {
+    "status": "PASS",
+    "namespace": "probe",
+    "revisions": 4,
+    "heads": 3,
+    "active": 3,
+    "issues": [],
+    "scope": "local snapshot integrity only"
+  }
+}

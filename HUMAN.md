@@ -2,8 +2,13 @@
 
 ## December 17 / 12 月 17 日
 
-- 03 [The same retrieval plan can produce a different answer / 相同检索计划也可能交付不同答案](research/03-knowhere-integration/content/2026-12-17.md)
-- 05 [A version label is not a delivery receipt / 版本号不是交付回执](research/05-audience-competitive-intelligence/content/2026-12-17.md) · [Acceptance exercise / 验收练习](research/05-audience-competitive-intelligence/practice/2026-12-17.md)
+| Area / 区域 | What to read or try / 阅读与实践 |
+|---|---|
+| 01 | [A title match is not a quotation / 标题命中不等于正文出处](research/01-native-knowledge/content/2026-12-17.md) |
+| 02 | [What to keep when a language code changes / 语言代码变更时保留什么](research/02-data-adaptation/content/2026-12-17.md) |
+| 03 | [The same retrieval plan can produce a different answer / 相同检索计划也可能交付不同答案](research/03-knowhere-integration/content/2026-12-17.md) |
+| 04 | [Check the source under the right claim / 核对每条声明自己的来源](research/04-generative-engine-optimization/content/2026-12-17.md) · [Practice / 实践](research/04-generative-engine-optimization/practice/2026-12-17.md) |
+| 05 | [A version label is not a delivery receipt / 版本号不是交付回执](research/05-audience-competitive-intelligence/content/2026-12-17.md) · [Practice / 实践](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
 
 ## December 16 / 12 月 16 日
 
