@@ -1,0 +1,77 @@
+{
+  "logical_date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "computed_at_utc": "2026-12-17T06:20:06.024108+00:00",
+  "source": {
+    "url": "https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry",
+    "file_date": "2026-11-30",
+    "bytes": 733146,
+    "sha256": "8e63b8727190f7cf5749eab38213958292d08d81da84efadf252ad2186aad113"
+  },
+  "counts_by_type": {
+    "language": {
+      "active": 8046,
+      "deprecated_with_preferred": 112,
+      "deprecated_without_preferred": 120
+    },
+    "extlang": {
+      "active": 253,
+      "deprecated_with_preferred": 6
+    },
+    "script": {
+      "active": 225
+    },
+    "region": {
+      "active": 294,
+      "deprecated_without_preferred": 5,
+      "deprecated_with_preferred": 6
+    },
+    "variant": {
+      "active": 136,
+      "deprecated_without_preferred": 4,
+      "deprecated_with_preferred": 1
+    },
+    "grandfathered": {
+      "deprecated_with_preferred": 21,
+      "deprecated_without_preferred": 3,
+      "active": 2
+    },
+    "redundant": {
+      "active": 42,
+      "deprecated_with_preferred": 25
+    }
+  },
+  "counts_total": {
+    "active": 8998,
+    "deprecated_with_preferred": 171,
+    "deprecated_without_preferred": 132
+  },
+  "examples": {
+    "iw": {
+      "type": "language",
+      "deprecated": "1989-01-01",
+      "preferred": "he",
+      "comments": null
+    },
+    "sh": {
+      "type": "language",
+      "deprecated": null,
+      "preferred": null,
+      "comments": "sr, hr, bs are preferred for most modern uses"
+    },
+    "cel-gaulish": {
+      "type": "grandfathered",
+      "deprecated": "2015-03-29",
+      "preferred": null,
+      "comments": "see xcg, xga, xtg"
+    },
+    "en-GB-oed": {
+      "type": "grandfathered",
+      "deprecated": "2015-04-17",
+      "preferred": "en-GB-oxendict",
+      "comments": null
+    }
+  },
+  "verification": "Independent AWK field-presence counts match Python parser for all seven record types. Three examples asserted.",
+  "limits": "Counts registry records, including range records once. This is not a general BCP 47 canonicalizer or an installed data migration."
+}

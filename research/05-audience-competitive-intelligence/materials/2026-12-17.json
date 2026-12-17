@@ -29,5 +29,77 @@
   "git_diff_paths": 14,
   "site_changed_paths": 0,
   "candidate_builds_on_after": 2,
-  "execution_scope": "local deterministic build; no package published; no product or adoption measurement"
+  "execution_scope": "local deterministic build; no package published; no product or adoption measurement",
+  "offline_reader_followup": {
+    "at_utc": "2026-12-17T06:20:16.239801+00:00",
+    "repo_commit": "7a5c51e08feeee843b8efcbc286310f6583532a7",
+    "rows": {
+      "HUMAN.md": [
+        true,
+        false,
+        false
+      ],
+      "research/README.md": [
+        true,
+        true,
+        false
+      ],
+      "knowledge_assets/assets.py": [
+        true,
+        true,
+        true
+      ],
+      "research/01-native-knowledge/content/2026-12-16.md": [
+        true,
+        false,
+        false
+      ],
+      "research/02-data-adaptation/content/2026-12-16.md": [
+        true,
+        false,
+        false
+      ],
+      "research/03-knowhere-integration/content/2026-12-16.md": [
+        true,
+        false,
+        false
+      ],
+      "research/04-generative-engine-optimization/content/2026-12-16.md": [
+        true,
+        false,
+        false
+      ],
+      "research/04-generative-engine-optimization/practice/2026-12-16.md": [
+        true,
+        false,
+        false
+      ],
+      "research/05-audience-competitive-intelligence/content/2026-12-16.md": [
+        true,
+        false,
+        false
+      ],
+      "research/05-audience-competitive-intelligence/practice/2026-12-16.md": [
+        true,
+        false,
+        false
+      ]
+    },
+    "members": [
+      211,
+      14
+    ],
+    "sha256": [
+      "30210d5a95e60e4714b2ec19dc23c2f789113230850ae3f5dd7ca0106c8dcfc1",
+      "dad78b3941d09283ce037f43b06e756688d88a83927c8914720e319669cb68d9"
+    ],
+    "method": "Extract unique December 16 HUMAN.md Markdown target paths; test direct case-sensitive name membership in local Git tree, exact source ZIP and wheel; research index and runtime module are presence controls",
+    "correction_history": [
+      {
+        "status": "INVALID_FIRST_PASS",
+        "cause": "A generic prefix removal incorrectly stripped the first real ZIP path component; it falsely reported that the research index and runtime module were absent from the source ZIP",
+        "correction": "Read exact ZipFile.namelist strings with no prefix transformation, and assert both presence controls. Only the corrected pass supports the case"
+      }
+    ]
+  }
 }
