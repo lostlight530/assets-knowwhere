@@ -1,5 +1,17 @@
 # Evidence and verification / 证据与验证
 
+## December 18 fixed evidence / 12 月 18 日固定依据
+
+| Area / 区域 | Actual method / 实际方法 | Evidence / 回执 |
+| --- | --- | --- |
+| 01 | Executed Python 3.12.16 / SQLite in a disposable workspace; synthetic sources | [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-18.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-18.md) |
+| 02 | Executed Python 3.12.16 local bridge; two synthetic rows, no Model Atlas synchronization | [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-18.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-18.md) |
+| 03 | Pinned upstream source and test inspection, not test execution or service acceptance | [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-18-evidence.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-18.md) |
+| 04 | Executed offline static artifact audit; no query or crawler observation | [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-18.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-18.md) |
+| 05 | Executed real offline builder and full maintenance gate at the pinned repository revision; no package published | [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-18.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-18.md) |
+
+Local controls: SQLite revision, adapter export, static discovery, and package rebuild. The upstream repeated-heading fixture is an inspected assertion, not a fifth runtime replay. The package ZIP navigation check failed from the extracted 211-member package and passed in the complete checkout; the release files rebuilt identically
+
 ## December 15 / 12 月 15 日
 
 | Area | Topic / 主题 | Records / 记录 |

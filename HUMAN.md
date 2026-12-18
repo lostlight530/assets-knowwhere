@@ -21,6 +21,16 @@ Choose a question to read or try below. To verify a conclusion, inspect inputs, 
 | 该不该投入历史复验 / Is historical replay worth the investment? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
 | 怎么交材料给离线读者 / What should I hand to an offline reader? | [三种产物怎么选 / Choose the right artifact](research/05-audience-competitive-intelligence/content/2026-12-17.md) | [按路径验收离线交付 / Verify the offline handoff](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
 
+## 12 月 18 日：同名、同字节，不等于同一验收对象 / December 18: identical labels or bytes can still point to different evidence
+
+| 区域 / Area | 读物与练习 / Read and try |
+| --- | --- |
+| 01 | [正文摘要相同，引用身份可以不同 / The digest identifies text, not its source](research/01-native-knowledge/content/2026-12-18.md) |
+| 02 | [文档相同，适配发布包仍可不同 / Document equality is not bundle equality](research/02-data-adaptation/content/2026-12-18.md) |
+| 03 | [同名标题不是稳定检索地址 / A repeated heading is not a retrieval address](research/03-knowhere-integration/content/2026-12-18.md) |
+| 04 | [页面路由与机器资源不是同一种资产 / A page route and a machine resource are different inventory items](research/04-generative-engine-optimization/content/2026-12-18.md) · [工作表 / Worksheet](research/04-generative-engine-optimization/practice/2026-12-18.md) |
+| 05 | [可重建的包不等于完整科研交接 / A reproducible package is not a complete research handoff](research/05-audience-competitive-intelligence/content/2026-12-18.md) · [工作表 / Worksheet](research/05-audience-competitive-intelligence/practice/2026-12-18.md) |
+
 ## December 17 / 12 月 17 日
 
 | Area / 区域 | What to read or try / 阅读与实践 |

@@ -1,0 +1,17 @@
+{
+  "logical_date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "87c81e4bb9aa30f770b64793e1332409b50b03ce",
+  "source_url": "https://github.com/lostlight530/assets-knowwhere/blob/87c81e4bb9aa30f770b64793e1332409b50b03ce/knowledge_assets/bridge.py",
+  "scope": "Executed Python 3.12.16 local bridge; two synthetic rows, no Model Atlas synchronization",
+  "method": "Use the same two synthetic IDs `MLDL-001` and `MLDL-002`, metadata values, source-audit CSV, and version label `v1`. Reorder only the source model catalog lines; export each into a separate directory, compare both Markdown outputs, and try publishing each bundle under the same label to a temporary local store",
+  "observations": {
+    "Source comparison": "Raw CSV ordering changed; source digest changed",
+    "Generated files": "2/2 Markdown outputs byte-identical",
+    "Release identity": "A and B IDs differ",
+    "Second local publish under v1": "Rejected; current pointer remains A"
+  },
+  "a_release": "a6c0575636a5a3bf70ad2f24403c1144e56424924416955588a4e4ee661a7205",
+  "b_release": "0fe099be184ca7ab569a0276a7f968ea26add2a9777529566cecc30d7c2ec181",
+  "source_blob": "5eb96e321f54548680f23324e863491060e4277b"
+}
