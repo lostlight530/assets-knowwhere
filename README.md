@@ -75,6 +75,10 @@ Model Atlas interoperability takes two explicit CSV inputs; it does not import o
 
 `python scripts/maintain.py` checks tests, generated content and the source manifest. `python scripts/build_release.py --output NEW_DIRECTORY` builds the deterministic offline Wheel, an allowlisted research source ZIP, and their SHA-256 checksums outside the checkout. The research ZIP is not the standard Python sdist / 离线 Wheel 用于安装，研究源码 ZIP 按白名单保留材料，标准 sdist 用于重建 Python 包
 
+Run the full maintenance gate from a full Git checkout, not the research ZIP. The ZIP can rebuild the allowlisted release artifacts, but its omitted GitHub-only research pages and `HUMAN.md` are still targets of the checkout-wide navigation check. A byte-identical rebuild does not certify offline availability of every GitHub link
+
+全仓维护应在完整 Git 检出中执行，不在研究 ZIP 中判定通过；研究 ZIP 能重建白名单内的产物，但不包含全仓链接检查会访问的部分 GitHub 专属档案与 `HUMAN.md`；重建字节一致不表示 GitHub 链接都可离线访问
+
 `python scripts/build_site.py --output NEW_DIRECTORY` generates the bilingual portal independently. Optional browser checks: `python scripts/check_ui.py --output NEW_DIRECTORY --chromium /path/to/chromium`
 
 [Package verification / Python 包验证](research/verification.md#python-package-verification) covers the offline and standard installation paths. Building these artifacts does not publish them to a registry / 本地构建不等于公开发布
