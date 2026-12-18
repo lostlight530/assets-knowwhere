@@ -1,0 +1,19 @@
+{
+  "logical_date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "0c75f528b0b8e52e39378019f504687aa175e7a0",
+  "source_url": "https://github.com/Ontos-AI/knowhere/blob/0c75f528b0b8e52e39378019f504687aa175e7a0/packages/shared-python/shared/services/retrieval/agent_tools/section_path_lookup.py#L103-L139",
+  "scope": "Pinned upstream source and test inspection, not test execution or service acceptance",
+  "method": "Directly resolve v1.2.93 and v1.2.97 to commits. Inspect section path lookup and its test, locating the unchanged exact-path priority and the added title-based ambiguity signal. Read the declared fixture expectation separately from runtime",
+  "observations": {
+    "Release target": "v1.2.97 → 0c75f528b0b8e52e39378019f504687aa175e7a0",
+    "Fixed comparison": "20 commits across the compare window, not attributed to the final PR",
+    "Lookup module": "Blob 42d09bab06fa6dfbfffe71bd4eee19e0ec0863b7 becomes 7f02ed86a64759bdc725fe8f84870a4d4f12e66b",
+    "Pinned repeated-title test expectation": "Zero returned refs and four disambiguation addresses; test inspected, not run"
+  },
+  "compare": "https://github.com/Ontos-AI/knowhere/compare/v1.2.93...v1.2.97",
+  "test_source": "https://github.com/Ontos-AI/knowhere/blob/0c75f528b0b8e52e39378019f504687aa175e7a0/packages/shared-python/shared/tests/test_agent_tools_discovery_read_contract.py#L265-L285",
+  "upstream_release": "2026-12-18T02:21:20Z",
+  "state": "UPSTREAM_TEST_NOT_EXECUTED",
+  "source_blob": "7f02ed86a64759bdc725fe8f84870a4d4f12e66b"
+}

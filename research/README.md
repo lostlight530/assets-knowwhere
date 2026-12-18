@@ -14,9 +14,23 @@ For a worked reading or practice, start with HUMAN. For a research or Bot review
 | 04 | [Evidence by date / 日期索引](04-generative-engine-optimization/README.md#dated-evidence-index) | [Contract / 合同](04-generative-engine-optimization/contract.md) |
 | 05 | [Evidence by date / 日期索引](05-audience-competitive-intelligence/README.md#dated-evidence-index) | [Contract / 合同](05-audience-competitive-intelligence/contract.md) |
 
-当前归档：12 月 1–17 日 **357/357**，科研与证据 238 份（153 份 Markdown、85 份 JSON），人类读物与实操 119 份；两条入口定位的是同一棵档案树，不重复计算
+当前归档：12 月 1–18 日 **378/378**，科研与证据 252 份（162 份 Markdown、90 份 JSON），人类读物与实操 126 份；两条入口定位的是同一棵档案树，不重复计算
 
-Current archive: **357/357** positions for December 1–17; 238 research owners (153 Markdown and 85 JSON) and 119 human readings or exercises. This is a single archive reached through two audience-specific routes
+Current archive: **378/378** positions for December 1–18; 252 research owners (162 Markdown and 90 JSON) and 126 human readings or exercises. This is a single archive reached through two audience-specific routes
+
+## December 18 five-area research / 12 月 18 日五区科研
+
+| Area / 区域 | Research owners / 科研主记录 | Human reading and practice / 人类阅读与应用 |
+| --- | --- | --- |
+| 01 | [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-18.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-18.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-18.md) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-18.md) |
+| 02 | [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-18.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-18.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-18.md) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-18.md) |
+| 03 | [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-18.md) · [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-18-evidence.json) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-18.md) |
+| 04 | [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-18.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-18.json) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-18.md) · [Practice / 实践](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-18.md) |
+| 05 | [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-18.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-18.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-18.md) · [strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-18.md) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-18.md) · [Practice / 实践](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-18.md) |
+
+21 dated positions for this day: 14 research owners and 7 human readings or exercises. Source lookup is distinct from local replay; no GEO observation or service acceptance was added. Existing ten-day owners remain separate
+
+当日 21 个位置，科研 14 份、人类读物或实践 7 份；上游只读核对与本地复验分开，不晋级 GEO 观测或服务验收
 
 ## December 17 five-area research / 12 月 17 日五区科研
 

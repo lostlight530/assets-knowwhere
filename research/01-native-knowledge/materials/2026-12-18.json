@@ -1,0 +1,18 @@
+{
+  "logical_date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "87c81e4bb9aa30f770b64793e1332409b50b03ce",
+  "source_url": "https://github.com/lostlight530/assets-knowwhere/blob/87c81e4bb9aa30f770b64793e1332409b50b03ce/knowledge_assets/assets.py",
+  "scope": "Executed Python 3.12.16 / SQLite in a disposable workspace; synthetic sources",
+  "method": "Keep namespace, asset ID, title `Card`, and body `same text` fixed; change the source only from `urn:source:a` to `urn:source:b`. Prepare before changing the active head. Activate against the current expected generation, then read the old revision and search the active view separately",
+  "observations": {
+    "Before activation": "No head, generation 0, search returned []",
+    "Source A, activated": "Generation 1; explicit old revision retained source A",
+    "Source B, activated": "Generation 2; active search gave source B",
+    "Archive with stale generation 1": "Rejected; search still used source B"
+  },
+  "text_sha256": "2e68a7bba11b90d1bae1daea2dd4951779cf45d5897c62539d01f44054bcb1e0",
+  "source_a_revision": "056d8aea0b9bf1d5bc5f81cb4f10baa67e2353fd082f44457636982238183033",
+  "source_b_revision": "4bfd1b28b9a57011f8e6d2348b1394ccfcb2820a964babe1390cda6426ca2f9b",
+  "source_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542"
+}

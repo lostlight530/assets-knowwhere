@@ -1,0 +1,18 @@
+{
+  "logical_date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "87c81e4bb9aa30f770b64793e1332409b50b03ce",
+  "source_url": "https://github.com/lostlight530/assets-knowwhere/blob/87c81e4bb9aa30f770b64793e1332409b50b03ce/scripts/build_release.py",
+  "scope": "Executed real offline builder and full maintenance gate at the pinned repository revision; no package published",
+  "method": "Build outside the pinned checkout, extract the 211-member source ZIP, run the same maintain.py in the extracted root, rebuild in a second empty destination, and compare all three output files byte for byte. Inspect the unpacked wheel separately as a contrasting scope",
+  "observations": {
+    "Git checkout maintain.py": "PASS; authoritative full source tree",
+    "Extracted research ZIP maintain.py": "Exit 1, 70/71 tests pass; checkout-wide navigation failed; site/discovery/manifest each PASS",
+    "Source ZIP rebuild": "ZIP, Wheel and checksum manifest all byte-identical",
+    "Wheel inspection": "14 members; no checkout verifier, tests or HUMAN.md"
+  },
+  "at": "2026-12-18T03:17:06.937675Z",
+  "source_zip_sha256": "2fd4a72f94dca6e3a34f1ebedd04c20be6b4fe34fbd1bb6d648eb39285dee15d",
+  "wheel_sha256": "dad78b3941d09283ce037f43b06e756688d88a83927c8914720e319669cb68d9",
+  "manifest_sha256": "6679463d5f23f89c79827d56287988c9cdc57eff32f9bc19974b293819be2380"
+}

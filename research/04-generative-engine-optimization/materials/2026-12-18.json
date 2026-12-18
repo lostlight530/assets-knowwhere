@@ -1,0 +1,16 @@
+{
+  "logical_date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "87c81e4bb9aa30f770b64793e1332409b50b03ce",
+  "source_url": "https://github.com/lostlight530/assets-knowwhere/tree/87c81e4bb9aa30f770b64793e1332409b50b03ce/docs",
+  "scope": "Executed offline static artifact audit; no query or crawler observation",
+  "method": "Pin `docs/` and run the native discovery audit. Replace the Chinese Knowhere page with the machine catalog URL in a temporary sitemap, preserving the URL count. In a fresh copy restore the sitemap and instead point the machine-catalog link in llms.txt at the Chinese HTML page",
+  "observations": {
+    "Unchanged": "14 unique sitemap page URLs; catalog present in llms.txt but not in sitemap; PASS",
+    "Sitemap swap": "Still 14 URL elements; exact configured route parity FAILED",
+    "llms.txt swap": "Unchanged sitemap; llms.txt artifact identity FAILED"
+  },
+  "at": "2026-12-18T03:16:38.016367Z",
+  "sitemap_sha256": "8bc98ec4ca10428f0734c5e05133d3e7e19c1b7484d912bde2dea3aac7298dd7",
+  "geo": "NOT_EXECUTED"
+}
