@@ -1,0 +1,25 @@
+{
+  "logical_date": "2026-12-19",
+  "observed_at_utc": "2026-12-19T11:18:30.818Z",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "78fabbeba22f1c574d3901de52ce60910a05678c",
+  "source_url": "https://github.com/lostlight530/assets-knowwhere/blob/78fabbeba22f1c574d3901de52ce60910a05678c/knowledge_assets/assets.py",
+  "scope": "Python 3.12.16 / SQLite 3.55.0, isolated memory harness; exact production method bodies, _tx overridden",
+  "method": "Prepare A and B in one namespace; activate A, repeat A at the current generation, activate B, return to A, retry A using the old generation, then read B by revision",
+  "observations": {
+    "transitions": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "stale": "rejected despite same revision",
+    "historical_B": "beta",
+    "store": "in-memory connection harness replaces only _tx"
+  },
+  "source_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+  "limits": [
+    "On-disk open modes not exercised",
+    "No external read or concurrent process"
+  ]
+}

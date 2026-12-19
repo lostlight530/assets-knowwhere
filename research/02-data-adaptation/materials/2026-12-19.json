@@ -1,0 +1,25 @@
+{
+  "logical_date": "2026-12-19",
+  "observed_at_utc": "2026-12-19T11:18:30.818Z",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "78fabbeba22f1c574d3901de52ce60910a05678c",
+  "source_url": "https://github.com/lostlight530/assets-knowwhere/blob/78fabbeba22f1c574d3901de52ce60910a05678c/knowledge_assets/bridge.py",
+  "scope": "Executed exact sdk_plan body with supplied manifest fixture; _load_release stubbed",
+  "method": "Compare selections [a,b] and [b,a], reject duplicate/unknown/empty selection and vary only namespace prefix",
+  "observations": {
+    "reorder": "identical plan",
+    "invalid_selections_rejected": 3,
+    "namespace_prefix_change": "qualified namespace changes",
+    "mode": "PLAN_ONLY_NOT_EXECUTED",
+    "scope": "verified-manifest fixture replaces _load_release; no SDK call or disk validation"
+  },
+  "source_blob": "5eb96e321f54548680f23324e863491060e4277b",
+  "manifest_fixture": {
+    "release_id": "1111111111111111111111111111111111111111111111111111111111111111",
+    "version": "v-fixture",
+    "entry_ids": [
+      "a",
+      "b"
+    ]
+  }
+}

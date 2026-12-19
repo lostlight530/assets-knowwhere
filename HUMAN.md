@@ -21,6 +21,16 @@ Choose a question to read or try below. To verify a conclusion, inspect inputs, 
 | 该不该投入历史复验 / Is historical replay worth the investment? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
 | 怎么交材料给离线读者 / What should I hand to an offline reader? | [三种产物怎么选 / Choose the right artifact](research/05-audience-competitive-intelligence/content/2026-12-17.md) | [按路径验收离线交付 / Verify the offline handoff](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
 
+## 12 月 19 日：读懂控制与验收 / December 19: control and acceptance
+
+| 区域 / Area | 阅读与实践 / Reading and practice |
+| --- | --- |
+| 01 | [撤销与历史 / Undo and history](research/01-native-knowledge/content/2026-12-19.md) |
+| 02 | [导出复核 / Review an export](research/02-data-adaptation/content/2026-12-19.md) |
+| 03 | [升级核对 / Review an upgrade](research/03-knowhere-integration/content/2026-12-19.md) |
+| 04 | [双语导航 / Bilingual navigation](research/04-generative-engine-optimization/content/2026-12-19.md) · [Practice / 实践](research/04-generative-engine-optimization/practice/2026-12-19.md) |
+| 05 | [档案与检索 / Archive and search](research/05-audience-competitive-intelligence/content/2026-12-19.md) · [Practice / 实践](research/05-audience-competitive-intelligence/practice/2026-12-19.md) |
+
 ## 12 月 18 日：同名、同字节，不等于同一验收对象 / December 18: identical labels or bytes can still point to different evidence
 
 | 区域 / Area | 读物与练习 / Read and try |
