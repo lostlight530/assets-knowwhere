@@ -1,5 +1,15 @@
 # Evidence and verification / 证据与验证
 
+## December 19 fixed evidence / 12 月 19 日固定依据
+
+| Area / 区域 | Actual method / 实际方法 | Evidence / 回执 |
+| --- | --- | --- |
+| 01 | Executed in-memory SQLite generation replay; transaction transport replaced | [Owner](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-19.json) |
+| 02 | Executed pinned SDK-plan function with supplied manifest; no upload | [Owner](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-19.json) |
+| 03 | Read four upstream PR merge receipts; no live verification | [Owner](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-19-evidence.json) |
+| 04 | Offline HTML and sitemap audit; 14 routes, no GEO queries | [Owner](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-19.json) |
+| 05 | Source-based decision worksheet; no user/provider execution | [Owner](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-19.json) |
+
 ## December 18 fixed evidence / 12 月 18 日固定依据
 
 | Area / 区域 | Actual method / 实际方法 | Evidence / 回执 |

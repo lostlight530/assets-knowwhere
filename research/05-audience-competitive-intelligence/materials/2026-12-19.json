@@ -1,0 +1,28 @@
+{
+  "logical_date": "2026-12-19",
+  "observed_at_utc": "2026-12-19T11:18:30.818Z",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "78fabbeba22f1c574d3901de52ce60910a05678c",
+  "source_url": "https://github.com/lostlight530/assets-knowwhere/blob/78fabbeba22f1c574d3901de52ce60910a05678c/research/architecture.md",
+  "scope": "Source-based product-evaluation worksheet; no external service run or user study",
+  "method": "Compare native asset ownership, optional scoped hosted retrieval and upstream self-hosted search as distinct operating choices",
+  "observations": [
+    {
+      "route": "native",
+      "evidence": "immutable revision and generation guarded local head"
+    },
+    {
+      "route": "optional hosted projection",
+      "evidence": "read-only SDK query requires explicit scope; acceptance unobserved"
+    },
+    {
+      "route": "upstream self-host",
+      "evidence": "upstream repository describes PostgreSQL profile; acceptance unobserved"
+    }
+  ],
+  "native_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+  "sdk_blob": "00fe3cb0daef651396ee82465d57911aec703342",
+  "upstream_decision": "https://github.com/Ontos-AI/knowhere/pull/666",
+  "adoption": "NOT_MEASURED",
+  "service": "NOT_EXECUTED"
+}

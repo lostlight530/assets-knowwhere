@@ -1,0 +1,41 @@
+{
+  "logical_date": "2026-12-19",
+  "observed_at_utc": "2026-12-19T11:18:30.818Z",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "78fabbeba22f1c574d3901de52ce60910a05678c",
+  "source_url": "https://github.com/Ontos-AI/knowhere/pull/666",
+  "scope": "Read upstream PR receipts and declared verification plus fixed implementation boundaries; no upstream test replay",
+  "method": "Compare decisions separately for default backend, persisted backend, local container prerequisites and verified visibility",
+  "observations": [
+    {
+      "number": 583,
+      "merged_at_utc": "2026-12-18T17:33:00Z",
+      "head": "14efae987a7c2b55dafe6115b74d16771e892447",
+      "merge_commit": "b292c270b20c3110a3c22a176f8741bc068181f9",
+      "source": "https://github.com/Ontos-AI/knowhere/pull/583"
+    },
+    {
+      "number": 653,
+      "merged_at_utc": "2026-12-18T17:32:46Z",
+      "head": "22736895892bed05eefe8ad5196cf2556428b036",
+      "merge_commit": "f1e1f999c58ea9c3787bab2535f20ab19f2f8ccb",
+      "source": "https://github.com/Ontos-AI/knowhere/pull/653"
+    },
+    {
+      "number": 666,
+      "merged_at_utc": "2026-12-18T19:09:13Z",
+      "head": "dd979f59ea3c94709eaff9b670e56777f8acd4c0",
+      "merge_commit": "78f675ae12a09cd8c819a0c48158d801b659c023",
+      "source": "https://github.com/Ontos-AI/knowhere/pull/666"
+    },
+    {
+      "number": 667,
+      "merged_at_utc": "2026-12-18T19:10:34Z",
+      "head": "237e4bd9320372fe77be3348dcf7fdca53dd726e",
+      "merge_commit": "1213cd892b762234e8664f4f8f43b6940bf3a37d",
+      "source": "https://github.com/Ontos-AI/knowhere/pull/667"
+    }
+  ],
+  "upstream_default_commit": "78f675ae12a09cd8c819a0c48158d801b659c023",
+  "live_readback": "NOT_EXECUTED"
+}

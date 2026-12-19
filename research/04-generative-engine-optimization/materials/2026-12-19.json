@@ -1,0 +1,122 @@
+{
+  "logical_date": "2026-12-19",
+  "observed_at_utc": "2026-12-19T11:18:30.818Z",
+  "timezone": "Asia/Shanghai",
+  "source_ref": "78fabbeba22f1c574d3901de52ce60910a05678c",
+  "source_url": "https://github.com/lostlight530/assets-knowwhere/blob/78fabbeba22f1c574d3901de52ce60910a05678c/docs/sitemap.xml",
+  "scope": "Executed fixed-commit offline HTML metadata and sitemap audit; no live GEO observation",
+  "method": "Check html language, self-canonical, two exact alternates and sitemap membership for each English/Chinese page; resolve each Knowhere HTML page's application/json alternate relative to its own URL; repeat with the Chinese page's relative target missing its parent segment",
+  "observations": [
+    {
+      "path": "docs/architecture.html",
+      "blob": "d16151c3b7b76161f8c38f5a1939a1def6df03c6",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/architecture.html",
+      "ok": true
+    },
+    {
+      "path": "docs/evidence.html",
+      "blob": "2b6c8c68649fd2aec4c89a2cba81930aa44955f4",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/evidence.html",
+      "ok": true
+    },
+    {
+      "path": "docs/geo.html",
+      "blob": "3f20d443457a43ee7aac03705f8b6d1e6c6552b6",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/geo.html",
+      "ok": true
+    },
+    {
+      "path": "docs/guides.html",
+      "blob": "e246ca8aa46ad97682d5c219489d7eec5123737a",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/guides.html",
+      "ok": true
+    },
+    {
+      "path": "docs/index.html",
+      "blob": "b7fefc8c3d1462eb82379c5cfc4adc9dd385898b",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/index.html",
+      "ok": true
+    },
+    {
+      "path": "docs/intelligence.html",
+      "blob": "3254dcd6833113482a3e165c56a2e4bdcf2ce4b7",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/intelligence.html",
+      "ok": true
+    },
+    {
+      "path": "docs/knowhere.html",
+      "blob": "55de8dc4f61c5767a38cdcc2f494c1d876c10928",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/knowhere.html",
+      "ok": true
+    },
+    {
+      "path": "docs/zh/architecture.html",
+      "blob": "bc2a89d2a3ccfd7333e592afd8ff73eed88149e0",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/zh/architecture.html",
+      "ok": true
+    },
+    {
+      "path": "docs/zh/evidence.html",
+      "blob": "1f6e85d7336a072a8379e0314a5edf601940bedd",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/zh/evidence.html",
+      "ok": true
+    },
+    {
+      "path": "docs/zh/geo.html",
+      "blob": "0a2b2b5d1cce72214bfbddd6b99a577dce84dd92",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/zh/geo.html",
+      "ok": true
+    },
+    {
+      "path": "docs/zh/guides.html",
+      "blob": "63d7383a926fa67ee24fbab02f137fd02482738c",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/zh/guides.html",
+      "ok": true
+    },
+    {
+      "path": "docs/zh/index.html",
+      "blob": "0034f06ae543bab4373ed3b50cc3345f9aca30c0",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/zh/index.html",
+      "ok": true
+    },
+    {
+      "path": "docs/zh/intelligence.html",
+      "blob": "04688366993c72cf7e5becaa6bd99882a443392d",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/zh/intelligence.html",
+      "ok": true
+    },
+    {
+      "path": "docs/zh/knowhere.html",
+      "blob": "da0d8b456a16e8c826c62ab0beab0e0294ae093e",
+      "canonical": "https://lostlight530.github.io/assets-knowwhere/zh/knowhere.html",
+      "ok": true
+    }
+  ],
+  "sitemap_blob": "b696b0f8d2d1cbb1de4414df8beb179a7a8a88e5",
+  "route_pairs": 7,
+  "distinct_sitemap_urls": 14,
+  "geo": "NOT_EXECUTED",
+  "catalog_edges": {
+    "e": [
+      {
+        "path": "docs/knowhere.html",
+        "raw": "knowhere.json",
+        "resolved": "https://lostlight530.github.io/assets-knowwhere/knowhere.json",
+        "ok": true
+      },
+      {
+        "path": "docs/zh/knowhere.html",
+        "raw": "../knowhere.json",
+        "resolved": "https://lostlight530.github.io/assets-knowwhere/knowhere.json",
+        "ok": true
+      }
+    ],
+    "nc": {
+      "path": "docs/zh/knowhere.html",
+      "raw": "knowhere.json",
+      "resolved": "https://lostlight530.github.io/assets-knowwhere/zh/knowhere.json",
+      "ok": false
+    }
+  },
+  "catalog_edge_checked_at_utc": "2026-12-19T11:20:05.529Z"
+}
