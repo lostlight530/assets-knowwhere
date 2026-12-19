@@ -5,7 +5,7 @@
   "source_ref": "78fabbeba22f1c574d3901de52ce60910a05678c",
   "source_url": "https://github.com/lostlight530/assets-knowwhere/blob/78fabbeba22f1c574d3901de52ce60910a05678c/docs/sitemap.xml",
   "scope": "Executed fixed-commit offline HTML metadata and sitemap audit; no live GEO observation",
-  "method": "Check html language, self-canonical, two exact alternates and sitemap membership for each English/Chinese page",
+  "method": "Check html language, self-canonical, two exact alternates and sitemap membership for each English/Chinese page; resolve each Knowhere HTML page's application/json alternate relative to its own URL; repeat with the Chinese page's relative target missing its parent segment",
   "observations": [
     {
       "path": "docs/architecture.html",
@@ -95,5 +95,28 @@
   "sitemap_blob": "b696b0f8d2d1cbb1de4414df8beb179a7a8a88e5",
   "route_pairs": 7,
   "distinct_sitemap_urls": 14,
-  "geo": "NOT_EXECUTED"
+  "geo": "NOT_EXECUTED",
+  "catalog_edges": {
+    "e": [
+      {
+        "path": "docs/knowhere.html",
+        "raw": "knowhere.json",
+        "resolved": "https://lostlight530.github.io/assets-knowwhere/knowhere.json",
+        "ok": true
+      },
+      {
+        "path": "docs/zh/knowhere.html",
+        "raw": "../knowhere.json",
+        "resolved": "https://lostlight530.github.io/assets-knowwhere/knowhere.json",
+        "ok": true
+      }
+    ],
+    "nc": {
+      "path": "docs/zh/knowhere.html",
+      "raw": "knowhere.json",
+      "resolved": "https://lostlight530.github.io/assets-knowwhere/zh/knowhere.json",
+      "ok": false
+    }
+  },
+  "catalog_edge_checked_at_utc": "2026-12-19T11:20:05.529Z"
 }
