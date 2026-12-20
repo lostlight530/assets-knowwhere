@@ -1,0 +1,19 @@
+{
+  "logical_date": "2026-12-20",
+  "logical_timezone": "Asia/Shanghai",
+  "execution_utc": "2026-12-20T01:27:40.661188Z",
+  "baseline": "dc24786d27c52ec6a6dc2aa22f6bdf789dd2f6e9",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/dc24786d27c52ec6a6dc2aa22f6bdf789dd2f6e9/knowledge_assets/assets.py"
+  ],
+  "results": {
+    "distinct_revisions": 3,
+    "distinct_text_digests": 1,
+    "generation": 2,
+    "explicit_previous_revision_read": true,
+    "idempotent_same_input": true
+  },
+  "limitations": "Synthetic text and changed title/source; transaction transport replaced with an in-memory fixture"
+}

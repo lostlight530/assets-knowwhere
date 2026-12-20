@@ -1,0 +1,24 @@
+{
+  "logical_date": "2026-12-20",
+  "logical_timezone": "Asia/Shanghai",
+  "execution_utc": "2026-12-20T01:27:40.661188Z",
+  "baseline": "dc24786d27c52ec6a6dc2aa22f6bdf789dd2f6e9",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/dc24786d27c52ec6a6dc2aa22f6bdf789dd2f6e9/knowledge_assets/composition.py",
+    "https://github.com/lostlight530/assets-knowwhere/blob/dc24786d27c52ec6a6dc2aa22f6bdf789dd2f6e9/knowledge_assets/sdk.py",
+    "https://github.com/Ontos-AI/knowhere-python-sdk/blob/5cd047c544972e3ed73bf00fe49cdf474f2a8c0f/README.md"
+  ],
+  "results": {
+    "one_mock_call": true,
+    "use_agentic": false,
+    "old_local_revision_readable": true,
+    "precall_rejections": [
+      "duplicate remote ID",
+      "absent local revision"
+    ],
+    "binding_status": "OPERATOR_ASSERTED_NOT_VERIFIED"
+  },
+  "limitations": "In-memory local fixture and mocked response; no real service call or acceptance"
+}
