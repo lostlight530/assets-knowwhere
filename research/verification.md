@@ -1,5 +1,12 @@
 # Evidence and verification / 证据与验证
 
+## December 20 retained evidence / 12 月 20 日留存证据
+
+Read the [five bounded method and evidence entries](https://github.com/lostlight530/assets-knowwhere/blob/bb4d98db4423c8d04dc8bfff758fa730b983e2a9/research/README.md#december-20-bounded-research--12-月-20-日有界科研) accepted in [PR #104](https://github.com/lostlight530/assets-knowwhere/pull/104): local SQLite generation replay, direct adapter-renderer call, mock integration scope, synthetic GEO ledger check, and in-memory FTS5 control. These are not live Knowhere, live GEO, or ten-day closeout.
+
+按区域回读既有分析和证据；本地实跑、模拟调用和合成样本分开，不计作真实 Knowhere 服务验收、GEO 观测或周期结算
+
+
 ## December 19 fixed evidence / 12 月 19 日固定依据
 
 | Area / 区域 | Actual method / 实际方法 | Evidence / 回执 |
