@@ -20,7 +20,7 @@ Current archive: **420/420** positions for December 1–20; 280 research owners 
 
 ## December 20 bounded research / 12 月 20 日有界科研
 
-截至实际复验时点，尚未结算十天周期；本轮无真实 GEO 观测
+按保留材料对账两个十天窗；12 月 20 日条目是第二窗的有界复验，本轮无真实 GEO 观测
 
 | 区域 | 科研与证据 | 人类阅读与练习 |
 | --- | --- | --- |
@@ -219,9 +219,9 @@ December 1–5 classified coverage: 01/02 materials, analysis, cases; 03 analysi
 | 04 | `analysis`, `materials`, `content`, `practice` | 80/80 | [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) · [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md) | observation not opened / 未建独立观测档 · [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-11--2026-12-20.md) |
 | 05 | `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` | 120/120 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-11--2026-12-20.md) |
 
-At the December 20 review cutoff this is **420/420** daily positions, with five first-window and four second-window cycle owners. The second window remains open until the Shanghai day ends. This table counts records, not new runs or acceptances. [December 16 snapshot](https://github.com/lostlight530/assets-knowwhere/blob/3f62fcbb75cbe6afce9686df0473cf70ca7e844f/research/README.md#daily-and-ten-day-index--日度与十天周期索引) retains the earlier cutoff
+At the December 20 review cutoff this is **420/420** daily positions, with five first-window and four second-window cycle owners. Both ten-day windows are included in this maintenance reconciliation at the stated evidence cutoff. This table counts records, not new runs or research acceptances. [December 16 snapshot](https://github.com/lostlight530/assets-knowwhere/blob/3f62fcbb75cbe6afce9686df0473cf70ca7e844f/research/README.md#daily-and-ten-day-index--日度与十天周期索引) retains the earlier cutoff
 
-12 月 20 日复核截点日度归档 **420/420**；首周期五类主记录，第二周期按需已建四类，04 未建独立观测档。第二周期按北京时间仍未闭合；归档不计作执行或验收，12 月 16 日截面见上方固定版本
+12 月 20 日复核截点日度归档 **420/420**；首周期五类主记录，第二周期按需已建四类，04 未建独立观测档。两期均已纳入本次维护对账；归档不计作执行或科研验收，12 月 16 日截面见上方固定版本
 
 At the [December 15 Git tree](https://github.com/lostlight530/assets-knowwhere/tree/c7ad4d5b1cb3a949f27f7609eedf24c2952d9b53), **315/315** directory/date positions are present: 210 for Dec 1–10 and 105 for Dec 11–15; 210 research records and 105 human readings/worksheets. The first window indexes five cycle owners. In the second, four on-demand owners are present; Area 04 has a registry owner, but no separate observation owner is present. This is archive coverage, not a count of executions, valid live observations or acceptances
 
