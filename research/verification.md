@@ -7,6 +7,10 @@ Read the [five bounded method and evidence entries](https://github.com/lostlight
 按区域回读既有分析和证据；本地实跑、模拟调用和合成样本分开，不计作真实 Knowhere 服务验收、GEO 观测或周期结算
 
 
+The December 20 maintenance pass adds bilingual reader examples and research-method clarifications at the existing paths. Start at the [updated reader route](https://github.com/lostlight530/assets-knowwhere/blob/main/HUMAN.md#december-20-learning-route--12-月-20-日阅读与实操) or the [current dated research index](README.md#december-20-bounded-research--12-月-20-日有界科研). The accepted #104 link above remains fixed; the underlying materials, experiment records, registry and observation ledger were not replaced.
+
+本次维护在原路径补读者案例、实操和方法边界；上方 #104 仍指原验收版本，复核后的人类文章、科研说明与原始回执分别阅读，不把修订写成新的一轮采集或线上运行
+
 ## December 19 fixed evidence / 12 月 19 日固定依据
 
 | Area / 区域 | Actual method / 实际方法 | Evidence / 回执 |

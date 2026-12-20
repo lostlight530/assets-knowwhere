@@ -1,5 +1,11 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 12 月 18–20 日 / December 18–20
+
+- [两种时间桶与三类目的地 / Two clocks and three destinations](2026-12-20.md) · [读物 / Reading](../content/2026-12-20.md)
+- [12 月 19 日练习 / December 19 practice](2026-12-19.md) · [读物 / Reading](../content/2026-12-19.md)
+- [12 月 18 日练习 / December 18 practice](2026-12-18.md) · [读物 / Reading](../content/2026-12-18.md)
+
 ## 12 月 12–17 日实践 / December 12–17 practice
 
 - 12-17 · [逐段对照来源，别只数链接 / Check sources per claim, not by totals alone](2026-12-17.md) · [读物 / Reading](../content/2026-12-17.md)
