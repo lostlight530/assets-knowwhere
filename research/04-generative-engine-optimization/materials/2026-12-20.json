@@ -1,0 +1,30 @@
+{
+  "logical_date": "2026-12-20",
+  "logical_timezone": "Asia/Shanghai",
+  "execution_utc": "2026-12-20T01:27:40.661188Z",
+  "baseline": "dc24786d27c52ec6a6dc2aa22f6bdf789dd2f6e9",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/dc24786d27c52ec6a6dc2aa22f6bdf789dd2f6e9/scripts/geo_ledger.py"
+  ],
+  "results": {
+    "timestamps": [
+      "2026-12-20T00:01:00+08:00",
+      "2026-12-20T08:01:00+08:00"
+    ],
+    "utc_days": [
+      "2026-12-19",
+      "2026-12-20"
+    ],
+    "classifications": [
+      "primary_target",
+      "owner_context",
+      "other"
+    ],
+    "summary": "NOT_EXECUTED",
+    "excluded_fixtures": 1,
+    "groups": []
+  },
+  "limitations": "Synthetic samples do not enter the fixed six-query ledger; no external measurement"
+}

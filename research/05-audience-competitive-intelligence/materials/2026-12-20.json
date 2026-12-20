@@ -1,0 +1,42 @@
+{
+  "logical_date": "2026-12-20",
+  "logical_timezone": "Asia/Shanghai",
+  "execution_utc": "2026-12-20T01:28:05.003041Z",
+  "baseline": "dc24786d27c52ec6a6dc2aa22f6bdf789dd2f6e9",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "sources": [
+    "https://github.com/Ontos-AI/knowhere/blob/94c930ebd05a85f1d72756dd00cb2cb82d620c70/README.md",
+    "https://github.com/Ontos-AI/knowhere-python-sdk/blob/5cd047c544972e3ed73bf00fe49cdf474f2a8c0f/README.md"
+  ],
+  "results": {
+    "query": "river",
+    "input": [
+      [
+        "keep",
+        "urn:fixture:keep:page-2",
+        "river stage high"
+      ],
+      [
+        "omit",
+        "urn:fixture:omit:page-9",
+        "river stage high"
+      ],
+      [
+        "empty",
+        "urn:fixture:empty:page-1",
+        "forest"
+      ]
+    ],
+    "unscoped": [
+      "keep",
+      "omit"
+    ],
+    "scoped": [
+      "keep"
+    ],
+    "observed_empty": [],
+    "scoped_locator": "urn:fixture:keep:page-2"
+  },
+  "limitations": "SQLite FTS5 over curated synthetic text, not PDF parsing or vendor adoption"
+}

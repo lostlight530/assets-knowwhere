@@ -14,9 +14,21 @@ For a worked reading or practice, start with HUMAN. For a research or Bot review
 | 04 | [Evidence by date / 日期索引](04-generative-engine-optimization/README.md#dated-evidence-index) | [Contract / 合同](04-generative-engine-optimization/contract.md) |
 | 05 | [Evidence by date / 日期索引](05-audience-competitive-intelligence/README.md#dated-evidence-index) | [Contract / 合同](05-audience-competitive-intelligence/contract.md) |
 
-当前归档：12 月 1–19 日 **399/399**，科研与证据 266 份（171 份 Markdown、95 份 JSON），人类读物与实操 133 份；两条入口定位的是同一棵档案树，不重复计算
+当前归档：12 月 1–20 日 **420/420**，科研与证据 280 份（180 份 Markdown、100 份 JSON），人类读物与实操 140 份；两条入口定位的是同一棵档案树，不重复计算
 
-Current archive: **399/399** positions for December 1–19; 266 research owners (171 Markdown and 95 JSON) and 133 human readings or exercises. This is a single archive reached through two audience-specific routes
+Current archive: **420/420** positions for December 1–20; 280 research owners (180 Markdown and 100 JSON) and 140 human readings or exercises. This is a single archive reached through two audience-specific routes
+
+## December 20 bounded research / 12 月 20 日有界科研
+
+截至实际复验时点，尚未结算十天周期；本轮无真实 GEO 观测
+
+| 区域 | 科研与证据 | 人类阅读与练习 |
+| --- | --- | --- |
+| 01 | [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-20.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-20.md) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-20.md) | [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-20.md) |
+| 02 | [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-20.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-20.md) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-20.md) | [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-20.md) |
+| 03 | [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-20-evidence.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-20.md) | [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-20.md) |
+| 04 | [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-20.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-20.md) | [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-20.md) · [practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-20.md) |
+| 05 | [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-20.json) · [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-20.md) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-20.md) · [strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-20.md) | [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-20.md) · [practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-20.md) |
 
 ## December 19 five-area research / 12 月 19 日五区科研
 

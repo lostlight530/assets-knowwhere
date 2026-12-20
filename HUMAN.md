@@ -199,3 +199,14 @@ Each area retains one reading entry per logical date. Areas 04 and 05 also retai
 五区每天各有一份阅读文档，04、05 每天各有一份实践；人类阅读与科研证据、实验周期不是同一层
 
 A dated Markdown reading or worksheet is the daily owner. Existing companion scripts are supporting assets, not a second daily record / 日期对应的 Markdown 文章或工作表是日度主文件，已有辅助脚本不另计一份日度记录
+
+
+## December 20 learning route / 12 月 20 日阅读与实操
+
+- [01-native-knowledge · content](research/01-native-knowledge/content/2026-12-20.md)
+- [02-data-adaptation · content](research/02-data-adaptation/content/2026-12-20.md)
+- [03-knowhere-integration · content](research/03-knowhere-integration/content/2026-12-20.md)
+- [04-generative-engine-optimization · content](research/04-generative-engine-optimization/content/2026-12-20.md)
+- [04-generative-engine-optimization · practice](research/04-generative-engine-optimization/practice/2026-12-20.md)
+- [05-audience-competitive-intelligence · content](research/05-audience-competitive-intelligence/content/2026-12-20.md)
+- [05-audience-competitive-intelligence · practice](research/05-audience-competitive-intelligence/practice/2026-12-20.md)
