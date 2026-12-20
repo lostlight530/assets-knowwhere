@@ -23,11 +23,15 @@ class BridgeTests(unittest.TestCase):
         self.store = self.root / "store"
         self.write()
 
-    def write(self, *, summary="Residual family", reference=OTHER, references=f"{OTHER} ; {WRN}", entry="MLDL-048", status="OFFICIAL_SOURCE_CONTENT_CHECKED_2026-11-20"):
+    def write(self, *, summary="Residual family", reference=OTHER, references=f"{OTHER} ; {WRN}",
+              entry="MLDL-048", status=None, strengths="Fast", limitations="Not a benchmark",
+              checked_at="2026-11-20"):
+        if status is None:
+            status = f"OFFICIAL_SOURCE_CONTENT_CHECKED_{checked_at}"
         with (self.atlas/"catalog/model_catalog.csv").open("w",encoding="utf-8",newline="") as out:
-            csv.writer(out).writerows([CAT,["Vision","Residual","ResNeXt / Wide ResNet","残差",summary,"Vision","Fast","Not a benchmark","PyTorch",reference]])
+            csv.writer(out).writerows([CAT,["Vision","Residual","ResNeXt / Wide ResNet","残差",summary,"Vision",strengths,limitations,"PyTorch",reference]])
         with (self.atlas/"catalog/source_audit.csv").open("w",encoding="utf-8",newline="") as out:
-            csv.writer(out).writerows([LEDGER,[entry,"Vision","ResNeXt / Wide ResNet",references,"paper_or_research_record",status,"2026-11-20","private note must not be exported"]])
+            csv.writer(out).writerows([LEDGER,[entry,"Vision","ResNeXt / Wide ResNet",references,"paper_or_research_record",status,checked_at,"private note must not be exported"]])
 
     def bundle(self, version="v1", directory="bundle"):
         return export(self.atlas, self.root/directory, version)
@@ -42,6 +46,42 @@ class BridgeTests(unittest.TestCase):
         self.assertNotIn(b"secret_history", b"".join(files.values()))
         self.assertNotIn(b"private note", b"".join(files.values()))
         self.assertEqual(a["document_count"],1)
+
+    def test_source_identity_and_card_projection_change_independently(self):
+        # Synthetic test inputs, not a reconstruction of a historical source row.
+        base = self.bundle()
+        base_doc = base["documents"][0]
+        base_card = (self.root / "bundle/MLDL-048.md").read_bytes()
+        cases = (
+            ("strengths", {"strengths": "Unprojected field sentinel"},
+             "model_catalog.csv", None),
+            ("limitations", {"limitations": "Synthetic scope note"},
+             "model_catalog.csv", b"- limitations: Synthetic scope note"),
+            ("checked", {"checked_at": "2026-11-21"},
+             "source_audit.csv", b"Source identity checked: 2026-11-21"),
+            ("references", {"references": f"{OTHER} ; https://example.org/new-reference"},
+             "source_audit.csv", b"<https://example.org/new-reference>"),
+        )
+        for label, changes, source_name, marker in cases:
+            with self.subTest(field=label):
+                self.write(**changes)
+                variant = self.bundle(directory=label)
+                changed_sources = {
+                    path for path, digest in base["source_files"].items()
+                    if variant["source_files"][path] != digest
+                }
+                self.assertEqual(changed_sources, {f"catalog/{source_name}"})
+                self.assertNotEqual(variant["release_id"], base["release_id"])
+                card = (self.root / label / "MLDL-048.md").read_bytes()
+                card_digest = variant["documents"][0]["document_sha256"]
+                self.assertIn(b"Runtime execution: NOT_ASSERTED", card)
+                if marker is None:
+                    self.assertEqual(card, base_card)
+                    self.assertEqual(card_digest, base_doc["document_sha256"])
+                else:
+                    self.assertNotEqual(card, base_card)
+                    self.assertNotEqual(card_digest, base_doc["document_sha256"])
+                    self.assertIn(marker, card)
 
     def test_release_citations_and_idempotency(self):
         a=self.bundle()
