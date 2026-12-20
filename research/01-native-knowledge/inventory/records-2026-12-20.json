@@ -1,0 +1,350 @@
+[
+  {
+    "asset_id": "anno-data-position-byte-range",
+    "title": "Byte offsets refer to a bitstream / 字节定位绑定具体字节流",
+    "text": "A byte-position selector pertains to a particular bitstream. Pin the file before using the range; a re-encoded PDF can look identical while making the original byte offset invalid.\n\n字节定位必须绑定确定文件；PDF 重新编码后外观可能不变，却不能自动复用原件的字节偏移\n\nSource locator / 原文定位: #data-position-selector",
+    "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/"
+  },
+  {
+    "asset_id": "anno-quote-with-context",
+    "title": "Quote anchors for repeated text / 重复文本的引文定位",
+    "text": "A quote selector can carry the exact normalized passage and nearby context. Where a manual repeats a warning, choose surrounding text that disambiguates it; if multiple matches remain, report ambiguity instead of choosing the first.\n\n引文定位可保存规范化后的片段及前后文；手册重复告警时选可区分的上下文；仍有多个匹配就保留歧义\n\nSource locator / 原文定位: #text-quote-selector",
+    "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/"
+  },
+  {
+    "asset_id": "anno-request-header-representation",
+    "title": "Negotiated representations need separate evidence / 同址不同表示要分开取证",
+    "text": "A request state can retain non-sensitive headers needed for a representation. For a URL serving both HTML and PDF, record the Accept choice and compare against the retained PDF before applying its locator; a header alone is not a byte-match certificate.\n\n同一 URL 可返回 HTML 和 PDF，记录非敏感 Accept 值并对照保存的 PDF，再应用其定位；单凭请求头不能证明字节一致，也不在公开批注保留凭证\n\nSource locator / 原文定位: #request-header-state",
+    "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/"
+  },
+  {
+    "asset_id": "anno-text-position-half-open",
+    "title": "Text positions are half-open character ranges / 文本范围含起点不含终点",
+    "text": "A text position uses an inclusive start and exclusive end over normalized Unicode code points. In A河📘Z, [1,3) selects 河📘. Freeze the representation first; byte offsets and UTF-16 code unit offsets answer different questions.\n\n文本位置按规范化后的 Unicode 码点，含起点不含终点；A河📘Z 的 [1,3) 取河📘；先固定表示，不以字节或 UTF-16 码元替代码点\n\nSource locator / 原文定位: #text-position-selector",
+    "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/"
+  },
+  {
+    "asset_id": "anno-time-state-and-selector",
+    "title": "Recover the edition before locating a passage / 先找当时版本再定位片段",
+    "text": "A time state can identify the representation or retained copy to use before locating a fragment. If a cited page changes, try the designated archived version first; recording a time does not guarantee retrieval.\n\n先按时间状态寻找目标表示或留存副本，再处理片段定位；网页改版时优先尝试所标归档版本，记有时间不等于一定能取回\n\nSource locator / 原文定位: #time-state",
+    "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/"
+  },
+  {
+    "asset_id": "http-304-evidence",
+    "title": "A 304 reuses evidence rather than supplying bytes / 304 不会提供一份新正文",
+    "text": "A 304 response to a conditional retrieval indicates that an already stored representation can be used in the applicable cache context; a fresh body is not supplied. Log this as revalidation of the retained copy, not as a new byte capture.\n\n条件读取收到 304，表示适用时沿用已存表示，不返回新正文；记为对留存副本的再验证，别登记成新字节采集\n\nSource locator / 原文定位: #section-15.4.5",
+    "source": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "asset_id": "http-etag-representation",
+    "title": "ETag belongs to the selected representation / ETag 绑定所选表示",
+    "text": "An entity tag validates a selected representation, not every form of the resource. For a site offering English and Chinese variants, compare the ETag in the same request context before reusing an evidence copy.\n\nETag 校验的是所选表示，不代表同一资源的全部版本；站点英语和中文会返回不同内容时，回用证据前核对请求上下文和对应的 ETag\n\nSource locator / 原文定位: #section-8.8.3",
+    "source": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "asset_id": "http-last-modified-evidence",
+    "title": "Last-Modified is not publication time / 修改时间头不是发表时间",
+    "text": "Last-Modified is the origin server's stated modification time for the representation. It is not when you fetched the item or proof of when the research was published; keep those times in separate fields.\n\nLast-Modified 是源站给出的所选表示修改时间，不是取证时刻，也不能证明科研发布日期；三种时钟分开存\n\nSource locator / 原文定位: #section-8.8.2",
+    "source": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "asset_id": "http-range-evidence",
+    "title": "A byte range is not the whole artifact / 局部字节不代表整份产物",
+    "text": "A 206 response can carry only one requested interval from a representation. Keep the range and total length evidence with the segment; do not compute a segment digest and label it as the complete archive digest.\n\n206 可能只返回所选表示的一段；给这段保留范围和已知总长度，分段摘要不标成整份归档的摘要\n\nSource locator / 原文定位: #section-15.3.7",
+    "source": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "asset_id": "http-vary-evidence",
+    "title": "Record variant inputs for reproducible reads / 回读证据时保留变体选择条件",
+    "text": "Vary signals request fields that can affect representation selection for reuse. If a page varies with Accept-Language, retain the non-sensitive language preference and test that both retrievals use it; a shared URL alone does not identify the variant.\n\nVary 可提示哪些请求字段影响表示选择；若页面按 Accept-Language 返回内容，回读时保留非敏感语言偏好并核两次请求；单一网址不能定位语言变体\n\nSource locator / 原文定位: #section-12.5.5",
+    "source": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "asset_id": "http-weak-etag-evidence",
+    "title": "Weak validators are not byte proof / 弱验证器不证明字节相同",
+    "text": "A weak ETag can remain the same across changes an origin considers insignificant for validation. Record it as a cache validator; if a reproducible experiment needs original file identity, retain the file and calculate its digest separately.\n\n源站认为不重要的改动可共享弱 ETag；把它记录成缓存校验信息；实验要绑定原始文件时，另保字节并计算摘要\n\nSource locator / 原文定位: #section-8.8.1",
+    "source": "https://www.rfc-editor.org/rfc/rfc9110.html"
+  },
+  {
+    "asset_id": "jcs-unicode-not-normalized",
+    "title": "Canonicalization without Unicode rewriting / 规范化序列化不改 Unicode",
+    "text": "JCS preserves string data as supplied rather than applying Unicode normalization. If an intake pipeline wants normalization for retrieval, store its search key as a separate value; do not replace the original title before claiming to preserve its canonical representation.\n\nJCS 不对输入字符串另做 Unicode 归一化；导入时如需生成检索键，另存派生值，不要先覆盖原题名再宣称保留了原来的规范化表示\n\nSource locator / 原文定位: #section-3.1",
+    "source": "https://www.rfc-editor.org/rfc/rfc8785.html"
+  },
+  {
+    "asset_id": "json-array-order-object-order",
+    "title": "Order in evidence data / 区分数组与对象的顺序",
+    "text": "An array is ordered; object member order is not a portable semantic signal. Keep the order of a list of actions, but do not infer an event order from where timestamp keys appear in an object. Add an explicit sequence field if ordering matters.\n\n数组有次序，对象的字段位置不是可移植的语义；行动列表保留先后，不从对象里时间字段的排序推断事件顺序；确有顺序要求就单列序号\n\nSource locator / 原文定位: #section-4",
+    "source": "https://www.rfc-editor.org/rfc/rfc8259.html"
+  },
+  {
+    "asset_id": "json-duplicate-name-intake",
+    "title": "Duplicate member names / 重名字段的准入",
+    "text": "JSON syntax alone does not give portable meaning to repeated object member names. Different readers can keep different values or reject them. In an intake manifest, detect a repeated source field during decoding and reject the record before normalizing it.\n\nJSON 语法本身不能给对象里的重名字段统一含义，读取器可能给出不同值；导入清单时在解码阶段发现重复的 source 字段就拒绝，不要等规范化以后才查\n\nSource locator / 原文定位: #section-4",
+    "source": "https://www.rfc-editor.org/rfc/rfc8259.html"
+  },
+  {
+    "asset_id": "json-large-numeric-identifiers",
+    "title": "Large numbers as record identifiers / 长数字标识要按字符串存",
+    "text": "Exact integer interchange is commonly safe only within the binary64 exact-integer range described by RFC 8259. An authority identifier is not a quantity. Preserve it as a string so a downstream parser cannot silently round its final digits.\n\n整数超出 RFC 8259 所述二进制浮点精确区间时，跨语言读取可能丢末位；权威标识不是测量值，传输长编号时应保留字符串\n\nSource locator / 原文定位: #section-6",
+    "source": "https://www.rfc-editor.org/rfc/rfc8259.html"
+  },
+  {
+    "asset_id": "json-utf8-wire-boundary",
+    "title": "Encoding at the interchange boundary / 交换边界的字符编码",
+    "text": "For JSON sent between independent systems, use UTF-8. Keep the originally received bytes distinct from a locally repaired or re-encoded copy, and do not add a byte-order mark to newly emitted network JSON.\n\n独立系统间交换 JSON 用 UTF-8；核验历史文件时把实收字节与重新编码的副本分开，不在新发的网络 JSON 中加入字节顺序标记\n\nSource locator / 原文定位: #section-8.1",
+    "source": "https://www.rfc-editor.org/rfc/rfc8259.html"
+  },
+  {
+    "asset_id": "jsonschema-default-not-imputation",
+    "title": "A schema default is not an observation / 模式默认值不是观测",
+    "text": "`default` is metadata, not a requirement to mutate input. If a review form shows a suggested status, store the suggestion separately and preserve the record as missing until actual evidence supports a status\n`default` 是注解，不要求改写输入；评审界面可以显示建议状态，但应另存建议；在取得观测依据前，原记录仍保留缺失",
+    "source": "https://json-schema.org/draft/2020-12/json-schema-validation"
+  },
+  {
+    "asset_id": "jsonschema-defs-not-applied",
+    "title": "A definition is not an applied constraint / 声明定义不等于启用约束",
+    "text": "A child schema under `$defs` is reusable but does not validate the instance merely by being listed. For a citation record, reference the source-ID rule from the actual property and test an invalid ID as a control\n`$defs` 下的子模式只是可复用定义，放进去不会自动检查实例；给引用记录做校验时，让实际字段引用来源 ID 规则，再用非法 ID 作反例",
+    "source": "https://json-schema.org/draft/2020-12/json-schema-core"
+  },
+  {
+    "asset_id": "jsonschema-dependent-metadata",
+    "title": "Require companion metadata on presence / 字段出现时要求配套证据",
+    "text": "`dependentRequired` requires companion properties when the triggering property exists, regardless of whether its value is truthy. For a source checksum field, require the named algorithm when the checksum key is present, and validate both values separately\n`dependentRequired` 的触发条件是键存在，不是值为真；来源记录一旦出现摘要键，就要求同时填写算法名；算法和摘要各自另做值校验",
+    "source": "https://json-schema.org/draft/2020-12/json-schema-validation"
+  },
+  {
+    "asset_id": "jsonschema-dialect-declaration",
+    "title": "Declare the validation dialect / 明确声明验证方言",
+    "text": "A root `$schema` selects the dialect and identifies its meta-schema; a validator's fallback is not a portable setting. In an import receipt, record the declared dialect alongside the validator version before comparing two verdicts\n根级 `$schema` 用于选择方言并标识元模式；验证器的默认方言不能当成可移植配置；对比两次导入结果前，在回执中同时登记声明的方言和验证器版本",
+    "source": "https://json-schema.org/draft/2020-12/json-schema-core"
+  },
+  {
+    "asset_id": "jsonschema-format-validity-boundary",
+    "title": "Check whether formats are asserted / 先确认格式是否参与断言",
+    "text": "Draft 2020-12 distinguishes format annotation from format assertion. Before trusting a date-time verdict, pass a clearly invalid date-time through the deployed checker and record which format policy was enabled; a structural PASS does not prove that a timestamp parses\n2020-12 区分格式注解和格式断言；需要验证时间格式时，用明显无效的时间跑一次当前检查器，并记录启用了哪种格式策略；结构通过不代表时间可解析",
+    "source": "https://json-schema.org/draft/2020-12/json-schema-validation"
+  },
+  {
+    "asset_id": "jsonschema-identifier-resolution",
+    "title": "Keep schema identity separate from storage / 区分模式标识与存储位置",
+    "text": "`$id` defines a schema resource's identifier and the base URI for relative references. You can map that identifier to a vetted local copy. When moving `record.json` into a release bundle, verify its child references still resolve without assuming that the identifier URL must be fetched\n`$id` 标识模式资源并为相对引用提供基准 URI，可将该标识映射到已审核的本地副本；把 `record.json` 放进发布包后，复验子引用解析，不默认通过网络获取标识 URL",
+    "source": "https://json-schema.org/draft/2020-12/json-schema-core"
+  },
+  {
+    "asset_id": "jsonschema-required-vs-null",
+    "title": "Separate missing keys from null values / 区分缺键与空值",
+    "text": "`required` tests whether an object property is present; its value schema determines whether `null` is allowed. If a title is essential, test `{}` and `{\"title\":null}` separately: the first checks presence, the second checks the declared value type\n`required` 检查对象是否包含字段，值的模式决定能否填 `null`；若标题必填，分别测试 `{}` 和 `{\"title\":null}`，前者查字段是否存在，后者查值类型",
+    "source": "https://json-schema.org/draft/2020-12/json-schema-validation"
+  },
+  {
+    "asset_id": "jsonschema-unevaluated-property-composition",
+    "title": "Close the composed record / 在组合层封住未评估字段",
+    "text": "`unevaluatedProperties` acts on properties not already evaluated by applicable schemas. When composing a shared inventory envelope with an extension, accept a record using one declared extension key and reject the same record with that key misspelled\n`unevaluatedProperties` 检查适用模式中尚未评估的字段；通用库存外壳和扩展组合后，拿合法扩展键作正例、拼错的扩展键作反例",
+    "source": "https://json-schema.org/draft/2020-12/json-schema-core"
+  },
+  {
+    "asset_id": "lang-case-not-edition",
+    "title": "Language tag case is not a new edition / 标签大小写不产生新版本",
+    "text": "Language tags compare without case distinctions; conventions for presentation do not create new linguistic identities. Retain the submitted label for provenance, and compare its canonical presentation separately from the document's real version and content.\n\n语言标签比较不区分大小写，展示习惯不会产生新的语言版本；原标签用于留痕，展示规范另处理；是否换版仍要按文档版本及正文判断\n\nSource locator / 原文定位: #section-2.1.1",
+    "source": "https://www.rfc-editor.org/rfc/rfc5646.html"
+  },
+  {
+    "asset_id": "lang-filtering-vs-lookup",
+    "title": "Language filtering or lookup / 语言筛选与单项查找",
+    "text": "Filtering keeps all matching language editions; lookup chooses one according to a priority list. A multilingual catalog can filter for an entire language family while selecting a single reading page through lookup. Record which operation produced the result.\n\n过滤保留所有匹配的语言版，查找按优先列表选一个；多语目录可过滤出一组版本，但阅读页需选定一个时用查找，并记录是哪种操作\n\nSource locator / 原文定位: #section-3",
+    "source": "https://www.rfc-editor.org/rfc/rfc4647.html"
+  },
+  {
+    "asset_id": "lang-lookup-default",
+    "title": "Define the language fallback / 预先说明语言回退",
+    "text": "When language lookup finds no match, the application must have a default behavior, which can include returning nothing. In a bilingual learning portal, state whether the reader receives an English page, a language chooser, or a clear no-match result.\n\n语言查找无匹配时，产品要预先规定回退，也可以返回空；双语门户应说清是回到英文版、提供语言选择，还是明确显示未匹配\n\nSource locator / 原文定位: #section-3.4.1",
+    "source": "https://www.rfc-editor.org/rfc/rfc4647.html"
+  },
+  {
+    "asset_id": "lang-private-use-boundary",
+    "title": "Private-use language tags / 私用语言标签的解释边界",
+    "text": "A private-use subtag depends on an agreement among its users. In an internal annotation store, a locally assigned x- value may be useful, but do not advertise it as a globally understood language code when publishing the records.\n\n语言标签的私用部分依赖参与者约定；内部标注库可用自定 x- 值；公开记录时不要把它当作全球通用语言代码\n\nSource locator / 原文定位: #section-2.2.7",
+    "source": "https://www.rfc-editor.org/rfc/rfc5646.html"
+  },
+  {
+    "asset_id": "native-archive-readback",
+    "title": "Archive without deleting the revision / 归档不删除修订",
+    "text": "Archiving clears the active revision after the head check; it does not remove immutable revisions. To retire an outdated handbook, archive its head, confirm ordinary search no longer returns it, and retain its revision for historical citation.\n归档核对当前头后将活跃修订清空，不删除不可变记录；旧手册下线时先归档，再查普通检索是否已不返回，同时保留旧修订供历史引用",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "native-audit-not-acceptance",
+    "title": "Local integrity audit is not content approval / 本地完整性审计不是内容批准",
+    "text": "Audit inspects stored revisions and heads, including revisions that are not active, and reports issues without repairing the database. A clean audit is useful after local intake to confirm storage consistency; source accuracy and publication approval still require separate review.\n审计同时检查已存修订与版本头，包括未激活的修订，只报告问题而不修数据库；入库后可用通过的审计确认本地存储一致性，但来源准确性与发布批准仍要分别复核",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "native-cli-text-file-admission",
+    "title": "CLI text-file admission / 命令行文本文件准入",
+    "text": "The prepare command reads a regular UTF-8 text file, refusing symbolic links and inputs over its file-size limit. Export a note to an approved regular file and check encoding before running prepare; a path that happens to resolve to text is not automatically admissible.\nprepare 命令读取普通 UTF-8 文本文件，拒绝符号链接和超过限制的文件；应先把笔记导出为授权的普通文件并核对编码，不能认为只要路径最终能指向文本就能入库",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/asset_cli.py"
+  },
+  {
+    "asset_id": "native-explicit-record-shape",
+    "title": "Four explicit input fields / 四个显式输入字段",
+    "text": "The JSON preparation interface requires exactly asset_id, title, text and source; the receiving namespace is an explicit separate argument. For a catalog intake form, validate those fields and route any extra review notes into a sidecar instead of adding them to the runtime record.\nJSON 准备接口只接收资产 ID、标题、正文和来源，目标命名空间另行指定；设计入库表单时，先检查这四项，审查备注另存，不把它塞进运行时记录",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/records.py"
+  },
+  {
+    "asset_id": "native-integrity-fails-closed",
+    "title": "Corrupt eligible content is not silently skipped / 适用记录损坏不会静默跳过",
+    "text": "Reading verifies stored body identity, schema and token index; search uses that same read check for eligible active records. If a damaged eligible record makes a query fail, inspect the reported integrity issue and retain the original state rather than treating the failure as a successful empty result.\n读取会核对已存正文身份、结构和词元索引；检索也会对适用的活跃记录进行同样校验；如果损坏记录让查询失败，先保留现场并检查完整性问题，不把失败报告成成功空集",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "native-local-identifier-alphabet",
+    "title": "Names that can be used as local identifiers / 本地标识怎样取名",
+    "text": "A namespace or asset identifier must be 1–80 ASCII characters, start with a letter or digit, and then use only letters, digits, dots, underscores or hyphens. Give a bilingual policy an identifier such as policy-2026 and retain the Chinese display name in the title, not in the key.\n命名空间或资产标识限 1 到 80 个 ASCII 字符，以字母或数字开头，后续只允许字母、数字、点、下划线和连字符；双语制度可以用 policy-2026 作键，中文名称保留在标题中",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "native-prepare-visibility",
+    "title": "Prepared does not mean searchable / 已准备不等于能检索",
+    "text": "Prepare stores an immutable candidate without switching the active head. Stage a draft policy and check it with an exact revision read first; only an explicit activation makes it eligible for ordinary search.\n准备只保存不可变候选，不切换活跃版本；制度草稿先准备，再按精确修订回读；只有显式激活后，普通检索才可能命中",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/records.py"
+  },
+  {
+    "asset_id": "native-provenance-url-admission",
+    "title": "Source URL admission / 来源地址准入",
+    "text": "Preparing a record accepts a plain HTTPS reference or a URN and does not fetch it. References with HTTPS query strings, fragments or credentials are rejected. Cite a fixed public revision URL for a manual or use an approved URN for a local specimen, and check source availability as a separate action.\n准备时可填写纯 HTTPS 来源或 URN，系统不会访问该地址；HTTPS 地址含查询串、片段或凭证会被拒绝；手册用固定公开版本链接，本地样本用约定的 URN；来源是否可访问另行查验",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "native-search-lexical-baseline",
+    "title": "Lexical matches are not semantic matches / 词面命中不是语义命中",
+    "text": "The local index folds case and tokenizes title and body, treating individual CJK characters as tokens in the supported range. If a Chinese policy search finds character overlap in an unrelated paragraph, inspect the cited text or try another literal query before drawing a semantic conclusion.\n本地索引对标题和正文做大小写折叠和分词，指定范围内的中日韩字符可按单字计入；中文制度检索命中不相关段落时，先回看引文或改试可核对的字面查询，不把重叠当作语义理解",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "native-search-scoping",
+    "title": "Empty scope is not the default scope / 空范围不等于默认全选",
+    "text": "With no include list, search considers eligible assets in the selected namespace. An empty include list selects none, and exclusion wins over inclusion. If an approved list is empty, pass the empty scope explicitly rather than falling back to the namespace.\n不给包含列表时检索当前命名空间内的适用资产；显式空列表不选择任何资产，排除项优先于包含项；许可列表为空时应明确传空范围，不回退到整个命名空间",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "native-search-tie-order",
+    "title": "Deterministic ties in ranked retrieval / 并列检索结果怎样排序",
+    "text": "Search scores a candidate by the number of distinct query tokens shared with its index; equal scores sort by asset identifier. Repeating a query word does not give it more weight. When a reviewer sees two manuals tied, use the citation and task fit—not their order—to choose between them.\n排序按不同查询词元的交集数量计分，同分按资产标识排列；重复写一个词不会加权；两份手册并列时，应按引文和任务适用性选择，不能把列表先后当成相关性判断",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "native-store-open-modes",
+    "title": "Opening an existing store / 打开现有数据库",
+    "text": "The CLI uses read-only existing-file opens for audit, head, read and search. Activate and archive need an existing writable store; prepare may initialize one. A typo in a query database path is an error, not a reason to create a new empty store.\n命令行的 audit、head、read 和 search 都以只读方式打开现有库，activate 和 archive 需要已有的可写库，prepare 才可初始化；查询路径写错要纠正，不能把报错当成需要新建空库",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/asset_cli.py"
+  },
+  {
+    "asset_id": "native-utf8-input-budget",
+    "title": "Measure text limits in UTF-8 bytes / 正文限额按 UTF-8 字节算",
+    "text": "The native check limits titles to 500 characters, source strings to 2,048 characters and text to 2,000,000 UTF-8 bytes. Before importing multilingual meeting notes, check the encoded text length; a character count alone cannot tell whether the same file fits the byte budget.\n原生检查把标题限制为 500 个字符，来源为 2,048 个字符，正文为 2,000,000 个 UTF-8 字节；导入多语言会议纪要前先核编码后的长度，不能拿字符数代替字节数",
+    "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py"
+  },
+  {
+    "asset_id": "prov-bundle-custody",
+    "title": "A provenance bundle can have provenance / 溯源包也有保管历史",
+    "text": "As an entity, a named provenance bundle can itself have recorded sources and a generation event. When an auditor combines two sets of traces, assign the new bundle a separate identity and retain the contributing originals.\n\n命名后的溯源包也是实体，可登记来源与生成；审计者合并两套记录时，给新包独立标识并保留原件\n\nSource locator / 原文定位: #Bundle",
+    "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/"
+  },
+  {
+    "asset_id": "prov-collection-membership-not-coverage",
+    "title": "Collection entries do not establish complete coverage / 列出成员不等于证明覆盖",
+    "text": "A collection can name its actual members. For archived receipts, record the members verified and the expected inventory separately; the absence of a member reference does not show that the receipt never existed.\n\n用集合成员关系登记已核回执，同时另存应有清单；没有列出某份回执不代表它从未存在\n\nSource locator / 原文定位: #hadMember",
+    "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/"
+  },
+  {
+    "asset_id": "prov-delegation-scope",
+    "title": "Delegation and separate approval evidence / 代理执行与批准凭证",
+    "text": "A delegation relates the acting agent to the represented agent, optionally for a known activity. When a service account publishes a report, record both parties and the action, and keep any permission receipt separately.\n\n代理记录中留下实际执行者、所代表的主体和相关行动；服务账号发布时另存批准凭证，不以溯源关系代替权限核查\n\nSource locator / 原文定位: #actedOnBehalfOf",
+    "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/"
+  },
+  {
+    "asset_id": "prov-derivation-with-input-and-output",
+    "title": "Derivation needs an actual dependency / 派生需要真实依赖",
+    "text": "Link a derived table to the prior entity that actually contributed to it. A qualified derivation can record the calculation, its input usage and its output generation; earlier timestamps are not dependency evidence.\n\n派生表关联真正参与计算的输入；可进一步记计算活动、输入使用和输出生成；不把所有更早的文件一律记成依赖\n\nSource locator / 原文定位: #wasDerivedFrom",
+    "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/"
+  },
+  {
+    "asset_id": "prov-entity-credit-and-activity-role",
+    "title": "Entity credit and activity roles / 产物归属与执行角色",
+    "text": "A provenance record can credit an entity and separately connect an agent to the activity that produced it. The latter can name a role and intended plan. For a release, distinguish the tool that built it from the party responsible for it; a named plan is not a completed run.\n\n产物归属和活动职责分开登记，活动角色还可附预定方案；发布时区分执行构建的工具与对归档负责的主体，填了计划不等于跑过\n\nSource locator / 原文定位: #wasAssociatedWith",
+    "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/"
+  },
+  {
+    "asset_id": "prov-primary-source-by-claim",
+    "title": "Primary sources depend on the claim / 原始来源取决于主张",
+    "text": "Choose the direct evidence according to the claim and discipline. In a review of temperature readings, retain the instrument record and the intermediate cleaning report as separate entities; a direct source is not a guarantee of accuracy.\n\n按主张与学科口径选择直接证据；复核温度时，仪器原读数与中间清洗报告各有身份；越接近原始来源不等于数值一定正确\n\nSource locator / 原文定位: #hadPrimarySource",
+    "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/"
+  },
+  {
+    "asset_id": "prov-quotation-direct-origin",
+    "title": "Quotation versus analytical reuse / 引用原词与转述分析",
+    "text": "Use quotation provenance for reproduced material. Link a quoted passage to the archived edition and location. A statistic you recompute from that report is a derived output, not a quotation unless the source itself states it.\n\n引文关系用于重复呈现的材料；保留归档版本和段落位置；重新算出的统计是派生值，不能写成原文已发表了该数\n\nSource locator / 原文定位: #wasQuotedFrom",
+    "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/"
+  },
+  {
+    "asset_id": "prov-revision-retains-content",
+    "title": "Revision is more than a later timestamp / 修订不是时间在后",
+    "text": "A revision is a derivation that retains substantial content from an earlier entity. For a corrected manual, link the verified prior edition. An unrelated later manual on the same topic does not automatically revise the first.\n\n修订应保留相当部分的前版内容；勘误版可关联已核旧版；同主题下后发布的独立手册不能只凭时间当成修订\n\nSource locator / 原文定位: #wasRevisionOf",
+    "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/"
+  },
+  {
+    "asset_id": "rocrate-contextual-data-single-entity",
+    "title": "Use one entity for a file with two roles / 一个文件有双重角色仍只建一个实体",
+    "text": "A file that is also a scholarly article is represented once in the RO-Crate 1.1 graph, with its relevant types declared together. When creating a release index, keep the file path and citation facts on the same entity instead of minting competing objects for the same file\n同一文件若也是学术文章，RO-Crate 1.1 要求只保留一个图实体，并可同时声明相关类型；编发布索引时把路径和引文事实记录到同一对象，不为同一文件造两条互相竞争的身份",
+    "source": "https://www.researchobject.org/ro-crate/specification/1.1/contextual-entities.html"
+  },
+  {
+    "asset_id": "rocrate-descriptor-root-link",
+    "title": "Follow the descriptor to the dataset / 从描述文件找到数据集",
+    "text": "A 1.1 crate's metadata descriptor describes `ro-crate-metadata.json` and links to the Root Data Entity through `about`. When reading a bundle, follow the link rather than assuming the dataset is the first object in `@graph`\n1.1 的元数据文件描述实体通过 `about` 指向根数据集；读取封装时应沿关系查找，不假设 `@graph` 的第一项就是数据集",
+    "source": "https://www.researchobject.org/ro-crate/specification/1.1/root-data-entity.html"
+  },
+  {
+    "asset_id": "rocrate-external-file-locator",
+    "title": "Distinguish a remote file from its landing page / 区分远端文件与介绍页",
+    "text": "For an external File entity, RO-Crate 1.1 recommends a directly retrievable file URI at creation time. Before packaging a PDF reference, check that the chosen URL yields the intended file rather than an HTML record; keep the record page only as supporting context\nRO-Crate 1.1 建议外部 File 实体在成包时使用可直接获取文件的 URI；准备 PDF 引用时，核对地址返回的是目标文件而非 HTML 介绍页；介绍页可另作背景",
+    "source": "https://www.researchobject.org/ro-crate/specification/1.1/data-entities.html"
+  },
+  {
+    "asset_id": "rocrate-metadata-vs-complete-inventory",
+    "title": "Describe a package without claiming an exhaustive inventory / 包内描述不等于全量清单",
+    "text": "RO-Crate 1.1 can describe a subset of the package's files. When every payload must be accountable, verify the actual archive against a separate file inventory rather than using the number of described entities as a physical file count\nRO-Crate 1.1 可以只描述包中部分文件；交付若要求逐文件对账，就另用清单和真实压缩包核验，不能把描述实体数量当成物理文件数",
+    "source": "https://www.researchobject.org/ro-crate/specification/1.1/root-data-entity.html"
+  },
+  {
+    "asset_id": "rocrate-separate-metadata-license",
+    "title": "Record metadata and payload licensing separately / 分别记录元数据和载荷许可",
+    "text": "The 1.1 metadata descriptor can carry licensing information for the metadata file separately from the data. For a mixed-rights release, record the metadata permissions on that descriptor and review payload permissions before making a redistribution decision\n1.1 允许在描述实体给元数据文件单列许可，不必与数据相同；遇到权利混合的发布包，在对应实体写清元数据权限，另查载荷许可后再决定能否分发",
+    "source": "https://www.researchobject.org/ro-crate/specification/1.1/root-data-entity.html"
+  },
+  {
+    "asset_id": "uri-comparison-level",
+    "title": "Compare URLs for the task at hand / 地址比较的强度由任务决定",
+    "text": "Matching URI strings is one useful comparison level, not a method for showing two fetched resources contain identical bytes. Use a normalized candidate key for catalog discovery, but require actual retained representations before merging evidence records.\n\n字符串相同只是地址比较的一层，不能证明两次取回的字节相同；目录发现可用规范化键找候选，合并证据前仍要核实际保留的表示\n\nSource locator / 原文定位: #section-6.2",
+    "source": "https://www.rfc-editor.org/rfc/rfc3986.html"
+  },
+  {
+    "asset_id": "uri-fragment-resource-boundary",
+    "title": "Fragments need a representation / 片段定位依赖表示形式",
+    "text": "A URI fragment denotes a secondary resource interpreted in the context of a representation; it is not another ordinary path segment. Save a page permalink separately from a section locator so a later edition can reveal a missing section rather than silently resolving a different page.\n\nURI 片段不是普通路径段，定位要结合所取的表示形式；将页面固定链接和章节定位分别保存，改版后找不到章节就登记缺失，不要悄悄改指另一页面\n\nSource locator / 原文定位: #section-3.5",
+    "source": "https://www.rfc-editor.org/rfc/rfc3986.html"
+  },
+  {
+    "asset_id": "uri-percent-unreserved",
+    "title": "Decode only the right URI characters / 网址百分号解码不能一概而论",
+    "text": "Percent-encoded unreserved characters can be normalized under generic URI comparison, but decoding a reserved character can change the syntax. For a citation index, distinguish normalization of an encoded letter from changing an encoded slash into a path delimiter.\n\nURL 对非保留字符的编码可按通用规则整理；解码保留字符却可能改语法；引用索引可以统一编码字母，不要把编码斜线顺手变成路径分隔符\n\nSource locator / 原文定位: #section-6.2.2.2",
+    "source": "https://www.rfc-editor.org/rfc/rfc3986.html"
+  },
+  {
+    "asset_id": "uri-preserve-resolution-base",
+    "title": "Retain the base for relative locators / 给相对定位留住基址",
+    "text": "The absolute target of a relative reference depends on its base. During export, record the base for each reference or resolve it explicitly; do not take a link such as ../proof.json from one directory and expect it to identify the same evidence in another.\n\n相对地址依赖基址；导出时保存基址或显式解析；把 ../proof.json 原样搬到别的目录，不能假定仍指向同一证据\n\nSource locator / 原文定位: #section-5.1",
+    "source": "https://www.rfc-editor.org/rfc/rfc3986.html"
+  }
+]

@@ -1,5 +1,7 @@
 # Native knowledge assets / 原生知识资产
 
+[Source inventory / 原始库存](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/inventory/README.md) — 58 prior + 58 newly authored four-field records, distinct from the daily reports and local activation / 原 58 条加本批原创 58 条，不计日档，也不自动激活
+
 [按日期定位科研证据 / Find evidence by date](#dated-evidence-index) · [五区科研入口 / Research across all five areas](../README.md)
 
 ## December 13 research / 12 月 13 日科研

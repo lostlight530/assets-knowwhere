@@ -1,5 +1,7 @@
 # Data adaptation / 数据适配
 
+[Source inventory / 原始库存](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/inventory/census-2024-counties/README.md) — 128 retained public Census source rows, independent of Model Atlas compatibility replay / 首批 128 条公开 Census 源记录，与 Model Atlas 兼容性回放独立
+
 [按日期定位科研证据 / Find evidence by date](#dated-evidence-index) · [五区科研入口 / Research across all five areas](../README.md)
 
 ## December 13 research / 12 月 13 日科研
