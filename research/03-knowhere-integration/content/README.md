@@ -1,5 +1,11 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+## 12 月 18–20 日 / December 18–20
+
+- [分开本地、上传、检索和证据 / Separate four receipts](2026-12-20.md)
+- [12 月 19 日阅读 / December 19 reading](2026-12-19.md)
+- [12 月 18 日阅读 / December 18 reading](2026-12-18.md)
+
 ## 12 月 12–17 日阅读 / December 12–17 readings
 
 - 12-17 · [The same retrieval plan can produce a different answer / 相同检索计划也可能交付不同答案](2026-12-17.md)

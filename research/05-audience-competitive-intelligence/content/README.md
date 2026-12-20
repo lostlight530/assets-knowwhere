@@ -1,5 +1,11 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 12 月 18–20 日 / December 18–20
+
+- [同文不同源，检索范围对了吗 / Check retrieval scope when content matches](2026-12-20.md) · [练习 / Practice](../practice/2026-12-20.md)
+- [12 月 19 日阅读 / December 19 reading](2026-12-19.md) · [练习 / Practice](../practice/2026-12-19.md)
+- [12 月 18 日阅读 / December 18 reading](2026-12-18.md) · [练习 / Practice](../practice/2026-12-18.md)
+
 ## 12 月 12–17 日阅读 / December 12–17 readings
 
 - 12-17 · [A version label is not a delivery receipt / 版本号不是交付回执](2026-12-17.md) · [动手 / Try](../practice/2026-12-17.md)

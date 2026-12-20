@@ -1,5 +1,11 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 18–20 日 / December 18–20
+
+- [卡片没变，原始记录变了吗 / Tell a card from its source](2026-12-20.md)
+- [12 月 19 日阅读 / December 19 reading](2026-12-19.md)
+- [12 月 18 日阅读 / December 18 reading](2026-12-18.md)
+
 ## 12 月 12–17 日阅读 / December 12–17 readings
 
 - 12-17 · [What to keep when a language code changes / 语言代码变更时保留什么](2026-12-17.md)

@@ -23,13 +23,13 @@ Choose a question to read or try below. To verify a conclusion, inspect inputs, 
 
 ## December 20 learning route / 12 月 20 日阅读与实操
 
-- [01-native-knowledge · content](research/01-native-knowledge/content/2026-12-20.md)
-- [02-data-adaptation · content](research/02-data-adaptation/content/2026-12-20.md)
-- [03-knowhere-integration · content](research/03-knowhere-integration/content/2026-12-20.md)
-- [04-generative-engine-optimization · content](research/04-generative-engine-optimization/content/2026-12-20.md)
-- [04-generative-engine-optimization · practice](research/04-generative-engine-optimization/practice/2026-12-20.md)
-- [05-audience-competitive-intelligence · content](research/05-audience-competitive-intelligence/content/2026-12-20.md)
-- [05-audience-competitive-intelligence · practice](research/05-audience-competitive-intelligence/practice/2026-12-20.md)
+| 区域 / Area | 你想解决什么 / What do you want to check? | 去哪里核对 / Where to start |
+| --- | --- | --- |
+| 01 | 从旧版证据选对引用 / Cite the correct revision | [幕后的元数据变化 / Check metadata changes](research/01-native-knowledge/content/2026-12-20.md) |
+| 02 | 卡片没变，原始记录变了吗 / Tell a card from its source | [卡片与输入对账 / Reconcile the card and its inputs](research/02-data-adaptation/content/2026-12-20.md) |
+| 03 | 分开本地、上传、检索和证据 / Separate four receipts | [逐项判断证据强度 / Assess evidence for each step](research/03-knowhere-integration/content/2026-12-20.md) |
+| 04 | 时区换了，曝光变了吗 / Tell a time-zone shift from a reach change | [两种时间桶与三类目的地 / Two clocks and three destinations](research/04-generative-engine-optimization/content/2026-12-20.md) · [实际练习 / Try it](research/04-generative-engine-optimization/practice/2026-12-20.md) |
+| 05 | 同文不同源，检索范围对了吗 / Check retrieval scope when content matches | [复现 2→1→0 / Reproduce 2 → 1 → 0](research/05-audience-competitive-intelligence/content/2026-12-20.md) · [实际练习 / Try it](research/05-audience-competitive-intelligence/practice/2026-12-20.md) |
 
 ## 12 月 19 日：读懂控制与验收 / December 19: control and acceptance
 

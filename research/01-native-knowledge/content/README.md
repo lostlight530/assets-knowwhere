@@ -1,5 +1,11 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 18–20 日 / December 18–20
+
+- [从旧版证据选对引用 / Cite the correct revision](2026-12-20.md)
+- [12 月 19 日阅读 / December 19 reading](2026-12-19.md)
+- [12 月 18 日阅读 / December 18 reading](2026-12-18.md)
+
 ## 12 月 12–17 日阅读 / December 12–17 readings
 
 - 12-17 · [Finding a page is not finding a supporting passage / 搜到一个页面不等于找到能支撑答案的段落](2026-12-17.md)
