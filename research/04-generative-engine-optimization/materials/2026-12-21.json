@@ -1,0 +1,73 @@
+{
+  "logical_date": "2026-12-21",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-21T04:02:24Z",
+  "baseline": "11837f77bf8c1b16ec930b2dffa60b842600e316",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/research/04-generative-engine-optimization/registry/sources.json",
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/docs/knowhere.json",
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/docs/sources.json",
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/docs/entities.json",
+    "https://github.com/Ontos-AI/knowhere/commit/7d341190ffbe7fefd6bcc4ecf4989b2c09771f53"
+  ],
+  "result": {
+    "projections": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "exactAssociations": 18,
+    "associations": 18,
+    "records": 16,
+    "repos": 6,
+    "entities": 13,
+    "checked_upstream_commit": "7d341190ffbe7fefd6bcc4ecf4989b2c09771f53",
+    "upstream_path_count": 6,
+    "changed": 4,
+    "unchanged": 2,
+    "details": [
+      {
+        "id": "document-memory",
+        "current": "a570b722d678a3360a8276f261c23cc27dd41058",
+        "path": "README.md",
+        "pinned": "2f4726d616e2c1c94951098154b7bba48ed50aa8"
+      },
+      {
+        "id": "ingestion-completion",
+        "current": "76ae5ddffc460bed79841b26051041b8f829e60c",
+        "path": "docs/adr/0031-use-one-completion-notice-for-ingestion.md",
+        "pinned": "c7827fdec0a6d056045632d92c1a94c26a8f5e88"
+      },
+      {
+        "id": "document-scope",
+        "current": "36775430c05cecc659f387f5924642f39a0de567",
+        "path": "docs/retrieval-document-scope.md",
+        "pinned": "36775430c05cecc659f387f5924642f39a0de567"
+      },
+      {
+        "id": "remote-corpus-tools",
+        "current": "4263db867f4c8d87079e8d20743dc99918878ac6",
+        "path": "apps/api/app/mcp/retrieval_server.py",
+        "pinned": "be1ab322bccfca730fbf163803d4fab6a3a4d4d9"
+      },
+      {
+        "id": "query-side-effects",
+        "current": "6dc71477ab6a619ec866b4295e9b4b422f7057f8",
+        "path": "packages/shared-python/shared/services/jobs/lifecycle/scope_enrichments.py",
+        "pinned": "22d6e54f4cc862bc828a915e55e42a22653613fd"
+      },
+      {
+        "id": "mineru-discrepancy",
+        "current": "fce3090dec98ab237d5a1d7e15a2df3980d5cb8c",
+        "path": "packages/shared-python/shared/models/schemas/page_memory_config.py",
+        "pinned": "fce3090dec98ab237d5a1d7e15a2df3980d5cb8c"
+      }
+    ],
+    "geo_observation": "NOT_EXECUTED"
+  },
+  "limitations": [
+    "Four changed blobs are review signals, not evidence of four false claims",
+    "No registry or generated artifact mutation, live discovery or ranking"
+  ]
+}

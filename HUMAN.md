@@ -23,7 +23,11 @@ Choose a question to read or try below. To verify a conclusion, inspect inputs, 
 
 ## December 21 reading / 12 月 21 日阅读
 
-03 · [如何分别验收正文、预览和检索 / Test full content, preview and retrieval separately](research/03-knowhere-integration/content/2026-12-21.md)
+- 01 · [预备、激活与可检索是三本账 / Prepared, active and discoverable](research/01-native-knowledge/content/2026-12-21.md)
+- 02 · [地理标识要按字符串交付 / Keep geographic IDs as strings](research/02-data-adaptation/content/2026-12-21.md)
+- 03 · [如何分别验收正文、预览和检索 / Test full content, preview and retrieval separately](research/03-knowhere-integration/content/2026-12-21.md)
+- 04 · [先看哪个来源变了 / Which source changed?](research/04-generative-engine-optimization/content/2026-12-21.md) · [回读练习 / Worksheet](research/04-generative-engine-optimization/practice/2026-12-21.md)
+- 05 · [我真的需要文档平台吗 / Do I need a document platform?](research/05-audience-competitive-intelligence/content/2026-12-21.md) · [证据练习 / Evidence worksheet](research/05-audience-competitive-intelligence/practice/2026-12-21.md)
 
 ## December 20 learning route / 12 月 20 日阅读与实操
 

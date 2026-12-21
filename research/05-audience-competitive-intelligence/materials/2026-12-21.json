@@ -1,0 +1,27 @@
+{
+  "logical_date": "2026-12-21",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-21T04:02:24Z",
+  "baseline": "11837f77bf8c1b16ec930b2dffa60b842600e316",
+  "sources": [
+    "https://docs.python.org/3.12/library/csv.html#csv.field_size_limit",
+    "https://www.duckdb.org/docs/1.5/data/csv/overview",
+    "https://github.com/Ontos-AI/knowhere/commit/7d341190ffbe7fefd6bcc4ecf4989b2c09771f53",
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/research/03-knowhere-integration/evidence/2026-12-21-evidence.json"
+  ],
+  "result": {
+    "default_limit": 131072,
+    "default_result": "Error",
+    "explicit_limit": 200000,
+    "retained_codepoints": 200000,
+    "utf8_bytes": 600000,
+    "python": "3.12.16",
+    "input": "Synthetic one-row CSV with a 200,000-code-point multibyte field",
+    "duckdb": "DOCUMENTATION_ONLY",
+    "knowhere": "PINNED_SOURCE_REVIEW_ONLY"
+  },
+  "limitations": [
+    "No time, throughput, product deployment, user or adoption claim",
+    "Python field limit, DuckDB line limit and upstream service input cap are not compared as equal quantities"
+  ]
+}
