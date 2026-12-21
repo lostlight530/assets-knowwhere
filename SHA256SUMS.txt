@@ -128,9 +128,9 @@ d3eac1c7687829e8f70e0c7aa65b138570453ec08bfed8863c1772431b1994bf  research/04-ge
 bba9de5083ea0369620e4da444eab18c99429a310083f915551951f2790079bf  research/04-generative-engine-optimization/analysis/2026-12-03.md
 0d5a22f29163adf2bf1bfd01a9a1a47cd8c63010a0f418eb275d018502788f15  research/04-generative-engine-optimization/analysis/2026-12-04.md
 ae388c3317724109fd68088ef42dda7c825925716516cd2df9fd7c6abf0b42d7  research/04-generative-engine-optimization/analysis/2026-12-05.md
-aec65c3cec3831c95b25e94b4ad4f11d439b914c36043a21e6fd2d624ad0d036  research/04-generative-engine-optimization/analysis/2026-12-06.md
+d57717a744d64425dbbdea45134df9d8558207e7c9aea5733cd257c9b46c6a68  research/04-generative-engine-optimization/analysis/2026-12-06.md
 ea8ad27134addd2900f970fd9411b92e65b9472d3438a92b6d39f72a096ba8e7  research/04-generative-engine-optimization/analysis/2026-12-07.md
-d4ccdcdc9662e2102b0620e398af73eba50db9248ee849321815cb95c7673ff1  research/04-generative-engine-optimization/analysis/2026-12-08.md
+279324028f2577ed03025c931a9fdb2757a9ccf48f151de135f40156b6533fb5  research/04-generative-engine-optimization/analysis/2026-12-08.md
 6d8859436627561c299f67c9cd71034dff4a2a9b679b2cac614b507e3241d817  research/04-generative-engine-optimization/contract.md
 4c95d885f5461430706fff1a65c0f8d3e71114ce97c3740496793787b48eea94  research/04-generative-engine-optimization/materials/2026-12-01.json
 c87abffa27be898f7a55166ee16e8c504e9ff42ba60905abfd20741dfc1ab9fc  research/04-generative-engine-optimization/materials/2026-12-02.json
