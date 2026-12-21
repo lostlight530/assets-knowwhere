@@ -23,11 +23,13 @@ Choose a question to read or try below. To verify a conclusion, inspect inputs, 
 
 ## December 21 reading / 12 月 21 日阅读
 
-- 01 · [预备、激活与可检索是三本账 / Prepared, active and discoverable](research/01-native-knowledge/content/2026-12-21.md)
-- 02 · [地理标识要按字符串交付 / Keep geographic IDs as strings](research/02-data-adaptation/content/2026-12-21.md)
-- 03 · [如何分别验收正文、预览和检索 / Test full content, preview and retrieval separately](research/03-knowhere-integration/content/2026-12-21.md)
-- 04 · [先看哪个来源变了 / Which source changed?](research/04-generative-engine-optimization/content/2026-12-21.md) · [回读练习 / Worksheet](research/04-generative-engine-optimization/practice/2026-12-21.md)
-- 05 · [我真的需要文档平台吗 / Do I need a document platform?](research/05-audience-competitive-intelligence/content/2026-12-21.md) · [证据练习 / Evidence worksheet](research/05-audience-competitive-intelligence/practice/2026-12-21.md)
+| 我想做什么 / What do I want to do? | 从这里开始 / Start here |
+|---|---|
+| 复核资料时间不够，先查哪个来源 / Prioritize source review when time is short | [按受影响条目排检查顺序 / Prioritize by affected records](research/01-native-knowledge/content/2026-12-21.md#how-to-prioritize-source-review--复核资料时先查哪一条) |
+| 合并两张县级表，怎样不丢前导零、不混同名县 / Join county tables without losing zeros or merging namesakes | [用原样 GEOID 连接，用州和名称展示 / Join on the original GEOID; display state and name](research/02-data-adaptation/content/2026-12-21.md) |
+| 预览很短，怎样查正文是不是真的丢了 / Check whether a short preview means content was lost | [分开查上传原件、工作副本和检索结果 / Check source, working copy and retrieval separately](research/03-knowhere-integration/content/2026-12-21.md) |
+| 完成提示变了，能不能据此更新对外说明 / Decide whether a completion notice justifies changing public guidance | [先读完成提示的边界 / Interpret the notice](research/04-generative-engine-optimization/content/2026-12-21.md#what-can-a-completion-badge-tell-me--完成提示能证明什么) · [再试着对比两版来源 / Compare source revisions](research/04-generative-engine-optimization/practice/2026-12-21.md) |
+| 试用时怎样确认文档尾部也能搜到 / Check whether a trial can find text at the end of a document | [先判断需不需要平台 / Decide if you need a platform](research/05-audience-competitive-intelligence/content/2026-12-21.md) · [再用头、尾和不存在的词分别验收 / Test head, tail and absent markers](research/05-audience-competitive-intelligence/practice/2026-12-21.md#follow-up-worksheet-head-tail-and-absent-probes--补充练习查头查尾和查不存在的词) |
 
 ## December 20 learning route / 12 月 20 日阅读与实操
 
