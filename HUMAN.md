@@ -21,6 +21,10 @@ Choose a question to read or try below. To verify a conclusion, inspect inputs, 
 | 该不该投入历史复验 / Is historical replay worth the investment? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
 | 怎么交材料给离线读者 / What should I hand to an offline reader? | [三种产物怎么选 / Choose the right artifact](research/05-audience-competitive-intelligence/content/2026-12-17.md) | [按路径验收离线交付 / Verify the offline handoff](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
 
+## December 21 reading / 12 月 21 日阅读
+
+03 · [如何分别验收正文、预览和检索 / Test full content, preview and retrieval separately](research/03-knowhere-integration/content/2026-12-21.md)
+
 ## December 20 learning route / 12 月 20 日阅读与实操
 
 | 区域 / Area | 你想解决什么 / What do you want to check? | 去哪里核对 / Where to start |

@@ -1,0 +1,64 @@
+{
+  "logical_date": "2026-12-21",
+  "logical_timezone": "Asia/Shanghai",
+  "reviewed_at_utc": "2026-12-21T03:20:38Z",
+  "baseline": "c88d85c4ee4d15c5452f689e8cd4de3f3d9295de",
+  "scope": "Pinned source and test-assertion review only",
+  "upstream": {
+    "repository": "Ontos-AI/knowhere",
+    "pull_request": "https://github.com/Ontos-AI/knowhere/pull/680",
+    "merge_commit": "7d341190ffbe7fefd6bcc4ecf4989b2c09771f53",
+    "merge_commit_time_utc": "2026-12-20T16:56:19Z",
+    "sdk_repository": "Ontos-AI/knowhere-python-sdk",
+    "sdk_head_at_review": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f"
+  },
+  "sources": [
+    {
+      "role": "delimited-field read and intermediate workbook",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/7d341190ffbe7fefd6bcc4ecf4989b2c09771f53/apps/worker/app/services/document_parser/formats/excel/normalize.py#L109-L126",
+      "blob": "8016919de24b0b9d9889ba82737631a744122f64"
+    },
+    {
+      "role": "bounded structural-judge preview",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/7d341190ffbe7fefd6bcc4ecf4989b2c09771f53/apps/worker/app/services/document_parser/formats/excel/luna_decisions.py#L440-L454",
+      "blob": "6cc547af6fcac4aea80610502af9a99b9e3c48af"
+    },
+    {
+      "role": "work-copy, table HTML, baseline and refinement assertions",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/7d341190ffbe7fefd6bcc4ecf4989b2c09771f53/apps/worker/tests/contract/test_spreadsheet_delimited_parser_contract.py#L378-L490",
+      "blob": "6e12ecef9eeab8d9d0663d406231fe2b50998555"
+    },
+    {
+      "role": "preview assertion",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/7d341190ffbe7fefd6bcc4ecf4989b2c09771f53/apps/worker/tests/unit/test_excel_luna_decisions.py#L81-L110",
+      "blob": "53f77750c074497420beafbe399d299564b668b4"
+    }
+  ],
+  "observations": {
+    "csv_reader_limit": "Configured MAX_FILE_SIZE",
+    "work_copy_string_representation": "CellRichText",
+    "preview_prefix_characters": 100,
+    "preview_adds_cut_marker_when_truncated": true,
+    "asserted_work_copy_lengths": [
+      32767,
+      32768,
+      131073,
+      200000
+    ],
+    "asserted_table_html_delimiters": [
+      "CSV",
+      "TSV"
+    ],
+    "long_table_html_fixture_characters": 200000,
+    "asserted_refinement_fixture_characters": 200000,
+    "local_wrapper_scope": "Query-only; no input upload or delimited-file parsing"
+  },
+  "status": {
+    "source_review": "COMPLETED",
+    "upstream_tests": "NOT_EXECUTED",
+    "local_runtime": "NOT_EXECUTED",
+    "live_service": "NOT_EXECUTED",
+    "geo_observation": "NOT_EXECUTED"
+  },
+  "limits": "Main merge and inspected assertions; no deployment, parser execution, spreadsheet editor interoperability, retrieval completeness, citation quality, production effects or adoption asserted"
+}
