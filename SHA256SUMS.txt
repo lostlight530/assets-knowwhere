@@ -108,9 +108,9 @@ bf11d90d05058a609339fe797d738782bc7fd167f628fca8b5c32b0a36f72fc8  research/03-kn
 05f6505faffd226d06e1cad304ba4690d2d34c10383af8f8a7ace0a98b90a07e  research/03-knowhere-integration/analysis/2026-12-03.md
 14234bdf3e099cf04266aef5f9ea97bdfaa8418dba1c642b8ae080599da8303c  research/03-knowhere-integration/analysis/2026-12-04.md
 2745ae80c66b0e26d54ba4614f60d4c581747458d1f85c0d2305b2509c8b3de3  research/03-knowhere-integration/analysis/2026-12-05.md
-2965f2b9bb75d3deee1a42d9c9118a27d99e5b9e1b23a01c6409785ac4a85465  research/03-knowhere-integration/analysis/2026-12-06.md
+465249d4d4c49bbe55dec83f27f662ac8ce4675bb1a1f71650f4fcc70e798a2a  research/03-knowhere-integration/analysis/2026-12-06.md
 03d247ce272ed4ab48683ba94e8455a379a81827ee7f49b5850451228a4a1aa4  research/03-knowhere-integration/analysis/2026-12-07.md
-cff492e1ebb844a11f788dc1be4b77ebdc244b15215991aa276dbe6a3e0bb570  research/03-knowhere-integration/analysis/2026-12-08.md
+44fbc2e1fcfe24a0d86916378fb2b5440beeea789c6f0bffbd1dd76bfdd9b074  research/03-knowhere-integration/analysis/2026-12-08.md
 1777a7a78c2647ef4fb323d08fd2a7b49d34982a3cdbb03006a9f6c388671373  research/03-knowhere-integration/contract.md
 feccd802bdbcdeaa0f3b1a6c6735e16eb5c89ac18d2d75e48efb7574d97962d8  research/03-knowhere-integration/evidence/2026-12-01-evidence.json
 521265acbbbe766941905aa5da1c55cbb8192ca8a03747735d47941d097f012b  research/03-knowhere-integration/evidence/2026-12-02-evidence.json
