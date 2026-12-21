@@ -1,0 +1,32 @@
+{
+  "logical_date": "2026-12-21",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-21T04:02:24Z",
+  "baseline": "11837f77bf8c1b16ec930b2dffa60b842600e316",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/research/01-native-knowledge/inventory/records-2026-12-20.json",
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/knowledge_assets/assets.py",
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/knowledge_assets/records.py"
+  ],
+  "result": {
+    "prepared": 58,
+    "exact_reads": 58,
+    "repeat_same_revision": 58,
+    "audit": {
+      "status": "PASS",
+      "namespace": "archive-check",
+      "revisions": 58,
+      "heads": 0,
+      "active": 0,
+      "issues": [],
+      "scope": "local snapshot integrity only"
+    },
+    "search_hits": 0,
+    "python": "3.12.16",
+    "sqlite": "3.55.0"
+  },
+  "limitations": [
+    "Pinned code with SQLite connection target replaced by an in-memory fixture",
+    "No file-backed persistence, activation, remote call or publication"
+  ]
+}

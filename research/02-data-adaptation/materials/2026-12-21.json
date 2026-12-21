@@ -1,0 +1,35 @@
+{
+  "logical_date": "2026-12-21",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-21T04:02:24Z",
+  "baseline": "11837f77bf8c1b16ec930b2dffa60b842600e316",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/research/02-data-adaptation/inventory/census-2024-counties/counties-128.tsv",
+    "https://github.com/lostlight530/assets-knowwhere/blob/11837f77bf8c1b16ec930b2dffa60b842600e316/research/02-data-adaptation/inventory/census-2024-counties/provenance.json",
+    "https://www.census.gov/programs-surveys/geography/technical-documentation/records-layout/gaz-record-layouts/gaz24-record-layouts.html"
+  ],
+  "result": {
+    "row_count": 128,
+    "distinct_text_ids": 128,
+    "distinct_integer_ids": 128,
+    "roundtrip_exact": 119,
+    "land_m2": 253378762986,
+    "water_m2": 17949118337,
+    "duplicate_names": [
+      "Clay County",
+      "Harrison County",
+      "Johnson County",
+      "Madison County",
+      "Mitchell County",
+      "Warren County",
+      "Washington County"
+    ],
+    "name_collision_rows": 14,
+    "python": "3.12.16",
+    "sqlite": "3.55.0"
+  },
+  "limitations": [
+    "Retained sample, not a ZIP re-download or national estimate",
+    "No new datasets or input integration"
+  ]
+}
