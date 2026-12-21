@@ -18,6 +18,12 @@ For a worked reading or practice, start with HUMAN. For a research or Bot review
 
 Current archive: **420/420** positions for December 1–20; 280 research owners (180 Markdown and 100 JSON) and 140 human readings or exercises. This is a single archive reached through two audience-specific routes
 
+## December 21 bounded research / 12 月 21 日有界科研
+
+03 区：[分析 / Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-21.md) · [证据 / Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-21-evidence.json) · [人类阅读 / Reader note](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-21.md)。只归档本日实际核验的三份记录，覆盖 3/21；其他区域与按需周期不补空档
+
+Area 03 archives three of 21 daily positions after a pinned source review. Upstream tests, live service and GEO observations were not run. December 1–20 coverage above is unchanged
+
 ## December 20 bounded research / 12 月 20 日有界科研
 
 按保留材料对账两个十天窗；12 月 20 日条目是第二窗的有界复验，本轮无真实 GEO 观测
