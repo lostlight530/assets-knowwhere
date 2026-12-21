@@ -69,5 +69,21 @@
   "limitations": [
     "Four changed blobs are review signals, not evidence of four false claims",
     "No registry or generated artifact mutation, live discovery or ranking"
-  ]
+  ],
+  "follow_up_static_review": {
+    "reviewed_at_utc": "2026-12-21T06:58:38.133Z",
+    "older": {
+      "url": "https://github.com/Ontos-AI/knowhere/blob/4cdf625cc0905cf6b1c17801db685a8e978fda1a/docs/adr/0031-use-one-completion-notice-for-ingestion.md",
+      "blob": "c7827fdec0a6d056045632d92c1a94c26a8f5e88"
+    },
+    "amended": {
+      "url": "https://github.com/Ontos-AI/knowhere/blob/7d341190ffbe7fefd6bcc4ecf4989b2c09771f53/docs/adr/0031-use-one-completion-notice-for-ingestion.md#L29-L33",
+      "blob": "76ae5ddffc460bed79841b26051041b8f829e60c"
+    },
+    "trigger_reference": "https://github.com/Ontos-AI/knowhere/blob/7d341190ffbe7fefd6bcc4ecf4989b2c09771f53/docs/adr/0031-use-one-completion-notice-for-ingestion.md#L79-L83",
+    "classification": "SOURCE_DESIGN_COMPARISON",
+    "runtime_threshold_equality": "NOT_EXECUTED",
+    "geo_observation": "NOT_EXECUTED",
+    "registry_mutated": false
+  }
 }

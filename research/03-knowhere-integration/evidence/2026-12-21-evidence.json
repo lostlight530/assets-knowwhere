@@ -60,5 +60,12 @@
     "live_service": "NOT_EXECUTED",
     "geo_observation": "NOT_EXECUTED"
   },
-  "limits": "Main merge and inspected assertions; no deployment, parser execution, spreadsheet editor interoperability, retrieval completeness, citation quality, production effects or adoption asserted"
+  "limits": "Main merge and inspected assertions; no deployment, parser execution, spreadsheet editor interoperability, retrieval completeness, citation quality, production effects or adoption asserted",
+  "follow_up_source_scope": {
+    "reviewed_at_utc": "2026-12-21T06:58:38.133Z",
+    "url": "https://github.com/Ontos-AI/knowhere/blob/7d341190ffbe7fefd6bcc4ecf4989b2c09771f53/apps/worker/app/services/document_parser/formats/excel/normalize.py#L65-L150",
+    "blob": "8016919de24b0b9d9889ba82737631a744122f64",
+    "finding": "Controls may be mapped or removed before work-copy serialization; no length truncation does not establish raw byte equality",
+    "execution": "NOT_EXECUTED"
+  }
 }
