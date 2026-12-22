@@ -1,5 +1,30 @@
 # Evidence and verification / 证据与验证
 
+## December 22 complete dual-audience review / 12 月 22 日双受众全史质量复核
+
+Fixed review baseline [main a3a002e](https://github.com/lostlight530/assets-knowwhere/tree/a3a002e7a51fae2337b8af4857d986b1b3ee7606), tree `4c34cea4322c86ac99a3e169c1a3b78c7b90e54c`. Review all 22 logical dates (December 1–22, Asia/Shanghai) as one archive, with independent evidence-first and human-reading routes. Each dated owner was read by its area reviewer; the integrating reviewer checked archive cardinality, all current local paths and source/package boundaries. Different review roles within this maintenance environment are not organizationally independent scientific acceptance
+
+| Area / 区域 | Research and evidence / 科研与证据 | Human reading/practice / 人类阅读实践 | Total / 总数 |
+|---|---:|---:|---:|
+| 01 | 66 | 22 | 88 |
+| 02 | 66 | 22 | 88 |
+| 03 | 44 | 22 | 66 |
+| 04 | 44 | 44 | 88 |
+| 05 | 88 | 44 | 132 |
+| All / 合计 | 308 | 154 | 462 |
+
+日度人类层由 110 篇专业独立读物与 44 份实践组成；科研层由 198 份 Markdown 与 110 份 JSON 组成。对 [人类阅读入口](https://github.com/lostlight530/assets-knowwhere/blob/main/HUMAN.md) 与 [科研入口](README.md#research-routes-by-audience--两类受众怎么走) 分别检查任务可达性和证据复核路径，不强制一一同步。旧 110 份日度 JSON 保持逐字节不变，不新增历史档案；同日仅维护原 owning surface，历史固定源与当日收录日期不改变
+
+- 01: replace the generic December 18 reader handoff with area-specific citation/version checks; clarify December 20 aggregate evidence does not include all original strings, add a separately dated real file-backed replay with explicit three revisions; distinguish December 21 staged inventory receipt from factual source validation. Twelve eligible Python documents replayed and eleven native tests passed; the historical RDFLib exercise was not rerun in this environment because its dependency was unavailable
+- 02: re-retrieve hash-pinned SPDX, Unicode, IANA and Census inputs and reproduce selected earlier numerical results. Old December 10 three-state Counter assertion failed with an omitted zero category; old December 12 display sort failed on mixed Boolean/string values. Corrected current script and embedded example replay both passed using the same fixed inputs without changing historical statistics or JSON. The prior December 12 navigation pin was not resolvable in this local history or tested raw route; current owning-record navigation is explicitly distinct from historical evidence. The exact old input and replay failures are preserved in the dated correction notes
+- 03: correct the prior description of #605's actual TOC-first early exit and document-level screening predicate; clarify December 11 separate 3,017 logical-token and 196,824 work estimates versus their own gates; replace repetitive early reader summaries with distinct diagnostic tasks and repair evidence/cycle entrance. Thirty-one pinned source Blob identities matched, three more fixed sources retrieved without a stored expected Blob; no live SDK or service execution
+- 04: replace a generic December 18 handoff with separate checks of the Chinese Knowhere page and machine directory; clarify historical pins versus current owning records and dual human routes. Existing fixture, static checks, practice replays and GEO tests remain separate from a real engine observation; fixed six-query panel and 13 entities unchanged
+- 05: distinguish original December 3 spreadsheet row accounting from the December 6 cell-based reading and its arithmetic; keep both historical values and their limits. Separate Reducto r-1 and mini rates and the review-time future announcement from an actual activation receipt; clarify independent query and evidence paths, improve the December 18 reproducible handoff and December 13 same-process exercise instruction. Fresh public issue/PR review confirms identities, not actual defects or market incidence
+
+根复核额外以同一固定 SPDX 输入运行两处旧代码和修正版，实测旧版 exit 1、修正版 exit 0；01 新三修订案例亦重跑一致。全量日度 Markdown 最低 1020 计量单位、原 110 个日度 JSON 逐字节相同，不以此证明所有历史执行环境或每个外部链接依然可访问
+
+以上属于现有资料的原位勘误、索引更新或真实补验，不作为新的日度科研轮次、不重写历史观测，不将本地示例、静态核对、价格资料或 GitHub 可见报告解释为真实外部产品采用
+
 ## December 22 whole-history continuity / 12 月 22 日全史状态连续性
 
 Fixed baseline [`85d593968e29286566b357d3c9c4b107f57787e2`](https://github.com/lostlight530/assets-knowhere/commit/85d593968e29286566b357d3c9c4b107f57787e2), tree `262f4155bfb9a101c5f29bd3084dbc5be0fa7fe8`, 588 tracked files. Full clone matched the remote tree. Root commit [`e685295`](https://github.com/lostlight530/assets-knowhere/commit/e685295cf82bb5480104f7898dd6de433bc268f3), author time November 30 22:34:19 Asia/Shanghai; 248 reachable commits through the baseline. Complete two-page PR listing (100 + 17) returned 117 merged and no open PR at inspection; all 117 merge-result SHAs reachable, 73 original heads reachable. Original-head reachability is not identical to delivery of the merged content

@@ -32,7 +32,7 @@
 
 - [机器知识日期与官方目标分类 / Machine source horizon and target roles](2026-12-09.md) · [实际应用 / Practice](../practice/2026-12-09.md)
 
-[2026-12-08 — Measure AI visibility without mixing metrics](2026-12-08.md) · Google, Bing and independent query observations
+- 12-08 · [衡量 AI 可见性，不要混用指标 / Measure AI visibility without mixing metrics](2026-12-08.md) · [跨平台工作表 / Practice](../practice/2026-12-08.md) · Google, Bing and independent query observations
 
 ## 基础与进阶阅读 / Foundation and follow-up reading · December 6–7
 

@@ -32,7 +32,7 @@
 
 - [已填写门户核验与目标分类 / Completed portal audit and target roles](2026-12-09.md) · [知识 / Content](../content/2026-12-09.md)
 
-[2026-12-08 — Cross-platform GEO measurement worksheet](2026-12-08.md) · Separate eligibility, platform telemetry and fixed-query observations
+- 12-08 · [跨平台 GEO 测量工作表 / Cross-platform GEO measurement worksheet](2026-12-08.md) · [衡量 AI 可见性 / Reading](../content/2026-12-08.md) · Separate eligibility, platform telemetry and fixed-query observations
 
 ## 基础实践 / Foundational practice
 

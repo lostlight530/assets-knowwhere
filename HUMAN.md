@@ -4,6 +4,10 @@
 
 Choose a question to read or try below. To verify a conclusion, inspect inputs, or determine whether an exercise ran, use the [research entry point](research/README.md#research-routes-by-audience--两类受众怎么走) to find analysis and evidence by area and date
 
+12 月 1–22 日共有 110 篇独立阅读与 44 份应用工作表；按任务学习不必逐日阅读。若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
+
+December 1–22 contains 110 standalone readings and 44 application worksheets. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
+
 ## 按实际问题阅读 / Read by your task
 
 | 我想了解 / I want to understand | 直接开始 / Start here | 进一步学习 / Next step |
