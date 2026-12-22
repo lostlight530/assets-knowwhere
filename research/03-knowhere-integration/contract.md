@@ -55,10 +55,10 @@ Use the pinned [capability catalog](../04-generative-engine-optimization/registr
 
 [2026-12-03 scope and serialization review](analysis/2026-12-03.md) distinguishes omitted, empty and explicit scope; the local wrapper intentionally requires a nonempty allowlist. The review does not change the API or claim service acceptance.
 
-[December 4](analysis/2026-12-04.md) · [December 5](analysis/2026-12-05.md) · [Latest evidence](evidence/2026-12-05-evidence.json)
+[December 4](analysis/2026-12-04.md) · [December 5](analysis/2026-12-05.md) · [December 22 vector-availability study](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-22.md) · [December 22 evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-22-evidence.json) · [All dated evidence](README.md#dated-evidence-index)
 
 ## Record cadence / 记录周期
 
 Daily / 日度: `analysis`, `evidence`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
 
-As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
+As needed / 按需: [December 21–30](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-21--2026-12-30.md) · [December 11–20](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-11--2026-12-20.md) · [December 1–10](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数

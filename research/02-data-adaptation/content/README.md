@@ -8,8 +8,8 @@
 ## 12 月 18–20 日 / December 18–20
 
 - [卡片没变，原始记录变了吗 / Tell a card from its source](2026-12-20.md)
-- [12 月 19 日阅读 / December 19 reading](2026-12-19.md)
-- [12 月 18 日阅读 / December 18 reading](2026-12-18.md)
+- [导出之前先核对什么 / What to review before an export](2026-12-19.md)
+- [文档相同，适配发布包仍可不同 / Document equality is not bundle equality](2026-12-18.md)
 
 ## 12 月 12–17 日阅读 / December 12–17 readings
 
@@ -44,7 +44,7 @@
 
 [全部人类阅读入口 / All human reading](../../../HUMAN.md) · [原有科研 / Research](../README.md)
 
-用真实 SPDX 数据学习数据工程与统计 / Learn data engineering and statistics from SPDX
+用真实 SPDX、Unicode、IANA 与 Census 数据及标注的本地实验学习数据工程与统计 / Learn data engineering and statistics from real SPDX, Unicode, IANA and Census data and explicitly labeled local experiments
 
 按问题选择阅读主题 / Choose a reading topic by question
 

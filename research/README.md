@@ -6,17 +6,21 @@
 
 For a worked reading or practice, start with HUMAN. For a research or Bot review, read the area contract, then resolve the requested date to analysis and its independent evidence or replay material. A presence check does not answer whether a run was executed
 
-| Area / 区域 | Research by date / 日度科研入口 | Area contract / 分区合同 |
-|---|---|---|
-| 01 | [Evidence by date / 日期索引](01-native-knowledge/README.md#dated-evidence-index) | [Contract / 合同](01-native-knowledge/contract.md) |
-| 02 | [Evidence by date / 日期索引](02-data-adaptation/README.md#dated-evidence-index) | [Contract / 合同](02-data-adaptation/contract.md) |
-| 03 | [Evidence by date / 日期索引](03-knowhere-integration/README.md#dated-evidence-index) | [Contract / 合同](03-knowhere-integration/contract.md) |
-| 04 | [Evidence by date / 日期索引](04-generative-engine-optimization/README.md#dated-evidence-index) | [Contract / 合同](04-generative-engine-optimization/contract.md) |
-| 05 | [Evidence by date / 日期索引](05-audience-competitive-intelligence/README.md#dated-evidence-index) | [Contract / 合同](05-audience-competitive-intelligence/contract.md) |
+| Area / 区域 | Evidence-first route / 科研复核入口 | Human route / 人类学习入口 | Daily coverage / 日度覆盖 |
+|---|---|---|---:|
+| 01 | [Contract / 合同](01-native-knowledge/contract.md) · [Evidence by date / 日期索引](01-native-knowledge/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/README.md) | 66 research + 22 human |
+| 02 | [Contract / 合同](02-data-adaptation/contract.md) · [Evidence by date / 日期索引](02-data-adaptation/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/README.md) | 66 research + 22 human |
+| 03 | [Contract / 合同](03-knowhere-integration/contract.md) · [Evidence by date / 日期索引](03-knowhere-integration/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/README.md) | 44 research + 22 human |
+| 04 | [Contract / 合同](04-generative-engine-optimization/contract.md) · [Evidence by date / 日期索引](04-generative-engine-optimization/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/README.md) · [Practice / 实践](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/README.md) | 44 research + 44 human |
+| 05 | [Contract / 合同](05-audience-competitive-intelligence/contract.md) · [Evidence by date / 日期索引](05-audience-competitive-intelligence/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/README.md) · [Practice / 实践](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/README.md) | 88 research + 44 human |
 
 当前归档：12 月 1–22 日 **462/462**，科研与证据 308 份（198 份 Markdown、110 份 JSON），人类读物与实操 154 份；两条入口定位同一棵档案树，不重复计算
 
 Current archive: **462/462** positions for December 1–22; 308 research owners (198 Markdown and 110 JSON) and 154 human readings or exercises. This is a single archive reached through two audience-specific routes
+
+For evidence-first readers: select a logical day, follow its owning evidence record, and check the exact source/actual-execution state before using a claim. Human-route links lead to standalone readings or worksheets; they may teach related concepts without duplicating the day’s scientific record. Later dated research and human pages are Git-only, not additions to the existing package allowlist
+
+先按研究合同和日期定位主记录，再区分来源、实际执行、派生结果与结论；人类入口可以按专业问题独立学习，不需要先读 Agent 台账，也不把教学练习记为科研执行；后续日期档案在 Git 查阅，不改变正式源码包边界
 
 ## December 22 independent research / 12 月 22 日独立科研
 

@@ -14,7 +14,10 @@ EXPECTED_DEPRECATED = {True: 18, False: 0, "missing": 14}
 
 
 def counts(rows: list[dict]) -> Counter:
-    return Counter(row["isFsfLibre"] if "isFsfLibre" in row else "missing" for row in rows)
+    # Seed explicit zeros so a Counter compares correctly with a three-state dict.
+    output = Counter({True: 0, False: 0, "missing": 0})
+    output.update(row["isFsfLibre"] if "isFsfLibre" in row else "missing" for row in rows)
+    return output
 
 
 def main() -> None:

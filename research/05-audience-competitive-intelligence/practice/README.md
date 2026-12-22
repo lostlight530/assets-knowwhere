@@ -8,8 +8,8 @@
 ## 12 月 18–20 日 / December 18–20
 
 - [复现 2→1→0 / Reproduce 2 → 1 → 0](2026-12-20.md) · [读物 / Reading](../content/2026-12-20.md)
-- [12 月 19 日练习 / December 19 practice](2026-12-19.md) · [读物 / Reading](../content/2026-12-19.md)
-- [12 月 18 日练习 / December 18 practice](2026-12-18.md) · [读物 / Reading](../content/2026-12-18.md)
+- [资产归属选型卡 / Asset ownership decision card](2026-12-19.md) · [读物 / Reading](../content/2026-12-19.md)
+- [两个工作根、双重验收 / Verify package reconstruction and research handoff](2026-12-18.md) · [读物 / Reading](../content/2026-12-18.md)
 
 ## 12 月 12–17 日实践 / December 12–17 practice
 
@@ -35,7 +35,7 @@
 
 - [可运行双编码成本工具 / Runnable two-encoding calculator](2026-12-09.md) · [知识 / Content](../content/2026-12-09.md)
 
-[2026-12-08 — Task-matched document evaluation worksheet](2026-12-08.md) · Corpus, gold evidence, hard gates, cost and reproducibility
+[2026-12-08 — Task-matched document evaluation worksheet](2026-12-08.md) · [读物 / Reading](../content/2026-12-08.md) · Corpus, gold evidence, hard gates, cost and reproducibility
 
 ## 基础实践 / Foundational practice
 
