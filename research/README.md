@@ -14,15 +14,33 @@ For a worked reading or practice, start with HUMAN. For a research or Bot review
 | 04 | [Evidence by date / 日期索引](04-generative-engine-optimization/README.md#dated-evidence-index) | [Contract / 合同](04-generative-engine-optimization/contract.md) |
 | 05 | [Evidence by date / 日期索引](05-audience-competitive-intelligence/README.md#dated-evidence-index) | [Contract / 合同](05-audience-competitive-intelligence/contract.md) |
 
-当前归档：12 月 1–20 日 **420/420**，科研与证据 280 份（180 份 Markdown、100 份 JSON），人类读物与实操 140 份；两条入口定位的是同一棵档案树，不重复计算
+当前归档：12 月 1–22 日 **462/462**，科研与证据 308 份（198 份 Markdown、110 份 JSON），人类读物与实操 154 份；两条入口定位同一棵档案树，不重复计算
 
-Current archive: **420/420** positions for December 1–20; 280 research owners (180 Markdown and 100 JSON) and 140 human readings or exercises. This is a single archive reached through two audience-specific routes
+Current archive: **462/462** positions for December 1–22; 308 research owners (198 Markdown and 110 JSON) and 154 human readings or exercises. This is a single archive reached through two audience-specific routes
+
+## December 22 independent research / 12 月 22 日独立科研
+
+今日 21 类日度主记录分别独立归档：14 份科研与证据，7 份专业人类知识与实践；本地、静态及实际来源读取不等于外部服务验收、用户采用或有效 GEO 观测
+
+December 22 adds 14 research/evidence owners and seven independent human works. Evidence scope follows each area; archive presence does not imply live service acceptance or real GEO measurement
+
+| Area / 区域 | Research and evidence / 科研与证据 | Reading and practice / 阅读与实践 |
+|---|---|---|
+| 01 | [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/analysis/2026-12-22.md) · [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/materials/2026-12-22.json) · [cases](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/cases/2026-12-22.md) | [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/content/2026-12-22.md) |
+| 02 | [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/analysis/2026-12-22.md) · [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/materials/2026-12-22.json) · [cases](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/cases/2026-12-22.md) | [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/content/2026-12-22.md) |
+| 03 | [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/analysis/2026-12-22.md) · [evidence](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/evidence/2026-12-22-evidence.json) | [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/content/2026-12-22.md) |
+| 04 | [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-22.md) · [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-22.json) | [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/content/2026-12-22.md) · [practice](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-22.md) |
+| 05 | [analysis](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-22.md) · [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-22.json) · [cases](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-22.md) · [strategy](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-22.md) | [content](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-22.md) · [practice](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-22.md) |
+
+12 月 21–30 日周期目前已建 4 类权威主记录：[02 experiments](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-21--2026-12-30.md) · [03 experiments](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-21--2026-12-30.md) · [04 registry](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-21--2026-12-30.md) · [05 experiments](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-21--2026-12-30.md)；未建的按需类不补空档，本窗口尚未结束
+
+Third-window owning records (December 21–30): [02 experiments](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-21--2026-12-30.md) · [03 experiments](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-21--2026-12-30.md) · [04 registry](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-21--2026-12-30.md) · [05 experiments](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-21--2026-12-30.md). No placeholder for an unexecuted class; the window remains open.
 
 ## December 21 bounded research / 12 月 21 日有界科研
 
-本日 **21/21** 个档案位置：14 份科研材料或分析、7 份面向人类的文章或练习。第 03 区沿用本日已归档的上游源码核验，其余四区分别使用本地内存复验、保留样本对照、静态注册表复核和构造输入对照。不把档案覆盖当作线上部署、GEO 曝光或采纳。12 月 1–20 日的 420 个位置保持不变
+12 月 21 日 **21/21** 个档案位置：14 份科研材料或分析、7 份面向人类的文章或练习。第 03 区沿用本日已归档的上游源码核验，其余四区分别使用本地内存复验、保留样本对照、静态注册表复核和构造输入对照。不把档案覆盖当作线上部署、GEO 曝光或采纳。12 月 1–20 日的 420 个位置保持不变
 
-Today: **21/21** archive positions, comprising 14 research records and seven human reading or practice entries. This does not imply live service acceptance or GEO measurement. December 1–20 retains its 420 positions
+December 21: **21/21** archive positions, comprising 14 research records and seven human reading or practice entries. This does not imply live service acceptance or GEO measurement. December 1–20 retains its 420 positions
 
 | 区域 / Area | 科研与证据 / Research and evidence | 阅读与练习 / Reading and practice |
 |---|---|---|

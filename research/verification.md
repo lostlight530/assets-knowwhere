@@ -1,5 +1,33 @@
 # Evidence and verification / 证据与验证
 
+## December 22 whole-history continuity / 12 月 22 日全史状态连续性
+
+Fixed baseline [`85d593968e29286566b357d3c9c4b107f57787e2`](https://github.com/lostlight530/assets-knowhere/commit/85d593968e29286566b357d3c9c4b107f57787e2), tree `262f4155bfb9a101c5f29bd3084dbc5be0fa7fe8`, 588 tracked files. Full clone matched the remote tree. Root commit [`e685295`](https://github.com/lostlight530/assets-knowhere/commit/e685295cf82bb5480104f7898dd6de433bc268f3), author time November 30 22:34:19 Asia/Shanghai; 248 reachable commits through the baseline. Complete two-page PR listing (100 + 17) returned 117 merged and no open PR at inspection; all 117 merge-result SHAs reachable, 73 original heads reachable. Original-head reachability is not identical to delivery of the merged content
+
+固定旧版日度归档 441 个位置、首周期五类、第二周期四类、第三周期三类已建主记录；以拥有路径识别而非仅文件名匹配，02 区 12 月 9 日唯一材料为 `2026-12-09-cross-kind.json`，不额外生成标准化副本。旧版 336 份日度 Markdown 混合计量均达 1000 单位；保留原始 JSON 与真正的历史回执，不把后续文件深度修订记成新研究
+
+The six-page [Actions run listing](https://api.github.com/repos/lostlight530/assets-knowhere/actions/runs?per_page=100&page=1) at this inspection returned 576 unique runs: 319 push, 139 pull_request, 118 dynamic; 547 success, 26 cancelled, 3 failure. The oldest visible run was November 30 14:39:19 UTC. No scheduled event found within this returned inventory; this is not a claim about inaccessible history. All 26 cancellations are dynamic runs. The three historical failed push runs [48983955578](https://github.com/lostlight530/assets-knowhere/actions/runs/48983955578), [48982842910](https://github.com/lostlight530/assets-knowhere/actions/runs/48982842910) and [48982686956](https://github.com/lostlight530/assets-knowhere/actions/runs/48982686956) retained their failure state; job list requests returned HTTP 404 from the connector, leaving failed job identity and cause unverified. No inference of deletion or root cause
+
+12 月 22 日旧五 PR 合并后的精确 SHA 回读：五轮本地验证 workflow matrix 三版本共 15 Jobs 成功；四个中间 Pages 流程取消，部分 build 已成功但 deploy 未完成；最终 [verification 50961516876](https://github.com/lostlight530/assets-knowhere/actions/runs/50961516876) attempt 1 在固定 main 的三个 Jobs 157324830925 / 157324831581 / 157324831357 均成功，包括 maintain、源码包和 Wheel 构建、离线安装、CLI；[Pages 50961514710](https://github.com/lostlight530/assets-knowhere/actions/runs/50961514710) attempt 1 的 build、report-build-status、deploy 三个 Jobs 均成功，deploy 157325119577 于 03:16:57 UTC 完成。中间取消不自动归因；保留分项状态与终态，不回写历史。4 个可见 Pages artifact 是部署产物，不能计为四个科研实验或 Wheel 交付
+
+At 11:33:31.872796–11:33:42.621834 UTC (19:33 Shanghai), fetched the [public portal](https://lostlight530.github.io/assets-knowhere/index.html) directly over HTTP: all 14 sitemap-listed bilingual pages and five machine-facing files (entities.json, sources.json, knowhere.json, llms.txt, sitemap.xml) returned HTTP 200 with bytes equal to the pinned checkout. This is static publishing readback, neither an AI-engine query nor an external adoption measurement. The repository's active verify workflow and previously observed Pages dynamic runs are distinct from deployment acceptance of Knowhere itself
+
+固定正式发布 [v0.1.0](https://github.com/lostlight530/assets-knowhere/releases/tag/v0.1.0)，tag 解引用为 `2edd7801e7cadf18b42e5a8773411a30270db642`，发布 2026-12-10 08:16:03 UTC，GitHub Release 附件列表为空；不能把当前构建包视为该历史 Release 上传的附件。旧主干 210 项源码 SHA-256 白名单独立于 588 项 Git 全树，日度深度资料只在 Git 中供复核。固定基线的 maintain 本地复验 72 tests 全部通过、门户生成一致、机器发现与白名单通过，不是上游运行或真实 GEO 验收
+
+## December 22 five independent evidence paths / 12 月 22 日五区独立证据
+
+| Area | Actual result and limit / 实际结果与边界 | Evidence owner / 证据主记录 |
+|---|---|---|
+| 01 | Real retained inventory, 58 revisions, 3 isolated active heads, three one-row negative controls. Four SQLite checks ok; three application audits FAILED as expected. Scoped search may remain healthy despite a wider failure | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/materials/2026-12-22.json) |
+| 02 | Actual Census ZIP and member match retained identities; 128 sample bytes reconstructed. Complete 3,222 rows: exact factor 3,089 land / 3,210 water within tolerance; integer candidate both 3,222. Numerical compatibility does not identify official algorithm | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/materials/2026-12-22.json) |
+| 03 | Fixed Knowhere #681 source review, seven object identities; isolated six-function AST replay 28/28. Repair settlement does not establish actual vector coverage or service execution | [evidence](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/evidence/2026-12-22-evidence.json) |
+| 04 | Executed disposable custody controls, 14/14: transactional consistency, digest agreement and independent source attribution are different checks. No live GEO query; NOT_EXECUTED | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-22.json) |
+| 05 | Three fixed upstream files, ranking source-function replay and ten synthetic rows × six policy settings. Internal rank can exceed 1; gated admission reduces unsafe fixture output, not a measured vendor accuracy or user outcome | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-22.json) |
+
+独立路径复核：根维护者从 01 案例与 04 实践正文抽取并实跑，结果与原有回执相符；02 独立重取 ZIP 并运行案例，3,222 和 128 两个分母及两套比例一致；03、05 核对已保管源码字节与原 Git Blob 后执行周期与实践中嵌入的代码，分别复验 28 项分支和六组门禁规则及排名反例。此为同一维护环境下不同研究执行与复核路径，不是组织意义的第三方验收。知识层按 [HUMAN 阅读入口](https://github.com/lostlight530/assets-knowhere/blob/main/HUMAN.md) 单独提供五篇阅读、两份练习，不能把文章建立或测试通过当作外部科研接受
+
+Third window (December 21–30) retained the existing 02 experiments, 04 registry and 05 experiments owners; the executed 03 experiment now opens its first owner for this window. 04 real observation remains unopened, not zero observations in a measured panel. No registry or ledger source mutation, SDK session, product adoption claim or formal Release update
+
 ## December 20 retained evidence / 12 月 20 日留存证据
 
 Read the [five bounded method and evidence entries](https://github.com/lostlight530/assets-knowwhere/blob/bb4d98db4423c8d04dc8bfff758fa730b983e2a9/research/README.md#december-20-bounded-research--12-月-20-日有界科研) accepted in [PR #104](https://github.com/lostlight530/assets-knowwhere/pull/104): local SQLite generation replay, direct adapter-renderer call, mock integration scope, synthetic GEO ledger check, and in-memory FTS5 control. These are not live Knowhere, live GEO, or ten-day closeout.

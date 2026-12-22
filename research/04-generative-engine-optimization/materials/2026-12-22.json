@@ -1,0 +1,87 @@
+{
+  "logical_date": "2026-12-22",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "85d593968e29286566b357d3c9c4b107f57787e2",
+  "source_review_date": "2026-12-22",
+  "external_sources": [
+    {
+      "url": "https://www.sqlite.org/transactional.html",
+      "role": "transaction guarantees, separate from actual application replay"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc6920.html#section-10",
+      "role": "hash reference integrity boundary, not a claim of implementing RFC 6920"
+    }
+  ],
+  "fixed_inputs": {
+    "implementation": {
+      "path": "scripts/geo_ledger.py",
+      "git_blob": "00e422480d19fc8ac5b0205276e18739a6b5883c",
+      "sha256": "251fdd984b9fe0cc2f15a2dc3438b15036e3163830853e8f2f6d460913ca55ce"
+    },
+    "queries": {
+      "path": "research/04-generative-engine-optimization/observation/queries.json",
+      "git_blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+      "sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+      "count": 6
+    },
+    "registry": {
+      "path": "research/04-generative-engine-optimization/registry/entities.json",
+      "git_blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+      "sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+      "count": 13
+    }
+  },
+  "method": "Execute the exact code printed in practice/2026-12-22.md using a disposable temporary directory and fixture-only input; independently check the saved bytes, rejection paths and derivative copies.",
+  "result": {
+    "start_utc": "2026-12-22T11:31:55.796249+00:00",
+    "end_utc": "2026-12-22T11:31:55.806597+00:00",
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "results": {
+      "nonexistent_read_no_file": true,
+      "exact_saved_triplet": true,
+      "fixture_excluded": true,
+      "duplicate_id_rejected": true,
+      "byte_digest_mismatch": true,
+      "query_digest_mismatch": true,
+      "failed_appends_preserved_single_original": true,
+      "snapshot_read_without_live_registry": true,
+      "stored_evidence_change_detected": true,
+      "stored_registry_change_detected": true,
+      "stored_rowid_change_detected": true,
+      "consistent_copy_passes_local_readback": true,
+      "independent_original_digest_differs": true,
+      "original_still_intact": true
+    },
+    "checks": 14,
+    "fixture_bytes_sha256": "04f4e122fed95639a677daf2f527699fb85ded7b6cc753d43bf28d5fb62f5939",
+    "different_bytes_sha256": "3282082a0ec67b346aa5760f3d0a17ce571151eee018312fe656060cefea4421",
+    "query_sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+    "registry_sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+    "geo_observation": "NOT_EXECUTED"
+  },
+  "interpretation": "Readback verifies internal consistency, not independent response provenance. A coherent derivative copy differs from original digest despite passing local readback. Snapshot validation is independent of live registry lookup.",
+  "geo_observation": "NOT_EXECUTED",
+  "real_valid_observations_added": 0,
+  "registry_mutated": false,
+  "private_ledger_touched": false,
+  "limits": [
+    "No platform response, hosted Knowhere retrieval, actual GEO rates or adoption evidence",
+    "No crash injection, power-loss test, concurrency or independent authenticated provenance acceptance",
+    "All checks use fabricated temporary inputs, not historic evidence"
+  ],
+  "actual_fixed_geo_query_submissions": 0,
+  "second_replay": {
+    "start_utc": "2026-12-22T11:33:20.056308+00:00",
+    "end_utc": "2026-12-22T11:33:20.076649+00:00",
+    "method": "Extract exact Python block from daily practice Markdown and independently run it in a new temporary directory; compare all 14 predicates, four digests and GEO status with original receipt; verify all three input file SHA-256/Git blobs and local links in daily Markdown.",
+    "matched_controls": 14,
+    "digest_status_fields_matched": 5,
+    "existing_area_regression": {
+      "test_file": "tests/test_geo_measurement_20261205.py",
+      "tests_passed": 2
+    },
+    "organizationally_independent": false
+  }
+}

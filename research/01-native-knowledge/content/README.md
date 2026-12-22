@@ -1,5 +1,10 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 21–22 日 / December 21–22
+
+- 12-22 · [A healthy database can still hold broken knowledge / 数据库健康不等于知识库可靠](2026-12-22.md)
+- 12-21 · [Prepared, active and discoverable / 预备、激活与可检索是三本账](2026-12-21.md)
+
 ## 12 月 18–20 日 / December 18–20
 
 - [从旧版证据选对引用 / Cite the correct revision](2026-12-20.md)
