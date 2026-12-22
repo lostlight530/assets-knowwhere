@@ -1,0 +1,367 @@
+{
+  "logical_date": "2026-12-22",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-22T11:34:20.805944+00:00",
+  "baseline": "85d593968e29286566b357d3c9c4b107f57787e2",
+  "upstream_commit": "323e132d23fe8600b336ff91c1e11988558e86b3",
+  "upstream_tree": "2c83098b83e9c2d99e05ab3f9c9fc98d7d6e8583",
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence?view=doc-intel-4.0.0",
+      "kind": "OFFICIAL_WEB_REPRESENTATION",
+      "scope": "v4.0 custom model confidence and GA 2024-11-30 details; estimated, not all fields scored; authorization note also appeared in extractor",
+      "retained_http_bytes": false
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/document-intelligence/transparency-note",
+      "kind": "OFFICIAL_WEB_REPRESENTATION",
+      "scope": "matched pilot and workflow threshold guidance; examples not empirical vendor comparison",
+      "retained_http_bytes": false
+    },
+    {
+      "url": "https://docs.aws.amazon.com/textract/latest/dg/textract-best-practices.html",
+      "kind": "OFFICIAL_WEB_REPRESENTATION",
+      "scope": "Core API confidence scale 0–100 and task-sensitive review threshold",
+      "retained_http_bytes": false
+    },
+    {
+      "url": "https://docs.aws.amazon.com/textract/latest/dg/insights-confidence-score-best-practice.html",
+      "kind": "OFFICIAL_WEB_REPRESENTATION",
+      "scope": "Insights leaf field 0–1 estimate, separate blueprint score, source geometry and success; not exact calibrated probability",
+      "retained_http_bytes": false
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/packages/shared-python/shared/services/retrieval/search/ranking.py",
+      "kind": "PINNED_SOURCE_BYTES_GIT_BLOB_VERIFIED",
+      "git_blob": "56520efc3a372b89311733b0bb91ddcbdc2132ff",
+      "bytes": 9064,
+      "sha256": "1ae854a5fcf022bebb59aae40f7b29a509fbcfd41ec389327dfc0d9bc6a7ad63"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/packages/shared-python/shared/services/retrieval/search/scoring.py",
+      "kind": "PINNED_SOURCE_BYTES_GIT_BLOB_VERIFIED",
+      "git_blob": "e6000374110fbf758a08850e839929e9542c14dd",
+      "bytes": 987,
+      "sha256": "891c3be8de347775587214f6ba83a0a96d1b06a395119db1c78dc2bbc28db5ab"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/packages/shared-python/shared/services/retrieval/stats/service.py",
+      "kind": "PINNED_SOURCE_BYTES_GIT_BLOB_VERIFIED",
+      "git_blob": "3f68470f6d66973b3028863bf81bad80121f4901",
+      "bytes": 7365,
+      "sha256": "45657406fa9aeb18d3daadbf244d0e7ee725e29e9d6cf50474834e13635884f3"
+    }
+  ],
+  "execution": {
+    "python": "3.12.16",
+    "method": "AST extraction of original get_row_path, compute_importance_multiplier and two constants, get_candidate_key, _importance_key and rank_candidates_by_path from three byte-verified files. No upstream module import, database, SDK or network invocation. Local synthetic rows and supplied importance scores. Independent Decimal multiplier check and SQLite second-path policy check.",
+    "ranking_input": {
+      "a": {
+        "document_id": "doc-a",
+        "chunk_id": "a",
+        "section_path": "/a",
+        "agent_score": 0.9
+      },
+      "b": {
+        "document_id": "doc-b",
+        "chunk_id": "b",
+        "section_path": "/b",
+        "agent_score": 0.8
+      },
+      "c": {
+        "document_id": "doc-c",
+        "chunk_id": "c",
+        "section_path": "/c",
+        "discovery_score": 0.95
+      },
+      "importance_scores": {
+        "doc-a:a": 0.0,
+        "doc-b:b": 1.0
+      },
+      "top_k": 2
+    },
+    "ranking_result_columns": [
+      "chunk_id",
+      "evidence_score",
+      "importance_multiplier",
+      "discovery_score"
+    ],
+    "routing_input_columns": [
+      "id",
+      "score",
+      "verified_evidence",
+      "correct_reference_label",
+      "critical"
+    ],
+    "routing_result_columns": [
+      "admitted",
+      "incorrect_or_unsupported_admitted",
+      "critical_admitted",
+      "held"
+    ],
+    "receipt": {
+      "started_utc": "2026-12-22T11:32:09.488578+00:00",
+      "ended_utc": "2026-12-22T11:32:09.495737+00:00",
+      "ranking": {
+        "relevance_only": [
+          [
+            "a",
+            0.9,
+            1.0,
+            0.0
+          ],
+          [
+            "b",
+            0.8,
+            1.0,
+            0.0
+          ]
+        ],
+        "popularity_weighted": [
+          [
+            "b",
+            1.2,
+            1.5,
+            0.0
+          ],
+          [
+            "a",
+            0.63,
+            0.7,
+            0.0
+          ]
+        ],
+        "agent_with_discovery_fallback": [
+          [
+            "a",
+            0.9,
+            1.0,
+            0.0
+          ],
+          [
+            "c",
+            0.0,
+            1.0,
+            0.95
+          ]
+        ],
+        "discovery_only": [
+          [
+            "c",
+            0.95,
+            1.0,
+            0.95
+          ]
+        ],
+        "clamp_control": [
+          0.7,
+          0.7,
+          1.1,
+          1.5,
+          1.5
+        ]
+      },
+      "fixtures": [
+        [
+          "r1",
+          "0.99",
+          true,
+          true,
+          false
+        ],
+        [
+          "r2",
+          "0.97",
+          false,
+          false,
+          true
+        ],
+        [
+          "r3",
+          "0.96",
+          true,
+          true,
+          true
+        ],
+        [
+          "r4",
+          "0.94",
+          true,
+          true,
+          false
+        ],
+        [
+          "r5",
+          "0.91",
+          false,
+          false,
+          false
+        ],
+        [
+          "r6",
+          "0.89",
+          true,
+          true,
+          false
+        ],
+        [
+          "r7",
+          "0.85",
+          true,
+          true,
+          true
+        ],
+        [
+          "r8",
+          "0.82",
+          false,
+          true,
+          false
+        ],
+        [
+          "r9",
+          "0.78",
+          true,
+          true,
+          false
+        ],
+        [
+          "r10",
+          null,
+          true,
+          true,
+          false
+        ]
+      ],
+      "routing": {
+        "0.80-score": [
+          8,
+          3,
+          3,
+          2
+        ],
+        "0.80-gated": [
+          3,
+          0,
+          0,
+          7
+        ],
+        "0.90-score": [
+          5,
+          2,
+          2,
+          5
+        ],
+        "0.90-gated": [
+          2,
+          0,
+          0,
+          8
+        ],
+        "0.95-score": [
+          3,
+          1,
+          2,
+          7
+        ],
+        "0.95-gated": [
+          1,
+          0,
+          0,
+          9
+        ]
+      },
+      "passed": 6,
+      "independent_sqlite_check": {
+        "cutoff_utc": "2026-12-22T11:32:26.356043+00:00",
+        "sqlite": "3.55.0",
+        "rows": [
+          [
+            80,
+            "score",
+            [
+              8,
+              3,
+              3,
+              2
+            ]
+          ],
+          [
+            80,
+            "gated",
+            [
+              3,
+              0,
+              0,
+              7
+            ]
+          ],
+          [
+            90,
+            "score",
+            [
+              5,
+              2,
+              2,
+              5
+            ]
+          ],
+          [
+            90,
+            "gated",
+            [
+              2,
+              0,
+              0,
+              8
+            ]
+          ],
+          [
+            95,
+            "score",
+            [
+              3,
+              1,
+              2,
+              7
+            ]
+          ],
+          [
+            95,
+            "gated",
+            [
+              1,
+              0,
+              0,
+              9
+            ]
+          ]
+        ],
+        "passed": 6
+      },
+      "independent_formula_check": "PASS: 0.9*0.7=0.63; 0.8*1.5=1.2"
+    },
+    "reader_worksheet_codeblocks": {
+      "rechecked_utc": "2026-12-22T11:34:37.801644+00:00",
+      "results": [
+        {
+          "returncode": 0,
+          "stdout": "0.80 score 8 3 3 2\n0.80 gated 3 0 0 7\n0.90 score 5 2 2 5\n0.90 gated 2 0 0 8\n0.95 score 3 1 2 7\n0.95 gated 1 0 0 9\n",
+          "stderr": ""
+        },
+        {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Official web representations only, no raw documentation bytes hashed; exact upstream source bytes from connector verified against Git blob IDs",
+    "Synthetic row values and importance not from actual products, customers, model evaluation or representative samples",
+    "No provider extraction or Knowhere remote runtime, no actual user review, prices, execution acceptance or adoption observations",
+    "The helper result is not established as the entire public response schema; no claim of provider defect",
+    "Independent SQLite path is second computation by same researcher, not independent organizational acceptance"
+  ]
+}

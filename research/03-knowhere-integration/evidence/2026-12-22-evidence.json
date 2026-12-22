@@ -1,0 +1,153 @@
+{
+  "logical_date": "2026-12-22",
+  "logical_timezone": "Asia/Shanghai",
+  "reviewed_at_utc": "2026-12-22T11:31Z",
+  "execution_at_utc": "2026-12-22T11:32Z",
+  "timestamp_precision": "minute",
+  "baseline": "85d593968e29286566b357d3c9c4b107f57787e2",
+  "scope": "Pinned source and assertion review plus isolated AST source-body replay with synthetic settings and stub dispatch",
+  "upstream": {
+    "repository": "Ontos-AI/knowhere",
+    "pull_request": "https://github.com/Ontos-AI/knowhere/pull/681",
+    "merge_commit": "323e132d23fe8600b336ff91c1e11988558e86b3",
+    "commit_time_utc": "2026-12-21T15:15:31Z",
+    "pr_merged_at_utc": "2026-12-21T15:15:32Z",
+    "sdk_repository": "Ontos-AI/knowhere-python-sdk",
+    "sdk_head_at_review": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+    "author_reported_test_and_local_edition_result": "PR body reports 75 focused contract tests and an end-to-end two-page local-edition PDF run; not independently executed by this project"
+  },
+  "sources": [
+    {
+      "path": "packages/shared-python/shared/services/ai/embedding/multimodal_client.py",
+      "role": "key trimming, mock, embedding configuration",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/packages/shared-python/shared/services/ai/embedding/multimodal_client.py#L57-L67",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/323e132d23fe8600b336ff91c1e11988558e86b3/packages/shared-python/shared/services/ai/embedding/multimodal_client.py",
+      "blob": "9ccfd12884469fa82137fc93660f3f0e5e281bf8",
+      "sha256": "bb8910de444ed4600e5d35f70b463cd289147f4f9051a62ecf9b0afcd9ee87b4"
+    },
+    {
+      "path": "packages/shared-python/shared/services/retrieval/page_embedding_index.py",
+      "role": "configuration availability predicate",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/packages/shared-python/shared/services/retrieval/page_embedding_index.py#L40-L47",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/323e132d23fe8600b336ff91c1e11988558e86b3/packages/shared-python/shared/services/retrieval/page_embedding_index.py",
+      "blob": "f05d3036c9fef1615152fe7fd830ca5967cbb20a",
+      "sha256": "6fea099bbf1ac2b3adb6c546e639b70086d1f048a7abec6b490e44d7616199ad"
+    },
+    {
+      "path": "apps/worker/app/services/page_memory/scope_enrichment_service.py",
+      "role": "repair stage settlement and dispatch",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/app/services/page_memory/scope_enrichment_service.py#L1072-L1145",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/app/services/page_memory/scope_enrichment_service.py",
+      "blob": "4f6eb42f3a65b9375773c42ad7bba2bed3460c7f",
+      "sha256": "bd9f66a0310873bb4a70ca09bae35227c52d06605ba4daac95559e72c8422ebc"
+    },
+    {
+      "path": "apps/worker/app/services/page_memory/memory_service.py",
+      "role": "progressive preparation, plan and image/vector distinction",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/app/services/page_memory/memory_service.py#L142-L175",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/app/services/page_memory/memory_service.py",
+      "blob": "1f07fcb6bab51cd760dc278ba476564f4be161f3",
+      "sha256": "226e1f60cdedc41a1ffedb79d2e601cdd6380004ca36e02109894dde18d2565c"
+    },
+    {
+      "path": "apps/worker/tests/contract/test_page_memory_scope_enrichment_task_contract.py",
+      "role": "upstream settle assertion reviewed, not executed",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/tests/contract/test_page_memory_scope_enrichment_task_contract.py#L2198-L2227",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/tests/contract/test_page_memory_scope_enrichment_task_contract.py",
+      "blob": "baca4f81bf903d3c1f841c8d64eaa3ff991241dc",
+      "sha256": "8cf30044b1f5645dcff3d9aea7bc6d18dd1d07c580296f58bf281a29b8d00bd6"
+    },
+    {
+      "path": "apps/worker/tests/contract/test_scanned_toc_visual_candidates_contract.py",
+      "role": "upstream visual no-search assertion reviewed, not executed",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/tests/contract/test_scanned_toc_visual_candidates_contract.py#L384-L405",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/tests/contract/test_scanned_toc_visual_candidates_contract.py",
+      "blob": "2f952b1292e073052c8f08c943a277088f63d94d",
+      "sha256": "210a2ea9f168651b515d81d865de9cf49a6be19e6dfba522958aef23d7884fe8"
+    },
+    {
+      "path": "apps/worker/tests/contract/test_page_memory_phase_a_contract.py",
+      "role": "upstream image retention and missing-vector assertion reviewed, not executed",
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/tests/contract/test_page_memory_phase_a_contract.py#L570-L691",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/tests/contract/test_page_memory_phase_a_contract.py",
+      "blob": "691da77a4c665e57d479a6f7a297bb7723b063a8",
+      "sha256": "33a6634d00c5addafe9dbdc288111990b25f5e37878b2b44e6c98555cd52b90b"
+    }
+  ],
+  "observations": {
+    "source_retrieval": "Connector raw text reconstituted locally with Git blob equality to commit file identities; separate public raw URL fetch for four production-source files matched Git blobs",
+    "gate": "visual switch AND (mock enabled OR nonempty stripped VERCEL_KEY)",
+    "plan_and_actual_embedding_distinct": true,
+    "settlement": "No required pending pages when gate false; if gate true retain supplied missing pages; complete is not vector coverage",
+    "source_tests_reviewed": 3
+  },
+  "local_execution": {
+    "python": "3.12.16",
+    "method": "Compile six source AST function nodes only, synthetic settings, shim import for gate, downstream calls replaced by stubs",
+    "source_functions": [
+      "_resolve_vercel_api_key",
+      "_should_mock_embeddings",
+      "embeddings_configured",
+      "page_vectors_available",
+      "settle_vector_repair",
+      "_structure_visual_page_query"
+    ],
+    "script_reference": "../experiments/cycle-2026-12-21--2026-12-30.md",
+    "script_sha256": "336df24a0d43b6c86e7d2327f89f90a2e78b674f9fffd58e689d243610c20b12",
+    "gate_cases": 12,
+    "settlement_cases": 12,
+    "dispatch_cases": 4,
+    "passing_cases": 28,
+    "exit_code": 0,
+    "stdout": [
+      "GATE False '' False False",
+      "GATE False '' True False",
+      "GATE False 'fixture-key' False False",
+      "GATE False 'fixture-key' True False",
+      "GATE False '   ' False False",
+      "GATE False '   ' True False",
+      "GATE True '' False False",
+      "GATE True '' True True",
+      "GATE True 'fixture-key' False True",
+      "GATE True 'fixture-key' True True",
+      "GATE True '   ' False False",
+      "GATE True '   ' True True",
+      "SETTLE False pending [] complete [] None 2",
+      "SETTLE False pending [2, 3] complete [] None 2",
+      "SETTLE False complete [] complete [] None 2",
+      "SETTLE False complete [2, 3] complete [] None 2",
+      "SETTLE False failed [] complete [] None 2",
+      "SETTLE False failed [2, 3] complete [] None 2",
+      "ROUTE False on_demand [] None",
+      "ROUTE False every_page [] None",
+      "SETTLE True pending [] complete [] None 2",
+      "SETTLE True pending [2, 3] pending [2, 3] fixture-error 2",
+      "SETTLE True complete [] complete [] None 2",
+      "SETTLE True complete [2, 3] pending [2, 3] fixture-error 2",
+      "SETTLE True failed [] complete [] None 2",
+      "SETTLE True failed [2, 3] failed [2, 3] fixture-error 2",
+      "ROUTE True on_demand ['on_demand'] stub-on-demand",
+      "ROUTE True every_page ['embed_missing', 'stored_query'] stub-stored",
+      "PASS 28 cases: 12 gate + 12 settle + 4 dispatch; no provider, database, HTTP or parser calls"
+    ],
+    "document_replay_format_correction": {
+      "utc": "2026-12-22T11:35:31.044959+00:00",
+      "reason": "Two bracket-call expressions were parsed as Markdown links; whitespace-only display edit before call parentheses",
+      "original_script_sha256": "336df24a0d43b6c86e7d2327f89f90a2e78b674f9fffd58e689d243610c20b12",
+      "displayed_script_sha256": "a1159a1605faa18a97e8cf27ae3cb95d2e4e32d386c3d1c6d4a59c112a29b5cd",
+      "rerun_result": "28/28 PASS",
+      "last_line": "PASS 28 cases: 12 gate + 12 settle + 4 dispatch; no provider, database, HTTP or parser calls"
+    }
+  },
+  "status": {
+    "source_review": "COMPLETED",
+    "local_source_body_replay": "COMPLETED",
+    "upstream_tests": "NOT_EXECUTED",
+    "installed_sdk": "NOT_EXECUTED",
+    "actual_parser": "NOT_EXECUTED",
+    "local_runtime": "NOT_EXECUTED",
+    "live_service": "NOT_EXECUTED",
+    "geo_observation": "NOT_EXECUTED"
+  },
+  "limits": "No actual provider, key, OCR, page rendering, database, vector computation, storage, retrieval, deployment or adoption. Source-body replay does not establish the actual full package or production state; configuration presence is not authorization or service health."
+}

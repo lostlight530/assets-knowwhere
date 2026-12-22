@@ -1,5 +1,10 @@
 # 产品受众与竞争情报 / Product intelligence — 实际应用 / Practice
 
+## 12 月 21–22 日 / December 21–22
+
+- 12-22 · [Build a review gate, not a confidence badge / 实作复核门禁而非置信度徽章](2026-12-22.md) · [读物 / Reading](../content/2026-12-22.md)
+- 12-21 · [Label what each tool actually proved / 给每一项证据写清证明范围](2026-12-21.md) · [读物 / Reading](../content/2026-12-21.md)
+
 ## 12 月 18–20 日 / December 18–20
 
 - [复现 2→1→0 / Reproduce 2 → 1 → 0](2026-12-20.md) · [读物 / Reading](../content/2026-12-20.md)

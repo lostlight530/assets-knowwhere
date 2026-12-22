@@ -1,5 +1,10 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+## 12 月 21–22 日 / December 21–22
+
+- 12-22 · [When a pipeline should finish without an optional capability / 当可选能力缺失，流程该不该完成](2026-12-22.md)
+- 12-21 · [A short preview can coexist with a full cell / 预览很短，单元格正文仍可完整](2026-12-21.md)
+
 ## 12 月 18–20 日 / December 18–20
 
 - [分开本地、上传、检索和证据 / Separate four receipts](2026-12-20.md)

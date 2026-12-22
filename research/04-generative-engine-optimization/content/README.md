@@ -1,5 +1,10 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+## 12 月 21–22 日 / December 21–22
+
+- 12-22 · [A trustworthy discovery report starts before the dashboard / 可信生成式发现报告从证据保管开始](2026-12-22.md) · [实践 / Practice](../practice/2026-12-22.md)
+- 12-21 · [Which source changed? / 先看哪个来源变了](2026-12-21.md) · [实践 / Practice](../practice/2026-12-21.md)
+
 ## 12 月 18–20 日 / December 18–20
 
 - [时区换了，曝光变了吗 / Tell a time-zone shift from a reach change](2026-12-20.md) · [练习 / Practice](../practice/2026-12-20.md)

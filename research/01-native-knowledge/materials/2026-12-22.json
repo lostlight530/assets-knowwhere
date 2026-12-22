@@ -1,0 +1,250 @@
+{
+  "logical_date": "2026-12-22",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-22T11:31:31.460321Z",
+  "baseline": "85d593968e29286566b357d3c9c4b107f57787e2",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/85d593968e29286566b357d3c9c4b107f57787e2/knowledge_assets/assets.py",
+    "https://github.com/lostlight530/assets-knowwhere/blob/85d593968e29286566b357d3c9c4b107f57787e2/research/01-native-knowledge/inventory/records-2026-12-20.json",
+    "https://www.sqlite.org/pragma.html#pragma_integrity_check",
+    "https://www.sqlite.org/pragma.html#pragma_foreign_key_check"
+  ],
+  "source_identities": {
+    "assets_git_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+    "inventory_git_blob": "bb05f87062ab767832bd70c22bbe5a2d766ec3ba",
+    "sqlite_docs": "Official SQLite documentation, relevant sections retrieved as web text on 2026-12-22; original page bytes not retained"
+  },
+  "method": {
+    "store": "actual file-backed AssetStore during isolated replay; four stores share the same prepared state before three one-row negative controls",
+    "namespace": "check",
+    "active_ids": [
+      "http-304-evidence",
+      "http-etag-representation",
+      "http-range-evidence"
+    ],
+    "search": "representation",
+    "include_scope": [
+      "http-304-evidence",
+      "http-etag-representation"
+    ],
+    "controlled_changes": [
+      {
+        "label": "inactive_index",
+        "target": "anno-data-position-byte-range",
+        "change": "Set stored terms to JSON [] for the exact revision"
+      },
+      {
+        "label": "active_index",
+        "target": "http-range-evidence",
+        "change": "Set stored terms to JSON [] for the exact revision"
+      },
+      {
+        "label": "dangling_head",
+        "target": "http-range-evidence",
+        "change": "Set active head revision to 64 zeroes using a deliberately disabled foreign key constraint on isolated copy"
+      }
+    ],
+    "injected_rows_per_control": 1
+  },
+  "result": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "inventory_sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1",
+    "inventory_rows": 58,
+    "revisions": {
+      "http-304-evidence": "4fa8e286aad05d28aa02a25908136a8fbab62aec0c277ecde752f9ae1fb475fb",
+      "http-etag-representation": "fa969196ba01e375bbe4fa5773e00d84ef57d792903e8f7eea2eeb10f97fb802",
+      "http-range-evidence": "98a3be9482157f23ecce5b538d99572b404b6ac7d6fe13b20c138c9565fd952b",
+      "anno-data-position-byte-range": "f7a5ba033923f22ee080b6e9e5e2dcad50a655f4f737124ed4f0b9558142da78"
+    },
+    "baseline": {
+      "integrity_check": [
+        "ok"
+      ],
+      "foreign_key_check": [],
+      "native_audit": {
+        "status": "PASS",
+        "namespace": "check",
+        "revisions": 58,
+        "heads": 3,
+        "active": 3,
+        "issues": [],
+        "scope": "local snapshot integrity only"
+      },
+      "search_full": {
+        "result": [
+          "http-304-evidence",
+          "http-etag-representation",
+          "http-range-evidence"
+        ]
+      },
+      "search_scope": {
+        "result": [
+          "http-304-evidence",
+          "http-etag-representation"
+        ]
+      },
+      "read_original": {
+        "result": {
+          "namespace": "check",
+          "asset_id": "http-range-evidence",
+          "revision": "98a3be9482157f23ecce5b538d99572b404b6ac7d6fe13b20c138c9565fd952b",
+          "source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+          "content_sha256": "d24931169fc36c4aa94569f3bb9d525db8f6bca75acdb15572e38f686a5e3330"
+        }
+      },
+      "head_target": {
+        "revision": "98a3be9482157f23ecce5b538d99572b404b6ac7d6fe13b20c138c9565fd952b",
+        "generation": 1
+      }
+    },
+    "controls": {
+      "inactive_index": {
+        "integrity_check": [
+          "ok"
+        ],
+        "foreign_key_check": [],
+        "native_audit": {
+          "status": "FAILED",
+          "namespace": "check",
+          "revisions": 58,
+          "heads": 3,
+          "active": 3,
+          "issues": [
+            {
+              "asset_id": "anno-data-position-byte-range",
+              "revision": "f7a5ba033923f22ee080b6e9e5e2dcad50a655f4f737124ed4f0b9558142da78",
+              "reason": "Corrupt local index"
+            }
+          ],
+          "scope": "local snapshot integrity only"
+        },
+        "search_full": {
+          "result": [
+            "http-304-evidence",
+            "http-etag-representation",
+            "http-range-evidence"
+          ]
+        },
+        "search_scope": {
+          "result": [
+            "http-304-evidence",
+            "http-etag-representation"
+          ]
+        },
+        "read_original": {
+          "error": "Corrupt local index"
+        },
+        "head_target": {
+          "revision": null,
+          "generation": 0
+        }
+      },
+      "active_index": {
+        "integrity_check": [
+          "ok"
+        ],
+        "foreign_key_check": [],
+        "native_audit": {
+          "status": "FAILED",
+          "namespace": "check",
+          "revisions": 58,
+          "heads": 3,
+          "active": 3,
+          "issues": [
+            {
+              "asset_id": "http-range-evidence",
+              "revision": "98a3be9482157f23ecce5b538d99572b404b6ac7d6fe13b20c138c9565fd952b",
+              "reason": "Corrupt local index"
+            }
+          ],
+          "scope": "local snapshot integrity only"
+        },
+        "search_full": {
+          "error": "Corrupt local index"
+        },
+        "search_scope": {
+          "result": [
+            "http-304-evidence",
+            "http-etag-representation"
+          ]
+        },
+        "read_original": {
+          "error": "Corrupt local index"
+        },
+        "head_target": {
+          "revision": "98a3be9482157f23ecce5b538d99572b404b6ac7d6fe13b20c138c9565fd952b",
+          "generation": 1
+        }
+      },
+      "dangling_head": {
+        "integrity_check": [
+          "ok"
+        ],
+        "foreign_key_check": [
+          [
+            "heads",
+            3,
+            "revisions",
+            0
+          ]
+        ],
+        "native_audit": {
+          "status": "FAILED",
+          "namespace": "check",
+          "revisions": 58,
+          "heads": 3,
+          "active": 3,
+          "issues": [
+            {
+              "asset_id": "http-range-evidence",
+              "revision": "0000000000000000000000000000000000000000000000000000000000000000",
+              "reason": "Invalid head reference or generation"
+            }
+          ],
+          "scope": "local snapshot integrity only"
+        },
+        "search_full": {
+          "error": "Missing or corrupt revision"
+        },
+        "search_scope": {
+          "result": [
+            "http-304-evidence",
+            "http-etag-representation"
+          ]
+        },
+        "read_original": {
+          "result": {
+            "namespace": "check",
+            "asset_id": "http-range-evidence",
+            "revision": "98a3be9482157f23ecce5b538d99572b404b6ac7d6fe13b20c138c9565fd952b",
+            "source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+            "content_sha256": "d24931169fc36c4aa94569f3bb9d525db8f6bca75acdb15572e38f686a5e3330"
+          }
+        },
+        "head_target": {
+          "revision": "0000000000000000000000000000000000000000000000000000000000000000",
+          "generation": 1
+        }
+      }
+    },
+    "executed_utc": "2026-12-22T11:31:31.460321+00:00"
+  },
+  "limitations": [
+    "One isolated file-backed replay population: 58 actual retained records, three test activations, three one-row negative controls; no working or production database touched",
+    "SQLite checks do not establish consistency of application-derived terms or authoritative truth of knowledge claims",
+    "Search success is scope-specific; audit is namespace-wide, no automatic repair",
+    "Official web documentation was read; its bytes and publication history were not captured",
+    "No network upload, runtime modification, live service, public activation or adoption observation"
+  ],
+  "verification": {
+    "checked_by_utc": "2026-12-22T11:33:00Z",
+    "published_case_code_replay": "Executed the case's Python block from pinned checkout; all four status, search, audit and exact-read outputs agree with recorded controls",
+    "existing_native_unit_tests": {
+      "command": "python -m unittest discover -s tests -p test_assets.py",
+      "passed": 11,
+      "failed": 0
+    },
+    "verification_independence": "Same agent, different path: recorded control with executable assertions; separate case code extraction and replay; existing repository unit tests. Not external scientific replication."
+  }
+}

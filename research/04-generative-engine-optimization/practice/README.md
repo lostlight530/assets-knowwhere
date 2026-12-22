@@ -1,5 +1,10 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 12 月 21–22 日 / December 21–22
+
+- 12-22 · [Build a disposable evidence-custody check / 动手完成一次可复核证据保管检查](2026-12-22.md) · [读物 / Reading](../content/2026-12-22.md)
+- 12-21 · [Classify one source drift without overwriting its citation / 找出一条来源漂移但不动旧引文](2026-12-21.md) · [读物 / Reading](../content/2026-12-21.md)
+
 ## 12 月 18–20 日 / December 18–20
 
 - [两种时间桶与三类目的地 / Two clocks and three destinations](2026-12-20.md) · [读物 / Reading](../content/2026-12-20.md)

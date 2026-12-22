@@ -21,6 +21,18 @@ Choose a question to read or try below. To verify a conclusion, inspect inputs, 
 | 该不该投入历史复验 / Is historical replay worth the investment? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
 | 怎么交材料给离线读者 / What should I hand to an offline reader? | [三种产物怎么选 / Choose the right artifact](research/05-audience-competitive-intelligence/content/2026-12-17.md) | [按路径验收离线交付 / Verify the offline handoff](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
 
+## December 22 independent reading and practice / 12 月 22 日独立阅读与应用
+
+| Area / 区域 | Reading / 阅读 | Practice / 实践 |
+|---|---|---|
+| 01 | [A healthy database can still hold broken knowledge / 数据库健康不等于知识库可靠](research/01-native-knowledge/content/2026-12-22.md) | — |
+| 02 | [Two legitimate ways to calculate a percentage / 同一批数据为什么会有两个合理的百分比](research/02-data-adaptation/content/2026-12-22.md) | — |
+| 03 | [When a pipeline should finish without an optional capability / 当可选能力缺失，流程该不该完成](research/03-knowhere-integration/content/2026-12-22.md) | — |
+| 04 | [A trustworthy discovery report starts before the dashboard / 可信生成式发现报告从证据保管开始](research/04-generative-engine-optimization/content/2026-12-22.md) | [Build a disposable evidence-custody check / 动手完成一次可复核证据保管检查](research/04-generative-engine-optimization/practice/2026-12-22.md) |
+| 05 | [Reading a confidence score without trusting the wrong number / 怎样读懂置信度而不误信分数](research/05-audience-competitive-intelligence/content/2026-12-22.md) | [Build a review gate, not a confidence badge / 实作复核门禁而非置信度徽章](research/05-audience-competitive-intelligence/practice/2026-12-22.md) |
+
+阅读与实践独立于当日科研证据记录；使用真实数据、源码、局部实验或明确标记的教学输入，结果不得跨越其验收范围
+
 ## December 21 reading / 12 月 21 日阅读
 
 | 我想做什么 / What do I want to do? | 从这里开始 / Start here |

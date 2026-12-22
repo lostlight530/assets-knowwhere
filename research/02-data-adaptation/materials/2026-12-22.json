@@ -1,0 +1,112 @@
+{
+  "logical_date": "2026-12-22",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-22T11:32:10.343104Z",
+  "baseline": "85d593968e29286566b357d3c9c4b107f57787e2",
+  "execution": {
+    "retrieval_completed_before_utc": "2026-12-22T11:32:00.452731Z",
+    "full_replay_start_utc": "2026-12-22T11:32:00.452731Z",
+    "full_replay_end_utc": "2026-12-22T11:32:00.592072Z",
+    "factor_interval_and_sql_end_utc": "2026-12-22T11:32:10.343104Z",
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "paths": ["Python Fraction and Decimal", "in-memory SQLite integer aggregate and REAL tolerance query"],
+    "scope": "Public source file read and local temporary replay; not external independent acceptance"
+  },
+  "sources": [
+    {
+      "title": "U.S. Census Bureau 2024 Gazetteer national counties",
+      "vintage": "2024",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip",
+      "bytes": 141679,
+      "sha256": "3c337402b5c6e8d5aa26b4278ccf4edc8989f2683765b3ffbf22296cdb2df3a0",
+      "member": "2024_Gaz_counties_national.txt",
+      "member_bytes": 647830,
+      "member_sha256": "0a121d136b434e3ae749d053db19dfbacbb56eebf30335cfa5031388803b4451",
+      "matches_previous_provenance": true
+    },
+    {
+      "title": "Retained derived sample",
+      "url": "https://github.com/lostlight530/assets-knowwhere/blob/85d593968e29286566b357d3c9c4b107f57787e2/research/02-data-adaptation/inventory/census-2024-counties/counties-128.tsv",
+      "git_blob": "3b52047bdc9197316a42e473ca9b20eab0e48e22",
+      "bytes": 11354,
+      "sha256": "c6ffeae7280cf1520f000ee26379ee1f7892e6c52c5add71f2fd45188eb4e070",
+      "reconstructed_bytes_equal": true,
+      "provenance_git_blob": "a018a8291f29ee19f25977d675b07e1ffa6b90e3",
+      "provenance_sha256": "ae61b107157a0a3ef9e703643428ba96834e3903323aad8302c5515026a7080d"
+    },
+    {
+      "title": "2024 Gazetteer File Record Layouts, Counties",
+      "url": "https://www.census.gov/programs-surveys/geography/technical-documentation/records-layout/gaz-record-layouts/gaz24-record-layouts.html",
+      "role": "Field meanings and units, not a stated rounding rule",
+      "access": "public web representation reviewed 2026-12-22; original page bytes not retained"
+    },
+    {
+      "title": "NIST Handbook 133–2026, Appendix E",
+      "url": "https://doi.org/10.6028/NIST.HB.133-2026",
+      "role": "Exact international-mile length; square the factor for area",
+      "access": "NIST Appendix E search representation reviewed 2026-12-22; document bytes not retained"
+    }
+  ],
+  "transform": {
+    "selection": "Sort by (SHA-256 ASCII GEOID, GEOID), first 128, emit by GEOID; trim trailing ASCII padding; match all prior TSV bytes",
+    "tolerance_sqmi": "0.0005",
+    "test": "abs(source decimal sqmi - source integer m2 / proposed k) <= 1/2000 exactly",
+    "field_values_per_source_row": 2,
+    "units": "m2 and international mi2",
+    "candidate_interval": {
+      "lower_exact": "32166943892000/12419727",
+      "upper_exact": "54011508750000/20853961",
+      "lower_row": ["04003", "ALAND"],
+      "upper_row": ["56037", "ALAND"],
+      "interpretation": "Closed admissible divisor interval under one common factor and inclusive half-thousandth tolerance; not a confidence interval"
+    }
+  },
+  "result": {
+    "source_file": {
+      "rows": 3222,
+      "distinct_geoids": 3222,
+      "jurisdictions": 52,
+      "land_m2": 9160507598680,
+      "water_m2": 702448441970,
+      "total_m2": 9862956040650,
+      "area_weighted_water_share": "0.07122088338170332408800768003248598155355",
+      "equal_record_water_share": "0.05624329165734999976179765792896228527033",
+      "area_weighted_minus_equal_record_pp": "1.497759172435332432621002210352369628322",
+      "published_land_sqmi_sum": "3536891.898",
+      "published_water_sqmi_sum": "271216.912",
+      "exact_factor_2589988.110336_pass_land_water": [3089, 3210],
+      "integer_factor_2589988_pass_land_water": [3222, 3222],
+      "rounded_factor_2589988.1_pass_land_water": [3098, 3213],
+      "wrong_linear_factor_1609.344_pass_land_water": [0, 1],
+      "zero_water_rows": 1,
+      "exact_factor_out_of_tolerance_all_positive": true,
+      "max_abs_land": {"geoid": "02290", "sqmi": "268860659/40468564224"},
+      "max_abs_water": {"geoid": "02164", "sqmi": "4529364959/5058570528000"}
+    },
+    "retained_sample": {
+      "rows": 128,
+      "distinct_geoids": 128,
+      "jurisdictions": 40,
+      "land_m2": 253378762986,
+      "water_m2": 17949118337,
+      "total_m2": 271327881323,
+      "area_weighted_water_share": "0.06615287101893012852920031644321984657684",
+      "equal_record_water_share": "0.05604372707984409964256255784301541180923",
+      "exact_factor_pass_land_water": [127, 128],
+      "example": {
+        "geoid": "19055",
+        "ALAND": 1496193387,
+        "ALAND_SQMI": "577.684",
+        "residual_sqmi": "849304259/1686190176000"
+      }
+    },
+    "sqlite_replay_matches": true
+  },
+  "limitations": [
+    "No national representativeness claim for the 128 deterministic rows",
+    "Compatibility with integer divisor does not identify official source implementation",
+    "Original source and retained sample not rewritten; fresh ZIP and member read only in temporary workspace",
+    "No geometry, population exposure, new runtime format, Model Atlas synchronization, integrated corpus, or remote execution"
+  ]
+}

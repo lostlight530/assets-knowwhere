@@ -1,5 +1,10 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 21–22 日 / December 21–22
+
+- 12-22 · [Two legitimate ways to calculate a percentage / 同一批数据为什么会有两个合理的百分比](2026-12-22.md)
+- 12-21 · [Keep geographic IDs as strings / 地理标识要按字符串交付](2026-12-21.md)
+
 ## 12 月 18–20 日 / December 18–20
 
 - [卡片没变，原始记录变了吗 / Tell a card from its source](2026-12-20.md)

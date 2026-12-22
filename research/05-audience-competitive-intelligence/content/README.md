@@ -1,5 +1,10 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 12 月 21–22 日 / December 21–22
+
+- 12-22 · [Reading a confidence score without trusting the wrong number / 怎样读懂置信度而不误信分数](2026-12-22.md) · [实践 / Practice](../practice/2026-12-22.md)
+- 12-21 · [Do I need a document platform? / 我真的需要文档平台吗](2026-12-21.md) · [实践 / Practice](../practice/2026-12-21.md)
+
 ## 12 月 18–20 日 / December 18–20
 
 - [同文不同源，检索范围对了吗 / Check retrieval scope when content matches](2026-12-20.md) · [练习 / Practice](../practice/2026-12-20.md)
