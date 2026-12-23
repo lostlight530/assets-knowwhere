@@ -1,5 +1,19 @@
 # Evidence and verification / 证据与验证
 
+## December 23 independent evidence paths / 12 月 23 日独立证据
+
+| Area | Actual replay and scope | Evidence |
+|---|---|---|
+| 01 | Pinned 58-row inventory, duplicate-member controls: strict decode rejects four, ordinary JSON parse yields two revisions and one text digest across five wire identities; native audit is separate | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/01-native-knowledge/materials/2026-12-23.json) |
+| 02 | Official 2024/25 ZIP and member identities, two failed parser assumptions preserved, 3222 matched / 2811 changed field rows, exact integer Python and SQLite replay | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/02-data-adaptation/materials/2026-12-23.json) |
+| 03 | Knowhere #684 before/after fixed blobs, 18/18 AST controls; direct raw gaps preserve uncertainty; no real transcription | [evidence](https://github.com/lostlight530/assets-knowhere/blob/main/research/03-knowhere-integration/evidence/2026-12-23-evidence.json) |
+| 04 | 14 static page projections, five disposable identity corruptions accepted by general discovery audit but rejected by independent scoped check; real GEO NOT_EXECUTED | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-23.json) |
+| 05 | Three pinned source objects, AWS/Azure official documents, eight synthetic local policy rows, Python and SQLite agree; modeled job counts not provider performance | [materials](https://github.com/lostlight530/assets-knowhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-23.json) |
+
+Root independently reran Area 02 from both retrieved ZIPs, Area 03 from fixed matching source blobs, and Area 05 from the worksheet; review paths within the same owner environment do not imply organizational third-party acceptance. 21 dated owners, more detailed reader and practice materials separate from evidence. No actual Knowhere instance, live GEO observation, external upload, paid API or new release was performed.
+
+中文：五区证据与人类知识各自有界；日档存在不等于科研执行，合成对照不等于真实用户或产品表现；原始注册表、GEO 账本和运行时保持不变
+
 ## December 22 complete dual-audience review / 12 月 22 日双受众全史质量复核
 
 Fixed review baseline [main a3a002e](https://github.com/lostlight530/assets-knowwhere/tree/a3a002e7a51fae2337b8af4857d986b1b3ee7606), tree `4c34cea4322c86ac99a3e169c1a3b78c7b90e54c`. Review all 22 logical dates (December 1–22, Asia/Shanghai) as one archive, with independent evidence-first and human-reading routes. Each dated owner was read by its area reviewer; the integrating reviewer checked archive cardinality, all current local paths and source/package boundaries. Different review roles within this maintenance environment are not organizationally independent scientific acceptance

@@ -1,5 +1,9 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 23 日 / December 23
+
+- 12-23 · [When an updated data release looks unchanged / 一份看似没变的数据发布为什么仍然要复验](2026-12-23.md)
+
 ## 12 月 21–22 日 / December 21–22
 
 - 12-22 · [Two legitimate ways to calculate a percentage / 同一批数据为什么会有两个合理的百分比](2026-12-22.md)

@@ -1,0 +1,146 @@
+{
+  "logical_date": "2026-12-23",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "6621506f62d6432c88e26dc612b63f6ff4e78d5d",
+  "source_review_date": "2026-12-23",
+  "external_sources": [
+    {
+      "url": "https://schema.org/about",
+      "role": "subject matter relationship; live documentation, development footer V30.1 (2026-09-16)"
+    },
+    {
+      "url": "https://schema.org/sameAs",
+      "role": "reference identifying subject identity; live documentation, development footer V30.1 (2026-09-16)"
+    },
+    {
+      "url": "https://schema.org/WebPage",
+      "role": "page type distinguished from discussed software, same version footer"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "role": "Google Search Central general guidance on accurately representing visible content and avoiding misleading markup, not a rich-result eligibility receipt"
+    }
+  ],
+  "fixed_inputs": {
+    "builder": {
+      "path": "scripts/build_site.py",
+      "git_blob": "d4d582dc4663325caea475a8d732a337223c0296",
+      "sha256": "0d8dd452257e8c038462c2919d7472b0e921c9c7c055e334615aaef7daed74f3"
+    },
+    "implementation": {
+      "path": "scripts/discovery.py",
+      "git_blob": "7bdb172f72beda960a1597a12428c155b751f687",
+      "sha256": "b6b917e3b44531316ce96c1191d2b002ed30b68decc7183c57fb80c43a41a873"
+    },
+    "queries": {
+      "path": "research/04-generative-engine-optimization/observation/queries.json",
+      "git_blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+      "sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+      "count": 6
+    },
+    "registry": {
+      "path": "research/04-generative-engine-optimization/registry/entities.json",
+      "git_blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+      "sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+      "count": 13
+    },
+    "page_scope": {
+      "full_routes": 14,
+      "nested_software_subject_routes": 6,
+      "page_only_routes": 8,
+      "route_blob_ids": {
+        "index.html": "b7fefc8c3d1462eb82379c5cfc4adc9dd385898b",
+        "architecture.html": "d16151c3b7b76161f8c38f5a1939a1def6df03c6",
+        "guides.html": "e246ca8aa46ad97682d5c219489d7eec5123737a",
+        "knowhere.html": "55de8dc4f61c5767a38cdcc2f494c1d876c10928",
+        "geo.html": "3f20d443457a43ee7aac03705f8b6d1e6c6552b6",
+        "intelligence.html": "3254dcd6833113482a3e165c56a2e4bdcf2ce4b7",
+        "evidence.html": "2b6c8c68649fd2aec4c89a2cba81930aa44955f4",
+        "zh/index.html": "0034f06ae543bab4373ed3b50cc3345f9aca30c0",
+        "zh/architecture.html": "bc2a89d2a3ccfd7333e592afd8ff73eed88149e0",
+        "zh/guides.html": "63d7383a926fa67ee24fbab02f137fd02482738c",
+        "zh/knowhere.html": "da0d8b456a16e8c826c62ab0beab0e0294ae093e",
+        "zh/geo.html": "0a2b2b5d1cce72214bfbddd6b99a577dce84dd92",
+        "zh/intelligence.html": "04688366993c72cf7e5becaa6bd99882a443392d",
+        "zh/evidence.html": "1f6e85d7336a072a8379e0314a5edf601940bedd"
+      }
+    }
+  },
+  "method": "Execute exact Python block in practice/2026-12-23.md against fixed static docs; parse a deliberately narrow ordinary JSON projection, compare five single-payload mutations in separate restored state, and verify all original page digests. External documentation reviewed through web reader, not retained raw HTTP bytes.",
+  "preparation_failure": {
+    "status": "FAILED_BEFORE_NEGATIVE_CONTROLS",
+    "cause": "Incorrectly expected product subject on all 14 page routes; positive assertion failed before any mutation. Actual builder scope is six subject-bearing routes and eight page-only routes; revised checker accordingly. Exact first-failure timestamp not retained, before successful attempt."
+  },
+  "result": {
+    "start_utc": "2026-12-23T13:09:11.492052+00:00",
+    "end_utc": "2026-12-23T13:09:11.845805+00:00",
+    "python": "3.12.16",
+    "page_count": 14,
+    "identity_matches": 14,
+    "original_hashes": {
+      "index.html": "7fc57be306e5641f5540393a1e3f3e3265a6929943edc99397d6b1f8f616bc04",
+      "architecture.html": "eb663efc7c954447d507b9191b299f41e9f4d04f07fa1d46071eb120897789ce",
+      "guides.html": "4f157c5aeb02ac8fde6aeb15087bba6bcdda38b7fbd945614ed683acfa472a69",
+      "knowhere.html": "9934b81000ce7a9cdbd2923a65e146b2950c9eabd8c203e6865975590416abfb",
+      "geo.html": "a030af988835ea974cd7eb8f37150c625460b6de71dfffc322adbacb7f5bf231",
+      "intelligence.html": "6e8615f5957fbe67d81dc09ed334e7908465deb79e8c159baf9361d9c8e4995b",
+      "evidence.html": "133227967b07a449f266d762de8bacd468a001bb012af8b2b1923bc800b27958",
+      "zh/index.html": "f0c471ab2ecb47ff0bb3a247eadd5963341f0c89ce71f37e85d3f8ea35ce90ff",
+      "zh/architecture.html": "33e8617eb8d823d3805d1fde30850feb519583aa7fed8892279c82fc2aa3e70b",
+      "zh/guides.html": "465e420dd6efd3129a6c81a47d63bb90d1cc331ddc5e617c23107723b56f3b80",
+      "zh/knowhere.html": "922c1b18217703518060f79af4da20c17a2e554bb6b9eebdfecfc7a906395f33",
+      "zh/geo.html": "a230dd39f3b7c308d2fc97356dd00146c5b7db930039005ad3cd21552941c7fd",
+      "zh/intelligence.html": "6a7e89370872bcb47a6892061b9d8c729198539911dec8bcb9c6a549ff7908d6",
+      "zh/evidence.html": "75d15983a29d8bd47aa123a26fef09820bea7625f5b537124fe78131094ae1cd"
+    },
+    "negative_controls": {
+      "page_equated_with_product": {
+        "existing_discovery_audit": "PASS",
+        "narrow_identity_check": "FAILED"
+      },
+      "related_repo_substitution": {
+        "existing_discovery_audit": "PASS",
+        "narrow_identity_check": "FAILED"
+      },
+      "language_mismatch": {
+        "existing_discovery_audit": "PASS",
+        "narrow_identity_check": "FAILED"
+      },
+      "invalid_json": {
+        "existing_discovery_audit": "PASS",
+        "narrow_identity_check": "FAILED"
+      },
+      "duplicate_member": {
+        "existing_discovery_audit": "PASS",
+        "narrow_identity_check": "FAILED"
+      }
+    },
+    "original_bytes_unchanged": true,
+    "geo_observation": "NOT_EXECUTED"
+  },
+  "interpretation": "Current fourteen pages match the narrow local identity specification; existing audit passes five intentionally malformed or misattributed JSON-LD controls because its stated scope is static fact/source semantics and route attributes, not this graph. Narrow checker rejects all five. No actual published page defect demonstrated.",
+  "geo_observation": "NOT_EXECUTED",
+  "real_valid_observations_added": 0,
+  "registry_mutated": false,
+  "private_ledger_touched": false,
+  "actual_fixed_geo_query_submissions": 0,
+  "limits": [
+    "No deployed portal, crawler, generated answer, Search Console, external structured-data validator, feature eligibility or adoption test",
+    "No JSON-LD context expansion, RDF graph validation, CSS or browser rendering, source-authority certification",
+    "No provider-internal extraction/interpretation claim, no estimate of production defect probability",
+    "No change to generator/audit, formal registry or query corpus; no new observation/cycle record"
+  ],
+  "second_replay": {
+    "start_utc": "2026-12-23T13:12:21.954837+00:00",
+    "end_utc": "2026-12-23T13:12:22.197298+00:00",
+    "method": "Extract exact Python block from practice Markdown, run separately in fresh temporary copy, compare all six stable output fields including the complete route digest map and five outcome pairs. Run existing area discovery tests separately.",
+    "stable_output_fields_matched": 6,
+    "negative_control_pairs_matched": 5,
+    "original_route_digests_matched": 14,
+    "existing_area_regression": {
+      "test_file": "tests/test_discovery.py",
+      "tests_passed": 8
+    },
+    "organizationally_independent": false
+  }
+}

@@ -1,5 +1,9 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 23 日 / December 23
+
+- 12-23 · [Before hashing a record, ask what the reader discarded / 在生成知识摘要以前，先问读取器丢掉了什么](2026-12-23.md)
+
 ## 12 月 21–22 日 / December 21–22
 
 - 12-22 · [A healthy database can still hold broken knowledge / 数据库健康不等于知识库可靠](2026-12-22.md)

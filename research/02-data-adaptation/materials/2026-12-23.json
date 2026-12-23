@@ -1,0 +1,188 @@
+{
+  "logical_date": "2026-12-23",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-23T13:10:27.956584Z",
+  "baseline": "6621506f62d6432c88e26dc612b63f6ff4e78d5d",
+  "execution": {
+    "start_utc": "2026-12-23T13:08:46.023789Z",
+    "successful_replay_start_utc": "2026-12-23T13:10:12.743957Z",
+    "successful_replay_end_utc": "2026-12-23T13:10:27.956584Z",
+    "paths": [
+      "Python exact textual join, Decimal numeric comparison, signed and absolute integer deltas",
+      "SQLite in-memory TEXT primary keys and integer aggregates"
+    ],
+    "failure_history": [
+      {
+        "attempt": 1,
+        "start_utc": "2026-12-23T13:08:46.023789Z",
+        "outcome": "KeyError GEOID",
+        "reason": "2024 tab parser applied to 2025 pipe data"
+      },
+      {
+        "attempt": 2,
+        "start_utc": "2026-12-23T13:09:50.300435Z",
+        "outcome": "AssertionError []",
+        "reason": "assumed ten fields rather than eleven-field 2025 header"
+      }
+    ],
+    "scope": "Actual source ZIP and member bytes read in memory; SHA-256 and CRC checked; no raw archive retained in repository; same execution environment, not third-party acceptance"
+  },
+  "sources": [
+    {
+      "title": "U.S. Census Bureau 2024 national county Gazetteer",
+      "vintage": "2024",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip",
+      "bytes": 141679,
+      "sha256": "3c337402b5c6e8d5aa26b4278ccf4edc8989f2683765b3ffbf22296cdb2df3a0",
+      "member": "2024_Gaz_counties_national.txt",
+      "member_bytes": 647830,
+      "member_sha256": "0a121d136b434e3ae749d053db19dfbacbb56eebf30335cfa5031388803b4451",
+      "retrieved_utc": "2026-12-23T13:10:27.820043Z",
+      "matches_previous_provenance": true
+    },
+    {
+      "title": "U.S. Census Bureau 2025 national county Gazetteer",
+      "vintage": "2025",
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_counties_national.zip",
+      "bytes": 138993,
+      "sha256": "4c90d0f805779923b5958ab13d0c1e9b99fe4932b786bfcf75dd739bb2dcb4ea",
+      "member": "2025_Gaz_counties_national.txt",
+      "member_bytes": 332830,
+      "member_sha256": "1914f0d83243362de83b8ddd298c213b1768d63d62d19464743289abd8bb35b1",
+      "retrieved_utc": "2026-12-23T13:10:27.874729Z"
+    },
+    {
+      "title": "2024 Gazetteer Record Layouts",
+      "url": "https://www.census.gov/programs-surveys/geography/technical-documentation/records-layout/gaz-record-layouts/gaz24-record-layouts.html",
+      "role": "Existing schema reference, historical link; current page representation not replayed"
+    },
+    {
+      "title": "2025 Gazetteer Record Layouts",
+      "url": "https://www.census.gov/programs-surveys/geography/technical-documentation/records-layout/gaz-record-layouts/gaz25-record-layouts.html",
+      "role": "Field definitions; public search representation reviewed, original page bytes not retained"
+    },
+    {
+      "title": "2025 Gazetteer Files release notes",
+      "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html",
+      "role": "Pipe-delimited release context; public search representation reviewed"
+    }
+  ],
+  "transform": {
+    "row_unit": "One county-equivalent record per vintage; compare exact textual GEOID candidates only",
+    "vintage_2024": {
+      "delimiter": "tab",
+      "columns": [
+        "USPS",
+        "GEOID",
+        "ANSICODE",
+        "NAME",
+        "ALAND",
+        "AWATER",
+        "ALAND_SQMI",
+        "AWATER_SQMI",
+        "INTPTLAT",
+        "INTPTLONG"
+      ],
+      "padded_data_rows": 3222
+    },
+    "vintage_2025": {
+      "delimiter": "|",
+      "columns": [
+        "USPS",
+        "GEOID",
+        "GEOIDFQ",
+        "ANSICODE",
+        "NAME",
+        "ALAND",
+        "AWATER",
+        "ALAND_SQMI",
+        "AWATER_SQMI",
+        "INTPTLAT",
+        "INTPTLONG"
+      ],
+      "padded_data_rows": 0
+    },
+    "normalization": "UTF-8, trim trailing ASCII spaces only; exact header and width, textual GEOID; compare common fields by name and Decimal; no derived field replaces source",
+    "statistics": "Field counts denominator 3222 matched keys; overlapping counts not additive; signed net and gross absolute deltas in integer m2"
+  },
+  "result": {
+    "records_2024": 3222,
+    "records_2025": 3222,
+    "distinct_geoid_2024": 3222,
+    "distinct_geoid_2025": 3222,
+    "matched": 3222,
+    "removed": 0,
+    "added": 0,
+    "distinct_geoidfq_2025": 3222,
+    "geoidfq_matches_prefix_plus_id": 3222,
+    "any_common_nonkey_change": 2811,
+    "field_change_counts": {
+      "USPS": 0,
+      "ANSICODE": 0,
+      "NAME": 0,
+      "ALAND": 2783,
+      "AWATER": 1182,
+      "ALAND_SQMI": 829,
+      "AWATER_SQMI": 768,
+      "INTPTLAT": 128,
+      "INTPTLONG": 130
+    },
+    "numeric_change_counts_equal_text_counts": true,
+    "area_point_joint_counts": {
+      "area_only": 2659,
+      "both": 149,
+      "point_only": 3,
+      "neither": 411
+    },
+    "aland": {
+      "sum_2024": 9160507598680,
+      "sum_2025": 9160934162767,
+      "increase_rows": 1631,
+      "decrease_rows": 1152,
+      "unchanged": 439,
+      "net": 426564087,
+      "gross": 570615461,
+      "max_increase": [
+        190377508,
+        "02158"
+      ],
+      "max_decrease": [
+        -14782419,
+        "02050"
+      ]
+    },
+    "awater": {
+      "sum_2024": 702448441970,
+      "sum_2025": 702021877294,
+      "increase_rows": 272,
+      "decrease_rows": 910,
+      "unchanged": 2040,
+      "net": -426564676,
+      "gross": 741275594,
+      "max_increase": [
+        61570366,
+        "02198"
+      ],
+      "max_decrease": [
+        -190377515,
+        "02158"
+      ]
+    },
+    "combined_area_net": -589,
+    "aland_only_numeric_change": 1520,
+    "both_integer_areas_only_change": 300,
+    "sqlite_replay_matches": true,
+    "negative_truncated_right_id_join": 0,
+    "example_01001": {
+      "aland_2024": 1539631459,
+      "aland_2025": 1539631460,
+      "display_sqmi": "594.455"
+    }
+  },
+  "limitations": [
+    "No geographic boundary or lineage certification or physical cause assigned",
+    "Two methods same byte identities and environment, not independent provider or third-party acceptance",
+    "No Model Atlas synchronization, native ingest, new adapter, inventory expansion or deployment",
+    "Selected vintages, not assertion of latest release"
+  ]
+}
