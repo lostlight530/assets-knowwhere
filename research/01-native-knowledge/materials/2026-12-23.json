@@ -1,0 +1,156 @@
+{
+  "logical_date": "2026-12-23",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-23T13:08:13.233999Z",
+  "baseline": "6621506f62d6432c88e26dc612b63f6ff4e78d5d",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/6621506f62d6432c88e26dc612b63f6ff4e78d5d/knowledge_assets/assets.py",
+    "https://github.com/lostlight530/assets-knowwhere/blob/6621506f62d6432c88e26dc612b63f6ff4e78d5d/knowledge_assets/records.py",
+    "https://github.com/lostlight530/assets-knowhere/blob/6621506f62d6432c88e26dc612b63f6ff4e78d5d/research/01-native-knowledge/inventory/records-2026-12-20.json",
+    "https://www.rfc-editor.org/rfc/rfc8259.html#section-4",
+    "https://docs.python.org/3.12/library/json.html#repeated-names-within-an-object"
+  ],
+  "source_identities": {
+    "assets_git_blob": "5f3479de38fa8117d25aac67512fc01d56d8b542",
+    "records_git_blob": "8f1d50a318eed45fb4c52f76cb4e51b6450952d4",
+    "inventory_git_blob": "bb05f87062ab767832bd70c22bbe5a2d766ec3ba",
+    "standard": "RFC 8259 (December 2017) §4; Python 3.12 json docs, retrieved web text, original external bytes not retained"
+  },
+  "method": {
+    "source_inventory_rows": 58,
+    "source_inventory_sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1",
+    "selected_record": "json-duplicate-name-intake",
+    "synthetic_alternative": "urn:fixture:alternative-source",
+    "decoder": "default json.loads vs object_pairs_hook rejecting duplicate decoded names",
+    "native_scope": "separate disposable file-backed AssetStore per decoded mapping; no activation; no native parser change",
+    "fixture_generation": "canonical compact record serialization plus one raw member added before or after original; escaped key decoded as same"
+  },
+  "result": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "variants": {
+      "unique": {
+        "wire_sha256": "043050e83ed082badae12eaf164c1965f135df4bcd6a15703706f9bfea9ff7d8",
+        "wire_bytes": 667,
+        "decoded_keys": [
+          "asset_id",
+          "source",
+          "text",
+          "title"
+        ],
+        "default_source": "https://www.rfc-editor.org/rfc/rfc8259.html",
+        "strict_decoder": "accepted",
+        "revision": "2cd47089fb7c1f0bde5f87dbee7b22eeff4d26dabfcd1e3c8fef5cdd089836e1",
+        "content_sha256": "9371296fb9b43b022bbf181eda9bfc517fcd5e8fb03d3e53f9f84176d45f188e",
+        "audit": {
+          "status": "PASS",
+          "namespace": "wire",
+          "revisions": 1,
+          "heads": 0,
+          "active": 0,
+          "issues": [],
+          "scope": "local snapshot integrity only"
+        }
+      },
+      "duplicate_after": {
+        "wire_sha256": "58aecd41cfd718030f5aa63b5d75f52b7a43b1af3b4579e8c04300bf8d040475",
+        "wire_bytes": 709,
+        "decoded_keys": [
+          "asset_id",
+          "source",
+          "text",
+          "title"
+        ],
+        "default_source": "urn:fixture:alternative-source",
+        "strict_decoder": "duplicate member: source",
+        "revision": "b6e9ae0bceba2633271c2dfd09cfe64d94974b360bf346c5fcb061b583890f17",
+        "content_sha256": "9371296fb9b43b022bbf181eda9bfc517fcd5e8fb03d3e53f9f84176d45f188e",
+        "audit": {
+          "status": "PASS",
+          "namespace": "wire",
+          "revisions": 1,
+          "heads": 0,
+          "active": 0,
+          "issues": [],
+          "scope": "local snapshot integrity only"
+        }
+      },
+      "duplicate_before": {
+        "wire_sha256": "8f06ce5e1a6b2e4ef8acf9d83cd76372095ed150473087bae4b53f0c9d937e5f",
+        "wire_bytes": 709,
+        "decoded_keys": [
+          "asset_id",
+          "source",
+          "text",
+          "title"
+        ],
+        "default_source": "https://www.rfc-editor.org/rfc/rfc8259.html",
+        "strict_decoder": "duplicate member: source",
+        "revision": "2cd47089fb7c1f0bde5f87dbee7b22eeff4d26dabfcd1e3c8fef5cdd089836e1",
+        "content_sha256": "9371296fb9b43b022bbf181eda9bfc517fcd5e8fb03d3e53f9f84176d45f188e",
+        "audit": {
+          "status": "PASS",
+          "namespace": "wire",
+          "revisions": 1,
+          "heads": 0,
+          "active": 0,
+          "issues": [],
+          "scope": "local snapshot integrity only"
+        }
+      },
+      "equal_duplicate": {
+        "wire_sha256": "f87d4b7bb349e500d43efcb88e3b307eebc8a072c6812f02eeed8e98d4b6c086",
+        "wire_bytes": 722,
+        "decoded_keys": [
+          "asset_id",
+          "source",
+          "text",
+          "title"
+        ],
+        "default_source": "https://www.rfc-editor.org/rfc/rfc8259.html",
+        "strict_decoder": "duplicate member: source",
+        "revision": "2cd47089fb7c1f0bde5f87dbee7b22eeff4d26dabfcd1e3c8fef5cdd089836e1",
+        "content_sha256": "9371296fb9b43b022bbf181eda9bfc517fcd5e8fb03d3e53f9f84176d45f188e",
+        "audit": {
+          "status": "PASS",
+          "namespace": "wire",
+          "revisions": 1,
+          "heads": 0,
+          "active": 0,
+          "issues": [],
+          "scope": "local snapshot integrity only"
+        }
+      },
+      "escaped_duplicate": {
+        "wire_sha256": "7654ba89919d4976310e34b04231073188eade2ffaffdccc8474b887585170b3",
+        "wire_bytes": 714,
+        "decoded_keys": [
+          "asset_id",
+          "source",
+          "text",
+          "title"
+        ],
+        "default_source": "urn:fixture:alternative-source",
+        "strict_decoder": "duplicate member: source",
+        "revision": "b6e9ae0bceba2633271c2dfd09cfe64d94974b360bf346c5fcb061b583890f17",
+        "content_sha256": "9371296fb9b43b022bbf181eda9bfc517fcd5e8fb03d3e53f9f84176d45f188e",
+        "audit": {
+          "status": "PASS",
+          "namespace": "wire",
+          "revisions": 1,
+          "heads": 0,
+          "active": 0,
+          "issues": [],
+          "scope": "local snapshot integrity only"
+        }
+      }
+    }
+  },
+  "limits": [
+    "No malformed original inventory record was discovered",
+    "Fixtures are deliberately derived from one legitimate retained record, not original external evidence",
+    "Decoder rejection is proposed intake guard, not implemented in native mapping API",
+    "Audit does not recover discarded wire members or verify source truth",
+    "No remote service, publication, activation or external adoption observed"
+  ]
+}

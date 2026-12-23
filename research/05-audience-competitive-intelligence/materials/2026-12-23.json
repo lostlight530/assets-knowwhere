@@ -1,0 +1,262 @@
+{
+  "logical_date": "2026-12-23",
+  "logical_timezone": "Asia/Shanghai",
+  "review_cutoff_utc": "2026-12-23T13:09:14.708809+00:00",
+  "baseline": "6621506f62d6432c88e26dc612b63f6ff4e78d5d",
+  "upstream_commit": "9180fe73131b5e335f1a2e9e2736b9c83f45f8f6",
+  "upstream_tree": "8c7d63e90acdacb4af5e9c2943e05790ccf3c6a4",
+  "sources": [
+    {
+      "url": "https://docs.aws.amazon.com/textract/latest/APIReference/API_StartDocumentAnalysis.html",
+      "kind": "OFFICIAL_WEB_REPRESENTATION",
+      "scope": "Asynchronous start, same token and same request share JobId; reuse with changed parameters conflicts; JobId valid seven days",
+      "retained_http_bytes": false
+    },
+    {
+      "url": "https://docs.aws.amazon.com/textract/latest/dg/api-async.html",
+      "kind": "OFFICIAL_WEB_REPRESENTATION",
+      "scope": "Token lifetime seven days; start, result, notification separate; no billing inference",
+      "retained_http_bytes": false
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-sdks-rest-api?view=doc-intel-4.0.0",
+      "kind": "OFFICIAL_WEB_REPRESENTATION",
+      "scope": "202 and Operation-Location/resultID for poll/readback, not duplicate-submit guarantee",
+      "retained_http_bytes": false
+    },
+    {
+      "url": "https://learn.microsoft.com/python/api/overview/azure/ai-documentintelligence-readme",
+      "kind": "OFFICIAL_WEB_REPRESENTATION",
+      "scope": "Long-running operations begin then poll",
+      "retained_http_bytes": false
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/blob/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/apps/api/app/api/v2/routes/jobs.py",
+      "kind": "PINNED_SOURCE_BYTES_GIT_BLOB_VERIFIED",
+      "git_blob": "388dff16b82cb491202c13ac6fa91ddbd6d40d8a",
+      "bytes": 6465,
+      "sha256": "61aafec399c801c5b55456b74fd2d486c97e3c981fcdbbead1cc1e0eb66a66fe",
+      "scope": "Creation, list, read, confirm-upload, URL renewal distinct, auth and delete guard"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/blob/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/packages/shared-python/shared/models/schemas/job.py",
+      "kind": "PINNED_SOURCE_BYTES_GIT_BLOB_VERIFIED",
+      "git_blob": "dae2f23569be52a06cdb4185deb14509ed584c26",
+      "bytes": 12721,
+      "sha256": "fff8fa4b8c7a7a713df93281218971a28c5d41b8080582bfd3760fad2003ad0a",
+      "scope": "data_id user-defined; source_integrity; parse/index status, result URL expiration, job/revision identities"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/blob/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/packages/shared-python/shared/services/jobs/upload_parse_dispatch.py",
+      "kind": "PINNED_SOURCE_BYTES_GIT_BLOB_VERIFIED",
+      "git_blob": "b5c5d7e619d08eed507f07103b1d6dddad3c2d32",
+      "bytes": 4460,
+      "sha256": "13821b0cd46f96a12b31e6ef2ced0499cc304ba543075cd683d4e7afa1c7cd3f",
+      "scope": "Internal publication attempt staging, one-minute lease and 30-second retry delay; not public create idempotency"
+    }
+  ],
+  "execution": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "method": "In-memory Python row dispatch and SQLite CASE cross-check; hidden commit flag only for evaluation oracle. Idealized same-token store model, no vendor calls. Source texts verified Git blob identity at 2026-12-23T13:08:56.398953+00:00",
+    "fixture_columns": [
+      "id",
+      "first_committed",
+      "receipt_state",
+      "active_key",
+      "same_payload",
+      "write_authorized"
+    ],
+    "fixtures": [
+      [
+        "A0",
+        1,
+        "UNKNOWN",
+        1,
+        1,
+        1
+      ],
+      [
+        "A1",
+        0,
+        "UNKNOWN",
+        1,
+        1,
+        1
+      ],
+      [
+        "B0",
+        1,
+        "UNKNOWN",
+        0,
+        1,
+        1
+      ],
+      [
+        "B1",
+        0,
+        "UNKNOWN",
+        0,
+        1,
+        1
+      ],
+      [
+        "C",
+        1,
+        "UNKNOWN",
+        0,
+        1,
+        1
+      ],
+      [
+        "D",
+        1,
+        "UNKNOWN",
+        1,
+        0,
+        1
+      ],
+      [
+        "E",
+        1,
+        "KNOWN_ID",
+        1,
+        1,
+        1
+      ],
+      [
+        "F",
+        0,
+        "UNKNOWN",
+        1,
+        1,
+        0
+      ]
+    ],
+    "fixture_reason": {
+      "A0": "committed but response lost",
+      "A1": "not committed and response lost",
+      "B0": "committed, no proven key",
+      "B1": "not committed, no proven key",
+      "C": "committed, key expired",
+      "D": "payload changed",
+      "E": "known handle, poll interrupted",
+      "F": "write permission absent"
+    },
+    "result_columns": [
+      "id",
+      "policy_action",
+      "modeled_total_jobs"
+    ],
+    "receipt": {
+      "started_utc": "2026-12-23T13:09:14.707676+00:00",
+      "ended_utc": "2026-12-23T13:09:14.708809+00:00",
+      "results": [
+        [
+          "A0",
+          "RETRY_SAME",
+          1
+        ],
+        [
+          "A1",
+          "RETRY_SAME",
+          1
+        ],
+        [
+          "B0",
+          "HOLD",
+          1
+        ],
+        [
+          "B1",
+          "HOLD",
+          0
+        ],
+        [
+          "C",
+          "HOLD",
+          1
+        ],
+        [
+          "D",
+          "STOP_CHANGED",
+          1
+        ],
+        [
+          "E",
+          "POLL",
+          1
+        ],
+        [
+          "F",
+          "BLOCK",
+          0
+        ]
+      ],
+      "sqlite_results": [
+        [
+          "A0",
+          "RETRY_SAME",
+          1
+        ],
+        [
+          "A1",
+          "RETRY_SAME",
+          1
+        ],
+        [
+          "B0",
+          "HOLD",
+          1
+        ],
+        [
+          "B1",
+          "HOLD",
+          0
+        ],
+        [
+          "C",
+          "HOLD",
+          1
+        ],
+        [
+          "D",
+          "STOP_CHANGED",
+          1
+        ],
+        [
+          "E",
+          "POLL",
+          1
+        ],
+        [
+          "F",
+          "BLOCK",
+          0
+        ]
+      ],
+      "subset": {
+        "scenarios": 5,
+        "ids": [
+          "A0",
+          "A1",
+          "B0",
+          "B1",
+          "C"
+        ],
+        "naive_jobs": 8,
+        "guarded_jobs": 4,
+        "naive_extra_jobs": 3,
+        "guarded_extra_jobs": 0,
+        "guarded_no_job": 1
+      }
+    }
+  },
+  "limitations": [
+    "Official live documentation representations not original HTTP bytes; exact source text matches Git blobs, not deployment.",
+    "Eight synthetic rows, idealized durable same-token semantics and successful blind fresh retry; no billing, remote job, SDK, upload or customer identity.",
+    "Hidden first commit oracle not visible to real decision; HOLD != successful completion or zero provider cost.",
+    "Selected Knowhere files do not establish public create idempotency; no whole-provider absence claim; Azure no lost-response dedup assertion.",
+    "SQLite same input and researcher, not organizational independent acceptance."
+  ]
+}

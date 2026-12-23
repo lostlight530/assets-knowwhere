@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+## 12 月 23 日 / December 23
+
+- 12-23 · [Being about software is not being its publisher / 介绍一项软件，不等于成为它的发布者](2026-12-23.md) · [实践 / Practice](../practice/2026-12-23.md)
+
 ## 12 月 21–22 日 / December 21–22
 
 - 12-22 · [A trustworthy discovery report starts before the dashboard / 可信生成式发现报告从证据保管开始](2026-12-22.md) · [实践 / Practice](../practice/2026-12-22.md)

@@ -1,5 +1,9 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+## 12 月 23 日 / December 23
+
+- 12-23 · [An empty answer is not always a broken task / 空答案不一定是故障](2026-12-23.md)
+
 ## 12 月 21–22 日 / December 21–22
 
 - 12-22 · [When a pipeline should finish without an optional capability / 当可选能力缺失，流程该不该完成](2026-12-22.md)

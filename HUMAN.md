@@ -4,9 +4,9 @@
 
 Choose a question to read or try below. To verify a conclusion, inspect inputs, or determine whether an exercise ran, use the [research entry point](research/README.md#research-routes-by-audience--两类受众怎么走) to find analysis and evidence by area and date
 
-12 月 1–22 日共有 110 篇独立阅读与 44 份应用工作表；按任务学习不必逐日阅读。若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
+12 月 1–23 日共有 115 篇独立阅读与 46 份应用工作表；按任务学习不必逐日阅读。若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
 
-December 1–22 contains 110 standalone readings and 44 application worksheets. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
+December 1–23 contains 115 standalone readings and 46 application worksheets. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
 
 ## 按实际问题阅读 / Read by your task
 
@@ -24,6 +24,16 @@ December 1–22 contains 110 standalone readings and 44 application worksheets. 
 | 来源都在，但有没有给错声明 / Does each claim have the right source? | [按声明核对 / Check per claim](research/04-generative-engine-optimization/content/2026-12-17.md) | [运行负面对照 / Run the negative control](research/04-generative-engine-optimization/practice/2026-12-17.md) |
 | 该不该投入历史复验 / Is historical replay worth the investment? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
 | 怎么交材料给离线读者 / What should I hand to an offline reader? | [三种产物怎么选 / Choose the right artifact](research/05-audience-competitive-intelligence/content/2026-12-17.md) | [按路径验收离线交付 / Verify the offline handoff](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
+
+## December 23 independent reading and practice / 12 月 23 日独立阅读与应用
+
+| Area | Reading | Practice |
+|---|---|---|
+| 01 | [Before hashing a record, ask what the reader discarded / 在生成知识摘要以前，先问读取器丢掉了什么](research/01-native-knowledge/content/2026-12-23.md) | — |
+| 02 | [When an updated data release looks unchanged / 一份看似没变的数据发布为什么仍然要复验](research/02-data-adaptation/content/2026-12-23.md) | — |
+| 03 | [An empty answer is not always a broken task / 空答案不一定是故障](research/03-knowhere-integration/content/2026-12-23.md) | — |
+| 04 | [Being about software is not being its publisher / 介绍一项软件，不等于成为它的发布者](research/04-generative-engine-optimization/content/2026-12-23.md) | [Test a machine identity graph in disposable copies / 用临时副本验证机器身份关系](research/04-generative-engine-optimization/practice/2026-12-23.md) |
+| 05 | [How to respond when an AI job loses its receipt / 当智能任务丢失回执时怎样判断下一步](research/05-audience-competitive-intelligence/content/2026-12-23.md) | [Build a recoverable start worksheet / 实作不明回执下的安全决策表](research/05-audience-competitive-intelligence/practice/2026-12-23.md) |
 
 ## December 22 independent reading and practice / 12 月 22 日独立阅读与应用
 

@@ -1,0 +1,269 @@
+{
+  "logical_date": "2026-12-23",
+  "logical_timezone": "Asia/Shanghai",
+  "reviewed_at_utc": "2026-12-23T13:07Z",
+  "execution_at_utc": "2026-12-23T13:09:13.351775+00:00",
+  "timestamp_precision": "approximate review minute; completion microseconds",
+  "baseline": "6621506f62d6432c88e26dc612b63f6ff4e78d5d",
+  "scope": "Pinned two-revision source review and AST source-body replay with synthetic task shapes and stub client",
+  "upstream": {
+    "repository": "Ontos-AI/knowhere",
+    "pull_request": "https://github.com/Ontos-AI/knowhere/pull/684",
+    "merge_commit": "9180fe73131b5e335f1a2e9e2736b9c83f45f8f6",
+    "previous_commit": "323e132d23fe8600b336ff91c1e11988558e86b3",
+    "commit_time_utc": "2026-12-23T02:44:19Z",
+    "pr_merged_at_utc": "2026-12-23T02:44:20Z",
+    "release_tag": "v1.2.105",
+    "release_published_at_utc": "2026-12-23T02:44:40Z",
+    "release_id": 493922517,
+    "release_asset_metadata_only": true,
+    "sdk_repository": "Ontos-AI/knowhere-python-sdk",
+    "sdk_head_at_review": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+    "sdk_release_tag": "v2.2.1",
+    "sdk_release_target": "3181528efb35b1b0637925b3a89e8083ecad9c40",
+    "author_reported_test_and_local_edition_result": "PR body reports 177 focused tests, Ruff and scoped Pyright pass, no live Fun-ASR request; not independently executed here"
+  },
+  "sources": [
+    {
+      "path": "apps/worker/app/services/document_parser/formats/media/transcriber.py",
+      "role": "prior transcriber baseline",
+      "commit": "323e132d23fe8600b336ff91c1e11988558e86b3",
+      "blob": "b3899588ecf10089ddfe1c2d401e1b5674a0e7db",
+      "sha256": "77d48493f7a22e23298d672865728e43c4e5334424760267109e47dffb2ef1f6",
+      "bytes": 20773,
+      "url": "https://github.com/Ontos-AI/knowhere/blob/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/app/services/document_parser/formats/media/transcriber.py",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/323e132d23fe8600b336ff91c1e11988558e86b3/apps/worker/app/services/document_parser/formats/media/transcriber.py",
+      "source_transport": "raw matched connector UTF-8 bytes"
+    },
+    {
+      "path": "apps/worker/app/services/document_parser/formats/media/transcriber.py",
+      "role": "current terminal classification and download",
+      "commit": "9180fe73131b5e335f1a2e9e2736b9c83f45f8f6",
+      "blob": "2e6e8c0dad41de811031a7027780f5f5ce3bcff8",
+      "sha256": "982d7b9313094e9ab48da2c021ab11fe01afc41801a1e07ed0be7e75b823bf4a",
+      "bytes": 20974,
+      "url": "https://github.com/Ontos-AI/knowhere/blob/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/apps/worker/app/services/document_parser/formats/media/transcriber.py",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/apps/worker/app/services/document_parser/formats/media/transcriber.py",
+      "source_transport": "connector UTF-8 bytes match Git blob; separate raw retrieval URLError"
+    },
+    {
+      "path": "apps/worker/tests/contract/test_media_parse_contract.py",
+      "role": "upstream contract test reviewed not executed",
+      "commit": "9180fe73131b5e335f1a2e9e2736b9c83f45f8f6",
+      "blob": "94a3d155a58ee70ca904e5821a061672083c588d",
+      "sha256": "dd2131f5f372524637a8879a9d098354df90b989765681efc2626c15f6821e0b",
+      "bytes": 41271,
+      "url": "https://github.com/Ontos-AI/knowhere/blob/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/apps/worker/tests/contract/test_media_parse_contract.py",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/apps/worker/tests/contract/test_media_parse_contract.py",
+      "source_transport": "raw matched connector UTF-8 bytes"
+    },
+    {
+      "path": "apps/worker/app/services/document_parser/formats/media/parser.py",
+      "role": "standalone consumer",
+      "commit": "9180fe73131b5e335f1a2e9e2736b9c83f45f8f6",
+      "blob": "330edb3fb3871dd46abed52075ea229bcb135f07",
+      "sha256": "8d14f054286280bcaa137e3aacb4f9741dfbce58f7be39b3d1032b24e00b3af8",
+      "bytes": 7028,
+      "url": "https://github.com/Ontos-AI/knowhere/blob/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/apps/worker/app/services/document_parser/formats/media/parser.py",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/apps/worker/app/services/document_parser/formats/media/parser.py",
+      "source_transport": "connector UTF-8 bytes match Git blob; separate raw retrieval URLError"
+    },
+    {
+      "path": "apps/worker/app/services/page_memory/presentation_media.py",
+      "role": "embedded consumer",
+      "commit": "9180fe73131b5e335f1a2e9e2736b9c83f45f8f6",
+      "blob": "abd2a40e1fc829e09a1e91d7274f5273dddbff24",
+      "sha256": "4fde97fdc4edb86261175e70cab87f22a24dd9fe769eb124b483a858e6e7585e",
+      "bytes": 16282,
+      "url": "https://github.com/Ontos-AI/knowhere/blob/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/apps/worker/app/services/page_memory/presentation_media.py",
+      "raw_url": "https://raw.githubusercontent.com/Ontos-AI/knowhere/9180fe73131b5e335f1a2e9e2736b9c83f45f8f6/apps/worker/app/services/page_memory/presentation_media.py",
+      "source_transport": "raw matched connector UTF-8 bytes"
+    }
+  ],
+  "observations": {
+    "source_retrieval": "Five connector UTF-8 source representations independently matched fixed Git blob identities; three direct raw reads matched, two URLError",
+    "terminal_code": "ASR_RESPONSE_HAVE_NO_WORDS",
+    "change": "task-level output.code suffices; empty result returns before checking subtasks",
+    "negative_control": "synthetic contradictory SUCCEEDED plus task-level no-words and success-shaped row produces empty in new source; no real response observed",
+    "consumer_boundary": "standalone rejects empty transcript, presentation marker tolerates absence; static source only"
+  },
+  "local_execution": {
+    "python": "3.12.16",
+    "method": "Compile five pinned AST bodies for two revisions; nine synthetic inputs; stub client logs poll/download; compare exact output/call sequence",
+    "source_functions": [
+      "_wait_for_task",
+      "_download_transcripts",
+      "_task_results",
+      "_has_no_words",
+      "_has_no_words_only"
+    ],
+    "script_reference": "../experiments/cycle-2026-12-21--2026-12-30.md",
+    "cases_per_revision": 9,
+    "revisions": 2,
+    "passing_cases": 18,
+    "exit_code": 0,
+    "results": [
+      {
+        "id": "subtask-no-words",
+        "before": {
+          "result": "EMPTY",
+          "calls": [
+            "poll"
+          ]
+        },
+        "after": {
+          "result": "EMPTY",
+          "calls": [
+            "poll"
+          ]
+        }
+      },
+      {
+        "id": "task-no-words",
+        "before": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        },
+        "after": {
+          "result": "EMPTY",
+          "calls": [
+            "poll"
+          ]
+        }
+      },
+      {
+        "id": "task-no-words-no-rows",
+        "before": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        },
+        "after": {
+          "result": "EMPTY",
+          "calls": [
+            "poll"
+          ]
+        }
+      },
+      {
+        "id": "generic-failure",
+        "before": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        },
+        "after": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        }
+      },
+      {
+        "id": "failed-mixed-subtasks",
+        "before": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        },
+        "after": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        }
+      },
+      {
+        "id": "success-mixed-subtasks",
+        "before": {
+          "result": "TRANSCRIPT",
+          "calls": [
+            "poll",
+            "download"
+          ]
+        },
+        "after": {
+          "result": "TRANSCRIPT",
+          "calls": [
+            "poll",
+            "download"
+          ]
+        }
+      },
+      {
+        "id": "success-empty-no-code",
+        "before": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        },
+        "after": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        }
+      },
+      {
+        "id": "cancel-with-no-words",
+        "before": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        },
+        "after": {
+          "result": "ERROR",
+          "calls": [
+            "poll"
+          ]
+        }
+      },
+      {
+        "id": "contradictory-task-no-words-with-success",
+        "before": {
+          "result": "TRANSCRIPT",
+          "calls": [
+            "poll",
+            "download"
+          ]
+        },
+        "after": {
+          "result": "EMPTY",
+          "calls": [
+            "poll"
+          ]
+        }
+      }
+    ],
+    "stdout": [
+      "CASE subtask-no-words [('EMPTY', ('poll',)), ('EMPTY', ('poll',))]",
+      "CASE task-no-words [('ERROR', ('poll',)), ('EMPTY', ('poll',))]",
+      "CASE task-no-words-no-rows [('ERROR', ('poll',)), ('EMPTY', ('poll',))]",
+      "CASE generic-failure [('ERROR', ('poll',)), ('ERROR', ('poll',))]",
+      "CASE failed-mixed-subtasks [('ERROR', ('poll',)), ('ERROR', ('poll',))]",
+      "CASE success-mixed-subtasks [('TRANSCRIPT', ('poll', 'download')), ('TRANSCRIPT', ('poll', 'download'))]",
+      "CASE success-empty-no-code [('ERROR', ('poll',)), ('ERROR', ('poll',))]",
+      "CASE cancel-with-no-words [('ERROR', ('poll',)), ('ERROR', ('poll',))]",
+      "CASE contradictory-task-no-words-with-success [('TRANSCRIPT', ('poll', 'download')), ('EMPTY', ('poll',))]",
+      "PASS 18 bounded source-body checks (two revisions); no network provider or media file execution"
+    ]
+  },
+  "status": {
+    "source_review": "COMPLETED",
+    "local_source_body_replay": "COMPLETED",
+    "upstream_tests": "NOT_EXECUTED",
+    "installed_sdk": "NOT_EXECUTED",
+    "actual_parser": "NOT_EXECUTED",
+    "local_runtime": "NOT_EXECUTED",
+    "live_service": "NOT_EXECUTED",
+    "geo_observation": "NOT_EXECUTED"
+  },
+  "limits": "No provider invocation, uploaded media, billing, speech recognition, actual parser or storage execution, deployment, live retrieval or adoption. Release asset metadata not release ZIP bytes; contradictory input synthetic."
+}
