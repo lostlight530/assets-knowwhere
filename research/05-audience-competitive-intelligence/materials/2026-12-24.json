@@ -79,5 +79,235 @@
   "terminal_success": 4,
   "accepted": 2,
   "geo_and_adoption": "NOT_MEASURED",
-  "limits": "Synthetic counts are not provider rates; coverage units must correspond to explicit page IDs or expected output contract in live implementation. Completion of pagination and page coverage are independent."
+  "limits": "Synthetic counts are not provider rates; coverage units must correspond to explicit page IDs or expected output contract in live implementation. Completion of pagination and page coverage are independent.",
+  "identity_followup": {
+    "logical_date": "2026-12-24",
+    "actual_execution_utc": "2026-12-24T14:30:48.820275+00:00",
+    "baseline": "dca50aa0c00c21ffc64be00228efa6d68da0ca4d",
+    "question": "Can a successful, closed retrieval with equal page counts still refer to incomplete or wrong evidence?",
+    "scope": "Eleven deliberately constructed local receipts, normalized one-row-per-page evidence identity, with fixed non-contiguous expected set. Python set/cardinality gate and independently formed SQLite anti-join and duplicate check; no cloud or provider task.",
+    "expected": {
+      "source": "doc:rev-A",
+      "job": "job-A",
+      "page_ids": [
+        2,
+        4,
+        7
+      ]
+    },
+    "fixture_fields": [
+      "id",
+      "status",
+      "next_token_present",
+      "source_revision",
+      "job_id",
+      "observed_normalized_page_ids"
+    ],
+    "fixture_rows": [
+      [
+        "full",
+        "SUCCEEDED",
+        false,
+        "doc:rev-A",
+        "job-A",
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      [
+        "reordered",
+        "succeeded",
+        false,
+        "doc:rev-A",
+        "job-A",
+        [
+          7,
+          2,
+          4
+        ]
+      ],
+      [
+        "duplicate_replaces",
+        "SUCCEEDED",
+        false,
+        "doc:rev-A",
+        "job-A",
+        [
+          2,
+          2,
+          7
+        ]
+      ],
+      [
+        "substitute",
+        "SUCCEEDED",
+        false,
+        "doc:rev-A",
+        "job-A",
+        [
+          2,
+          4,
+          8
+        ]
+      ],
+      [
+        "extra",
+        "SUCCEEDED",
+        false,
+        "doc:rev-A",
+        "job-A",
+        [
+          2,
+          4,
+          7,
+          8
+        ]
+      ],
+      [
+        "duplicate_extra",
+        "SUCCEEDED",
+        false,
+        "doc:rev-A",
+        "job-A",
+        [
+          2,
+          4,
+          7,
+          7
+        ]
+      ],
+      [
+        "partial",
+        "SUCCEEDED",
+        false,
+        "doc:rev-A",
+        "job-A",
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        "pending",
+        "SUCCEEDED",
+        true,
+        "doc:rev-A",
+        "job-A",
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      [
+        "wrong_source",
+        "SUCCEEDED",
+        false,
+        "doc:rev-B",
+        "job-A",
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      [
+        "wrong_job",
+        "SUCCEEDED",
+        false,
+        "doc:rev-A",
+        "job-B",
+        [
+          2,
+          4,
+          7
+        ]
+      ],
+      [
+        "failed",
+        "FAILED",
+        false,
+        "doc:rev-A",
+        "job-A",
+        [
+          2,
+          4,
+          7
+        ]
+      ]
+    ],
+    "result": {
+      "actual_execution_utc": "2026-12-24T14:30:48.820275+00:00",
+      "count_false_accepts": [
+        "duplicate_replaces",
+        "substitute",
+        "wrong_job",
+        "wrong_source"
+      ],
+      "count_gate_accepted": [
+        "duplicate_replaces",
+        "full",
+        "reordered",
+        "substitute",
+        "wrong_job",
+        "wrong_source"
+      ],
+      "evaluated_rows": 11,
+      "identity_gate_accepted": [
+        "full",
+        "reordered"
+      ],
+      "python_sqlite_agree": true,
+      "row_gates": {
+        "duplicate_extra": [
+          false,
+          false
+        ],
+        "duplicate_replaces": [
+          true,
+          false
+        ],
+        "extra": [
+          false,
+          false
+        ],
+        "failed": [
+          false,
+          false
+        ],
+        "full": [
+          true,
+          true
+        ],
+        "partial": [
+          false,
+          false
+        ],
+        "pending": [
+          false,
+          false
+        ],
+        "reordered": [
+          true,
+          true
+        ],
+        "substitute": [
+          true,
+          false
+        ],
+        "wrong_job": [
+          true,
+          false
+        ],
+        "wrong_source": [
+          true,
+          false
+        ]
+      },
+      "sqlite_version": "3.55.0"
+    },
+    "limitations": "Fixed synthetic fixtures; identity gate does not verify text entailment or source truth, and raw provider blocks or chunks may repeat page labels legitimately. Normalize first, preserve raw evidence separately; expectations must come from the requested scope. Original six-row fixture and its timestamp intact."
+  }
 }
