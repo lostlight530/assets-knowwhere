@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 实际应用 / Practice
 
+## 12 月 24 日 / December 24
+
+- 12-24 · [Output acceptance / 输出验收](2026-12-24.md)
+
 ## 12 月 23 日 / December 23
 
 - 12-23 · [Build a recoverable start worksheet / 实作不明回执下的安全决策表](2026-12-23.md) · [读物 / Reading](../content/2026-12-23.md)

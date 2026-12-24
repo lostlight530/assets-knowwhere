@@ -1,5 +1,17 @@
 # Evidence and verification / 证据与验证
 
+## December 24 added evidence / 12 月 24 日证据增量
+
+Fixed baseline `89b85eefad8202aff61d2938833ae8d22b5132aa`, tree `927843b59781709c3d00db7bcbc8a9a9115755fc`, 631 tracked paths. Baseline maintain: 72 tests and generated portal/discovery/manifest PASS; offline source and wheel built; no new release.
+
+- Distinct term overlap / 不同词元重合: [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-24.json)
+- County key scope / 县代码作用域: [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-24.json)
+- Search time budget / 检索时间预算: [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-24-evidence.json)
+- Source relationship census / 来源关系对账: [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-24.json)
+- Output acceptance / 输出验收: [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-24.json)
+
+Native rank, Census key scope, upstream AST, local discovery and product gate evidence differ. No actual service acceptance, live GEO or adoption; keep historical files unchanged.
+
 ## December 23 independent evidence paths / 12 月 23 日独立证据
 
 | Area | Actual replay and scope | Evidence |

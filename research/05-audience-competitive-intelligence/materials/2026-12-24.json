@@ -1,0 +1,83 @@
+{
+  "logical_date": "2026-12-24",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "89b85eefad8202aff61d2938833ae8d22b5132aa",
+  "actual_replay_cutoff_utc": "2026-12-24T04:29:06.549572+00:00",
+  "sources": [
+    {
+      "url": "https://docs.aws.amazon.com/textract/latest/APIReference/API_GetDocumentAnalysis.html",
+      "scope": "official representation: asynchronous result blocks and pagination NextToken; no HTTP byte custody"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/rest/api/aiservices/document-models/get-analyze-result?view=rest-aiservices-v4.0+%282024-11-30%29",
+      "scope": "official representation: resultId and analyzed page objects"
+    },
+    {
+      "url": "https://learn.microsoft.com/rest/api/aiservices/document-models/analyze-document?preserve-view=true&tabs=HTTP&view=rest-aiservices-v4.0+%282024-11-30%29",
+      "scope": "official representation: pages parameter selects one-based page numbers"
+    }
+  ],
+  "execution_scope": "six synthetic rows, Python boolean gate and SQLite query agree; no cloud requests or customer records",
+  "fixture_fields": [
+    "id",
+    "status",
+    "next_token_present",
+    "observed_coverage_units",
+    "expected_coverage_units",
+    "accepted"
+  ],
+  "fixture_rows": [
+    [
+      "aws_token",
+      "SUCCEEDED",
+      true,
+      3,
+      3,
+      false
+    ],
+    [
+      "aws_full",
+      "SUCCEEDED",
+      false,
+      3,
+      3,
+      true
+    ],
+    [
+      "azure_partial",
+      "succeeded",
+      false,
+      2,
+      3,
+      false
+    ],
+    [
+      "azure_full",
+      "succeeded",
+      false,
+      3,
+      3,
+      true
+    ],
+    [
+      "failed",
+      "FAILED",
+      false,
+      0,
+      3,
+      false
+    ],
+    [
+      "aws_incomplete",
+      "PARTIAL_SUCCESS",
+      false,
+      2,
+      3,
+      false
+    ]
+  ],
+  "terminal_success": 4,
+  "accepted": 2,
+  "geo_and_adoption": "NOT_MEASURED",
+  "limits": "Synthetic counts are not provider rates; coverage units must correspond to explicit page IDs or expected output contract in live implementation. Completion of pagination and page coverage are independent."
+}

@@ -59,6 +59,7 @@ Select a logical date (Asia/Shanghai), then match analysis against its material.
 
 | Date / 日期 | Analysis / 分析 | Materials / 材料 |
 |---|---|---|
+| 2026-12-24 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-24.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-24.json) |
 | 2026-12-23 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-23.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-23.json) |
 | 2026-12-22 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-22.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-22.json) |
 | 2026-12-21 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-21.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-21.json) |

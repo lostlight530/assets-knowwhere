@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+## 12 月 24 日 / December 24
+
+- 12-24 · [Source relationship census / 来源关系对账](2026-12-24.md)
+
 ## 12 月 23 日 / December 23
 
 - 12-23 · [Being about software is not being its publisher / 介绍一项软件，不等于成为它的发布者](2026-12-23.md) · [实践 / Practice](../practice/2026-12-23.md)

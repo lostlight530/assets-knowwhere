@@ -1,0 +1,52 @@
+{
+  "logical_date": "2026-12-24",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "89b85eefad8202aff61d2938833ae8d22b5132aa",
+  "actual_replay_cutoff_utc": "2026-12-24T04:29:06.549572+00:00",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/89b85eefad8202aff61d2938833ae8d22b5132aa/knowledge_assets/assets.py",
+    "https://github.com/lostlight530/assets-knowwhere/blob/89b85eefad8202aff61d2938833ae8d22b5132aa/research/01-native-knowledge/inventory/records-2026-12-20.json"
+  ],
+  "inventory_sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1",
+  "scope": "58 retained public records prepared and activated in disposable file-backed store; ranking independently recomputed from source text and title with native tokenizer, no external calls",
+  "results": {
+    "rows": 58,
+    "audit": "PASS; 58 revisions, 58 heads, 58 active, zero issues",
+    "query_controls": {
+      "source evidence": {
+        "matches": 39,
+        "score_histogram": {
+          "2": 10,
+          "1": 29
+        }
+      },
+      "source source evidence": "identical ordered matches and scores",
+      "Source evidence": "identical ordered matches and scores",
+      "source_evidence": "identical ordered matches and scores",
+      "来源 证据": {
+        "matches": 26,
+        "score_histogram": {
+          "4": 2,
+          "3": 3,
+          "2": 10,
+          "1": 11
+        }
+      }
+    },
+    "english_top_five": [
+      "anno-request-header-representation",
+      "http-304-evidence",
+      "http-etag-representation",
+      "http-range-evidence",
+      "json-array-order-object-order"
+    ],
+    "chinese_top_five": [
+      "jsonschema-dependent-metadata",
+      "prov-primary-source-by-claim",
+      "http-etag-representation",
+      "native-audit-not-acceptance",
+      "native-provenance-url-admission"
+    ]
+  },
+  "limitations": "Same inventory and tokenizer, distinct ranking implementation; no semantic labels, human relevance annotations, external adoption, or cross-language equivalence established"
+}

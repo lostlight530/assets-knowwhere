@@ -1,5 +1,9 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+## 12 月 24 日 / December 24
+
+- 12-24 · [Search time budget / 检索时间预算](2026-12-24.md)
+
 ## 12 月 23 日 / December 23
 
 - 12-23 · [An empty answer is not always a broken task / 空答案不一定是故障](2026-12-23.md)

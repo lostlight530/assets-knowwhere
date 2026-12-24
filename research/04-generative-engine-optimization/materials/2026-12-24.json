@@ -1,0 +1,56 @@
+{
+  "logical_date": "2026-12-24",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "89b85eefad8202aff61d2938833ae8d22b5132aa",
+  "actual_replay_cutoff_utc": "2026-12-24T04:29:06.549572+00:00",
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/89b85eefad8202aff61d2938833ae8d22b5132aa/docs/knowhere.json",
+    "https://github.com/lostlight530/assets-knowwhere/blob/89b85eefad8202aff61d2938833ae8d22b5132aa/docs/sources.json"
+  ],
+  "catalog_sha256": "62efd75e61cf811d9b33f7e25330a9da014b481c89fafdf641655566e7d6adc1",
+  "registry_sha256": "d639f8724175c44f69277010976835b447c8539de0aa70084326da49c1db8544",
+  "result": {
+    "capabilities": 11,
+    "pitfalls": 5,
+    "source_associations": 18,
+    "distinct_used_repository_path_keys": 17,
+    "distinct_registry_repository_path_keys": 23,
+    "unused_keys": [
+      [
+        "Ontos-AI/hipohipo-plugins",
+        "README.md"
+      ],
+      [
+        "Ontos-AI/knowhere-dashboard",
+        "README.md"
+      ],
+      [
+        "Ontos-AI/knowhere-node-sdk",
+        "README.md"
+      ],
+      [
+        "Ontos-AI/knowhere-python-sdk",
+        "README.md"
+      ],
+      [
+        "Ontos-AI/knowhere-python-sdk",
+        "pyproject.toml"
+      ],
+      [
+        "Ontos-AI/knowhere-python-sdk",
+        "src/knowhere/resources/jobs.py"
+      ]
+    ],
+    "per_repository_associations": {
+      "Ontos-AI/knowhere": 6,
+      "Ontos-AI/knowhere-python-sdk": 3,
+      "Ontos-AI/knowhere-node-sdk": 6,
+      "Ontos-AI/knowhere-self-hosted": 2,
+      "Ontos-AI/knowhere-dashboard": 1
+    },
+    "tuple_matches": 18
+  },
+  "negative_history": "First replay failed KeyError files because hipohipo-plugins registry has only readme_blob, no files map; corrected independent reader treats README identity explicitly. No formal registry change.",
+  "geo_observation_status": "NOT_EXECUTED",
+  "limits": "Static local artifact relationship census; not a fresh upstream re-fetch, content-entailment claim, crawler query or ranking"
+}

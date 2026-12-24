@@ -1,0 +1,132 @@
+{
+  "logical_date": "2026-12-24",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "89b85eefad8202aff61d2938833ae8d22b5132aa",
+  "actual_replay_cutoff_utc": "2026-12-24T04:29:06.549572+00:00",
+  "upstream": {
+    "pr": "https://github.com/Ontos-AI/knowhere/pull/692",
+    "base": "a035275f654667cb5813f41dbba7048ddab66f45",
+    "merge": "ecc25c0f771f69e400bd0325044d31c9a83a444b",
+    "merged_utc": "2026-12-24T02:48:08Z",
+    "author_report": "157 focused tests pass, Ruff clean, actual long book not verified"
+  },
+  "source_receipt": {
+    "sources": [
+      {
+        "ref": "a035275f654667cb5813f41dbba7048ddab66f45",
+        "path": "apps/worker/app/services/document_agent/structure/toc_on_request.py",
+        "sha": "689a350888ce1bd28d61a560d3c65738f40f31e0",
+        "bytes": 29706,
+        "sha256": "d1982dbb524984309e02329e47be348b948d07c324a69dc81d0ad729f55f8313",
+        "searched_expression": "finished_searches.intersection(wanted) if was_cut_short else {*wanted, *unfound_probes}",
+        "fixture_outcomes": [
+          [
+            "A"
+          ],
+          [],
+          [
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            "A"
+          ]
+        ]
+      },
+      {
+        "ref": "a035275f654667cb5813f41dbba7048ddab66f45",
+        "path": "apps/worker/app/services/document_agent/calibration/phase1.py",
+        "sha": "02c6e58ac1b0069aeadf5fb988d1772cec119278",
+        "bytes": 8969,
+        "sha256": "972714ba867c27cb92d32982e599903bf916edac23ff4b53020128da43d79cbb",
+        "time_budget_guard": false
+      },
+      {
+        "ref": "ecc25c0f771f69e400bd0325044d31c9a83a444b",
+        "path": "apps/worker/app/services/document_agent/structure/toc_on_request.py",
+        "sha": "a521767793df558a04eee19b8911f782d9094a35",
+        "bytes": 30191,
+        "sha256": "2cc980cf3e4ae3c76c7b04daff614bc422e81f7f8034cccee7ff5027ceb65c0d",
+        "searched_expression": "finished_searches if was_cut_short else {*wanted, *finished_searches}",
+        "fixture_outcomes": [
+          [
+            "A",
+            "C"
+          ],
+          [],
+          [
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            "A"
+          ]
+        ]
+      },
+      {
+        "ref": "ecc25c0f771f69e400bd0325044d31c9a83a444b",
+        "path": "apps/worker/app/services/document_agent/calibration/phase1.py",
+        "sha": "0387a2de446e7952a8433f832925c6b7e7458854",
+        "bytes": 9108,
+        "sha256": "b5bae3bef9bc0467759c5bd42c71225b79ef564dc5741b2731eb7c5d6e502634",
+        "time_budget_guard": true
+      }
+    ],
+    "completed_at_utc": "2026-12-24T04:28:45.880102+00:00"
+  },
+  "fixtures": [
+    {
+      "cut_short": true,
+      "wanted": [
+        "A",
+        "B"
+      ],
+      "finished": [
+        "A",
+        "C"
+      ],
+      "unfound": [
+        "C"
+      ]
+    },
+    {
+      "cut_short": true,
+      "wanted": [
+        "A",
+        "B"
+      ],
+      "finished": [],
+      "unfound": []
+    },
+    {
+      "cut_short": false,
+      "wanted": [
+        "A",
+        "B"
+      ],
+      "finished": [
+        "A",
+        "C"
+      ],
+      "unfound": [
+        "C"
+      ]
+    },
+    {
+      "cut_short": true,
+      "wanted": [
+        "A",
+        "B"
+      ],
+      "finished": [
+        "A"
+      ],
+      "unfound": [
+        "C"
+      ]
+    }
+  ],
+  "scope": "Four bounded AST expressions per revision and structural guard inspection; Git blob byte checks on four source files; no long-book service run, SDK, model, or full upstream tests"
+}
