@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 12 月 24 日 / December 24
+
+- 12-24 · [Source relationship census / 来源关系对账](2026-12-24.md)
+
 ## 12 月 23 日 / December 23
 
 - 12-23 · [Test a machine identity graph in disposable copies / 用临时副本验证机器身份关系](2026-12-23.md) · [读物 / Reading](../content/2026-12-23.md)

@@ -1,5 +1,9 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 24 日 / December 24
+
+- 12-24 · [Distinct term overlap / 不同词元重合](2026-12-24.md)
+
 ## 12 月 23 日 / December 23
 
 - 12-23 · [Before hashing a record, ask what the reader discarded / 在生成知识摘要以前，先问读取器丢掉了什么](2026-12-23.md)

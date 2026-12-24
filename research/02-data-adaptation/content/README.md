@@ -1,5 +1,9 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 24 日 / December 24
+
+- 12-24 · [County key scope / 县代码作用域](2026-12-24.md)
+
 ## 12 月 23 日 / December 23
 
 - 12-23 · [When an updated data release looks unchanged / 一份看似没变的数据发布为什么仍然要复验](2026-12-23.md)

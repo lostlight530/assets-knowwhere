@@ -1,0 +1,37 @@
+{
+  "logical_date": "2026-12-24",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "89b85eefad8202aff61d2938833ae8d22b5132aa",
+  "actual_replay_cutoff_utc": "2026-12-24T04:29:06.549572+00:00",
+  "sources": [
+    {
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_counties_national.zip",
+      "bytes": 138993,
+      "sha256": "4c90d0f805779923b5958ab13d0c1e9b99fe4932b786bfcf75dd739bb2dcb4ea",
+      "member": "2025_Gaz_counties_national.txt",
+      "member_bytes": 332830,
+      "member_sha256": "1914f0d83243362de83b8ddd298c213b1768d63d62d19464743289abd8bb35b1",
+      "crc": "PASS",
+      "matches_prior_2026-12-23": true
+    }
+  ],
+  "method": "pipe-delimited UTF-8; text IDs preserved; Python unique-set and Counter grouping; separate SQLite text-key aggregate",
+  "results": {
+    "rows": 3222,
+    "geoid_distinct": 3222,
+    "geoidfq_distinct": 3222,
+    "prefix_0500000US_rows": 3222,
+    "geoidfq_suffix_matches": 3222,
+    "truncated_county_suffix_distinct": 330,
+    "collision_groups": 167,
+    "rows_in_collision_groups": 3059,
+    "sqlite_aggregate": [
+      3222,
+      3222,
+      3222,
+      330,
+      3222
+    ]
+  },
+  "limitations": "One national county-equivalent release; prefix/suffix checks not a universal geography pattern; no geographic correspondence inferred or native adapter format changed"
+}

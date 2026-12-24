@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 12 月 24 日 / December 24
+
+- 12-24 · [Output acceptance / 输出验收](2026-12-24.md)
+
 ## 12 月 23 日 / December 23
 
 - 12-23 · [How to respond when an AI job loses its receipt / 当智能任务丢失回执时怎样判断下一步](2026-12-23.md) · [实践 / Practice](../practice/2026-12-23.md)
