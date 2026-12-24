@@ -53,9 +53,9 @@ As needed / 按需: [registry](https://github.com/lostlight530/assets-knowwhere/
 
 ## Dated evidence index
 
-日度分析与材料按北京时间日期对应；相对链接随当前检出版本，「Git · latest」链接到仓库 main 当前版，「archive」明确保留历史固定提交；23 日×2 类共46个科研位置，两套人类主题索引另列23篇读物和23篇练习，不重复计为科研记录
+日度分析与材料按北京时间日期对应；相对链接随当前检出版本，「Git · latest」链接到仓库 main 当前版，「archive」明确保留历史固定提交；24 日×2 类共48个科研位置，两套人类主题索引另列24篇读物和24篇练习，不重复计为科研记录
 
-Select a logical date (Asia/Shanghai), then match analysis against its material. Relative links follow the checked-out revision; “Git · latest” links target the current main edition, and “archive” preserves the original pinned revision. 23 dates × two research owners = 46 research positions; the separate human indexes retain 23 readings and 23 practices. Archive positions are not execution or live-observation counts
+Select a logical date (Asia/Shanghai), then match analysis against its material. Relative links follow the checked-out revision; “Git · latest” links target the current main edition, and “archive” preserves the original pinned revision. 24 dates × two research owners = 48 research positions; the separate human indexes retain 24 readings and 24 practices. Archive positions are not execution or live-observation counts
 
 | Date / 日期 | Analysis / 分析 | Materials / 材料 |
 |---|---|---|
