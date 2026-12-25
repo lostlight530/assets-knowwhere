@@ -133,5 +133,259 @@
   "logical_timezone": "Asia/Shanghai",
   "baseline": "b87bb1a5f54701b4b92acb3630b1e20cafd2b01b",
   "actual_replay_cutoff_utc": "2026-12-25T02:47:32.129263+00:00",
-  "direct_raw_request": "HTTP 503: Service Unavailable (secondary direct raw source read); exact connector UTF-8 source bytes checked against commit tree blobs"
+  "direct_raw_request": "HTTP 503: Service Unavailable (secondary direct raw source read); exact connector UTF-8 source bytes checked against commit tree blobs",
+  "afternoon_continuation": {
+    "study": "working title vector cache identity and retry scope",
+    "logical_date": "2026-12-25",
+    "logical_timezone": "Asia/Shanghai",
+    "baseline": "f6b1043365587f65db4a658691a46af614c3f1c4",
+    "upstream_pr": "https://github.com/Ontos-AI/knowhere/pull/719",
+    "merged_at_utc": "2026-12-25T06:46:16Z",
+    "upstream_release": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.109",
+    "release_published_at_utc": "2026-12-25T08:02:26Z",
+    "release_tag_ref": "https://api.github.com/repos/Ontos-AI/knowhere/git/refs/tags/v1.2.109",
+    "release_tag_type": "commit",
+    "release_tag_commit": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+    "merge_tree": "ed2c8f541fb08b27e2e2f3f8f52b52f21703a4d3",
+    "first_parent": "e314ccb5c274fee7f475d71a3ce4654839a1e938",
+    "second_parent": "d52fc6d92d283156443789f0896d08a665b95b12",
+    "source_refs": [
+      {
+        "ref": "e314ccb5c274fee7f475d71a3ce4654839a1e938",
+        "path": "apps/worker/app/services/page_memory/page_vector_query.py",
+        "blob": "210fe6ac10c471e395c5c333651df72cb0a580f0",
+        "bytes": 4690,
+        "sha256": "dd767a9419c4669731128cd2144ded0e40a5258dd7a60b7513bc3b2c0843edb4",
+        "signals": {
+          "load_npz_helper": false,
+          "save_npz_helper": false,
+          "numpy_pickle_disabled": false
+        }
+      },
+      {
+        "ref": "e314ccb5c274fee7f475d71a3ce4654839a1e938",
+        "path": "apps/worker/app/services/page_memory/phase_a.py",
+        "blob": "6a8c059c7f8fa6a869b63aa7040487ace3e17bca",
+        "bytes": 19785,
+        "sha256": "5340ef91d0a905ea9de5203ab8cd866b9421fd14cbb9eea2496f41eae109367c",
+        "signals": {
+          "cache_define": false,
+          "registered_in_input_refs": false
+        }
+      },
+      {
+        "ref": "e314ccb5c274fee7f475d71a3ce4654839a1e938",
+        "path": "apps/worker/app/local_parse/directory.py",
+        "blob": "f88de36549cc7e729b5854d2d5ac33d99b8badf2",
+        "bytes": 9566,
+        "sha256": "acc34dc941d80d4bb0502e8d48f93831688049a549ac55b19faea59345528379",
+        "signals": {
+          "local_working_cache_path": false
+        }
+      },
+      {
+        "ref": "e314ccb5c274fee7f475d71a3ce4654839a1e938",
+        "path": "apps/worker/tests/contract/test_on_demand_page_vectors_contract.py",
+        "blob": "c9f507c101618df05d40658d5b3f6da0c99a34bb",
+        "bytes": 8859,
+        "sha256": "f12e32fd1188d95e8ef75009aa87b5b9f45a06d7685bf2c028a4103e29bb2d9b",
+        "signals": {
+          "upstream_model_change_fixture": false
+        }
+      },
+      {
+        "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+        "path": "apps/worker/app/services/page_memory/page_vector_query.py",
+        "blob": "454b9aec8ce439dcbf68815301ba9493ea42a6ad",
+        "bytes": 6377,
+        "sha256": "ce2e4c9eea4b8229ecb979c5489313b02ee580f8f019a14d548406c3c87157a4",
+        "signals": {
+          "load_npz_helper": true,
+          "save_npz_helper": true,
+          "numpy_pickle_disabled": true
+        }
+      },
+      {
+        "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+        "path": "apps/worker/app/services/page_memory/phase_a.py",
+        "blob": "5e57b82aa322e86be5c3de6357cea0501155679a",
+        "bytes": 19958,
+        "sha256": "f3243f02b451100ec394cd9eb2bf71e39793228a9faf604e1360e1c7077dde34",
+        "signals": {
+          "cache_define": true,
+          "registered_in_input_refs": true
+        }
+      },
+      {
+        "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+        "path": "apps/worker/app/local_parse/directory.py",
+        "blob": "bcb714e44ce5c3ea8aefb467f2e0b734c67a1f97",
+        "bytes": 9774,
+        "sha256": "d8c8ae6154ed9f1673fae0481d81e69ccf53e2beb6aee26c426dcf6cf8c2ba1d",
+        "signals": {
+          "local_working_cache_path": true
+        }
+      },
+      {
+        "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+        "path": "apps/worker/tests/contract/test_on_demand_page_vectors_contract.py",
+        "blob": "b7a9b1eefdd595207b3da5bf12f98dd428abf5e5",
+        "bytes": 10291,
+        "sha256": "4ced18c4d9ddd016c5749110523958693df4dc223ad31071f529741a3bee8de3",
+        "signals": {
+          "upstream_model_change_fixture": true
+        }
+      },
+      {
+        "ref": "e314ccb5c274fee7f475d71a3ce4654839a1e938",
+        "path": "apps/worker/app/services/page_memory/scope_enrichment_service.py",
+        "blob": "b97e9695413f4649b450650ac93c7ec5ae876984",
+        "bytes": 75633,
+        "sha256": "5d94953fa9487b1bed8ccb576d1f4e576aa2dadd5cf96dab029871ffe89f42e5",
+        "signals": {
+          "compute_directory_cache_ref": false,
+          "scope_read_skips_cache": false,
+          "download_handles_skipped_refs": false,
+          "on_demand_cache_path": false
+        }
+      },
+      {
+        "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+        "path": "apps/worker/app/services/page_memory/scope_enrichment_service.py",
+        "blob": "e49e32493a001ee8b44e35c38adf3dcf5c722d41",
+        "bytes": 76132,
+        "sha256": "8f2e33048771e09f3367f585e2b52aaaa3dab7c953a3a7a1a5ee30bc54b5fd2c",
+        "signals": {
+          "compute_directory_cache_ref": true,
+          "scope_read_skips_cache": true,
+          "download_handles_skipped_refs": true,
+          "on_demand_cache_path": true
+        }
+      }
+    ],
+    "source_identity_method": "connector UTF-8 exact bytes recomputed as Git blob (all 10 matched); SHA-256 computed over same received bytes; fixed Git paths remain source custody, no local raw archive added",
+    "source_check_failure": "two shell heredoc attempts for long scope_enrichment_service.py content failed before execution due to read-only temporary-file creation; retried via Python -B -c without a file write and both identities/signals matched",
+    "initial_local_replay_utc": "2026-12-25T08:33:49.610960Z",
+    "fixture_replay_method": "Exact AST functions executed with synthetic embeddings, standard threading semaphore stand-in and NumPy real NPZ bytes behind an in-memory file adapter; no actual provider, disk persistence, upstream app, SDK or service",
+    "numpy_version": "2.3.5",
+    "fixture_labels": [
+      "initial-and-duplicate",
+      "retry-next-run",
+      "expanded-next-run",
+      "model-switch",
+      "dim-switch",
+      "damaged-cache"
+    ],
+    "before_batches": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    ],
+    "after_batches": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          3
+        ]
+      ],
+      [
+        [
+          5
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    ],
+    "before_first_three_page_arguments": 13,
+    "after_first_three_page_arguments": 6,
+    "sequence_expectations_passed": 12,
+    "local_output": "before [[[1, 2, 3, 4]], [[1, 2, 3, 4]], [[1, 2, 3, 4, 5]], [[1, 2, 3, 4]], [[1, 2, 3, 4]], [[1, 2, 3, 4]]]\nafter [[[1, 2, 3, 4]], [[3]], [[5]], [[1, 2, 3, 4]], [[1, 2, 3, 4]], [[1, 2, 3, 4]]]\nPASS 12 before/after sequence expectations; NumPy 2.3.5",
+    "release_self_report": "Staging verification: title location in a 30-page PDF and two searches sharing page vectors in a 10-page PDF; #688 and #714 tested automatically only. No independent service acceptance inferred.",
+    "scope": "No production performance or cost extrapolation; write failures, actual persistent storage, real service retrieval/published vector absence, local parse exit and other release changes not executed.",
+    "delivery_validation": {
+      "attempt_head": "9c7292d831913d29cbda55294145b5f6720a7239",
+      "workflow_run": 51756430126,
+      "workflow_conclusion": "failure",
+      "failed_job": 160001167632,
+      "failed_test": "test_source_zip_relative_markdown_targets_exist",
+      "failure": "Two relative links from allowlisted research/verification.md to GitHub-only afternoon evidence and cycle records; 74 tests, one failure in Python 3.11; Python 3.10 and 3.12 jobs cancelled by matrix policy",
+      "correction": "Remove nonessential verification index extension and restore its SHA256SUMS entry exactly to parent; maintain existing dated evidence link and daily/cycle owners. Do not expand allowlist or change validator.",
+      "corrected_candidate_status": "awaiting actual CI on new head"
+    }
+  }
 }
