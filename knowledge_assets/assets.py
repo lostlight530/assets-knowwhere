@@ -102,7 +102,7 @@ class AssetStore:
         if len(title)>500 or len(text.encode('utf-8'))>2_000_000 or len(source)>2048:
             raise AssetError('Asset exceeds local limits')
         u=urlsplit(source)
-        if u.scheme not in ('https','urn') or (u.scheme=='https' and (not u.hostname or u.username or u.password or u.query or u.fragment)) or any(c.isspace() for c in source):
+        if u.scheme not in ('https','urn') or (u.scheme=='https' and (not u.hostname or u.username is not None or u.password is not None or u.query or u.fragment)) or any(c.isspace() for c in source):
             raise AssetError('Use a source HTTPS URL without credentials/query/fragment or a URN; never fetched')
         body=json.dumps({'schema':'knowledge-asset/v1','title':title,'text':text,'source':source},ensure_ascii=False,sort_keys=True,separators=(',',':'))
         rev=digest(body.encode('utf-8'))
