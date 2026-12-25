@@ -110,6 +110,23 @@ class AssetTests(unittest.TestCase):
             with self.assertRaises(AssetError):self.s.prepare('n','a',title='x',text='x',source=source)
         with self.assertRaises(AssetError):self.prep(ns='../bad')
         with self.assertRaises(AssetError):self.s.search('n','alpha',include='a')
+    def test_source_userinfo_presence_is_rejected(self):
+        invalid = [
+            'https://@example.org/p', 'https://:@example.org/p',
+            'https://user@example.org/p', 'https://user:secret@example.org/p',
+            'https://:secret@example.org/p',
+        ]
+        for source in invalid:
+            with self.subTest(source=source), self.assertRaises(AssetError):
+                self.s.prepare('n', 'a', title='x', text='x', source=source)
+        self.assertEqual(self.s.audit('n')['revisions'], 0)
+        for source in ('https://example.org/p', 'https://example.org:8443/p', 'urn:fixture:example'):
+            with self.subTest(source=source):
+                revision = self.s.prepare('n', 'a', title='x', text='x', source=source)
+                self.assertEqual(self.s.read('n', 'a', revision)['source'], source)
+        self.assertEqual(self.s.audit('n')['revisions'], 3)
+        self.assertEqual(self.s.audit('n')['status'], 'PASS')
+
     def test_backend_explicit_no_fallback(self):
         c=Mock();c.retrieval.query.side_effect=RuntimeError('unavailable')
         with self.assertRaises(RuntimeError):query_existing(c,namespace='n',terms='alpha',document_ids=['a'])
