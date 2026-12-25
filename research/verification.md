@@ -1,5 +1,17 @@
 # Evidence and verification / 证据与验证
 
+## December 25 independent evidence / 12 月 25 日独立证据
+
+Frozen parent b87bb1a5f54701b4b92acb3630b1e20cafd2b01b; actual bounded replay cutoff 2026-12-25T02:47:32Z UTC. Five source-specific replays, not live acceptance.
+
+- 01: 116 revision rows, 58 digests, two separate scope states; audit and historical read pass · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-25.json)
+- 02: 3222 official county rows: name versus state and name · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-25.json)
+- 03: Upstream parent and merge exact bytes, 27 AST checks; first blob identity check failed · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-25-evidence.json)
+- 04: 13 registered entities, 91 URL controls; GEO NOT_EXECUTED · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-25.json)
+- 05: Six synthetic span cases, 18 Python and 12 JS correct, naive 3/6; no cloud calls · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-25.json)
+
+No formal release, live service or external adoption asserted. Local calculation paths share inputs and environment; not outside independent acceptance.
+
 ## December 24 added evidence / 12 月 24 日证据增量
 
 Fixed baseline `89b85eefad8202aff61d2938833ae8d22b5132aa`, tree `927843b59781709c3d00db7bcbc8a9a9115755fc`, 631 tracked paths. Baseline maintain: 72 tests and generated portal/discovery/manifest PASS; offline source and wheel built; no new release.

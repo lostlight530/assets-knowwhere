@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 12 月 25 日 / December 25
+
+- 12-25 · [Evidence pointers across languages and representations / 跨语言与表示的证据定位](2026-12-25.md)
+
 ## 12 月 24 日 / December 24
 
 - 12-24 · [Output acceptance / 输出验收](2026-12-24.md)

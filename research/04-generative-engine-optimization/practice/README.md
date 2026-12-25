@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 12 月 25 日 / December 25
+
+- 12-25 · [Inspect destinations without navigation / 不访问候选地址也能核对目的地规则](2026-12-25.md)
+
 ## 12 月 24 日 / December 24
 
 - 12-24 · [Source relationship census / 来源关系对账](2026-12-24.md)

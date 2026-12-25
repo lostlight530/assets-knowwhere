@@ -1,0 +1,121 @@
+{
+  "sources": [
+    "https://learn.microsoft.com/en-us/python/api/azure-ai-documentintelligence.models.analyzeresult?view=azure-python",
+    "https://learn.microsoft.com/en-us/dotnet/api/azure.ai.documentintelligence.stringindextype?view=azure-dotnet-preview",
+    "https://docs.aws.amazon.com/textract/latest/dg/text-location.html"
+  ],
+  "source_representation": "official documentation review; not original byte custody",
+  "fixture_rows": [
+    [
+      "ascii",
+      "AB-CD",
+      "CD",
+      3,
+      2,
+      3,
+      2,
+      3,
+      2,
+      "CD",
+      true
+    ],
+    [
+      "han",
+      "甲乙：你好",
+      "你好",
+      3,
+      2,
+      3,
+      2,
+      9,
+      6,
+      "你好",
+      true
+    ],
+    [
+      "emoji-prefix",
+      "A📘B证据",
+      "证据",
+      3,
+      2,
+      4,
+      2,
+      6,
+      6,
+      "据",
+      false
+    ],
+    [
+      "emoji-target",
+      "A📘B",
+      "📘",
+      1,
+      1,
+      1,
+      2,
+      1,
+      4,
+      "📘B",
+      false
+    ],
+    [
+      "combining-prefix",
+      "é:ID",
+      "ID",
+      3,
+      2,
+      3,
+      2,
+      4,
+      2,
+      "ID",
+      true
+    ],
+    [
+      "prefix-mixed",
+      "河📚é—42",
+      "42",
+      5,
+      2,
+      6,
+      2,
+      13,
+      2,
+      "2",
+      false
+    ]
+  ],
+  "js_checks": [
+    [
+      "CD",
+      "CD"
+    ],
+    [
+      "你好",
+      "你好"
+    ],
+    [
+      "证据",
+      "证据"
+    ],
+    [
+      "📘",
+      "📘"
+    ],
+    [
+      "ID",
+      "ID"
+    ],
+    [
+      "42",
+      "42"
+    ]
+  ],
+  "correct_methods": 18,
+  "naive_python_matches": 3,
+  "scope": "synthetic text spans only, not cloud result or OCR accuracy; no grapheme-cluster implementation",
+  "logical_date": "2026-12-25",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "b87bb1a5f54701b4b92acb3630b1e20cafd2b01b",
+  "actual_replay_cutoff_utc": "2026-12-25T02:47:32.129269+00:00"
+}

@@ -1,5 +1,9 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 25 日 / December 25
+
+- 12-25 · [Identity has more than one dimension / 知识资产的多维身份](2026-12-25.md)
+
 ## 12 月 24 日 / December 24
 
 - 12-24 · [Distinct term overlap / 不同词元重合](2026-12-24.md)
