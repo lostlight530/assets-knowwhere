@@ -19,7 +19,7 @@ def registry():
 def normalize(url):
     if not isinstance(url,str) or not url or any(c.isspace() or ord(c)<32 for c in url): raise ValueError('Invalid URL')
     u=urlsplit(url)
-    if u.scheme.lower()!='https' or not u.hostname or u.username or u.password or u.port not in (None,443): raise ValueError('Require plain HTTPS destination')
+    if u.scheme.lower()!='https' or not u.hostname or u.username is not None or u.password is not None or u.port not in (None,443): raise ValueError('Require plain HTTPS destination')
     # Do not resolve redirects, decode paths, or treat arbitrary subpages as canonical.
     path=u.path.rstrip('/')
     if u.hostname.lower()=='github.com': path=path.lower()
