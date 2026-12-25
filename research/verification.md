@@ -12,8 +12,6 @@ Frozen parent b87bb1a5f54701b4b92acb3630b1e20cafd2b01b; actual bounded replay cu
 
 No formal release, live service or external adoption asserted. Local calculation paths share inputs and environment; not outside independent acceptance.
 
-Afternoon Area 03 continuation, beyond the earlier cutoff: v1.2.109 / #719 fixed first-parent/merge comparison, 10 exact source Blob checks and 12 local fixture sequence expectations, all passed. First three synthetic closures request 13 versus 6 page arguments; no actual upstream client, service, or production performance claim · [Evidence](03-knowhere-integration/evidence/2026-12-25-evidence.json) · [Cycle](03-knowhere-integration/experiments/cycle-2026-12-21--2026-12-30.md)
-
 ## December 24 added evidence / 12 月 24 日证据增量
 
 Fixed baseline `89b85eefad8202aff61d2938833ae8d22b5132aa`, tree `927843b59781709c3d00db7bcbc8a9a9115755fc`, 631 tracked paths. Baseline maintain: 72 tests and generated portal/discovery/manifest PASS; offline source and wheel built; no new release.

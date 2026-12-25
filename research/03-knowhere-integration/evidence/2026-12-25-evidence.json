@@ -376,6 +376,16 @@
     "sequence_expectations_passed": 12,
     "local_output": "before [[[1, 2, 3, 4]], [[1, 2, 3, 4]], [[1, 2, 3, 4, 5]], [[1, 2, 3, 4]], [[1, 2, 3, 4]], [[1, 2, 3, 4]]]\nafter [[[1, 2, 3, 4]], [[3]], [[5]], [[1, 2, 3, 4]], [[1, 2, 3, 4]], [[1, 2, 3, 4]]]\nPASS 12 before/after sequence expectations; NumPy 2.3.5",
     "release_self_report": "Staging verification: title location in a 30-page PDF and two searches sharing page vectors in a 10-page PDF; #688 and #714 tested automatically only. No independent service acceptance inferred.",
-    "scope": "No production performance or cost extrapolation; write failures, actual persistent storage, real service retrieval/published vector absence, local parse exit and other release changes not executed."
+    "scope": "No production performance or cost extrapolation; write failures, actual persistent storage, real service retrieval/published vector absence, local parse exit and other release changes not executed.",
+    "delivery_validation": {
+      "attempt_head": "9c7292d831913d29cbda55294145b5f6720a7239",
+      "workflow_run": 51756430126,
+      "workflow_conclusion": "failure",
+      "failed_job": 160001167632,
+      "failed_test": "test_source_zip_relative_markdown_targets_exist",
+      "failure": "Two relative links from allowlisted research/verification.md to GitHub-only afternoon evidence and cycle records; 74 tests, one failure in Python 3.11; Python 3.10 and 3.12 jobs cancelled by matrix policy",
+      "correction": "Remove nonessential verification index extension and restore its SHA256SUMS entry exactly to parent; maintain existing dated evidence link and daily/cycle owners. Do not expand allowlist or change validator.",
+      "corrected_candidate_status": "awaiting actual CI on new head"
+    }
   }
 }
