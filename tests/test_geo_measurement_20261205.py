@@ -18,6 +18,20 @@ class GeoMeasurementRound(unittest.TestCase):
             with self.subTest(case=f["case"],id=f["id"]):
                 self.assertEqual(g.classify(f["url"],entities),f["expected"])
 
+    def test_empty_userinfo_is_not_plain_https(self):
+        _,r=g.registry()
+        entities=json.loads(r)["entities"]
+        for entity in entities:
+            authority=entity["url"].removeprefix("https://")
+            for prefix in ("@", ":@", "reader@", ":password@"):
+                url="https://"+prefix+authority
+                with self.subTest(url=url):
+                    with self.assertRaises(ValueError):
+                        g.normalize(url)
+                    self.assertEqual(g.classify(url,entities),"other")
+            self.assertEqual(g.classify(entity["url"],entities),entity["scope"])
+        self.assertEqual(g.classify("https://github.com:443/Ontos-AI/knowhere",entities),"primary_target")
+
     def test_group_and_denominators_without_real_observations(self):
         # kind=actual below is a simulated input for the summarizer branch.
         # Database and evidence are disposable and never published.
@@ -27,6 +41,11 @@ class GeoMeasurementRound(unittest.TestCase):
             common=dict(batch_id="fixture",observed_at="2026-12-05T12:00:00+00:00",query_id="Q01",engine="fixture",model="fixture",region="A",locale="en",mode="ai-search",fresh_session=True,status="OBSERVED",mentioned=True,rank=1,recommendation_order_known=True,destinations=[dict(url="https://github.com/Ontos-AI/knowhere",role="citation"),dict(url="https://github.com/Ontos-AI/knowhere",role="reference")],evidence_sha256=g.digest(raw.read_bytes()),query_sha256=g.digest(q),registry_sha256=g.digest(r),kind="actual")
             def add(ident,**kw):
                 g.append(ledger,dict(common,observation_id=ident) | kw,raw)
+            for url in ("https://@github.com/Ontos-AI/knowhere","https://:@github.com/Ontos-AI/knowhere"):
+                with self.subTest(rejected_destination=url):
+                    with self.assertRaises(ValueError):
+                        add("malformed",destinations=[dict(url=url,role="citation")])
+            self.assertFalse(ledger.exists())
             add("one")
             add("two",rank=2,destinations=[dict(url="https://hipohipo.ai/",role="citation")])
             add("three",mentioned=False,rank=None,recommendation_order_known=False,destinations=[])
