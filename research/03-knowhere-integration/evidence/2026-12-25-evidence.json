@@ -1,0 +1,137 @@
+{
+  "upstream_pr": "https://github.com/Ontos-AI/knowhere/pull/693",
+  "merged_at_utc": "2026-12-24T15:25:58Z",
+  "source_path": "packages/shared-python/shared/services/jobs/lifecycle/directory_titles.py",
+  "source_refs": [
+    {
+      "commit": "06043c8d3de88b817daf549ca9e470ed5571a524",
+      "sha256": "8ea3503d7a7e28c8a7ef3a2d2ec06beddca05cdd223f483366089dcaf6812b01",
+      "git_blob": "85cc5064e8f7645ae169ce3f55ce94d8c32d9350",
+      "bytes": 10481
+    },
+    {
+      "commit": "5197384fad086b359bfba4eac9e47292a92f6ff0",
+      "sha256": "5e08e9c73b1f05ecb81b3f3db84ab16c8e47984f8fb02360090280b951756885",
+      "git_blob": "e079cf3dfbdef23b8a6755e4c2d45c26a943418e",
+      "bytes": 9971
+    }
+  ],
+  "new_function": "directory_title_searched_out",
+  "absent_before": true,
+  "fixture_rows": [
+    [
+      "non-title",
+      {},
+      [],
+      false,
+      false
+    ],
+    [
+      "legacy-unlocated",
+      {
+        "directory_title": {}
+      },
+      [],
+      false,
+      false
+    ],
+    [
+      "searched-out",
+      {
+        "directory_title": {
+          "searched_out": true
+        }
+      },
+      [],
+      false,
+      true
+    ],
+    [
+      "still-searching",
+      {
+        "directory_title": {
+          "searched_out": false
+        }
+      },
+      [],
+      false,
+      false
+    ],
+    [
+      "string-true",
+      {
+        "directory_title": {
+          "searched_out": "true"
+        }
+      },
+      [],
+      false,
+      false
+    ],
+    [
+      "integer-one",
+      {
+        "directory_title": {
+          "searched_out": 1
+        }
+      },
+      [],
+      false,
+      false
+    ],
+    [
+      "open-range",
+      {
+        "directory_title": {
+          "page_start": 5,
+          "searched_out": false
+        }
+      },
+      [
+        5
+      ],
+      true,
+      false
+    ],
+    [
+      "closed-range",
+      {
+        "directory_title": {
+          "page_start": 5,
+          "page_end": 7,
+          "searched_out": false
+        }
+      },
+      [
+        5,
+        6,
+        7
+      ],
+      false,
+      false
+    ],
+    [
+      "contradictory",
+      {
+        "directory_title": {
+          "page_start": 5,
+          "searched_out": true
+        }
+      },
+      [
+        5
+      ],
+      true,
+      true
+    ]
+  ],
+  "shared_checks": 18,
+  "new_helper_checks": 9,
+  "scope": "AST dependency-light functions only; no database or remote service, contradiction is synthetic malformed input",
+  "initial_failed_check": "PR file-list blob 58adbb8c... did not equal merge-tree blob; both pinned commit tree objects subsequently matched source bytes",
+  "logical_date": "2026-12-25",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "b87bb1a5f54701b4b92acb3630b1e20cafd2b01b",
+  "actual_replay_cutoff_utc": "2026-12-25T02:47:32.129263+00:00",
+  "direct_raw_request": "HTTP 503: Service Unavailable (secondary direct raw source read); exact connector UTF-8 source bytes checked against commit tree blobs"
+}

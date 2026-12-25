@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 实际应用 / Practice
 
+## 12 月 25 日 / December 25
+
+- 12-25 · [An evidence-span worksheet / 可复核文本定位工作表](2026-12-25.md)
+
 ## 12 月 24 日 / December 24
 
 - 12-24 · [Output acceptance / 输出验收](2026-12-24.md)

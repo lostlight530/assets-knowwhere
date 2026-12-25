@@ -1,0 +1,59 @@
+{
+  "sources": [
+    "https://github.com/lostlight530/assets-knowwhere/blob/b87bb1a5f54701b4b92acb3630b1e20cafd2b01b/research/01-native-knowledge/inventory/records-2026-12-20.json",
+    "https://github.com/lostlight530/assets-knowwhere/blob/b87bb1a5f54701b4b92acb3630b1e20cafd2b01b/knowledge_assets/assets.py"
+  ],
+  "inventory_sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1",
+  "inventory_git_blob": "bb05f87062ab767832bd70c22bbe5a2d766ec3ba",
+  "rows": 58,
+  "revision_equality": 58,
+  "total_revision_rows": 116,
+  "distinct_revision_hashes": 58,
+  "heads_by_namespace": [
+    [
+      "Review",
+      58,
+      57
+    ],
+    [
+      "review",
+      58,
+      58
+    ]
+  ],
+  "archived_asset": "anno-data-position-byte-range",
+  "archive_head": {
+    "revision": null,
+    "generation": 2
+  },
+  "other_head": {
+    "revision": "f7a5ba033923f22ee080b6e9e5e2dcad50a655f4f737124ed4f0b9558142da78",
+    "generation": 1
+  },
+  "audits": [
+    {
+      "status": "PASS",
+      "namespace": "Review",
+      "revisions": 58,
+      "heads": 58,
+      "active": 57,
+      "issues": [],
+      "scope": "local snapshot integrity only"
+    },
+    {
+      "status": "PASS",
+      "namespace": "review",
+      "revisions": 58,
+      "heads": 58,
+      "active": 58,
+      "issues": [],
+      "scope": "local snapshot integrity only"
+    }
+  ],
+  "historical_read": "PASS",
+  "scope": "two case-distinct local namespace labels; temporary SQLite only, not ACL",
+  "logical_date": "2026-12-25",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "b87bb1a5f54701b4b92acb3630b1e20cafd2b01b",
+  "actual_replay_cutoff_utc": "2026-12-25T02:47:32.129208+00:00"
+}

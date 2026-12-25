@@ -1,5 +1,9 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 25 日 / December 25
+
+- 12-25 · [Use names for humans, identifiers for joins / 人看名称，系统连接靠身份](2026-12-25.md)
+
 ## 12 月 24 日 / December 24
 
 - 12-24 · [County key scope / 县代码作用域](2026-12-24.md)

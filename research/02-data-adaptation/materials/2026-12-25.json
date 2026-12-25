@@ -1,0 +1,74 @@
+{
+  "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_counties_national.zip",
+  "zip_sha256": "4c90d0f805779923b5958ab13d0c1e9b99fe4932b786bfcf75dd739bb2dcb4ea",
+  "zip_bytes": 138993,
+  "member": "2025_Gaz_counties_national.txt",
+  "member_sha256": "1914f0d83243362de83b8ddd298c213b1768d63d62d19464743289abd8bb35b1",
+  "member_bytes": 332830,
+  "zip_crc": "PASS",
+  "rows": 3222,
+  "header": [
+    "USPS",
+    "GEOID",
+    "GEOIDFQ",
+    "ANSICODE",
+    "NAME",
+    "ALAND",
+    "AWATER",
+    "ALAND_SQMI",
+    "AWATER_SQMI",
+    "INTPTLAT",
+    "INTPTLONG"
+  ],
+  "name_groups": [
+    1960,
+    422,
+    1684
+  ],
+  "state_name_groups": [
+    3222,
+    0,
+    0
+  ],
+  "unique_geoid": 3222,
+  "largest_name_groups": [
+    [
+      "Washington County",
+      30
+    ],
+    [
+      "Jefferson County",
+      25
+    ],
+    [
+      "Franklin County",
+      24
+    ],
+    [
+      "Jackson County",
+      23
+    ],
+    [
+      "Lincoln County",
+      23
+    ]
+  ],
+  "within_state_name_collisions": [],
+  "sqlite": [
+    [
+      1960,
+      422,
+      1684
+    ],
+    [
+      3222,
+      0,
+      0
+    ]
+  ],
+  "limits": "county and county-equivalent rows, one fixed Gazetteer release; names exact, not a universal alternate identity",
+  "logical_date": "2026-12-25",
+  "logical_timezone": "Asia/Shanghai",
+  "baseline": "b87bb1a5f54701b4b92acb3630b1e20cafd2b01b",
+  "actual_replay_cutoff_utc": "2026-12-25T02:47:32.129255+00:00"
+}
