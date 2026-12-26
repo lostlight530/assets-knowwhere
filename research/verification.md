@@ -1,5 +1,23 @@
 # Evidence and verification / 证据与验证
 
+## December 26 CI failure cause recovery / 12 月 26 日历史 CI 失败原因补验
+
+At 2026-12-26T02:31:28.600Z UTC, the GitHub Actions failure-filtered inventory returned five identifiable failure runs on one read (per_page=10); a separate connector read returned total_count=2 with only one visible older run. Treat this as representation/coverage disagreement, not a full-history count. The latest four unfiltered runs are successful, not four consecutive failures. The December 22 observation of inaccessible jobs below remains historical; this review recovered the job lists and decoded failing job logs through the connector, without rerunning or rewriting the failed attempts.
+
+| Run (attempt 1) | Failed job | Candidate head | Direct failure evidence |
+|---|---|---|---|
+| [51876900044](https://github.com/lostlight530/assets-knowwhere/actions/runs/51876900044/job/160386843059) | Python 3.12 | `a3b7fbce1f4bcd94f9e286d79ee7cab4be148c1b` | Source ZIP: 3 Area 03 daily relative targets excluded from allowlist |
+| [51876896163](https://github.com/lostlight530/assets-knowwhere/actions/runs/51876896163/job/160386831202) | Python 3.10 | `a3b7fbce1f4bcd94f9e286d79ee7cab4be148c1b` | Same 3 targets and same release test |
+| [48983955578](https://github.com/lostlight530/assets-knowwhere/actions/runs/48983955578/job/150663009365) | Python 3.11 | `a9fee99deb89e1144502a9c2cff8a325a00a8419` | Source ZIP: 47 unresolved relative target occurrences across area and research indexes |
+| [48982842910](https://github.com/lostlight530/assets-knowwhere/actions/runs/48982842910/job/150659495969) | Python 3.12 | `2e18df35183d20e1b29977662a51e162ed5aebe9` | Repository-layout test: 3 missing reference targets |
+| [48982686956](https://github.com/lostlight530/assets-knowwhere/actions/runs/48982686956/job/150659004378) | Python 3.11 | `9e3f23b475fc3c6a56935710a57dc683b5f5e71f` | Same 3 missing reference targets and same layout test |
+
+All five failing jobs exit 1 in `python scripts/maintain.py`. Other matrix jobs retain their actual cancelled status. The historical layout assertion identified Area 01 analysis links to its December 12 materials and case, and Area 03 analysis link to its December 12 evidence; this is a Git reference closure problem, not proof of missing scientific results. The December 12 ZIP failure and December 26 ZIP failure instead distinguish Git-visible records from release members.
+
+The latest four observed runs are successful: [branch push](https://github.com/lostlight530/assets-knowwhere/actions/runs/51876990595), [PR verification](https://github.com/lostlight530/assets-knowwhere/actions/runs/51876997383), [main verification](https://github.com/lostlight530/assets-knowwhere/actions/runs/51877099517) and [Pages](https://github.com/lostlight530/assets-knowwhere/actions/runs/51877097913), after the three Area 03 links were corrected in [PR 128](https://github.com/lostlight530/assets-knowwhere/pull/128). Current pinned main `42cd1d6e4b06dbd5c2bc0969d4c62b477840f1fb`; no release was created. Use the existing repository-quality and source-ZIP tests as separate pre-push gates, without broadening the allowlist.
+
+中文：本次补验恢复历史失败日志，保留当时不可访问与真实失败，不把矩阵取消当成功；Git 全树引用与发布包引用分别验收，旧记录不回写，不扩大白名单或制造新科研结果
+
 ## December 26 bounded source evidence / 12 月 26 日源码证据
 
 [Area 03 fixed source inventory](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-26-evidence.json): 21 source-version reads and ten literal source checks, no upstream execution or service acceptance. Earlier temporary results unavailable; new bounded execution and re-collection, not recovered old artifacts.
