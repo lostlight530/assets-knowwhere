@@ -378,3 +378,9 @@ Baseline after [PR #90](https://github.com/lostlight530/assets-knowwhere/pull/90
 [Verification 49982023806](https://github.com/lostlight530/assets-knowwhere/actions/runs/49982023806) and [Pages 49982022155](https://github.com/lostlight530/assets-knowwhere/actions/runs/49982022155) were successful at the baseline, not runs launched by this replay. The December 1–16 baseline has 336 classified positions. The Area 02 December 9 materials owner is the suffixed `2026-12-09-cross-kind.json`; date-only filename matching would undercount one. There are four second-window owners, with no independent GEO observation owner. No register, private ledger or historical receipt was overwritten
 
 中文：远端拓扑、旧运行回执与实际本地复核分开；21 类日度归档按目录和逻辑日期识别，不靠文件名必须等于日期这一假设；12 月 9 日资料的带后缀文件是反例；未采集 GEO，不把静态验证纳入有效观测
+
+## December 27 professional evidence / 12 月 27 日专业科研证据
+
+Connector fixed-source review and local Python replay at 2026-12-26T16:45:33.862695+00:00; 01 hostname grouping, 02 four weighting estimands, 03 source-only Node SDK review, 04 static navigation reconciliation and 05 executed synthetic acceptance model. No live SDK, GEO or user acceptance.
+
+[Area 1](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-27.md) · [Area 2](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-27.md) · [Area 3](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-27.md) · [Area 4](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-27.md) · [Area 5](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-27.md)

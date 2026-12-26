@@ -1,0 +1,98 @@
+{
+  "logical_date": "2026-12-27",
+  "logical_timezone": "Asia/Shanghai",
+  "actual_connector_readback_cutoff_utc": "2026-12-26T16:17:34Z",
+  "actual_local_calculation_utc": "2026-12-26T16:45:33.862695+00:00",
+  "baseline": "127c34f3f229dcecb9374545a078b1f6a76d15a1",
+  "sources": [
+    {
+      "url": "https://github.com/Ontos-AI/knowhere-node-sdk/pull/156",
+      "representation": "fixed source review",
+      "commit": "4aea82f272556fdcd412758901dbba5cdb6a3132"
+    }
+  ],
+  "method": "Execute eight synthetic task acceptance fixtures using explicit document commit, retention and task-specific readback states; compare a commit-only gate.",
+  "result": [
+    {
+      "case": "A",
+      "task": "retrieval",
+      "commit": true,
+      "retention": "stored",
+      "task_readback": true,
+      "expected": "accept",
+      "actual": "accept",
+      "naive": "accept"
+    },
+    {
+      "case": "B",
+      "task": "retrieval",
+      "commit": true,
+      "retention": "failed",
+      "task_readback": true,
+      "expected": "accept",
+      "actual": "accept",
+      "naive": "accept"
+    },
+    {
+      "case": "C",
+      "task": "retrieval",
+      "commit": true,
+      "retention": "missing",
+      "task_readback": false,
+      "expected": "review",
+      "actual": "review",
+      "naive": "accept"
+    },
+    {
+      "case": "D",
+      "task": "archive",
+      "commit": true,
+      "retention": "stored",
+      "task_readback": true,
+      "expected": "accept",
+      "actual": "accept",
+      "naive": "accept"
+    },
+    {
+      "case": "E",
+      "task": "archive",
+      "commit": true,
+      "retention": "segment_deadline",
+      "task_readback": true,
+      "expected": "review",
+      "actual": "review",
+      "naive": "accept"
+    },
+    {
+      "case": "F",
+      "task": "archive",
+      "commit": true,
+      "retention": "missing",
+      "task_readback": true,
+      "expected": "unknown",
+      "actual": "unknown",
+      "naive": "accept"
+    },
+    {
+      "case": "G",
+      "task": "archive",
+      "commit": false,
+      "retention": "stored",
+      "task_readback": false,
+      "expected": "blocked",
+      "actual": "blocked",
+      "naive": "blocked"
+    },
+    {
+      "case": "H",
+      "task": "retrieval",
+      "commit": false,
+      "retention": "missing",
+      "task_readback": false,
+      "expected": "blocked",
+      "actual": "blocked",
+      "naive": "blocked"
+    }
+  ],
+  "limits": "Designed fixtures only. No real user acceptance, market adoption, prices or service measurements."
+}

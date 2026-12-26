@@ -140,3 +140,7 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 | 2026-12-01 | [analysis](analysis/2026-12-01.md) | [materials](materials/2026-12-01.json) | [cases](cases/2026-12-01.md) | [strategy](strategy/2026-12-01.md) |
 
 [面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/README.md) · [实践 / Practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/README.md)
+
+## December 27 professional research / 12 月 27 日专业科研
+
+[analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-27.md) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-27.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-27.json) · [strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-27.md)

@@ -1,0 +1,88 @@
+{
+  "logical_date": "2026-12-27",
+  "logical_timezone": "Asia/Shanghai",
+  "actual_connector_readback_cutoff_utc": "2026-12-26T16:17:34Z",
+  "actual_local_calculation_utc": "2026-12-26T16:45:33.862695+00:00",
+  "baseline": "127c34f3f229dcecb9374545a078b1f6a76d15a1",
+  "sources": [
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "src/knowledge/types.ts",
+      "commit": "0b0e6ff4390dc639f9bd3dca516f3cd2c3d50355",
+      "blob": "83d9d46c5917ef2c2a4fcc9f6b3b68548ee6b6b0"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "src/knowledge/types.ts",
+      "commit": "4aea82f272556fdcd412758901dbba5cdb6a3132",
+      "blob": "f0bdffbc59ffa1fd5a3ce3588372676de6408ae3"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "src/storage/download-archive-stream.ts",
+      "commit": "0b0e6ff4390dc639f9bd3dca516f3cd2c3d50355",
+      "blob": "d22f9a36b5ea1a820a304131007078277f7fd6d9"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "src/storage/download-archive-stream.ts",
+      "commit": "4aea82f272556fdcd412758901dbba5cdb6a3132",
+      "blob": "fa330f2f07f00ff829fd9f16e284615d04b810b1"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "src/storage/streamed-parsed-document-sync.ts",
+      "commit": "0b0e6ff4390dc639f9bd3dca516f3cd2c3d50355",
+      "blob": "4d963f72bc5940b1c7fefcf1ad4985e8ae66c168e"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "src/storage/streamed-parsed-document-sync.ts",
+      "commit": "4aea82f272556fdcd412758901dbba5cdb6a3132",
+      "blob": "6bf3a4253eaf4f862f08dd9d92c0bf49eb7a9542"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "src/storage/__tests__/streamed-sync-concurrency.test.ts",
+      "commit": "0b0e6ff4390dc639f9bd3dca516f3cd2c3d50355",
+      "blob": "c37a7950a87ae845bff55996343dce514a728b48"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "src/storage/__tests__/streamed-sync-concurrency.test.ts",
+      "commit": "4aea82f272556fdcd412758901dbba5cdb6a3132",
+      "blob": "68e5f994df484cd3c0a363b0719e75f272fe6ecb"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "package.json",
+      "commit": "0b0e6ff4390dc639f9bd3dca516f3cd2c3d50355",
+      "blob": "72f2470d7ebfd7f5b7fde060e045bcef296fb434"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "package.json",
+      "commit": "4aea82f272556fdcd412758901dbba5cdb6a3132",
+      "blob": "89551300251ce38c556a4e477254d6cab36086f2"
+    }
+  ],
+  "method": "Connector fixed-source review of PRs #156 and #157, types, storage logic and tests. Source identities retained; external content bytes not locally hashed.",
+  "result": {
+    "old_version": "3.1.2",
+    "new_version": "3.1.3",
+    "archiveRetention": [
+      "stored",
+      "segment_deadline",
+      "cancelled",
+      "failed"
+    ],
+    "stages": [
+      "download",
+      "transfer",
+      "checksum",
+      "finalize"
+    ],
+    "service": "NOT_EXECUTED"
+  },
+  "limits": "NOT_EXECUTED: SDK tests, package installation, remote service, archive transfer. Source review only."
+}
