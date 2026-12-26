@@ -13,6 +13,7 @@ Repository traffic, owner-controlled activity, GEO observations, integration acc
 ## Engineering
 
 - Update authoritative sources and relevant tests; regenerate public output and refresh the allowlisted SHA-256 manifest
+- For changes to an allowlisted Markdown owner, verify destination closure in both Git and the source ZIP before pushing: relative links must resolve to a member or directory of the explicit allowlist; links to Git-only daily/cycle records use the correct absolute repository URL (fixed commit for frozen evidence). Check the current Git target separately; an absolute URL is not a release member. Run the existing `python -m unittest discover -s tests -p test_quality.py` and `python -m unittest discover -s tests -p test_release.py` before the complete maintenance check; do not add files to the allowlist to conceal missing targets
 - Run `python scripts/maintain.py`; verify affected languages/viewports for visual changes; build packages outside the source tree
 - Keep credentials, private inputs, observations, working databases and intermediate archives outside public sources
 - External operations and publication require appropriate authorization; preserve source licenses
