@@ -26,6 +26,12 @@ Area 03 supplies optional technical evidence; Area 04 represents suitable attrib
 
 MIT covers this repository's original software and documentation; referenced upstream assets retain their own licenses.
 
+## Knowledge and evidence / 知识与证据
+
+Professional research: Public needs, comparable product evidence, cases, alternatives, strategy and counterevidence. Human knowledge: Product reasoning, audience needs, UX/DX/AX, decision examples and practical worksheets. The human layer offers complete explanation in each language; the professional layer preserves evidence and methodological depth according to its own question
+
+专业科研：公开需求、可比产品证据、案例、替代方案、策略与反证；人类知识：产品判断、受众需求、UX/DX/AX、决策案例与实践工作表；人类层以中英文分别完整表达，科研层按自己的研究问题保留证据与方法深度
+
 ## Record cadence / 记录周期
 
 Daily / 日度: `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录

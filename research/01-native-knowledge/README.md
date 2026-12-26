@@ -1,5 +1,9 @@
 # Native knowledge assets / 原生知识资产
 
+Professional research: Source-attributed native knowledge questions, identity models, local method and reproducible cases. Human knowledge: Native knowledge concepts, identity, lifecycle, quality and applications. Read the evidence-facing and human-facing collections through their respective entries
+
+专业科研：来源关联的原生知识问题、身份模型、本地方法与可复核案例；人类知识：原生知识概念、身份、生命周期、质量与应用；分别从对应入口查阅两类内容
+
 [Source inventory / 原始库存](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/inventory/README.md) — 58 prior + 58 newly authored four-field records, distinct from the daily reports and local activation / 原 58 条加本批原创 58 条，不计日档，也不自动激活
 
 [按日期定位科研证据 / Find evidence by date](#dated-evidence-index) · [五区科研入口 / Research across all five areas](../README.md)

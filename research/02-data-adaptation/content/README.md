@@ -1,5 +1,9 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+Standalone bilingual readings on input-driven data explanation, calculations, version comparison and applied interpretation, with relevant principles, context, examples and limits. Read either language on its own; follow the source and research links when checking specific findings
+
+围绕数据结构解释、实际计算、版本比较与应用解读提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
+
 ## 12 月 26 日 / December 26
 
 - [Rank by proportion or absolute area / 比例排序与绝对面积排序](2026-12-26.md)

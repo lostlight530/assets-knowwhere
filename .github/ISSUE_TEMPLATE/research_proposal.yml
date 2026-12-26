@@ -28,7 +28,7 @@ body:
     id: question
     attributes:
       label: Research question
-      description: State the question, why it matters and the existing owning path or record if known
+      description: State the research question or reader need, why it matters and the existing owning path or record if known
     validations:
       required: true
   - type: textarea
@@ -42,7 +42,7 @@ body:
     id: method
     attributes:
       label: Method and reproducibility
-      description: Define proposed inputs, versions, denominators and checks; separate planned work from what has already been observed or executed
+      description: For research define applicable inputs, versions, denominators and checks; for human knowledge identify the explanation or practice and its evidence boundaries; distinguish proposed work from what has actually been observed or executed
     validations:
       required: true
   - type: textarea

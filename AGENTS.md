@@ -11,6 +11,12 @@ Start at the [research index](research/README.md#research-routes-by-audience--�
 
 中文：先查科研索引和区域合同，再按日期定位分析、证据与适用复验；用固定来源和实际执行范围判断结论；五区独立发展，维护真实证据、执行授权及生成物一致性
 
+## Knowledge layers / 知识层
+
+For evidence-facing research, keep the question, source, method and actual result directly reviewable. For human-facing works, write complete standalone explanations or practices in both languages; follow the relevant record purpose in the maintenance contract
+
+科研层直接维护问题、来源、方法及实际结果；人类层提供中英文分别完整的独立读物或实践，按维护合同核对各自职责
+
 ## Research cadence / 科研周期
 
 Follow the [daily and ten-day record matrix](contracts/maintenance.md#daily-and-ten-day-records--日度与十天周期). Daily directories keep one corresponding record per logical day; experiments, registry and observation use one owning record per applicable ten-day cycle. Preserve original evidence and do not create placeholders for unexecuted work

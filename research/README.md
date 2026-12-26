@@ -6,6 +6,10 @@
 
 For a worked reading or practice, start with HUMAN. For a research or Bot review, read the area contract, then resolve the requested date to analysis and its independent evidence or replay material. A presence check does not answer whether a run was executed
 
+Research-facing records can remain concise where the evidence is sufficient. Human readings and practices are standalone bilingual works, independently useful for each audience; follow the area-specific routes rather than requiring one layer to mirror another
+
+科研记录以充分证据为准；人类读物与实践以可独立阅读的双语知识为准；两层分别沿区域入口阅读，不要求逐项镜像
+
 | Area / 区域 | Evidence-first route / 科研复核入口 | Human route / 人类学习入口 | Daily coverage / 日度覆盖 |
 |---|---|---|---:|
 | 01 | [Contract / 合同](01-native-knowledge/contract.md) · [Evidence by date / 日期索引](01-native-knowledge/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/README.md) | 78 research + 26 human |
@@ -306,18 +310,22 @@ December 1–5 classified coverage: 01/02 materials, analysis, cases; 03 analysi
 
 ## Daily and ten-day index / 日度与十天周期索引
 
+At the December 26 readback, 546/546 daily owner positions are present (364 research/evidence, 182 human works). There are 13 existing cycle owners: five in December 1–10, four in December 11–20, and four in the still-open December 21–30 window. Refer to the third-window links below; the absence of a separate GEO observation owner is not a missing daily record
+
+截至 12 月 26 日回读，546/546 日度主档齐全，科研与证据 364 份，人类知识与实践 182 份；周期主档 13 份，前两期分别为 5、4 份，第三期当前 4 份且尚未结束；04 未独立开启观测主档，不计为日度缺口
+
 December 25 candidate: 525/525 daily owner positions (350 research/evidence, 175 human readings/worksheets); 21 today. Four active cycle owners updated in place (02/03/05 experiment and 04 registry), no observation owner opened. Counts are archive presence, not execution or acceptance.
 
 截至 12 月 25 日候选版本，日度主档 525/525，科研及证据 350、人类知识与实践 175；本日 21 份；02、03、05 实验主档及 04 注册表周期主档原位扩展，未新增观测主档；归档与真实执行和验收分别计算
 
 
-| Area / 区域 | Daily, one per directory / 日度每目录一份 | Dec 1–20 / 日度归档 | Dec 1–10 cycle owners / 周期主记录 | Dec 11–20 owners at review cutoff / 复核截点周期主记录 |
-|---|---|---:|---|---|
-| 01 | `analysis`, `materials`, `cases`, `content` | 80/80 | None / 无 | None / 无 |
-| 02 | `analysis`, `materials`, `cases`, `content` | 80/80 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md) |
-| 03 | `analysis`, `evidence`, `content` | 60/60 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-11--2026-12-20.md) |
-| 04 | `analysis`, `materials`, `content`, `practice` | 80/80 | [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) · [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md) | observation not opened / 未建独立观测档 · [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-11--2026-12-20.md) |
-| 05 | `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` | 120/120 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-11--2026-12-20.md) |
+| Area / 区域 | Daily, one per directory / 日度每目录一份 | Dec 1–20 / 日度归档 | Dec 1–10 cycle owners / 周期主记录 | Dec 11–20 owners at review cutoff / 复核截点周期主记录 | Dec 21–30 owners at Dec 26 cutoff / 第三期截至26日主记录 |
+|---|---|---:|---|---|---|
+| 01 | `analysis`, `materials`, `cases`, `content` | 80/80 | None / 无 | None / 无 | None / 无 |
+| 02 | `analysis`, `materials`, `cases`, `content` | 80/80 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-21--2026-12-30.md) |
+| 03 | `analysis`, `evidence`, `content` | 60/60 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-11--2026-12-20.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-21--2026-12-30.md) |
+| 04 | `analysis`, `materials`, `content`, `practice` | 80/80 | [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) · [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md) | observation not opened / 未建独立观测档 · [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-11--2026-12-20.md) | observation not opened / 未建独立观测档 · [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-21--2026-12-30.md) |
+| 05 | `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` | 120/120 | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-11--2026-12-20.md) | [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-21--2026-12-30.md) |
 
 At the December 20 review cutoff this is **420/420** daily positions, with five first-window and four second-window cycle owners. Both ten-day windows are included in this maintenance reconciliation at the stated evidence cutoff. This table counts records, not new runs or research acceptances. [December 16 snapshot](https://github.com/lostlight530/assets-knowwhere/blob/3f62fcbb75cbe6afce9686df0473cf70ca7e844f/research/README.md#daily-and-ten-day-index--日度与十天周期索引) retains the earlier cutoff
 

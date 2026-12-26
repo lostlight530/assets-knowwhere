@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+Standalone bilingual readings on product reasoning, audience needs, ux/dx/ax, decision examples and practical worksheets, with relevant principles, context, examples and limits. Read either language on its own; follow the source and research links when checking specific findings
+
+围绕产品判断、受众需求、UX/DX/AX、决策案例与实践工作表提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
+
 ## 12 月 26 日 / December 26
 
 - [Media handoff and empty-output acceptance / 媒体交接与空结果验收](2026-12-26.md)

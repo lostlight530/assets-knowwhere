@@ -1,5 +1,9 @@
 # Knowhere integration / 技术互操作
 
+Professional research: Pinned upstream source, interface changes, runtime interpretation and separately scoped execution evidence. Human knowledge: Technical mechanisms, interface semantics, lifecycle and worked use cases. Read the evidence-facing and human-facing collections through their respective entries
+
+专业科研：固定上游源码、接口变化、运行机制及有边界的执行证据；人类知识：技术机制、接口语义、资源生命周期与实际用例；分别从对应入口查阅两类内容
+
 [按日期定位科研证据 / Find evidence by date](#dated-evidence-index) · [五区科研入口 / Research across all five areas](../README.md)
 
 ## December 13 research / 12 月 13 日科研
