@@ -1,0 +1,97 @@
+{
+  "logical_date": "2026-12-27",
+  "logical_timezone": "Asia/Shanghai",
+  "actual_connector_readback_cutoff_utc": "2026-12-26T16:17:34Z",
+  "actual_local_calculation_utc": "2026-12-26T16:45:33.862695+00:00",
+  "baseline": "127c34f3f229dcecb9374545a078b1f6a76d15a1",
+  "sources": [
+    {
+      "path": "research/04-generative-engine-optimization/registry/entities.json",
+      "commit": "127c34f3f229dcecb9374545a078b1f6a76d15a1",
+      "blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+      "sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+      "bytes": 5823
+    },
+    {
+      "path": "research/04-generative-engine-optimization/registry/sources.json",
+      "commit": "127c34f3f229dcecb9374545a078b1f6a76d15a1",
+      "blob": "cc47af90cedbe5141cbf3ed132978a1519e9ce8c",
+      "sha256": "c012fc4a083b46822631335cfce42854b37642deb2db2d4a413a0017cbd4e140",
+      "bytes": 3145
+    },
+    {
+      "path": "research/04-generative-engine-optimization/observation/queries.json",
+      "commit": "127c34f3f229dcecb9374545a078b1f6a76d15a1",
+      "blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+      "sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+      "bytes": 879
+    },
+    {
+      "repository": "Ontos-AI/knowhere",
+      "path": "README.md",
+      "old_commit": "4cdf625cc0905cf6b1c17801db685a8e978fda1a",
+      "new_commit": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "old_blob": "2f4726d616e2c1c94951098154b7bba48ed50aa8",
+      "new_blob": "a570b722d678a3360a8276f261c23cc27dd41058"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-python-sdk",
+      "path": "README.md",
+      "old_commit": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+      "new_commit": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+      "old_blob": "c119c81b82cbc6e44e509b2b4b07e8fe5568dd50",
+      "new_blob": "c119c81b82cbc6e44e509b2b4b07e8fe5568dd50"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "path": "README.md",
+      "old_commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+      "new_commit": "4aea82f272556fdcd412758901dbba5cdb6a3132",
+      "old_blob": "02ffcccb504cd8a604bdc5827238faee2b67f29b",
+      "new_blob": "9464675f6bb62951869093e2fcbc9db3931e8230"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-self-hosted",
+      "path": "README.md",
+      "old_commit": "eab72022c4352da3d021b2822c8a22b68a3adc32",
+      "new_commit": "2e6bd3b8a9080b87d48503be770301790966ba9e",
+      "old_blob": "8873d669412c83c50558e233447f75e8350eb906",
+      "new_blob": "5494fa9eed08ca5da3a9c6a04078da33220a09f6"
+    },
+    {
+      "repository": "Ontos-AI/hipohipo-plugins",
+      "path": "README.md",
+      "old_commit": "9d203327dbf5771402904f658ae335dfc42417f1",
+      "new_commit": "0cc0c412acdbc4525f3d7482606eb1c8cae9f3a7",
+      "old_blob": "6fbd6248a8ad7097632942d8e950aa8bd6a9f6b0",
+      "new_blob": "2ae82386b0093a18281ce6c52172cd281c6faf63"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-dashboard",
+      "path": "README.md",
+      "old_commit": "0965574ef0159fc90367d37cbc504b35cbd980ae",
+      "new_commit": "0965574ef0159fc90367d37cbc504b35cbd980ae",
+      "old_blob": "cdf2278242c98b7f4a4a922a30825c62004a48ef",
+      "new_blob": "cdf2278242c98b7f4a4a922a30825c62004a48ef"
+    }
+  ],
+  "method": "Connector fixed README review, extract literal HTTP URLs and strip only terminal slash for registry comparison. 13 entities, six README pairs. No redirect checks.",
+  "result": {
+    "n_entities": 13,
+    "old_exact": 7,
+    "new_exact": 6,
+    "changed_repo": 4,
+    "unchanged_repo": 2,
+    "changed_entity": "hipohipo-install",
+    "old_urls": [
+      "https://hipohipo.ai/install/README.md",
+      "https://hipohipo.ai/install/README.zh-CN.md"
+    ],
+    "new_urls": [
+      "https://hipohipo.ai/install.md",
+      "https://hipohipo.ai/install.zhcn.md"
+    ],
+    "observations": "NOT_EXECUTED"
+  },
+  "limits": "Static source comparison only, not GEO observation. Formal registry unchanged; related context URL update candidate only."
+}

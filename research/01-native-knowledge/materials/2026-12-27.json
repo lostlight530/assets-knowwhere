@@ -1,0 +1,45 @@
+{
+  "logical_date": "2026-12-27",
+  "logical_timezone": "Asia/Shanghai",
+  "actual_connector_readback_cutoff_utc": "2026-12-26T16:17:34Z",
+  "actual_local_calculation_utc": "2026-12-26T16:45:33.862695+00:00",
+  "baseline": "127c34f3f229dcecb9374545a078b1f6a76d15a1",
+  "sources": [
+    {
+      "path": "research/01-native-knowledge/inventory/records-2026-12-20.json",
+      "commit": "127c34f3f229dcecb9374545a078b1f6a76d15a1",
+      "blob": "bb05f87062ab767832bd70c22bbe5a2d766ec3ba",
+      "sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1",
+      "bytes": 40449
+    }
+  ],
+  "method": "Partition exact source URLs by parsed hostname; count asset rows, unique literal URLs and explicit locator lines per group. Independent prior JavaScript count reconciled with this Python replay.",
+  "result": {
+    "github.com": [
+      13,
+      3,
+      0
+    ],
+    "json-schema.org": [
+      8,
+      2,
+      0
+    ],
+    "www.researchobject.org": [
+      5,
+      3,
+      0
+    ],
+    "www.rfc-editor.org": [
+      19,
+      6,
+      19
+    ],
+    "www.w3.org": [
+      13,
+      2,
+      13
+    ]
+  },
+  "limits": "Host and locator syntax are not truth or independent source measures. No network reachability tested."
+}

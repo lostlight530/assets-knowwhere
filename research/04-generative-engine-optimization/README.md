@@ -94,3 +94,7 @@ Select a logical date (Asia/Shanghai), then match analysis against its material.
 | 2026-12-01 | [analysis](analysis/2026-12-01.md) | [materials](materials/2026-12-01.json) |
 
 [面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/README.md) · [实践 / Practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/README.md)
+
+## December 27 professional research / 12 月 27 日专业科研
+
+[analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-27.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-27.json)

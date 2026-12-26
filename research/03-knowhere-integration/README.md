@@ -97,3 +97,7 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 | 2026-12-01 | [analysis](analysis/2026-12-01.md) | [evidence](evidence/2026-12-01-evidence.json) |
 
 [面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/README.md)
+
+## December 27 professional research / 12 月 27 日专业科研
+
+[analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-27.md) · [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-27-evidence.json)
