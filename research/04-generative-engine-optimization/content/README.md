@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+## 12 月 26 日 / December 26
+
+- [Entity scope and source-repository aggregation / 实体角色与来源仓聚合](2026-12-26.md)
+
 ## 12 月 25 日 / December 25
 
 - 12-25 · [A URL is a structured identity, not a product keyword / URL 是结构化身份而不是产品关键词](2026-12-25.md)

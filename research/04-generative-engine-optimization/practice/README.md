@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+## 12 月 26 日 / December 26
+
+- [Entity scope and source-repository aggregation / 实体角色与来源仓聚合](2026-12-26.md)
+
 ## 12 月 25 日 / December 25
 
 - 12-25 · [Inspect destinations without navigation / 不访问候选地址也能核对目的地规则](2026-12-25.md)

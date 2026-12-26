@@ -97,6 +97,10 @@ Daily / 日度: `analysis`, `materials`, `cases`, `strategy`, `content`, `practi
 
 As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
 
+## December 26 research / 12 月 26 日研究
+
+[analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-26.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-26.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-26.md) · [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-26.md) · [practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-26.md) · [strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-26.md)
+
 ## Dated evidence index
 
 日度分析、材料与复验按北京时间日期对应；相对链接随当前检出版本，标有「Git」的 main 链接指向当前仓库权威记录，非固定历史证据；先前固定链接及原始查核口径保存在[本次修订前索引](https://github.com/lostlight530/assets-knowwhere/blob/a3a002e7a51fae2337b8af4857d986b1b3ee7606/research/05-audience-competitive-intelligence/README.md)

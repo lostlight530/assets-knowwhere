@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 知识阅读 / Reading
 
+## 12 月 26 日 / December 26
+
+- [Media handoff and empty-output acceptance / 媒体交接与空结果验收](2026-12-26.md)
+
 ## 12 月 25 日 / December 25
 
 - 12-25 · [Evidence pointers across languages and representations / 跨语言与表示的证据定位](2026-12-25.md)

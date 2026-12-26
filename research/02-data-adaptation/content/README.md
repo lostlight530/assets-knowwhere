@@ -1,5 +1,9 @@
 # 数据适配 / Data adaptation — 知识阅读 / Reading
 
+## 12 月 26 日 / December 26
+
+- [Rank by proportion or absolute area / 比例排序与绝对面积排序](2026-12-26.md)
+
 ## 12 月 25 日 / December 25
 
 - 12-25 · [Use names for humans, identifiers for joins / 人看名称，系统连接靠身份](2026-12-25.md)

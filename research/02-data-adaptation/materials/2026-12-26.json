@@ -1,0 +1,110 @@
+{
+  "logical_date": "2026-12-26",
+  "logical_timezone": "Asia/Shanghai",
+  "actual_replay_cutoff_utc": "2026-12-26T01:21:36.630Z",
+  "baseline": "239eb892b92c1ad99d8042b2a4380a58a3f14528",
+  "sources": [
+    {
+      "path": "research/02-data-adaptation/inventory/census-2024-counties/counties-128.tsv",
+      "commit": "239eb892b92c1ad99d8042b2a4380a58a3f14528",
+      "blob": "3b52047bdc9197316a42e473ca9b20eab0e48e22",
+      "sha256": "c6ffeae7280cf1520f000ee26379ee1f7892e6c52c5add71f2fd45188eb4e070",
+      "bytes": 11354
+    }
+  ],
+  "method": "Parse the fixed retained TSV; rank water fraction by integer cross multiplication and absolute water by integer m2; tie-break GEOID ascending. Compute weighted and equal-row rates and each leave-one-out weighted change. No upstream ZIP recollection; ratios displayed as floating approximations. Exact integer comparator: compare b.water*(a.land+a.water) and a.water*(b.land+b.water).",
+  "result": {
+    "n": 128,
+    "land": "253378762986",
+    "water": "17949118337",
+    "weighted": 0.06615287101893012,
+    "mean": 0.05604372707984413,
+    "overlap": [
+      {
+        "k": 3,
+        "a": [
+          "50013",
+          "27031",
+          "39093"
+        ],
+        "b": [
+          "27031",
+          "01003",
+          "39093"
+        ],
+        "overlap": 2
+      },
+      {
+        "k": 5,
+        "a": [
+          "50013",
+          "27031",
+          "39093",
+          "51710",
+          "02060"
+        ],
+        "b": [
+          "27031",
+          "01003",
+          "39093",
+          "28047",
+          "02060"
+        ],
+        "overlap": 3
+      },
+      {
+        "k": 10,
+        "a": [
+          "50013",
+          "27031",
+          "39093",
+          "51710",
+          "02060",
+          "28047",
+          "72071",
+          "24029",
+          "12029",
+          "48355"
+        ],
+        "b": [
+          "27031",
+          "01003",
+          "39093",
+          "28047",
+          "02060",
+          "12029",
+          "48355",
+          "12091",
+          "12057",
+          "12031"
+        ],
+        "overlap": 6
+      }
+    ],
+    "looTop": [
+      {
+        "id": "27031",
+        "shift": -1.6429556550356217
+      },
+      {
+        "id": "48043",
+        "shift": 0.40694682913824526
+      },
+      {
+        "id": "39093",
+        "shift": -0.3574769957747942
+      },
+      {
+        "id": "28047",
+        "shift": -0.33332724829609195
+      },
+      {
+        "id": "02060",
+        "shift": -0.2998921909511787
+      }
+    ],
+    "increase": 106,
+    "decrease": 22
+  },
+  "limits": "Retained deterministic sample, not re-fetched full census or random inferential sample; leave-one-out sensitivity is not a confidence interval."
+}

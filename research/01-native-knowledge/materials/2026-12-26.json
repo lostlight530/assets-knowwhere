@@ -1,0 +1,338 @@
+{
+  "logical_date": "2026-12-26",
+  "logical_timezone": "Asia/Shanghai",
+  "actual_replay_cutoff_utc": "2026-12-26T01:21:36.630Z",
+  "baseline": "239eb892b92c1ad99d8042b2a4380a58a3f14528",
+  "sources": [
+    {
+      "path": "research/01-native-knowledge/inventory/records-2026-12-20.json",
+      "commit": "239eb892b92c1ad99d8042b2a4380a58a3f14528",
+      "blob": "bb05f87062ab767832bd70c22bbe5a2d766ec3ba",
+      "sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1",
+      "bytes": 40449
+    }
+  ],
+  "method": "Count exact asset_id and source URL; extract only explicit Source locator lines; group by URL plus locator without canonicalizing. Independently count unique source keys from a set. No network retrieval or original-source validation.",
+  "result": {
+    "n": 58,
+    "ids": 58,
+    "groups": {
+      "https://www.w3.org/TR/2017/REC-annotation-model-20170223/": 5,
+      "https://www.rfc-editor.org/rfc/rfc9110.html": 6,
+      "https://www.rfc-editor.org/rfc/rfc8785.html": 1,
+      "https://www.rfc-editor.org/rfc/rfc8259.html": 4,
+      "https://json-schema.org/draft/2020-12/json-schema-validation": 4,
+      "https://json-schema.org/draft/2020-12/json-schema-core": 4,
+      "https://www.rfc-editor.org/rfc/rfc5646.html": 2,
+      "https://www.rfc-editor.org/rfc/rfc4647.html": 2,
+      "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py": 9,
+      "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/asset_cli.py": 2,
+      "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/records.py": 2,
+      "https://www.w3.org/TR/2013/REC-prov-o-20130430/": 8,
+      "https://www.researchobject.org/ro-crate/specification/1.1/contextual-entities.html": 1,
+      "https://www.researchobject.org/ro-crate/specification/1.1/root-data-entity.html": 3,
+      "https://www.researchobject.org/ro-crate/specification/1.1/data-entities.html": 1,
+      "https://www.rfc-editor.org/rfc/rfc3986.html": 4
+    },
+    "anchored": 32,
+    "duplicatePairs": [
+      [
+        "json-array-order-object-order",
+        "json-duplicate-name-intake"
+      ]
+    ],
+    "loc": [
+      {
+        "id": "anno-data-position-byte-range",
+        "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+        "anchor": "#data-position-selector"
+      },
+      {
+        "id": "anno-quote-with-context",
+        "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+        "anchor": "#text-quote-selector"
+      },
+      {
+        "id": "anno-request-header-representation",
+        "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+        "anchor": "#request-header-state"
+      },
+      {
+        "id": "anno-text-position-half-open",
+        "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+        "anchor": "#text-position-selector"
+      },
+      {
+        "id": "anno-time-state-and-selector",
+        "source": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+        "anchor": "#time-state"
+      },
+      {
+        "id": "http-304-evidence",
+        "source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "anchor": "#section-15.4.5"
+      },
+      {
+        "id": "http-etag-representation",
+        "source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "anchor": "#section-8.8.3"
+      },
+      {
+        "id": "http-last-modified-evidence",
+        "source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "anchor": "#section-8.8.2"
+      },
+      {
+        "id": "http-range-evidence",
+        "source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "anchor": "#section-15.3.7"
+      },
+      {
+        "id": "http-vary-evidence",
+        "source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "anchor": "#section-12.5.5"
+      },
+      {
+        "id": "http-weak-etag-evidence",
+        "source": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "anchor": "#section-8.8.1"
+      },
+      {
+        "id": "jcs-unicode-not-normalized",
+        "source": "https://www.rfc-editor.org/rfc/rfc8785.html",
+        "anchor": "#section-3.1"
+      },
+      {
+        "id": "json-array-order-object-order",
+        "source": "https://www.rfc-editor.org/rfc/rfc8259.html",
+        "anchor": "#section-4"
+      },
+      {
+        "id": "json-duplicate-name-intake",
+        "source": "https://www.rfc-editor.org/rfc/rfc8259.html",
+        "anchor": "#section-4"
+      },
+      {
+        "id": "json-large-numeric-identifiers",
+        "source": "https://www.rfc-editor.org/rfc/rfc8259.html",
+        "anchor": "#section-6"
+      },
+      {
+        "id": "json-utf8-wire-boundary",
+        "source": "https://www.rfc-editor.org/rfc/rfc8259.html",
+        "anchor": "#section-8.1"
+      },
+      {
+        "id": "jsonschema-default-not-imputation",
+        "source": "https://json-schema.org/draft/2020-12/json-schema-validation",
+        "anchor": null
+      },
+      {
+        "id": "jsonschema-defs-not-applied",
+        "source": "https://json-schema.org/draft/2020-12/json-schema-core",
+        "anchor": null
+      },
+      {
+        "id": "jsonschema-dependent-metadata",
+        "source": "https://json-schema.org/draft/2020-12/json-schema-validation",
+        "anchor": null
+      },
+      {
+        "id": "jsonschema-dialect-declaration",
+        "source": "https://json-schema.org/draft/2020-12/json-schema-core",
+        "anchor": null
+      },
+      {
+        "id": "jsonschema-format-validity-boundary",
+        "source": "https://json-schema.org/draft/2020-12/json-schema-validation",
+        "anchor": null
+      },
+      {
+        "id": "jsonschema-identifier-resolution",
+        "source": "https://json-schema.org/draft/2020-12/json-schema-core",
+        "anchor": null
+      },
+      {
+        "id": "jsonschema-required-vs-null",
+        "source": "https://json-schema.org/draft/2020-12/json-schema-validation",
+        "anchor": null
+      },
+      {
+        "id": "jsonschema-unevaluated-property-composition",
+        "source": "https://json-schema.org/draft/2020-12/json-schema-core",
+        "anchor": null
+      },
+      {
+        "id": "lang-case-not-edition",
+        "source": "https://www.rfc-editor.org/rfc/rfc5646.html",
+        "anchor": "#section-2.1.1"
+      },
+      {
+        "id": "lang-filtering-vs-lookup",
+        "source": "https://www.rfc-editor.org/rfc/rfc4647.html",
+        "anchor": "#section-3"
+      },
+      {
+        "id": "lang-lookup-default",
+        "source": "https://www.rfc-editor.org/rfc/rfc4647.html",
+        "anchor": "#section-3.4.1"
+      },
+      {
+        "id": "lang-private-use-boundary",
+        "source": "https://www.rfc-editor.org/rfc/rfc5646.html",
+        "anchor": "#section-2.2.7"
+      },
+      {
+        "id": "native-archive-readback",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py",
+        "anchor": null
+      },
+      {
+        "id": "native-audit-not-acceptance",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py",
+        "anchor": null
+      },
+      {
+        "id": "native-cli-text-file-admission",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/asset_cli.py",
+        "anchor": null
+      },
+      {
+        "id": "native-explicit-record-shape",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/records.py",
+        "anchor": null
+      },
+      {
+        "id": "native-integrity-fails-closed",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py",
+        "anchor": null
+      },
+      {
+        "id": "native-local-identifier-alphabet",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py",
+        "anchor": null
+      },
+      {
+        "id": "native-prepare-visibility",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/records.py",
+        "anchor": null
+      },
+      {
+        "id": "native-provenance-url-admission",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py",
+        "anchor": null
+      },
+      {
+        "id": "native-search-lexical-baseline",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py",
+        "anchor": null
+      },
+      {
+        "id": "native-search-scoping",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py",
+        "anchor": null
+      },
+      {
+        "id": "native-search-tie-order",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py",
+        "anchor": null
+      },
+      {
+        "id": "native-store-open-modes",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/asset_cli.py",
+        "anchor": null
+      },
+      {
+        "id": "native-utf8-input-budget",
+        "source": "https://github.com/lostlight530/assets-knowwhere/blob/9034504d25226c4bcb9d8a93dad6c8f9336a4cae/knowledge_assets/assets.py",
+        "anchor": null
+      },
+      {
+        "id": "prov-bundle-custody",
+        "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+        "anchor": "#Bundle"
+      },
+      {
+        "id": "prov-collection-membership-not-coverage",
+        "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+        "anchor": "#hadMember"
+      },
+      {
+        "id": "prov-delegation-scope",
+        "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+        "anchor": "#actedOnBehalfOf"
+      },
+      {
+        "id": "prov-derivation-with-input-and-output",
+        "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+        "anchor": "#wasDerivedFrom"
+      },
+      {
+        "id": "prov-entity-credit-and-activity-role",
+        "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+        "anchor": "#wasAssociatedWith"
+      },
+      {
+        "id": "prov-primary-source-by-claim",
+        "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+        "anchor": "#hadPrimarySource"
+      },
+      {
+        "id": "prov-quotation-direct-origin",
+        "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+        "anchor": "#wasQuotedFrom"
+      },
+      {
+        "id": "prov-revision-retains-content",
+        "source": "https://www.w3.org/TR/2013/REC-prov-o-20130430/",
+        "anchor": "#wasRevisionOf"
+      },
+      {
+        "id": "rocrate-contextual-data-single-entity",
+        "source": "https://www.researchobject.org/ro-crate/specification/1.1/contextual-entities.html",
+        "anchor": null
+      },
+      {
+        "id": "rocrate-descriptor-root-link",
+        "source": "https://www.researchobject.org/ro-crate/specification/1.1/root-data-entity.html",
+        "anchor": null
+      },
+      {
+        "id": "rocrate-external-file-locator",
+        "source": "https://www.researchobject.org/ro-crate/specification/1.1/data-entities.html",
+        "anchor": null
+      },
+      {
+        "id": "rocrate-metadata-vs-complete-inventory",
+        "source": "https://www.researchobject.org/ro-crate/specification/1.1/root-data-entity.html",
+        "anchor": null
+      },
+      {
+        "id": "rocrate-separate-metadata-license",
+        "source": "https://www.researchobject.org/ro-crate/specification/1.1/root-data-entity.html",
+        "anchor": null
+      },
+      {
+        "id": "uri-comparison-level",
+        "source": "https://www.rfc-editor.org/rfc/rfc3986.html",
+        "anchor": "#section-6.2"
+      },
+      {
+        "id": "uri-fragment-resource-boundary",
+        "source": "https://www.rfc-editor.org/rfc/rfc3986.html",
+        "anchor": "#section-3.5"
+      },
+      {
+        "id": "uri-percent-unreserved",
+        "source": "https://www.rfc-editor.org/rfc/rfc3986.html",
+        "anchor": "#section-6.2.2.2"
+      },
+      {
+        "id": "uri-preserve-resolution-base",
+        "source": "https://www.rfc-editor.org/rfc/rfc3986.html",
+        "anchor": "#section-5.1"
+      }
+    ]
+  },
+  "limits": "Coverage refers to inventory and explicit locator syntax only; other citation representations may exist; no source availability, truth or independence of authors inferred."
+}
