@@ -6,7 +6,7 @@
   "sources": [
     "https://github.com/lostlight530/assets-knowwhere/blob/6621506f62d6432c88e26dc612b63f6ff4e78d5d/knowledge_assets/assets.py",
     "https://github.com/lostlight530/assets-knowwhere/blob/6621506f62d6432c88e26dc612b63f6ff4e78d5d/knowledge_assets/records.py",
-    "https://github.com/lostlight530/assets-knowhere/blob/6621506f62d6432c88e26dc612b63f6ff4e78d5d/research/01-native-knowledge/inventory/records-2026-12-20.json",
+    "https://github.com/lostlight530/assets-knowwhere/blob/6621506f62d6432c88e26dc612b63f6ff4e78d5d/research/01-native-knowledge/inventory/records-2026-12-20.json",
     "https://www.rfc-editor.org/rfc/rfc8259.html#section-4",
     "https://docs.python.org/3.12/library/json.html#repeated-names-within-an-object"
   ],
