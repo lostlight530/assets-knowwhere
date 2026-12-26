@@ -102,7 +102,7 @@ e05b2d2127f457894e3013af0a905c306765ad4bf9b7874cc968c48bd7fef1f3  research/02-da
 2310b6696e89aa34f04b2a39e3f1b1ebe8429b6bbdee8dbd55dcf8739897965b  research/02-data-adaptation/materials/2026-12-07.json
 cd7161130ef8ac2af94096c796079f3cda3cb0ba7ac62e52594f3758ec630f98  research/02-data-adaptation/materials/2026-12-08.json
 5875ffb20dbdf25b85909d682040b5fdc10bec5bcb909a43a545149b3b47cb2d  research/02-data-adaptation/materials/2026-12-09-cross-kind.json
-c140516518afc93f2622bdd1832a6ad4ffe7e58afb4edb9bf3954a8595671d4b  research/03-knowhere-integration/README.md
+2c33e99b437605b1f5a8289b06329b0d24d5ae29f376d818e0b9f8d54bddb905  research/03-knowhere-integration/README.md
 bf11d90d05058a609339fe797d738782bc7fd167f628fca8b5c32b0a36f72fc8  research/03-knowhere-integration/analysis/2026-12-01.md
 1d5212114dc527b8500d188740d3448513f1e49751b25bdfcf7e8adbd2c1173f  research/03-knowhere-integration/analysis/2026-12-02.md
 05f6505faffd226d06e1cad304ba4690d2d34c10383af8f8a7ace0a98b90a07e  research/03-knowhere-integration/analysis/2026-12-03.md

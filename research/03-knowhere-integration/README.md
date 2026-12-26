@@ -55,7 +55,7 @@ As needed / 按需: [December 11–20 / 12 月 11–20 日](https://github.com/l
 
 ## December 26 source review / 12 月 26 日源码研究
 
-[Analysis](analysis/2026-12-26.md) · [Evidence](evidence/2026-12-26-evidence.json) · [Human reading](content/2026-12-26.md)
+[Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-26.md) · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-26-evidence.json) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-26.md)
 
 ## Dated evidence index
 
