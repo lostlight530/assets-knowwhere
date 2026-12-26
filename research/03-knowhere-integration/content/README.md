@@ -1,5 +1,9 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+Standalone bilingual readings on technical mechanisms, interface semantics, lifecycle and worked use cases, with relevant principles, context, examples and limits. Read either language on its own; follow the source and research links when checking specific findings
+
+围绕技术机制、接口语义、资源生命周期与实际用例提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
+
 ## 12 月 26 日 / December 26
 
 - [Media readability, timing and transcription / 媒体可读取、可计时与可转写](2026-12-26.md)

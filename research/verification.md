@@ -1,5 +1,11 @@
 # Evidence and verification / 证据与验证
 
+## Evidence and reader interpretation / 科研证据与人类解读
+
+Professional research evidence identifies the actual source, method, input, observation or execution, result and limitation. Human readings and practice may explain or apply those findings independently; an illustrative exercise, a source review or an observed replay remains explicitly distinguishable. Archive presence and editorial completeness do not establish a new run or scientific acceptance
+
+专业科研证据对应实际来源、方法、输入、观测或执行、结果与边界；人类读物与实践可独立解释和应用相关知识，明确教学示例、源码复核与真实复算之间的区别；归档和内容完善不意味着新增执行或科研验收
+
 ## December 26 historical locator correction / 12 月 26 日历史定位纠正
 
 Correction at 2026-12-26T02:42:27+00:00 UTC, Asia/Shanghai logical date 2026-12-26, pinned pre-correction commit `e2eed55e82dc06b1b3a09420e7941d74a083a743`. A full-tree read identified 13 remaining URL occurrences with the incorrect repository path segment `assets-knowhere` instead of `assets-knowwhere`: nine in this verification index (original blob `92fccefd2a02e167ecf9e5cba2716540f2b51836`), three in [December 23 analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-23.md) (original blob `3cbdd44af73110c3b8dbebb065e6a15437a8d819`), and one in [December 23 materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-23.json) (original blob `d709f6fa8c19f509958646d607fb586c48e79c4b`). Correct only locator spelling; preserve the original commits, dates, input identities, computation, failure descriptions and evidence boundaries. Correct repository and three fixed commit identifiers were independently read back; known historical failing run details were not recoverable in the later individual read (404), even with the correct repository name. A repaired locator is not restored historical runtime evidence.

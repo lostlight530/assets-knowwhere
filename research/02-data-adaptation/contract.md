@@ -46,6 +46,12 @@ Keep approved input identities, validated bundles and retained local release dir
 
 Input-schema changes require an explicit adapter contract review before adoption. Preserve current/historical identity separation and fail-closed behavior. Native runtime changes follow [Native contract](../01-native-knowledge/contract.md); optional remote plans follow [Integration contract](../03-knowhere-integration/contract.md), the separate integration contract.
 
+## Knowledge and evidence / 知识与证据
+
+Professional research: Actual input identity, schema, denominator, transformations, derived results and replay. Human knowledge: Input-driven data explanation, calculations, version comparison and applied interpretation. The human layer offers complete explanation in each language; the professional layer preserves evidence and methodological depth according to its own question
+
+专业科研：真实输入身份、结构、分母、转换、派生结果与复算；人类知识：数据结构解释、实际计算、版本比较与应用解读；人类层以中英文分别完整表达，科研层按自己的研究问题保留证据与方法深度
+
 ## Record cadence / 记录周期
 
 Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录

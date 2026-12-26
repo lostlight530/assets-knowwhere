@@ -7,7 +7,9 @@ Local, standard-library Python software for versioned knowledge, explicit data a
 
 **[按问题学习 / Learn by question → HUMAN.md](https://github.com/lostlight530/assets-knowwhere/blob/main/HUMAN.md)** — 五区最新知识、独立文章与实践 / Latest knowledge, standalone articles and practice across five areas
 
-Research peers, Agents, Bots, Crawlers and Scripts: use the research index below. The human guide is available online in the repository, separate from the offline software distribution.
+Research peers, Agents, Bots, Crawlers and Scripts: use the evidence-first research index below. Human readers can explore standalone bilingual knowledge and practical works through HUMAN. The human guide is available online in the repository, separate from the offline software distribution. Both layers share reliable sources, not an obligation to duplicate each other's outputs
+
+科研复核从证据优先的五区入口进入，人类读者从 HUMAN 按专业问题阅读独立双语知识与实践，两层共享可靠来源而不强制逐项同步
 
 ## Research / 科研
 

@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 知识阅读 / Reading
 
+Standalone bilingual readings on generative discovery concepts, evaluation methods and usable public-information practices, with relevant principles, context, examples and limits. Read either language on its own; follow the source and research links when checking specific findings
+
+围绕生成式信息发现知识、评价方法与可用的公开信息实践提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
+
 ## 12 月 26 日 / December 26
 
 - [Entity scope and source-repository aggregation / 实体角色与来源仓聚合](2026-12-26.md)

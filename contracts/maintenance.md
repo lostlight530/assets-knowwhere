@@ -10,6 +10,23 @@ Identify source/version, actual review or execution date, method, result and mat
 
 Repository traffic, owner-controlled activity, GEO observations, integration acceptance and adoption have separate denominators and attribution. Keep raw aggregates intact; do not estimate external net traffic or identify people from unique-cloner counts
 
+## Record responsibilities / 记录职责
+
+| Record / 记录 | Public purpose / 公开职责 |
+|---|---|
+| Analysis / 分析 | Research question, method, source-bound reasoning, results and limitations / 研究问题、方法、来源关联分析、结果与边界 |
+| Materials and evidence / 材料与证据 | Original source identity, version, observation or replay fields and provenance / 原始来源身份、版本、观测或复算字段及溯源 |
+| Cases and strategy / 个案与策略 | Bounded examples, alternatives, counterevidence and decision implications / 有界案例、替代解释、反证与决策含义 |
+| Content / 人类知识 | Self-contained bilingual explanation, concepts, mechanisms, examples and applicability / 中英文独立完整表达、概念、机制、实例与适用范围 |
+| Practice / 人类实践 | Usable application or worksheet with explicit inputs, method, results and evidence status / 可使用的实际应用或工作表，明确输入、方法、结果与证据状态 |
+| Experiments, registry and observation / 实验、注册表与观测 | Owning cycle records for material evidence, actual execution or source reconciliation / 归属实质证据、真实执行或来源对账的周期主记录 |
+
+Professional research serves researchers and machine-assisted review with concise, source-bound questions, methods, data, calculations, findings and their limits. Human knowledge serves independent reading and practical application: each Chinese and English treatment should be complete in its own right, explain relevant mechanisms and examples, and distinguish actual execution from illustrative or unexecuted work. The two layers may develop independently and need not mirror each other
+
+专业科研面向研究者与机器辅助复核，重视来源、方法、数据、计算、发现和边界的充分证据表达；人类知识面向独立阅读和实际应用，中文与英文各自完整表达，结合适用机制与实例，区分真实执行、教学示例和待执行事项；两层可以独立发展，不要求内容逐项同步
+
+Review the record against its own purpose and actual evidence, not against another layer's format or length. Preserve dated originals and distinguish content extension from additional scientific execution / 按各自职责和实际证据核验，不以另一层格式或篇幅代替质量；保留历史记录，区分内容扩展与新增科研执行
+
 ## Engineering
 
 - Update authoritative sources and relevant tests; regenerate public output and refresh the allowlisted SHA-256 manifest

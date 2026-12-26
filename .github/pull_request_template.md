@@ -6,6 +6,8 @@ Describe the change and the user or research outcome it enables
 
 - [ ] I selected the correct research area and authoritative source location
 - [ ] I kept professional research, human knowledge and runtime behavior distinct
+- [ ] Research claims have relevant source, method, results and boundaries; human works are independently useful and complete in both languages where applicable
+- [ ] Practice examples distinguish expected outcomes, actual execution and external acceptance
 - [ ] I did not change another area's contract or product ownership without an explicit reason
 
 State the area, knowledge layer and owning path. For dated research, name its logical date or applicable on-demand ten-day window and keep it separate from actual execution or review time

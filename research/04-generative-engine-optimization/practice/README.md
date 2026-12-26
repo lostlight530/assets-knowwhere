@@ -1,5 +1,9 @@
 # 生成式信息发现 / GEO — 实际应用 / Practice
 
+Independent bilingual application guides and worksheets. Identify the task, inputs, method, expected or observed result, interpretation and applicability; separate teaching examples and unexecuted steps from actual replay or external acceptance
+
+独立双语实践与工作表，说明任务、输入、方法、预期或实际结果、解读与适用范围；教学示例及待执行步骤与真实复算、外部验收分别记录
+
 ## 12 月 26 日 / December 26
 
 - [Entity scope and source-repository aggregation / 实体角色与来源仓聚合](2026-12-26.md)

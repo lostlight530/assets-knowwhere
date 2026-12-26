@@ -1,5 +1,9 @@
 # Data adaptation / 数据适配
 
+Professional research: Actual input identity, schema, denominator, transformations, derived results and replay. Human knowledge: Input-driven data explanation, calculations, version comparison and applied interpretation. Read the evidence-facing and human-facing collections through their respective entries
+
+专业科研：真实输入身份、结构、分母、转换、派生结果与复算；人类知识：数据结构解释、实际计算、版本比较与应用解读；分别从对应入口查阅两类内容
+
 [Source inventory / 原始库存](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/inventory/census-2024-counties/README.md) — 128 retained public Census source rows, independent of Model Atlas compatibility replay / 首批 128 条公开 Census 源记录，与 Model Atlas 兼容性回放独立
 
 [按日期定位科研证据 / Find evidence by date](#dated-evidence-index) · [五区科研入口 / Research across all five areas](../README.md)

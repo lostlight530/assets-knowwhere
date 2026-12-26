@@ -1,5 +1,9 @@
 # GEO / 生成式信息发现
 
+Professional research: Source-attributed discovery research, registry evidence and distinct actual observation status. Human knowledge: Generative discovery concepts, evaluation methods and usable public-information practices. Read the evidence-facing and human-facing collections through their respective entries
+
+专业科研：来源关联的信息发现研究、注册表证据及独立真实观测状态；人类知识：生成式信息发现知识、评价方法与可用的公开信息实践；分别从对应入口查阅两类内容
+
 [按日期定位科研证据 / Find evidence by date](#dated-evidence-index) · [人类主题与读物 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/README.md) · [人类实际练习 / Human practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/README.md) · [五区科研入口 / Research across all five areas](../README.md)
 
 ## December 13 research / 12 月 13 日科研

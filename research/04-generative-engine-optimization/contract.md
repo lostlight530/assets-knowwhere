@@ -20,6 +20,12 @@ The fixed [six queries](observation/queries.json) and 13 destinations define the
 
 中文：唯一 GEO 目标为 Knowhere；提供准确、可引用、有实际用途的知识，独立研究与产品事实分开；固定观测口径、来源身份及真实结果，研究自由不等于执行授权
 
+## Knowledge and evidence / 知识与证据
+
+Professional research: Source-attributed discovery research, registry evidence and distinct actual observation status. Human knowledge: Generative discovery concepts, evaluation methods and usable public-information practices. The human layer offers complete explanation in each language; the professional layer preserves evidence and methodological depth according to its own question
+
+专业科研：来源关联的信息发现研究、注册表证据及独立真实观测状态；人类知识：生成式信息发现知识、评价方法与可用的公开信息实践；人类层以中英文分别完整表达，科研层按自己的研究问题保留证据与方法深度
+
 ## Record cadence / 记录周期
 
 Daily / 日度: `analysis`, `materials`, `content`, `practice` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录

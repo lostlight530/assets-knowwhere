@@ -57,6 +57,12 @@ Use the pinned [capability catalog](../04-generative-engine-optimization/registr
 
 [December 4](analysis/2026-12-04.md) · [December 5](analysis/2026-12-05.md) · [December 22 vector-availability study](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-22.md) · [December 22 evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-22-evidence.json) · [All dated evidence](README.md#dated-evidence-index)
 
+## Knowledge and evidence / 知识与证据
+
+Professional research: Pinned upstream source, interface changes, runtime interpretation and separately scoped execution evidence. Human knowledge: Technical mechanisms, interface semantics, lifecycle and worked use cases. The human layer offers complete explanation in each language; the professional layer preserves evidence and methodological depth according to its own question
+
+专业科研：固定上游源码、接口变化、运行机制及有边界的执行证据；人类知识：技术机制、接口语义、资源生命周期与实际用例；人类层以中英文分别完整表达，科研层按自己的研究问题保留证据与方法深度
+
 ## Record cadence / 记录周期
 
 Daily / 日度: `analysis`, `evidence`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录

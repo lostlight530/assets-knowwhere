@@ -39,6 +39,12 @@ Stale generation requires fresh head inspection. Corrupt candidates or eligible 
 
 中文：显式输入、不可变版本、受控激活、历史引用与只读审计；本地状态由原生内核自主维护
 
+## Knowledge and evidence / 知识与证据
+
+Professional research: Source-attributed native knowledge questions, identity models, local method and reproducible cases. Human knowledge: Native knowledge concepts, identity, lifecycle, quality and applications. The human layer offers complete explanation in each language; the professional layer preserves evidence and methodological depth according to its own question
+
+专业科研：来源关联的原生知识问题、身份模型、本地方法与可复核案例；人类知识：原生知识概念、身份、生命周期、质量与应用；人类层以中英文分别完整表达，科研层按自己的研究问题保留证据与方法深度
+
 ## Record cadence / 记录周期
 
 Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录

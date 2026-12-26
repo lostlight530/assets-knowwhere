@@ -1,5 +1,9 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+Standalone bilingual readings on native knowledge concepts, identity, lifecycle, quality and applications, with relevant principles, context, examples and limits. Read either language on its own; follow the source and research links when checking specific findings
+
+围绕原生知识概念、身份、生命周期、质量与应用提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
+
 ## 12 月 26 日 / December 26
 
 - [Citation granularity and source dependence / 引用粒度与来源依赖](2026-12-26.md)

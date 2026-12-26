@@ -1,5 +1,9 @@
 # Area 05 · Audience & competitive intelligence / 产品受众与竞争情报
 
+Professional research: Public needs, comparable product evidence, cases, alternatives, strategy and counterevidence. Human knowledge: Product reasoning, audience needs, UX/DX/AX, decision examples and practical worksheets. Read the evidence-facing and human-facing collections through their respective entries
+
+专业科研：公开需求、可比产品证据、案例、替代方案、策略与反证；人类知识：产品判断、受众需求、UX/DX/AX、决策案例与实践工作表；分别从对应入口查阅两类内容
+
 [按日期定位科研证据 / Find evidence by date](#dated-evidence-index) · [五区科研入口 / Research across all five areas](../README.md)
 
 ## December 13 research / 12 月 13 日科研

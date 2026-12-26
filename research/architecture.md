@@ -12,6 +12,14 @@
 
 01–03 retain autonomous governance; 04–05 create Knowhere external product value through independent inquiry. These are parallel research domains, not sequential execution stages
 
+## Two knowledge layers / 双层知识体系
+
+Research-facing records support professional and machine-assisted verification; human-facing works provide independently readable bilingual knowledge and application. Each layer can develop independently across the five areas
+
+科研层支撑专业与机器辅助复核，人类层提供中英文独立阅读的知识和应用；两层在五区各自发展
+
+Across the five areas, the evidence-facing layer owns the research record; the human-facing layer owns its readable explanation or practical work. Neither layer changes implementation ownership, external authorization or the scientific status of the other / 五区的科研层维护研究记录，人类层维护可读知识和实践；两层均不改变实现归属、外部授权或另一层的科学状态
+
 ## Runtime and identity
 
 Native SQLite stores immutable revisions; guarded generation CAS selects an active head. Local lexical search uses active heads; historical reads use explicit revision identity. The adapter validates its two CSV inputs and owns an independent release-bundle lifecycle. Selected derived cards enter the native record interface without activation. Knowhere plans and explicit bindings preserve distinct local revision, release and remote document identities. No native dependency on the remote SDK
