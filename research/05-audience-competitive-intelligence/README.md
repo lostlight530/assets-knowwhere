@@ -144,3 +144,7 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 ## December 27 professional research / 12 月 27 日专业科研
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-27.md) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-27.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-27.json) · [strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-27.md)
+
+## December 27 human works / 12 月 27 日人类知识与实践
+
+[Task-specific product value / 任务特定的产品价值与验收](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-27.md) · [A task-gating worksheet / 任务门禁工作表](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-27.md)

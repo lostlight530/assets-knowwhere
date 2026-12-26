@@ -108,3 +108,7 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 ## December 27 professional research / 12 月 27 日专业科研
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-27.md) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-27.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-27.json)
+
+## December 27 human works / 12 月 27 日人类知识与实践
+
+[Weighting and the unit of analysis / 加权与分析单位](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-27.md)
