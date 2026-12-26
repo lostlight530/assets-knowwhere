@@ -4,9 +4,9 @@
 
 Choose a question to read or try below. To verify a conclusion, inspect inputs, or determine whether an exercise ran, use the [research entry point](research/README.md#research-routes-by-audience--两类受众怎么走) to find analysis and evidence by area and date
 
-12 月 1–25 日共有 125 篇独立阅读与 50 份应用工作表；按任务学习不必逐日阅读。若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
+12 月 1–25 日共有 125 篇独立阅读与 50 份应用工作表；12 月 26 日新增五篇阅读与两份应用工作表；按任务学习不必逐日阅读。若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
 
-December 1–25 contains 125 standalone readings and 50 application worksheets. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
+December 1–25 contains 125 standalone readings and 50 application worksheets; December 26 adds five readings and two worksheets. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
 
 ## 按实际问题阅读 / Read by your task
 
@@ -24,6 +24,14 @@ December 1–25 contains 125 standalone readings and 50 application worksheets. 
 | 来源都在，但有没有给错声明 / Does each claim have the right source? | [按声明核对 / Check per claim](research/04-generative-engine-optimization/content/2026-12-17.md) | [运行负面对照 / Run the negative control](research/04-generative-engine-optimization/practice/2026-12-17.md) |
 | 该不该投入历史复验 / Is historical replay worth the investment? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
 | 怎么交材料给离线读者 / What should I hand to an offline reader? | [三种产物怎么选 / Choose the right artifact](research/05-audience-competitive-intelligence/content/2026-12-17.md) | [按路径验收离线交付 / Verify the offline handoff](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
+
+## December 26 / 12 月 26 日
+
+- 1 · [Citation granularity and source dependence / 引用粒度与来源依赖](research/01-native-knowledge/content/2026-12-26.md)
+- 2 · [Rank by proportion or absolute area / 比例排序与绝对面积排序](research/02-data-adaptation/content/2026-12-26.md)
+- 4 · [Entity scope and source-repository aggregation / 实体角色与来源仓聚合](research/04-generative-engine-optimization/content/2026-12-26.md) · [Practice](research/04-generative-engine-optimization/practice/2026-12-26.md)
+- 5 · [Media handoff and empty-output acceptance / 媒体交接与空结果验收](research/05-audience-competitive-intelligence/content/2026-12-26.md) · [Practice](research/05-audience-competitive-intelligence/practice/2026-12-26.md)
+- 03 · [Media admission and transcription / 媒体准入与转写](research/03-knowhere-integration/content/2026-12-26.md)
 
 ## December 25 / 12 月 25 日
 

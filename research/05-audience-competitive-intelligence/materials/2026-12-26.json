@@ -1,0 +1,82 @@
+{
+  "logical_date": "2026-12-26",
+  "logical_timezone": "Asia/Shanghai",
+  "actual_replay_cutoff_utc": "2026-12-26T01:21:36.630Z",
+  "baseline": "239eb892b92c1ad99d8042b2a4380a58a3f14528",
+  "sources": [
+    {
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "representation": "search result excerpt"
+    },
+    {
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/troubleshooting",
+      "representation": "search result excerpt"
+    },
+    {
+      "url": "https://github.com/Ontos-AI/knowhere/pull/721",
+      "representation": "PR metadata and source reviewed separately"
+    }
+  ],
+  "method": "Independent product decision model: six synthetic scenarios with readability, audio presence and recognition sentence count; expected classes specified and compared against a naive nonempty-text gate. Documentation review of FFprobe and Google speech empty-result caveats in search representations, not original body capture.",
+  "result": {
+    "results": [
+      {
+        "id": "video-only",
+        "readable": true,
+        "audio": false,
+        "sentences": 0,
+        "expected": "metadata",
+        "result": "metadata",
+        "naive": "reject"
+      },
+      {
+        "id": "silent-audio",
+        "readable": true,
+        "audio": true,
+        "sentences": 0,
+        "expected": "review-empty",
+        "result": "review-empty",
+        "naive": "reject"
+      },
+      {
+        "id": "recognition-mismatch",
+        "readable": true,
+        "audio": true,
+        "sentences": 0,
+        "expected": "review-empty",
+        "result": "review-empty",
+        "naive": "reject"
+      },
+      {
+        "id": "valid-speech",
+        "readable": true,
+        "audio": true,
+        "sentences": 2,
+        "expected": "speech",
+        "result": "speech",
+        "naive": "speech"
+      },
+      {
+        "id": "broken",
+        "readable": false,
+        "audio": false,
+        "sentences": 0,
+        "expected": "reject",
+        "result": "reject",
+        "naive": "reject"
+      },
+      {
+        "id": "visual-only-request",
+        "readable": true,
+        "audio": false,
+        "sentences": 0,
+        "expected": "metadata",
+        "result": "metadata",
+        "naive": "reject"
+      }
+    ],
+    "correct": 6,
+    "naive": 2
+  },
+  "limits": "No media bytes, cloud ASR, pricing, product deployment, user research or adoption measured in this continuation. Alternative visual or multimodal workflows remain necessary when task requires visual evidence."
+}

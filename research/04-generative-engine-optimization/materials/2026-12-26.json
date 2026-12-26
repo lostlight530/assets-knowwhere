@@ -1,0 +1,65 @@
+{
+  "logical_date": "2026-12-26",
+  "logical_timezone": "Asia/Shanghai",
+  "actual_replay_cutoff_utc": "2026-12-26T01:21:36.630Z",
+  "baseline": "239eb892b92c1ad99d8042b2a4380a58a3f14528",
+  "sources": [
+    {
+      "path": "research/04-generative-engine-optimization/registry/entities.json",
+      "commit": "239eb892b92c1ad99d8042b2a4380a58a3f14528",
+      "blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+      "sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+      "bytes": 5823
+    },
+    {
+      "path": "research/04-generative-engine-optimization/observation/queries.json",
+      "commit": "239eb892b92c1ad99d8042b2a4380a58a3f14528",
+      "blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+      "sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+      "bytes": 879
+    }
+  ],
+  "method": "Count distinct registry entities and source_repo groups, cross-tab declared scopes; count fixed query kinds. Compare entity role with repository-level collapse; no query execution and no registry mutation.",
+  "result": {
+    "entities": 13,
+    "queries": 6,
+    "counts": {
+      "primary_target": 3,
+      "owner_context": 1,
+      "target_ecosystem": 6,
+      "related_context": 3
+    },
+    "sourceGroups": {
+      "Ontos-AI/knowhere": [
+        "primary_target",
+        "owner_context",
+        "primary_target",
+        "primary_target"
+      ],
+      "Ontos-AI/knowhere-python-sdk": [
+        "target_ecosystem",
+        "target_ecosystem"
+      ],
+      "Ontos-AI/knowhere-node-sdk": [
+        "target_ecosystem",
+        "target_ecosystem"
+      ],
+      "Ontos-AI/knowhere-self-hosted": [
+        "target_ecosystem"
+      ],
+      "Ontos-AI/knowhere-dashboard": [
+        "target_ecosystem"
+      ],
+      "Ontos-AI/hipohipo-plugins": [
+        "related_context",
+        "related_context",
+        "related_context"
+      ]
+    },
+    "queryTypes": {
+      "unbranded": 4,
+      "branded": 2
+    }
+  },
+  "limits": "Static registry classification only. No engine response, ranking, retrieval, mention, referral traffic or adoption observed."
+}

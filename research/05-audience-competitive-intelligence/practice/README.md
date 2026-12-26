@@ -1,5 +1,9 @@
 # 产品受众与竞争情报 / Product intelligence — 实际应用 / Practice
 
+## 12 月 26 日 / December 26
+
+- [Media handoff and empty-output acceptance / 媒体交接与空结果验收](2026-12-26.md)
+
 ## 12 月 25 日 / December 25
 
 - 12-25 · [An evidence-span worksheet / 可复核文本定位工作表](2026-12-25.md)

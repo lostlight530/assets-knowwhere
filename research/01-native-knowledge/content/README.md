@@ -1,5 +1,9 @@
 # 原生知识 / Native knowledge — 知识阅读 / Reading
 
+## 12 月 26 日 / December 26
+
+- [Citation granularity and source dependence / 引用粒度与来源依赖](2026-12-26.md)
+
 ## 12 月 25 日 / December 25
 
 - 12-25 · [Identity has more than one dimension / 知识资产的多维身份](2026-12-25.md)

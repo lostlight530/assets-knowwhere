@@ -1,5 +1,9 @@
 # 技术互操作 / Technical integration — 知识阅读 / Reading
 
+## 12 月 26 日 / December 26
+
+- [Media readability, timing and transcription / 媒体可读取、可计时与可转写](2026-12-26.md)
+
 ## 12 月 25 日 / December 25
 
 - 12-25 · [Represent unfinished search without inventing an absence / 用状态表达未完成检索](2026-12-25.md)

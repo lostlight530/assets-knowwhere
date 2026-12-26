@@ -51,6 +51,10 @@ Daily / 日度: `analysis`, `materials`, `content`, `practice` — one correspon
 
 As needed / 按需: [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md), [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
 
+## December 26 research / 12 月 26 日研究
+
+[analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-26.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-26.json) · [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-26.md) · [practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-26.md)
+
 ## Dated evidence index
 
 日度分析与材料按北京时间日期对应；相对链接随当前检出版本，「Git · latest」链接到仓库 main 当前版，「archive」明确保留历史固定提交；24 日×2 类共48个科研位置，两套人类主题索引另列24篇读物和24篇练习，不重复计为科研记录
@@ -59,9 +63,9 @@ Select a logical date (Asia/Shanghai), then match analysis against its material.
 
 | Date / 日期 | Analysis / 分析 | Materials / 材料 |
 |---|---|---|
-| 2026-12-25 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-25.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-25.json) |
-| 2026-12-24 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-24.md) | [materials · Git](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-24.json) |
-| 2026-12-23 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-23.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-23.json) |
+| 2026-12-25 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-25.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-25.json) |
+| 2026-12-24 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-24.md) | [materials · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-24.json) |
+| 2026-12-23 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-23.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-23.json) |
 | 2026-12-22 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-22.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-22.json) |
 | 2026-12-21 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-21.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-21.json) |
 | 2026-12-20 | [analysis · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-20.md) | [materials · Git · latest](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-20.json) |

@@ -53,6 +53,10 @@ Baseline: [six records](materials/baseline.json). December 1–5: SKOS, DCAT, DQ
 
 Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
 
+## December 26 research / 12 月 26 日研究
+
+[analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-26.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-26.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-26.md) · [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-26.md)
+
 ## Dated evidence index
 
 日度分析、材料与复验按北京时间日期对应。相对链接随当前检出版本；标有「Git」的材料只在仓库查阅，并固定至本次核对版本

@@ -61,6 +61,10 @@ Daily / 日度: `analysis`, `materials`, `cases`, `content` — one correspondin
 
 As needed / 按需: [Current 12/21–30 cycle](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-21--2026-12-30.md) · [Previous 12/11–20 cycle](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
 
+## December 26 research / 12 月 26 日研究
+
+[analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-26.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-26.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-26.md) · [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-26.md)
+
 ## Dated evidence index
 
 日度分析、材料与复验按北京时间日期对应；下表指当前权威记录，标有「Git」的条目从主分支访问；历史固定版本在上方专题入口和各回执保留

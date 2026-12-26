@@ -1,0 +1,228 @@
+{
+  "logical_date": "2026-12-26",
+  "logical_timezone": "Asia/Shanghai",
+  "actual_readback_cutoff_utc": "2026-12-26T01:20:11.983Z",
+  "baseline": "239eb892b92c1ad99d8042b2a4380a58a3f14528",
+  "upstream_pr": "https://github.com/Ontos-AI/knowhere/pull/721",
+  "merged_at_utc": "2026-12-25T08:49:45Z",
+  "release": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.110",
+  "published_at_utc": "2026-12-25T08:52:33Z",
+  "old_commit": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+  "new_commit": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+  "source_refs": [
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "AGENTS.md",
+      "blob": "66ac45e5e9112611b04ccac5a2d4744d66784d24",
+      "tree_blob": "66ac45e5e9112611b04ccac5a2d4744d66784d24",
+      "bytes": 33648,
+      "sha256": "f8cba347cb82fb2928f58595b5c72d43df0104b38f83956fdc6decafc15e9d2a"
+    },
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "apps/worker/app/services/document_ingestion/media_duration_policy.py",
+      "blob": "68373c7b7da30661cf1b9ea48999242c029777b5",
+      "tree_blob": "68373c7b7da30661cf1b9ea48999242c029777b5",
+      "bytes": 6012,
+      "sha256": "d9e8578b21b55f38f6d7d4e278245cc3b7e5bfdedea2000628977a8ad1848c5a"
+    },
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "apps/worker/app/services/document_parser/formats/media/parser.py",
+      "blob": "330edb3fb3871dd46abed52075ea229bcb135f07",
+      "tree_blob": "330edb3fb3871dd46abed52075ea229bcb135f07",
+      "bytes": 7028,
+      "sha256": "8d14f054286280bcaa137e3aacb4f9741dfbce58f7be39b3d1032b24e00b3af8"
+    },
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "apps/worker/app/services/document_parser/formats/media/probe.py",
+      "blob": "686e3505a48519094ba44eb3f6dcdfd9fea779a8",
+      "tree_blob": "686e3505a48519094ba44eb3f6dcdfd9fea779a8",
+      "bytes": 7147,
+      "sha256": "43168dc8f3a6d8219409c4022a2edfd704c20a189281a38b5a312d0c3214ccec"
+    },
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "apps/worker/app/services/page_memory/presentation_media.py",
+      "blob": "abd2a40e1fc829e09a1e91d7274f5273dddbff24",
+      "tree_blob": "abd2a40e1fc829e09a1e91d7274f5273dddbff24",
+      "bytes": 16282,
+      "sha256": "4fde97fdc4edb86261175e70cab87f22a24dd9fe769eb124b483a858e6e7585e"
+    },
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "apps/worker/tests/contract/test_media_duration_policy_contract.py",
+      "blob": "e9161addd10b465fad90c36199aa902d6a1feb64",
+      "tree_blob": "e9161addd10b465fad90c36199aa902d6a1feb64",
+      "bytes": 7753,
+      "sha256": "7d2f0be0e59e0cd60920515635035f7fd4e530d07ec466edf8c727b909f8ffd1"
+    },
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "apps/worker/tests/contract/test_media_parse_contract.py",
+      "blob": "94a3d155a58ee70ca904e5821a061672083c588d",
+      "tree_blob": "94a3d155a58ee70ca904e5821a061672083c588d",
+      "bytes": 41271,
+      "sha256": "dd2131f5f372524637a8879a9d098354df90b989765681efc2626c15f6821e0b"
+    },
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "apps/worker/tests/contract/test_media_probe_contract.py",
+      "blob": "ba070cff019b42bbd79c17d25a621c5f3b6c9881",
+      "tree_blob": "ba070cff019b42bbd79c17d25a621c5f3b6c9881",
+      "bytes": 3927,
+      "sha256": "578c91926347a3d970749c931173ba9e6d3f3a60b18bc88225b168c8db9d0d3c"
+    },
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "apps/worker/tests/contract/test_pptx_embedded_media_contract.py",
+      "blob": "51b4d2a445057eccf469748bfc312622a79668fd",
+      "tree_blob": "51b4d2a445057eccf469748bfc312622a79668fd",
+      "bytes": 26285,
+      "sha256": "e9b683ae42d9255fb8fa639265c220e86251f435c88dac58d7fd29715ba28e61"
+    },
+    {
+      "ref": "8c9889aa5543cdb426075167f727e0f86c9a3af1",
+      "path": "packages/shared-python/shared/services/chunks/asset_descriptor.py",
+      "blob": "f002f578e57c0f76dad195f1a3e36cae34bee3cf",
+      "tree_blob": "f002f578e57c0f76dad195f1a3e36cae34bee3cf",
+      "bytes": 11097,
+      "sha256": "8cb051c4809fdde7005a78aac68507128b13b0e07af4ec6fdba87bcb8f3b06db"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "AGENTS.md",
+      "blob": "2d732b5566c38225cf233a08f8058d84faf9f0e4",
+      "tree_blob": "2d732b5566c38225cf233a08f8058d84faf9f0e4",
+      "bytes": 34073,
+      "sha256": "5b66c50583e8079eae03721f7da457455a4700371477842e83a7615b0e1e64af"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "apps/worker/app/services/document_ingestion/media_duration_policy.py",
+      "blob": "c52b3470bfa398f80049d5acd80a444d6ded2518",
+      "tree_blob": "c52b3470bfa398f80049d5acd80a444d6ded2518",
+      "bytes": 5991,
+      "sha256": "a67b01c2ccb46494e61e0ba3628d485cf83f2fa98a101ea66b336692d1fa51dc"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "apps/worker/app/services/document_parser/formats/media/parser.py",
+      "blob": "80168180c840ce809743649f9ae97259812b2058",
+      "tree_blob": "80168180c840ce809743649f9ae97259812b2058",
+      "bytes": 6957,
+      "sha256": "3e300fcaee2b203a7b418767a39ed4967be0cedae2eec09c5958d0eda8ff5577"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "apps/worker/app/services/document_parser/formats/media/probe.py",
+      "blob": "39232ad0c55e339f9f7a27243ac339b99555133b",
+      "tree_blob": "39232ad0c55e339f9f7a27243ac339b99555133b",
+      "bytes": 6597,
+      "sha256": "d9a34eabedf53ea57bbd82aa5d37f547b03859cc1a00dcdeadadecfbb3248bb3"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "apps/worker/app/services/document_parser/formats/media/speech.py",
+      "blob": "ae56e4b4024263277f5b5fbe567969e98b1fdc7c",
+      "tree_blob": "ae56e4b4024263277f5b5fbe567969e98b1fdc7c",
+      "bytes": 1031,
+      "sha256": "f2566b25d8c415e7ec952cf84f5f5e22c1f36acc570d56a871d14f9d00655608"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "apps/worker/app/services/page_memory/presentation_media.py",
+      "blob": "1a7889d9a27e97787e88646eb8d03c679b5ff36d",
+      "tree_blob": "1a7889d9a27e97787e88646eb8d03c679b5ff36d",
+      "bytes": 16210,
+      "sha256": "e770d55c34f901eec98a40c8eeaba70d8367db2c673a573b5e5a6ead8bfeed32"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "apps/worker/tests/contract/test_media_duration_policy_contract.py",
+      "blob": "a97302c16319e4b9b29a9768e8b4c944c2fb8dc8",
+      "tree_blob": "a97302c16319e4b9b29a9768e8b4c944c2fb8dc8",
+      "bytes": 6974,
+      "sha256": "de64c8ddd3f128dc0fba83eba2365f3bc855c2eaed8a80051e90b6295aeb1f66"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "apps/worker/tests/contract/test_media_parse_contract.py",
+      "blob": "ab2b6c93b6adbf444a761008360d9ee9f436808e",
+      "tree_blob": "ab2b6c93b6adbf444a761008360d9ee9f436808e",
+      "bytes": 42253,
+      "sha256": "ae0e4a10cec96aeba6e355c72fc13d6d0511900eab331ddbf7ae00598998d7a0"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "apps/worker/tests/contract/test_media_probe_contract.py",
+      "blob": "d6cf522c836c509856fdad477c1313d91a0f6b53",
+      "tree_blob": "d6cf522c836c509856fdad477c1313d91a0f6b53",
+      "bytes": 2336,
+      "sha256": "11606568f21e129436ca774d9ad2211915f00df33f1ad5c55e7ea6ed9729c810"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "apps/worker/tests/contract/test_pptx_embedded_media_contract.py",
+      "blob": "9ec58102d7e8782f5268194bb450578ffa0c4c44",
+      "tree_blob": "9ec58102d7e8782f5268194bb450578ffa0c4c44",
+      "bytes": 26333,
+      "sha256": "9893d4cb5cef6cefabd6dcf4628c546627e1fc73ef8a4d8fca5d8621ba21f5f2"
+    },
+    {
+      "ref": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+      "path": "packages/shared-python/shared/services/chunks/asset_descriptor.py",
+      "blob": "2812c7670c02da4883672bdac31e598b4b3ecddc",
+      "tree_blob": "2812c7670c02da4883672bdac31e598b4b3ecddc",
+      "bytes": 11459,
+      "sha256": "f87c5292294ff4f271e7aed255852cad255bab2189a5b968a9d6e35dbb1d92d0"
+    }
+  ],
+  "source_check": [
+    [
+      "before no-audio rejection",
+      true
+    ],
+    [
+      "after no-audio rejection removed",
+      true
+    ],
+    [
+      "video stream duration fallback",
+      true
+    ],
+    [
+      "speech helper short-circuit",
+      true
+    ],
+    [
+      "speechless record",
+      true
+    ],
+    [
+      "full duration marker",
+      true
+    ],
+    [
+      "outline only if speech",
+      true
+    ],
+    [
+      "shared marker",
+      true
+    ],
+    [
+      "presentation calls common helper",
+      true
+    ],
+    [
+      "duration policy checks threshold",
+      true
+    ]
+  ],
+  "classification": "connector UTF-8 source readback, Git blob identities match pinned trees; hash over returned UTF-8 bytes; literal source assertions only",
+  "upstream_execution": "NOT_EXECUTED",
+  "remote_service": "NOT_EXECUTED",
+  "prior_early_candidate": "Earlier session reported additional fixture runs but candidate bodies could not be recovered in this session; those runs are not represented by this new evidence"
+}

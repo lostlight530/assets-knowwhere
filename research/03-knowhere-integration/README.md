@@ -53,6 +53,10 @@ Daily / 日度: `analysis`, `evidence`, `content` — one corresponding record p
 
 As needed / 按需: [December 11–20 / 12 月 11–20 日](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-11--2026-12-20.md) · [December 1–10 / 12 月 1–10 日](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
 
+## December 26 source review / 12 月 26 日源码研究
+
+[Analysis](analysis/2026-12-26.md) · [Evidence](evidence/2026-12-26-evidence.json) · [Human reading](content/2026-12-26.md)
+
 ## Dated evidence index
 
 日度分析、材料与复验按北京时间日期对应。相对链接随当前检出版本；标有「Git」的材料只在仓库查阅，并固定至本次核对版本
@@ -62,6 +66,7 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 | Date / 日期 | Analysis / 分析 | Evidence / 证据 |
 |---|---|---|
 | 2026-12-18 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-18.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-18-evidence.json) |
+| 2026-12-26 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-26.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-26-evidence.json) |
 | 2026-12-25 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-25.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-25-evidence.json) |
 | 2026-12-24 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-24.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-24-evidence.json) |
 | 2026-12-23 | [analysis · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-23.md) | [evidence · Git](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-23-evidence.json) |
