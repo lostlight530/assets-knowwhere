@@ -4,6 +4,10 @@ Standalone bilingual readings on generative discovery concepts, evaluation metho
 
 围绕生成式信息发现知识、评价方法与可用的公开信息实践提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 27 日 / December 27
+
+- [Version-aware product discovery / 版本感知的产品信息发现](2026-12-27.md)
+
 ## 12 月 26 日 / December 26
 
 - [Entity scope and source-repository aggregation / 实体角色与来源仓聚合](2026-12-26.md)

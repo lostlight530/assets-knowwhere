@@ -4,6 +4,10 @@ Independent bilingual application guides and worksheets. Identify the task, inpu
 
 独立双语实践与工作表，说明任务、输入、方法、预期或实际结果、解读与适用范围；教学示例及待执行步骤与真实复算、外部验收分别记录
 
+## 12 月 27 日 / December 27
+
+- [A task-gating worksheet / 任务门禁工作表](2026-12-27.md)
+
 ## 12 月 26 日 / December 26
 
 - [Media handoff and empty-output acceptance / 媒体交接与空结果验收](2026-12-26.md)

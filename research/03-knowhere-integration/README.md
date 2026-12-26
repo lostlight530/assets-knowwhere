@@ -101,3 +101,7 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 ## December 27 professional research / 12 月 27 日专业科研
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-27.md) · [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-27-evidence.json)
+
+## December 27 human works / 12 月 27 日人类知识与实践
+
+[Commit, retention and recovery / 提交、归档保留与恢复](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-27.md)

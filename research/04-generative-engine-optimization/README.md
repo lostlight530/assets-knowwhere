@@ -98,3 +98,7 @@ Select a logical date (Asia/Shanghai), then match analysis against its material.
 ## December 27 professional research / 12 月 27 日专业科研
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-27.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-27.json)
+
+## December 27 human works / 12 月 27 日人类知识与实践
+
+[Version-aware product discovery / 版本感知的产品信息发现](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-27.md) · [A versioned navigation reconciliation worksheet / 版本导航对账工作表](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-27.md)
