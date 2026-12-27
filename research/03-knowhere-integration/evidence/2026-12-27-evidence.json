@@ -33,7 +33,7 @@
       "repository": "Ontos-AI/knowhere-node-sdk",
       "path": "src/storage/streamed-parsed-document-sync.ts",
       "commit": "0b0e6ff4390dc639f9bd3dca516f3cd2c3d50355",
-      "blob": "4d963f72bc5940b1c7fefcf1ad4985e8ae66c168e"
+      "blob": "4d963f72bc5940b1c7efcf1ad4985e8ae66c168e"
     },
     {
       "repository": "Ontos-AI/knowhere-node-sdk",
@@ -84,5 +84,20 @@
     ],
     "service": "NOT_EXECUTED"
   },
-  "limits": "NOT_EXECUTED: SDK tests, package installation, remote service, archive transfer. Source review only."
+  "limits": "NOT_EXECUTED: SDK tests, package installation, remote service, archive transfer. Source review only.",
+  "correction_history": [
+    {
+      "reviewed_at_utc": "2026-12-27T12:48:40.143Z",
+      "logical_date": "2026-12-27",
+      "type": "SOURCE_BLOB_LOCATOR_CORRECTION",
+      "previous_evidence_commit": "7e1634948cd63b6478bf8a2694fcd739d8686700",
+      "previous_evidence_blob": "07689fedb4abb6796d040fe3c34e09d8a08666e1",
+      "source_commit": "0b0e6ff4390dc639f9bd3dca516f3cd2c3d50355",
+      "path": "src/storage/streamed-parsed-document-sync.ts",
+      "previous_source_blob": "4d963f72bc5940b1c7fefcf1ad4985e8ae66c168e",
+      "corrected_source_blob": "4d963f72bc5940b1c7efcf1ad4985e8ae66c168e",
+      "source_tree": "679fba91799e2fd316bbe16f7455f64a07e47e79",
+      "verification": "Fixed commit/tree path and fixed-file connector readback both identify the corrected 40-hex Git blob. Prior 41-hex value was a locator transcription error; original evidence remains reachable at the previous evidence commit. No change to source version, observation or execution timestamps, analytical findings, or NOT_EXECUTED scope. No SDK execution or service request."
+    }
+  ]
 }
