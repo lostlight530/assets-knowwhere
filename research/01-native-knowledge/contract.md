@@ -19,7 +19,7 @@
 - Archive removes the current head while preserving historical revisions
 - Read resolves any explicit stored revision; search considers active heads only and returns citations binding namespace, asset, revision, source and text digest
 - Search uses one read snapshot, case-folded word tokens and individual CJK characters; rank by distinct overlap with asset-ID tie break. include=None selects all eligible local assets, empty selects none, excludes win
-- Audit checks body hashes, schema, token index and head references/generations without repair. CLI exit 1 reports integrity failure; exit 2 reports malformed input/storage error
+- Audit checks body hashes, schema, token index and head references/generations without repair. A persisted archived head must retain at least one historical revision and have generation ≥ 2 (activation followed by archive); a prepared-only asset need not have a head. These necessary conditions do not establish the complete historical transition sequence. CLI exit 1 reports integrity failure; exit 2 reports malformed input/storage error
 
 ## Inputs and storage
 
