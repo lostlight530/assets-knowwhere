@@ -25,6 +25,24 @@ class AssetTests(unittest.TestCase):
         self.assertEqual(self.s.read('n','a',a)['citation'],c)
         self.s.archive('n','a',expected_generation=2);self.assertEqual(self.s.search('n','beta'),[])
         self.assertEqual(self.s.read('n','a',b)['text'],'beta')
+    def test_archive_audit_requires_reachable_head_state(self):
+        prepared = self.prep(asset='prepared-only')
+        rev = self.prep()
+        self.s.activate('n', 'a', rev, expected_generation=0)
+        self.s.archive('n', 'a', expected_generation=1)
+        self.assertEqual(self.s.audit('n')['status'], 'PASS')
+        self.assertEqual(self.s.head('n', 'prepared-only')['generation'], 0)
+        self.assertEqual(self.s.read('n', 'prepared-only', prepared)['text'], 'alpha 文档')
+        # An archive preserves revisions and requires at least one activation.
+        with closing(sqlite3.connect(self.path)) as db, db:
+            db.execute('INSERT INTO heads VALUES (?,?,?,?)', ('n', 'orphan', None, 2))
+            db.execute('UPDATE heads SET generation=1 WHERE asset=?', ('a',))
+        before = self.path.read_bytes()
+        result = AssetStore(self.path, create=False).audit('n')
+        self.assertEqual(result['status'], 'FAILED')
+        self.assertEqual({issue['asset_id'] for issue in result['issues']}, {'a', 'orphan'})
+        self.assertEqual(self.path.read_bytes(), before)
+
     def test_store_open_modes_are_explicit_and_non_creating(self):
         missing = Path(self.tmp.name)/'missing.sqlite'
         writable = AssetStore(missing, create=False, read_only=False)

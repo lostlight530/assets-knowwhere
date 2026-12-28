@@ -184,12 +184,17 @@ class AssetStore:
             revisions=db.execute('SELECT asset,rev FROM revisions WHERE ns=? ORDER BY asset,rev',(ns,)).fetchall()
             heads=db.execute('SELECT asset,rev,generation FROM heads WHERE ns=? ORDER BY asset',(ns,)).fetchall()
             identities=set(revisions)
+            retained_assets={asset for asset,_ in revisions}
             for asset,rev in revisions:
                 try:
                     identifier(asset); self._read(db,ns,asset,rev)
                 except (ValueError,TypeError,AttributeError) as exc:
                     issues.append({'asset_id':asset,'revision':rev,'reason':str(exc)})
             for asset,rev,generation in heads:
-                if type(generation) is not int or generation<1 or (rev is not None and (asset,rev) not in identities):
+                # A persisted archived head is reachable only after activation,
+                # followed by archive; the lifecycle never deletes revisions.
+                if (type(generation) is not int or generation<1
+                        or (rev is not None and (asset,rev) not in identities)
+                        or (rev is None and (generation<2 or asset not in retained_assets))):
                     issues.append({'asset_id':asset,'revision':rev,'reason':'Invalid head reference or generation'})
         return {'status':'FAILED' if issues else 'PASS','namespace':ns,'revisions':len(revisions),'heads':len(heads),'active':sum(rev is not None for _,rev,_ in heads),'issues':issues,'scope':'local snapshot integrity only'}
