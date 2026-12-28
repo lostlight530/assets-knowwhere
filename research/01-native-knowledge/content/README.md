@@ -4,6 +4,10 @@ Standalone bilingual readings on native knowledge concepts, identity, lifecycle,
 
 围绕原生知识概念、身份、生命周期、质量与应用提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 28 日 / December 28
+
+- [Repeatable retrieval without freezing history / 可重复检索而不冻结历史](2026-12-28.md)
+
 ## 12 月 27 日 / December 27
 
 - [Claim, source, version and locator / 主张、来源、版本与定位](2026-12-27.md)

@@ -4,6 +4,10 @@ Standalone bilingual readings on input-driven data explanation, calculations, ve
 
 围绕数据结构解释、实际计算、版本比较与应用解读提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 28 日 / December 28
+
+- [A histogram has a denominator / 直方图需要明确分母](2026-12-28.md)
+
 ## 12 月 27 日 / December 27
 
 - [Weighting and the unit of analysis / 加权与分析单位](2026-12-27.md)

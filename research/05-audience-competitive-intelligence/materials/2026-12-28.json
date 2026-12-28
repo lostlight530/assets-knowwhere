@@ -1,0 +1,76 @@
+{
+  "logical_date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "baseline": "f27bb46104a2a83dca677cc0d5a2a557af50424e",
+  "actual_local_fixture_utc": "2026-12-28T12:17:08.353144+00:00",
+  "source": {
+    "url": "https://github.com/Ontos-AI/knowhere/blob/1dd483413a813a80e627856c78f98f74072015af/docs/parse-result-schema.md",
+    "blob": "e4e397ccf23ece4e7c4b5fa4d169da77bf75706e"
+  },
+  "method": "Six designed task-facing cases, compare explicit page/scope/termination decision to naive start-only decision. This tests a proposed consumer rule, not the upstream implementation.",
+  "fixtures": [
+    {
+      "case": "closed_range",
+      "start": 7,
+      "end": 9,
+      "searched_out": false,
+      "scope_id": "p7-9",
+      "expected": "range",
+      "actual": "range",
+      "naive": "range"
+    },
+    {
+      "case": "open_end",
+      "start": 7,
+      "end": null,
+      "searched_out": false,
+      "scope_id": null,
+      "expected": "first_page_only",
+      "actual": "first_page_only",
+      "naive": "range"
+    },
+    {
+      "case": "pending",
+      "start": null,
+      "end": null,
+      "searched_out": false,
+      "scope_id": null,
+      "expected": "locate",
+      "actual": "locate",
+      "naive": "locate"
+    },
+    {
+      "case": "exhausted",
+      "start": null,
+      "end": null,
+      "searched_out": true,
+      "scope_id": null,
+      "expected": "review",
+      "actual": "review",
+      "naive": "locate"
+    },
+    {
+      "case": "inherited_scope",
+      "start": null,
+      "end": null,
+      "searched_out": false,
+      "scope_id": "p7-9",
+      "expected": "scope_only",
+      "actual": "scope_only",
+      "naive": "locate"
+    },
+    {
+      "case": "legacy_unknown",
+      "start": null,
+      "end": null,
+      "searched_out": null,
+      "scope_id": null,
+      "expected": "unknown",
+      "actual": "unknown",
+      "naive": "locate"
+    }
+  ],
+  "task_gate_match": 6,
+  "naive_match": 2,
+  "service": "NOT_EXECUTED"
+}

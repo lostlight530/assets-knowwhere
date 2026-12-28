@@ -1,0 +1,85 @@
+{
+  "logical_date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "baseline": "f27bb46104a2a83dca677cc0d5a2a557af50424e",
+  "actual_calculation_utc": "2026-12-28T12:16:33.480886+00:00",
+  "sources": [
+    {
+      "repository": "Ontos-AI/knowhere",
+      "sha": "1dd483413a813a80e627856c78f98f74072015af",
+      "tree": "66fd9fcaeb3a5f6786b5c30baa93b14bcd523c46",
+      "readme": "a570b722d678a3360a8276f261c23cc27dd41058",
+      "date": "2026-12-28T02:32:34Z",
+      "prior": "930fff03f9e2968471a88667b45e3bf8ae058f73"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-python-sdk",
+      "sha": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+      "tree": "fbfba7023b1a94077b23da11f5ed9c3f22e1d8bf",
+      "readme": "c119c81b82cbc6e44e509b2b4b07e8fe5568dd50",
+      "date": "2026-11-12T14:22:05Z",
+      "prior": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-node-sdk",
+      "sha": "4aea82f272556fdcd412758901dbba5cdb6a3132",
+      "tree": "1bb7f16c98a75bc42b273b0ff7dbaf489bb48500",
+      "readme": "9464675f6bb62951869093e2fcbc9db3931e8230",
+      "date": "2026-12-13T17:38:59Z",
+      "prior": "4aea82f272556fdcd412758901dbba5cdb6a3132"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-self-hosted",
+      "sha": "2e6bd3b8a9080b87d48503be770301790966ba9e",
+      "tree": "992263cbf3e5089723ddc67b43b838fbdf881b8a",
+      "readme": "5494fa9eed08ca5da3a9c6a04078da33220a09f6",
+      "date": "2026-12-18T02:30:34Z",
+      "prior": "2e6bd3b8a9080b87d48503be770301790966ba9e"
+    },
+    {
+      "repository": "Ontos-AI/hipohipo-plugins",
+      "sha": "0cc0c412acdbc4525f3d7482606eb1c8cae9f3a7",
+      "tree": "e75a82a2d79d87448dc29ff7fcf6ed3e9139f602",
+      "readme": "2ae82386b0093a18281ce6c52172cd281c6faf63",
+      "date": "2026-12-24T18:52:23Z",
+      "prior": "0cc0c412acdbc4525f3d7482606eb1c8cae9f3a7"
+    },
+    {
+      "repository": "Ontos-AI/knowhere-dashboard",
+      "sha": "0965574ef0159fc90367d37cbc504b35cbd980ae",
+      "tree": "96d3e49a8ee9334e7a96b6660a6aa0ddab50a680",
+      "readme": "cdf2278242c98b7f4a4a922a30825c62004a48ef",
+      "date": "2026-11-27T12:27:40Z",
+      "prior": "0965574ef0159fc90367d37cbc504b35cbd980ae"
+    }
+  ],
+  "registry": {
+    "registry_sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+    "queries_sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+    "registered_entities": 13,
+    "query_count": 6,
+    "classifications": [
+      {
+        "url": "https://hipohipo.ai/install/README.md",
+        "scope": "related_context"
+      },
+      {
+        "url": "https://hipohipo.ai/install/README.zh-CN.md",
+        "scope": "other"
+      },
+      {
+        "url": "https://hipohipo.ai/install.md",
+        "scope": "other"
+      },
+      {
+        "url": "https://hipohipo.ai/install.zhcn.md",
+        "scope": "other"
+      }
+    ]
+  },
+  "registry_blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+  "query_blob": "d875ae4354d8d55bd8ba2948384b12a08e98d03b",
+  "method": "Read six current default-branch commit and tree README identities, compare to Dec 27 pinned read. Apply existing local registry classifier to four documented related-context paths.",
+  "geo_observations": "NOT_EXECUTED",
+  "limits": "No redirects, search engines, traffic, growth or service tested."
+}
