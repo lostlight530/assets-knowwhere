@@ -36,8 +36,8 @@ Independent bilingual application guides and worksheets. Identify the task, inpu
 ## 12 月 18–20 日 / December 18–20
 
 - [两种时间桶与三类目的地 / Two clocks and three destinations](2026-12-20.md) · [读物 / Reading](../content/2026-12-20.md)
-- [12 月 19 日练习 / December 19 practice](2026-12-19.md) · [读物 / Reading](../content/2026-12-19.md)
-- [12 月 18 日练习 / December 18 practice](2026-12-18.md) · [读物 / Reading](../content/2026-12-18.md)
+- [Audit one bilingual pair / 动手复查一对双语页面](2026-12-19.md) · [读物 / Reading](../content/2026-12-19.md)
+- [Acceptance worksheet / 验收工作表：页面路由与机器资源不是同一种资产](2026-12-18.md) · [读物 / Reading](../content/2026-12-18.md)
 
 ## 12 月 12–17 日实践 / December 12–17 practice
 

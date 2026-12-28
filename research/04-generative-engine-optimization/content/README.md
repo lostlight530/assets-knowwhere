@@ -36,8 +36,8 @@ Standalone bilingual readings on generative discovery concepts, evaluation metho
 ## 12 月 18–20 日 / December 18–20
 
 - [时区换了，曝光变了吗 / Tell a time-zone shift from a reach change](2026-12-20.md) · [练习 / Practice](../practice/2026-12-20.md)
-- [12 月 19 日阅读 / December 19 reading](2026-12-19.md) · [练习 / Practice](../practice/2026-12-19.md)
-- [12 月 18 日阅读 / December 18 reading](2026-12-18.md) · [练习 / Practice](../practice/2026-12-18.md)
+- [Help a reader find the equivalent page / 帮读者找对另一语言的同一页](2026-12-19.md) · [练习 / Practice](../practice/2026-12-19.md)
+- [页面路由与机器资源不是同一种资产 / A page route and a machine resource are different inventory items](2026-12-18.md) · [练习 / Practice](../practice/2026-12-18.md)
 
 ## 12 月 12–17 日阅读 / December 12–17 readings
 
