@@ -1,0 +1,111 @@
+{
+  "logical_date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "baseline": "925bbdd3d5579edab6f1d5ff80daebe739d51dcf",
+  "actual_execution_start_utc": "2026-12-28T16:17:31.184592+00:00",
+  "actual_execution_end_utc": "2026-12-28T16:17:31.761778+00:00",
+  "result": {
+    "registry": {
+      "registry_sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86",
+      "queries_sha256": "bf53c2b9faab1008c8716f51316f7c924a3814b5ad839bd1b65f887f406b4062",
+      "registered_entities": 13,
+      "query_count": 6
+    },
+    "repositories": [
+      {
+        "repository": "Ontos-AI/knowhere",
+        "current_sha": "5159061494626078eb180c65b66da5c1eb3f3999",
+        "tree": "f5eba49267d486e9a58a596e889ecff9b6681667",
+        "readme_blob": "a570b722d678a3360a8276f261c23cc27dd41058",
+        "prior_sha": "1dd483413a813a80e627856c78f98f74072015af",
+        "prior_readme_blob": "a570b722d678a3360a8276f261c23cc27dd41058",
+        "root_url": "https://github.com/Ontos-AI/knowhere",
+        "classification": "primary_target"
+      },
+      {
+        "repository": "Ontos-AI/knowhere-python-sdk",
+        "current_sha": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+        "tree": "fbfba7023b1a94077b23da11f5ed9c3f22e1d8bf",
+        "readme_blob": "c119c81b82cbc6e44e509b2b4b07e8fe5568dd50",
+        "prior_sha": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+        "prior_readme_blob": "c119c81b82cbc6e44e509b2b4b07e8fe5568dd50",
+        "root_url": "https://github.com/Ontos-AI/knowhere-python-sdk",
+        "classification": "target_ecosystem"
+      },
+      {
+        "repository": "Ontos-AI/knowhere-node-sdk",
+        "current_sha": "4aea82f272556fdcd412758901dbba5cdb6a3132",
+        "tree": "1bb7f16c98a75bc42b273b0ff7dbaf489bb48500",
+        "readme_blob": "9464675f6bb62951869093e2fcbc9db3931e8230",
+        "prior_sha": "4aea82f272556fdcd412758901dbba5cdb6a3132",
+        "prior_readme_blob": "9464675f6bb62951869093e2fcbc9db3931e8230",
+        "root_url": "https://github.com/Ontos-AI/knowhere-node-sdk",
+        "classification": "target_ecosystem"
+      },
+      {
+        "repository": "Ontos-AI/knowhere-self-hosted",
+        "current_sha": "2e6bd3b8a9080b87d48503be770301790966ba9e",
+        "tree": "992263cbf3e5089723ddc67b43b838fbdf881b8a",
+        "readme_blob": "5494fa9eed08ca5da3a9c6a04078da33220a09f6",
+        "prior_sha": "2e6bd3b8a9080b87d48503be770301790966ba9e",
+        "prior_readme_blob": "5494fa9eed08ca5da3a9c6a04078da33220a09f6",
+        "root_url": "https://github.com/Ontos-AI/knowhere-self-hosted",
+        "classification": "target_ecosystem"
+      },
+      {
+        "repository": "Ontos-AI/hipohipo-plugins",
+        "current_sha": "0cc0c412acdbc4525f3d7482606eb1c8cae9f3a7",
+        "tree": "e75a82a2d79d87448dc29ff7fcf6ed3e9139f602",
+        "readme_blob": "2ae82386b0093a18281ce6c52172cd281c6faf63",
+        "prior_sha": "0cc0c412acdbc4525f3d7482606eb1c8cae9f3a7",
+        "prior_readme_blob": "2ae82386b0093a18281ce6c52172cd281c6faf63",
+        "root_url": "https://github.com/Ontos-AI/hipohipo-plugins",
+        "classification": "related_context"
+      },
+      {
+        "repository": "Ontos-AI/knowhere-dashboard",
+        "current_sha": "0965574ef0159fc90367d37cbc504b35cbd980ae",
+        "tree": "96d3e49a8ee9334e7a96b6660a6aa0ddab50a680",
+        "readme_blob": "cdf2278242c98b7f4a4a922a30825c62004a48ef",
+        "prior_sha": "0965574ef0159fc90367d37cbc504b35cbd980ae",
+        "prior_readme_blob": "cdf2278242c98b7f4a4a922a30825c62004a48ef",
+        "root_url": "https://github.com/Ontos-AI/knowhere-dashboard",
+        "classification": "target_ecosystem"
+      }
+    ],
+    "technical_links": [
+      {
+        "url": "https://github.com/Ontos-AI/knowhere/blob/5159061494626078eb180c65b66da5c1eb3f3999/apps/worker/app/local_parse/__main__.py",
+        "scope": "other",
+        "blob": "082e42028953920037389e010375b8dc1a5718fd"
+      },
+      {
+        "url": "https://github.com/Ontos-AI/knowhere/blob/5159061494626078eb180c65b66da5c1eb3f3999/apps/worker/app/local_parse/search.py",
+        "scope": "other",
+        "blob": "7bb00a7e665c16f7f65648eaf58e934c2ce5ef0e"
+      },
+      {
+        "url": "https://github.com/Ontos-AI/knowhere/blob/5159061494626078eb180c65b66da5c1eb3f3999/apps/worker/app/local_parse/search_index.py",
+        "scope": "other",
+        "blob": "f84b432a0628e7f3602cc4ac6dc21ac6251d4a2c"
+      },
+      {
+        "url": "https://github.com/Ontos-AI/knowhere/blob/5159061494626078eb180c65b66da5c1eb3f3999/apps/worker/app/local_parse/published.py",
+        "scope": "other",
+        "blob": "522ea31ccc431fed4c1aa14cbcbbedabe65efee2"
+      },
+      {
+        "url": "https://github.com/Ontos-AI/knowhere/blob/5159061494626078eb180c65b66da5c1eb3f3999/packages/shared-python/shared/services/retrieval/scoring/knowhere_hybrid.py",
+        "scope": "other",
+        "blob": "329a281e270dd1988d7907ed9769781e74e522d5"
+      },
+      {
+        "url": "https://github.com/Ontos-AI/knowhere/blob/5159061494626078eb180c65b66da5c1eb3f3999/packages/shared-python/shared/services/retrieval/search/path_ranking.py",
+        "scope": "other",
+        "blob": "d21c8ceb8544269debc6a8546b45574836bc2c21"
+      }
+    ],
+    "root_vs_link_method": "Static comparison and classification using current registered entities; not an observed search result",
+    "geo_observations": "NOT_EXECUTED"
+  }
+}

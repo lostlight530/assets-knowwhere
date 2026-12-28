@@ -97,6 +97,14 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 
 [面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/README.md)
 
+## December 29 professional research / 12 月 29 日专业科研
+
+[analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-29.md) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-29.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-29.json)
+
+## December 29 human works / 12 月 29 日人类知识与实践
+
+[先确定查找集合，再解释前三名 / Define the search set before interpreting the top three](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-29.md)
+
 ## December 28 professional research / 12 月 28 日专业科研
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-28.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-28.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-28.md)

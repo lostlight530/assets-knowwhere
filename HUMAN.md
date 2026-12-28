@@ -8,9 +8,9 @@ Each reading offers a complete explanation in Chinese and English, including rel
 
 每篇读物以中英文各自完整解释专业问题，纳入适用概念、机制、实例和边界；实践说明任务、输入、方法、预期或实际结果及解读方式；读物不必重述同日科研档案，教学示例不计为科学实验
 
-12 月 1–28 日共有 140 篇独立阅读与 56 份应用工作表，合计 196 份；按任务学习不必逐日阅读；若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
+12 月 1–29 日共有 145 篇独立阅读与 58 份应用工作表，合计 203 份；按任务学习不必逐日阅读；若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
 
-December 1–28 contains 140 standalone readings and 56 application worksheets, 196 works in total. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
+December 1–29 contains 145 standalone readings and 58 application worksheets, 203 works in total. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
 
 每篇顶部可直接跳转中文正文或 English reading；双语共用的表格、示例及来源可按需打开，不需要在两种语言间反复切换
 
@@ -32,6 +32,16 @@ Use each article’s language links for continuous Chinese or English reading. S
 | 来源都在，但有没有给错声明 / Does each claim have the right source? | [按声明核对 / Check per claim](research/04-generative-engine-optimization/content/2026-12-17.md) | [运行负面对照 / Run the negative control](research/04-generative-engine-optimization/practice/2026-12-17.md) |
 | 该不该投入历史复验 / Is historical replay worth the investment? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
 | 怎么交材料给离线读者 / What should I hand to an offline reader? | [三种产物怎么选 / Choose the right artifact](research/05-audience-competitive-intelligence/content/2026-12-17.md) | [按路径验收离线交付 / Verify the offline handoff](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
+
+## December 29 independent reading and practice / 12 月 29 日独立阅读与应用
+
+| Area | Reading | Practice |
+|---|---|---|
+| 01 | [先确定查找集合，再解释前三名 / Define the search set before interpreting the top three](research/01-native-knowledge/content/2026-12-29.md) | — |
+| 02 | [用定向遗漏检查汇总比率的脆弱性 / Use targeted omissions to inspect aggregate sensitivity](research/02-data-adaptation/content/2026-12-29.md) | — |
+| 03 | [本地解析结果为何还需要索引 / Why a local parse result still needs an index](research/03-knowhere-integration/content/2026-12-29.md) | — |
+| 04 | [技术证据与正式信息入口为什么要分开 / Why technical citations and official discovery destinations differ](research/04-generative-engine-optimization/content/2026-12-29.md) | [做一份可对账的产品目的地与源码引用工作表 / Build an auditable destination and source-citation worksheet](research/04-generative-engine-optimization/practice/2026-12-29.md) |
+| 05 | [选文档研究工具时重视不完整结果的处理 / Choose document research tools by how they handle incomplete results](research/05-audience-competitive-intelligence/content/2026-12-29.md) | [为多文档检索编写覆盖验收工作表 / Build a coverage acceptance worksheet for multi-document search](research/05-audience-competitive-intelligence/practice/2026-12-29.md) |
 
 ## December 28 independent reading and practice / 12 月 28 日独立阅读与应用
 

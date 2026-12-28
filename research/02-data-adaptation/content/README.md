@@ -4,6 +4,10 @@ Standalone bilingual readings on input-driven data explanation, calculations, ve
 
 围绕数据结构解释、实际计算、版本比较与应用解读提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 29 日 / December 29
+
+- [用定向遗漏检查汇总比率的脆弱性 / Use targeted omissions to inspect aggregate sensitivity](2026-12-29.md)
+
 ## 12 月 28 日 / December 28
 
 - [A histogram has a denominator / 直方图需要明确分母](2026-12-28.md)

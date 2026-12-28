@@ -4,6 +4,10 @@ Independent bilingual application guides and worksheets. Identify the task, inpu
 
 独立双语实践与工作表，说明任务、输入、方法、预期或实际结果、解读与适用范围；教学示例及待执行步骤与真实复算、外部验收分别记录
 
+## 12 月 29 日 / December 29
+
+- [做一份可对账的产品目的地与源码引用工作表 / Build an auditable destination and source-citation worksheet](2026-12-29.md)
+
 ## 12 月 28 日 / December 28
 
 - [Version and registry readback worksheet / 版本与注册表回读工作表](2026-12-28.md)

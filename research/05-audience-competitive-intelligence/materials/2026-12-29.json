@@ -1,0 +1,98 @@
+{
+  "logical_date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "baseline": "925bbdd3d5579edab6f1d5ff80daebe739d51dcf",
+  "actual_execution_start_utc": "2026-12-28T16:17:31.184592+00:00",
+  "actual_execution_end_utc": "2026-12-28T16:17:31.761778+00:00",
+  "result": {
+    "source": {
+      "commit": "5159061494626078eb180c65b66da5c1eb3f3999",
+      "path": "apps/worker/app/local_parse/search.py",
+      "blob": "7bb00a7e665c16f7f65648eaf58e934c2ce5ef0e"
+    },
+    "kind": "DESIGNED_CONSUMER_FIXTURE",
+    "fixtures": [
+      {
+        "id": "complete-positive",
+        "hits": 3,
+        "unindexed": [],
+        "unreadable": [],
+        "expected": "review_hits_complete",
+        "gate": "review_hits_complete",
+        "naive": "review_hits_complete"
+      },
+      {
+        "id": "complete-zero",
+        "hits": 0,
+        "unindexed": [],
+        "unreadable": [],
+        "expected": "no_match_in_searched_scope",
+        "gate": "no_match_in_searched_scope",
+        "naive": "no_match_in_searched_scope"
+      },
+      {
+        "id": "partial-positive-unindexed",
+        "hits": 2,
+        "unindexed": [
+          "d2"
+        ],
+        "unreadable": [],
+        "expected": "review_hits_partial",
+        "gate": "review_hits_partial",
+        "naive": "review_hits_complete"
+      },
+      {
+        "id": "partial-zero-unindexed",
+        "hits": 0,
+        "unindexed": [
+          "d2"
+        ],
+        "unreadable": [],
+        "expected": "repair_index_before_conclusion",
+        "gate": "repair_index_before_conclusion",
+        "naive": "no_match_in_searched_scope"
+      },
+      {
+        "id": "partial-zero-unreadable",
+        "hits": 0,
+        "unindexed": [],
+        "unreadable": [
+          "d3"
+        ],
+        "expected": "restore_readability_before_conclusion",
+        "gate": "restore_readability_before_conclusion",
+        "naive": "no_match_in_searched_scope"
+      },
+      {
+        "id": "mixed-positive",
+        "hits": 1,
+        "unindexed": [
+          "d2"
+        ],
+        "unreadable": [
+          "d3"
+        ],
+        "expected": "review_hits_partial",
+        "gate": "review_hits_partial",
+        "naive": "review_hits_complete"
+      },
+      {
+        "id": "mixed-zero",
+        "hits": 0,
+        "unindexed": [
+          "d2"
+        ],
+        "unreadable": [
+          "d3"
+        ],
+        "expected": "repair_both_before_conclusion",
+        "gate": "repair_both_before_conclusion",
+        "naive": "no_match_in_searched_scope"
+      }
+    ],
+    "task_gate_match": 7,
+    "hit_count_only_match": 2,
+    "service": "NOT_EXECUTED",
+    "limits": "Expected actions authored for these cases; no empirical product benchmark, consumer validation or user behavior."
+  }
+}
