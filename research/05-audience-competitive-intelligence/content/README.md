@@ -4,6 +4,10 @@ Standalone bilingual readings on product reasoning, audience needs, ux/dx/ax, de
 
 围绕产品判断、受众需求、UX/DX/AX、决策案例与实践工作表提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 28 日 / December 28
+
+- [Choose a product by the next valid action / 依据下一步有效行动选型](2026-12-28.md)
+
 ## 12 月 27 日 / December 27
 
 - [Task-specific product value / 任务特定的产品价值与验收](2026-12-27.md)

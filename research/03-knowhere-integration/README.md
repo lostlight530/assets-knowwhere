@@ -98,6 +98,14 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 
 [面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/README.md)
 
+## December 28 professional research / 12 月 28 日专业科研
+
+[analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-28.md) · [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-28-evidence.json)
+
+## December 28 human works / 12 月 28 日人类知识与实践
+
+[Reading a chapter with incomplete page evidence / 不完整页面证据下的章节阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-28.md)
+
 ## December 27 professional research / 12 月 27 日专业科研
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-27.md) · [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-27-evidence.json)

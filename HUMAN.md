@@ -8,9 +8,9 @@ Each reading offers a complete explanation in Chinese and English, including rel
 
 每篇读物以中英文各自完整解释专业问题，纳入适用概念、机制、实例和边界；实践说明任务、输入、方法、预期或实际结果及解读方式；读物不必重述同日科研档案，教学示例不计为科学实验
 
-12 月 1–25 日共有 125 篇独立阅读与 50 份应用工作表；12 月 26–27 日各新增五篇阅读与两份应用工作表；按任务学习不必逐日阅读。若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
+12 月 1–25 日共有 125 篇独立阅读与 50 份应用工作表；12 月 26–28 日各新增五篇阅读与两份应用工作表；按任务学习不必逐日阅读。若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
 
-December 1–25 contains 125 standalone readings and 50 application worksheets; December 26–27 each add five readings and two worksheets. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
+December 1–25 contains 125 standalone readings and 50 application worksheets; December 26–28 each add five readings and two worksheets. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
 
 ## 按实际问题阅读 / Read by your task
 
@@ -28,6 +28,16 @@ December 1–25 contains 125 standalone readings and 50 application worksheets; 
 | 来源都在，但有没有给错声明 / Does each claim have the right source? | [按声明核对 / Check per claim](research/04-generative-engine-optimization/content/2026-12-17.md) | [运行负面对照 / Run the negative control](research/04-generative-engine-optimization/practice/2026-12-17.md) |
 | 该不该投入历史复验 / Is historical replay worth the investment? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
 | 怎么交材料给离线读者 / What should I hand to an offline reader? | [三种产物怎么选 / Choose the right artifact](research/05-audience-competitive-intelligence/content/2026-12-17.md) | [按路径验收离线交付 / Verify the offline handoff](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
+
+## December 28 independent reading and practice / 12 月 28 日独立阅读与应用
+
+| Area | Reading | Practice |
+|---|---|---|
+| 01 | [Repeatable retrieval without freezing history / 可重复检索而不冻结历史](research/01-native-knowledge/content/2026-12-28.md) | — |
+| 02 | [A histogram has a denominator / 直方图需要明确分母](research/02-data-adaptation/content/2026-12-28.md) | — |
+| 03 | [Reading a chapter with incomplete page evidence / 不完整页面证据下的章节阅读](research/03-knowhere-integration/content/2026-12-28.md) | — |
+| 04 | [Stable discovery identity and changing technical evidence / 稳定发现身份与变化的技术证据](research/04-generative-engine-optimization/content/2026-12-28.md) | [Version and registry readback worksheet / 版本与注册表回读工作表](research/04-generative-engine-optimization/practice/2026-12-28.md) |
+| 05 | [Choose a product by the next valid action / 依据下一步有效行动选型](research/05-audience-competitive-intelligence/content/2026-12-28.md) | [Chapter-retrieval acceptance worksheet / 章节检索验收工作表](research/05-audience-competitive-intelligence/practice/2026-12-28.md) |
 
 ## December 27 independent reading and practice / 12 月 27 日独立阅读与应用
 

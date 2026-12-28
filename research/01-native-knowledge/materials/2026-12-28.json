@@ -1,0 +1,121 @@
+{
+  "logical_date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "baseline": "f27bb46104a2a83dca677cc0d5a2a557af50424e",
+  "actual_execution_utc": "2026-12-28T12:16:33.480886+00:00",
+  "input": {
+    "path": "research/01-native-knowledge/inventory/records-2026-12-20.json",
+    "blob": "bb05f87062ab767832bd70c22bbe5a2d766ec3ba",
+    "sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1"
+  },
+  "runtime_blob": "f40dd7407fba02243de673cf45fb0f111081901c",
+  "method": "Prepare and activate identical 58 records in forward and reverse order in separate temporary SQLite stores; compare all search result objects, then archive one hit and read its fixed revision.",
+  "result": {
+    "input": "research/01-native-knowledge/inventory/records-2026-12-20.json",
+    "sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1",
+    "n": 58,
+    "audit_forward_after_archive": {
+      "status": "PASS",
+      "namespace": "review",
+      "revisions": 58,
+      "heads": 58,
+      "active": 57,
+      "issues": [],
+      "scope": "local snapshot integrity only"
+    },
+    "audit_reverse": {
+      "status": "PASS",
+      "namespace": "review",
+      "revisions": 58,
+      "heads": 58,
+      "active": 58,
+      "issues": [],
+      "scope": "local snapshot integrity only"
+    },
+    "queries": [
+      {
+        "query": "source locator",
+        "hits": 38,
+        "top_ids": [
+          "anno-data-position-byte-range",
+          "anno-quote-with-context",
+          "anno-request-header-representation"
+        ],
+        "top_scores": [
+          2,
+          2,
+          2
+        ],
+        "exact_match": true
+      },
+      {
+        "query": "knowledge revision",
+        "hits": 4,
+        "top_ids": [
+          "native-archive-readback",
+          "native-prepare-visibility",
+          "native-provenance-url-admission"
+        ],
+        "top_scores": [
+          1,
+          1,
+          1
+        ],
+        "exact_match": true
+      },
+      {
+        "query": "provenance identity",
+        "hits": 7,
+        "top_ids": [
+          "prov-bundle-custody",
+          "http-weak-etag-evidence",
+          "jsonschema-identifier-resolution"
+        ],
+        "top_scores": [
+          2,
+          1,
+          1
+        ],
+        "exact_match": true
+      },
+      {
+        "query": "来源 版本",
+        "hits": 31,
+        "top_ids": [
+          "native-audit-not-acceptance",
+          "native-provenance-url-admission",
+          "http-etag-representation"
+        ],
+        "top_scores": [
+          4,
+          4,
+          3
+        ],
+        "exact_match": true
+      },
+      {
+        "query": "数据 质量",
+        "hits": 18,
+        "top_ids": [
+          "json-large-numeric-identifiers",
+          "native-audit-not-acceptance",
+          "native-search-tie-order"
+        ],
+        "top_scores": [
+          2,
+          2,
+          2
+        ],
+        "exact_match": true
+      }
+    ],
+    "archived_control": {
+      "asset": "anno-data-position-byte-range",
+      "revision": "f7a5ba033923f22ee080b6e9e5e2dcad50a655f4f737124ed4f0b9558142da78",
+      "prior_hits": 38,
+      "post_hits": 37,
+      "explicit_read": true
+    }
+  },
+  "limits": "Same actor, same dataset and implementation; no relevance gold labels or production corpus."
+}

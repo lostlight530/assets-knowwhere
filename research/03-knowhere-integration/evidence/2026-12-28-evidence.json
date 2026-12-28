@@ -1,0 +1,127 @@
+{
+  "logical_date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "baseline": "f27bb46104a2a83dca677cc0d5a2a557af50424e",
+  "actual_source_verification_utc": "2026-12-28T12:17:08.353144+00:00",
+  "repository": "Ontos-AI/knowhere",
+  "pr": 724,
+  "before": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+  "after": "1dd483413a813a80e627856c78f98f74072015af",
+  "sources": [
+    {
+      "path": "apps/worker/app/local_parse/directory.py",
+      "old": {
+        "commit": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+        "blob": "bcb714e44ce5c3ea8aefb467f2e0b734c67a1f97"
+      },
+      "new": {
+        "commit": "1dd483413a813a80e627856c78f98f74072015af",
+        "blob": "e244576e56f9661b338f978b53bf111f650d419a"
+      }
+    },
+    {
+      "path": "apps/worker/app/local_parse/progress.py",
+      "old": {
+        "commit": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+        "blob": "d7bb0c89fcada1ba7475f49328e07cf25f8c08ec"
+      },
+      "new": {
+        "commit": "1dd483413a813a80e627856c78f98f74072015af",
+        "blob": "c73ed86c4b5a0633d7b998f3dab1cf3e3ae8fc6c"
+      }
+    },
+    {
+      "path": "apps/worker/tests/unit/test_local_parse_stages.py",
+      "old": {
+        "commit": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+        "blob": "dcaa3578f01dce3b52dcb4d8debd0a980e4b7431"
+      },
+      "new": {
+        "commit": "1dd483413a813a80e627856c78f98f74072015af",
+        "blob": "fffcc84a338714b2bb9b199552b7a9fd625cd7e8"
+      }
+    },
+    {
+      "path": "docs/parse-result-schema.md",
+      "old": {
+        "commit": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+        "blob": "0333e4a2f2e7fb20659763a770182ac242599c6b"
+      },
+      "new": {
+        "commit": "1dd483413a813a80e627856c78f98f74072015af",
+        "blob": "e4e397ccf23ece4e7c4b5fa4d169da77bf75706e"
+      }
+    }
+  ],
+  "verified_git_blobs": [
+    {
+      "path": "apps/worker/app/local_parse/directory.py",
+      "variant": "old",
+      "bytes": 9774,
+      "blob": "bcb714e44ce5c3ea8aefb467f2e0b734c67a1f97"
+    },
+    {
+      "path": "apps/worker/app/local_parse/directory.py",
+      "variant": "new",
+      "bytes": 9821,
+      "blob": "e244576e56f9661b338f978b53bf111f650d419a"
+    },
+    {
+      "path": "apps/worker/app/local_parse/progress.py",
+      "variant": "old",
+      "bytes": 2756,
+      "blob": "d7bb0c89fcada1ba7475f49328e07cf25f8c08ec"
+    },
+    {
+      "path": "apps/worker/app/local_parse/progress.py",
+      "variant": "new",
+      "bytes": 2868,
+      "blob": "c73ed86c4b5a0633d7b998f3dab1cf3e3ae8fc6c"
+    },
+    {
+      "path": "apps/worker/tests/unit/test_local_parse_stages.py",
+      "variant": "old",
+      "bytes": 32680,
+      "blob": "dcaa3578f01dce3b52dcb4d8debd0a980e4b7431"
+    },
+    {
+      "path": "apps/worker/tests/unit/test_local_parse_stages.py",
+      "variant": "new",
+      "bytes": 32918,
+      "blob": "fffcc84a338714b2bb9b199552b7a9fd625cd7e8"
+    },
+    {
+      "path": "docs/parse-result-schema.md",
+      "variant": "old",
+      "bytes": 11180,
+      "blob": "0333e4a2f2e7fb20659763a770182ac242599c6b"
+    },
+    {
+      "path": "docs/parse-result-schema.md",
+      "variant": "new",
+      "bytes": 11976,
+      "blob": "e4e397ccf23ece4e7c4b5fa4d169da77bf75706e"
+    }
+  ],
+  "field_ast": {
+    "before": {
+      "path": null,
+      "title": null,
+      "level": null,
+      "page_start": "None",
+      "page_end": "None",
+      "scope_id": "None"
+    },
+    "after": {
+      "path": null,
+      "title": null,
+      "level": null,
+      "page_start": "None",
+      "page_end": "None",
+      "searched_out": "False",
+      "scope_id": "None"
+    }
+  },
+  "method": "Fixed compare and four before/after files; recomputed Git blob identities and AST annotations. No upstream tests executed.",
+  "live_service": "NOT_EXECUTED"
+}
