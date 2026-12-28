@@ -36,8 +36,8 @@ Standalone bilingual readings on technical mechanisms, interface semantics, life
 ## 12 月 18–20 日 / December 18–20
 
 - [分开本地、上传、检索和证据 / Separate four receipts](2026-12-20.md)
-- [12 月 19 日阅读 / December 19 reading](2026-12-19.md)
-- [12 月 18 日阅读 / December 18 reading](2026-12-18.md)
+- [An upgrade check for a retrieval-backed application / 检索应用升级先看三处](2026-12-19.md)
+- [同名标题不是稳定检索地址 / A repeated heading is not a retrieval address](2026-12-18.md)
 
 ## 12 月 12–17 日阅读 / December 12–17 readings
 

@@ -8,9 +8,13 @@ Each reading offers a complete explanation in Chinese and English, including rel
 
 每篇读物以中英文各自完整解释专业问题，纳入适用概念、机制、实例和边界；实践说明任务、输入、方法、预期或实际结果及解读方式；读物不必重述同日科研档案，教学示例不计为科学实验
 
-12 月 1–25 日共有 125 篇独立阅读与 50 份应用工作表；12 月 26–28 日各新增五篇阅读与两份应用工作表；按任务学习不必逐日阅读。若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
+12 月 1–28 日共有 140 篇独立阅读与 56 份应用工作表，合计 196 份；按任务学习不必逐日阅读；若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
 
-December 1–25 contains 125 standalone readings and 50 application worksheets; December 26–28 each add five readings and two worksheets. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
+December 1–28 contains 140 standalone readings and 56 application worksheets, 196 works in total. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
+
+每篇顶部可直接跳转中文正文或 English reading；双语共用的表格、示例及来源可按需打开，不需要在两种语言间反复切换
+
+Use each article’s language links for continuous Chinese or English reading. Shared bilingual examples, tables and references remain available through their own navigation
 
 ## 按实际问题阅读 / Read by your task
 
@@ -49,13 +53,15 @@ December 1–25 contains 125 standalone readings and 50 application worksheets; 
 | 04 | [Version-aware product discovery / 版本感知的产品信息发现](research/04-generative-engine-optimization/content/2026-12-27.md) | [A versioned navigation reconciliation worksheet / 版本导航对账工作表](research/04-generative-engine-optimization/practice/2026-12-27.md) |
 | 05 | [Task-specific product value / 任务特定的产品价值与验收](research/05-audience-competitive-intelligence/content/2026-12-27.md) | [A task-gating worksheet / 任务门禁工作表](research/05-audience-competitive-intelligence/practice/2026-12-27.md) |
 
-## December 26 / 12 月 26 日
+## December 26 independent reading and practice / 12 月 26 日独立阅读与应用
 
-- 1 · [Citation granularity and source dependence / 引用粒度与来源依赖](research/01-native-knowledge/content/2026-12-26.md)
-- 2 · [Rank by proportion or absolute area / 比例排序与绝对面积排序](research/02-data-adaptation/content/2026-12-26.md)
-- 4 · [Entity scope and source-repository aggregation / 实体角色与来源仓聚合](research/04-generative-engine-optimization/content/2026-12-26.md) · [Practice](research/04-generative-engine-optimization/practice/2026-12-26.md)
-- 5 · [Media handoff and empty-output acceptance / 媒体交接与空结果验收](research/05-audience-competitive-intelligence/content/2026-12-26.md) · [Practice](research/05-audience-competitive-intelligence/practice/2026-12-26.md)
-- 03 · [Media admission and transcription / 媒体准入与转写](research/03-knowhere-integration/content/2026-12-26.md)
+| Area | Reading | Practice |
+|---|---|---|
+| 01 | [Citation granularity and source dependence / 引用粒度与来源依赖](research/01-native-knowledge/content/2026-12-26.md) | — |
+| 02 | [Rank by proportion or absolute area / 比例排序与绝对面积排序](research/02-data-adaptation/content/2026-12-26.md) | — |
+| 03 | [Media admission and transcription / 媒体准入与转写](research/03-knowhere-integration/content/2026-12-26.md) | — |
+| 04 | [Entity scope and source-repository aggregation / 实体角色与来源仓聚合](research/04-generative-engine-optimization/content/2026-12-26.md) | [Practice](research/04-generative-engine-optimization/practice/2026-12-26.md) |
+| 05 | [Media handoff and empty-output acceptance / 媒体交接与空结果验收](research/05-audience-competitive-intelligence/content/2026-12-26.md) | [Practice](research/05-audience-competitive-intelligence/practice/2026-12-26.md) |
 
 ## December 25 / 12 月 25 日
 
