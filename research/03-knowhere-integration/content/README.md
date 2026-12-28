@@ -4,6 +4,10 @@ Standalone bilingual readings on technical mechanisms, interface semantics, life
 
 围绕技术机制、接口语义、资源生命周期与实际用例提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 29 日 / December 29
+
+- [本地解析结果为何还需要索引 / Why a local parse result still needs an index](2026-12-29.md)
+
 ## 12 月 28 日 / December 28
 
 - [Reading a chapter with incomplete page evidence / 不完整页面证据下的章节阅读](2026-12-28.md)

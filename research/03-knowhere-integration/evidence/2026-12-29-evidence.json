@@ -1,0 +1,201 @@
+{
+  "logical_date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "baseline": "925bbdd3d5579edab6f1d5ff80daebe739d51dcf",
+  "actual_execution_start_utc": "2026-12-28T16:17:31.184592+00:00",
+  "actual_execution_end_utc": "2026-12-28T16:17:31.761778+00:00",
+  "result": {
+    "repository": "Ontos-AI/knowhere",
+    "before": "1dd483413a813a80e627856c78f98f74072015af",
+    "after": "5159061494626078eb180c65b66da5c1eb3f3999",
+    "pr": 727,
+    "method": "Fixed six paths, 9 actual exact raw-byte Git blob checks + AST, three absences in old tree. Upstream code not run.",
+    "sources": [
+      {
+        "path": "apps/worker/app/local_parse/__main__.py",
+        "version": "before",
+        "blob": "7db189979410f22d34b4f8ecd60be55c13cfb568",
+        "size": 6437,
+        "sha256": "460f01b97b91535e5e29537438a6e3cc51c063b61955fd2831dc16e861500173",
+        "recomputed_blob": "7db189979410f22d34b4f8ecd60be55c13cfb568",
+        "top_functions": [
+          "main",
+          "_run",
+          "_describe",
+          "_chain",
+          "_report"
+        ]
+      },
+      {
+        "path": "apps/worker/app/local_parse/search.py",
+        "version": "before",
+        "exists": false
+      },
+      {
+        "path": "apps/worker/app/local_parse/search_index.py",
+        "version": "before",
+        "exists": false
+      },
+      {
+        "path": "apps/worker/app/local_parse/published.py",
+        "version": "before",
+        "blob": "79e02e7d3edced0ce8381410ad192cfeb96c7873",
+        "size": 14611,
+        "sha256": "3aa1a1471fe881a0b9fc4fd4833c23ce326ae9b3ce64de577f882847cca79504",
+        "recomputed_blob": "79e02e7d3edced0ce8381410ad192cfeb96c7873",
+        "top_functions": [
+          "load_published",
+          "save_published",
+          "publish_revision",
+          "publish_scope",
+          "missing_vector_pages",
+          "_owner_pages",
+          "_row",
+          "_row_section_parts",
+          "_ensure_section",
+          "_retained_sections",
+          "_without_scope",
+          "_text_page",
+          "_reuse_kept_paths",
+          "_normalize_order",
+          "_reconnect_media",
+          "_safe_summaries",
+          "_read"
+        ]
+      },
+      {
+        "path": "packages/shared-python/shared/services/retrieval/scoring/knowhere_hybrid.py",
+        "version": "before",
+        "blob": "5ab0b6fd771ca97d8c1aaf757779536b62be64b2",
+        "size": 8948,
+        "sha256": "e1e7274e1c15c44fa685f17c282e43541d8eca8aca21d1f7405c095253418717",
+        "recomputed_blob": "5ab0b6fd771ca97d8c1aaf757779536b62be64b2",
+        "top_functions": [
+          "tokenize_for_retrieval",
+          "tokenize_query_for_ranker",
+          "_iterate_space_join_tokens",
+          "_finish_search_text",
+          "_iterate_content_search_text",
+          "build_content_search_text",
+          "_iterate_path_search_text",
+          "build_path_search_text",
+          "build_term_search_text",
+          "_score_streaming_units",
+          "score_persisted_corpus_many",
+          "_restore_bm25_stats"
+        ]
+      },
+      {
+        "path": "packages/shared-python/shared/services/retrieval/search/path_ranking.py",
+        "version": "before",
+        "exists": false
+      },
+      {
+        "path": "apps/worker/app/local_parse/__main__.py",
+        "version": "after",
+        "blob": "082e42028953920037389e010375b8dc1a5718fd",
+        "size": 7336,
+        "sha256": "e05589284ceec240b13a52831e489e1c0e161f3f40f565450f0754beb9ea1711",
+        "recomputed_blob": "082e42028953920037389e010375b8dc1a5718fd",
+        "top_functions": [
+          "main",
+          "_run",
+          "_describe",
+          "_chain",
+          "_report"
+        ]
+      },
+      {
+        "path": "apps/worker/app/local_parse/search.py",
+        "version": "after",
+        "blob": "7bb00a7e665c16f7f65648eaf58e934c2ce5ef0e",
+        "size": 12913,
+        "sha256": "ed8e6bfa2d5985927555d9758de2620735efee6bd810ee8c4fd394219b6c8e10",
+        "recomputed_blob": "7bb00a7e665c16f7f65648eaf58e934c2ce5ef0e",
+        "top_functions": [
+          "run_search",
+          "search_local_documents",
+          "_hydrate_winning_units",
+          "_load_doc_sections",
+          "_build_snippet",
+          "_read_pages"
+        ]
+      },
+      {
+        "path": "apps/worker/app/local_parse/search_index.py",
+        "version": "after",
+        "blob": "f84b432a0628e7f3602cc4ac6dc21ac6251d4a2c",
+        "size": 4053,
+        "sha256": "c87d0cdbdd215dc37798fbf5b6e6a09907e073c520b3284d8fda38676186ccd2",
+        "recomputed_blob": "f84b432a0628e7f3602cc4ac6dc21ac6251d4a2c",
+        "top_functions": [
+          "build_search_index",
+          "load_search_index",
+          "run_index"
+        ]
+      },
+      {
+        "path": "apps/worker/app/local_parse/published.py",
+        "version": "after",
+        "blob": "522ea31ccc431fed4c1aa14cbcbbedabe65efee2",
+        "size": 16605,
+        "sha256": "00bc9c4b92b849e497247c7a007c5a14cf11d52442ca1ace36e2d7b4aca2eeb8",
+        "recomputed_blob": "522ea31ccc431fed4c1aa14cbcbbedabe65efee2",
+        "top_functions": [
+          "load_published",
+          "save_published",
+          "published_map_unit_inputs",
+          "publish_revision",
+          "publish_scope",
+          "missing_vector_pages",
+          "_owner_pages",
+          "_row",
+          "_ensure_section",
+          "_retained_sections",
+          "_without_scope",
+          "_text_page",
+          "_reuse_kept_paths",
+          "_normalize_order",
+          "_reconnect_media",
+          "_safe_summaries"
+        ]
+      },
+      {
+        "path": "packages/shared-python/shared/services/retrieval/scoring/knowhere_hybrid.py",
+        "version": "after",
+        "blob": "329a281e270dd1988d7907ed9769781e74e522d5",
+        "size": 9381,
+        "sha256": "707a377fffa060cac813404616b91349ee3f3aa88dbaa0e41143e557eaad17cf",
+        "recomputed_blob": "329a281e270dd1988d7907ed9769781e74e522d5",
+        "top_functions": [
+          "tokenize_for_retrieval",
+          "tokenize_query_for_ranker",
+          "_iterate_space_join_tokens",
+          "_finish_search_text",
+          "_iterate_content_search_text",
+          "build_content_search_text",
+          "_iterate_path_search_text",
+          "build_path_search_text",
+          "build_term_search_text",
+          "_score_streaming_units",
+          "score_persisted_corpus_many",
+          "_restore_bm25_stats"
+        ]
+      },
+      {
+        "path": "packages/shared-python/shared/services/retrieval/search/path_ranking.py",
+        "version": "after",
+        "blob": "d21c8ceb8544269debc6a8546b45574836bc2c21",
+        "size": 4773,
+        "sha256": "ef8cf269c8c47473ae9ad87f1c26b5c6ba0e5bdf72fc7e5b007fd3493fa1219f",
+        "recomputed_blob": "d21c8ceb8544269debc6a8546b45574836bc2c21",
+        "top_functions": [
+          "get_candidate_key",
+          "importance_key",
+          "rank_candidates_by_path"
+        ]
+      }
+    ],
+    "live_service": "NOT_EXECUTED"
+  }
+}

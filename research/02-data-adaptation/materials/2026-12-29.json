@@ -1,0 +1,119 @@
+{
+  "logical_date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "baseline": "925bbdd3d5579edab6f1d5ff80daebe739d51dcf",
+  "actual_execution_start_utc": "2026-12-28T16:17:31.184592+00:00",
+  "actual_execution_end_utc": "2026-12-28T16:17:31.761778+00:00",
+  "result": {
+    "source": {
+      "path": "research/02-data-adaptation/inventory/census-2024-counties/counties-128.tsv",
+      "git_blob": "3b52047bdc9197316a42e473ca9b20eab0e48e22",
+      "sha256": "c6ffeae7280cf1520f000ee26379ee1f7892e6c52c5add71f2fd45188eb4e070"
+    },
+    "base": {
+      "n": 128,
+      "water_m2": 17949118337,
+      "land_m2": 253378762986,
+      "pooled_rate_percent": 6.615287101893013,
+      "mean_rate_percent": 5.60437270798441,
+      "median_rate_percent": 1.06829017116012
+    },
+    "controls": [
+      {
+        "k": 1,
+        "excluded_geoids": [
+          "27031"
+        ],
+        "excluded_water_percent": 27.23201411472203,
+        "result": {
+          "n": 127,
+          "water_m2": 13061211898,
+          "land_m2": 249616609112,
+          "pooled_rate_percent": 4.972331446857391,
+          "mean_rate_percent": 5.203563084519398,
+          "median_rate_percent": 1.0086041188020807
+        },
+        "pooled_change_pp": -1.642955655035622
+      },
+      {
+        "k": 2,
+        "excluded_geoids": [
+          "27031",
+          "01003"
+        ],
+        "excluded_water_percent": 33.54335940606596,
+        "result": {
+          "n": 126,
+          "water_m2": 11928381063,
+          "land_m2": 245498827696,
+          "pooled_rate_percent": 4.63369086760646,
+          "mean_rate_percent": 5.0736293462580795,
+          "median_rate_percent": 1.0070759719923388
+        },
+        "pooled_change_pp": -1.9815962342865525
+      },
+      {
+        "k": 5,
+        "excluded_geoids": [
+          "27031",
+          "01003",
+          "39093",
+          "28047",
+          "02060"
+        ],
+        "excluded_water_percent": 51.01889870057298,
+        "result": {
+          "n": 123,
+          "water_m2": 8791675835,
+          "land_m2": 241495859853,
+          "pooled_rate_percent": 3.5126303077111305,
+          "mean_rate_percent": 4.125037488012336,
+          "median_rate_percent": 0.9745361119519509
+        },
+        "pooled_change_pp": -3.102656794181882
+      },
+      {
+        "k": 10,
+        "excluded_geoids": [
+          "27031",
+          "01003",
+          "39093",
+          "28047",
+          "02060",
+          "12029",
+          "48355",
+          "12091",
+          "12057",
+          "12031"
+        ],
+        "excluded_water_percent": 71.83558716319136,
+        "result": {
+          "n": 118,
+          "water_m2": 5055263789,
+          "land_m2": 230464305723,
+          "pooled_rate_percent": 2.1464304641328025,
+          "mean_rate_percent": 3.2337438329093025,
+          "median_rate_percent": 0.9135425423181248
+        },
+        "pooled_change_pp": -4.46885663776021
+      }
+    ],
+    "leave_one_out_extrema": {
+      "min": {
+        "geoid": "27031",
+        "name": "Cook County",
+        "state": "MN",
+        "water": 4887906439,
+        "pooled_change_pp": -1.642955655035622
+      },
+      "max": {
+        "geoid": "48043",
+        "name": "Brewster County",
+        "state": "TX",
+        "water": 22061017,
+        "pooled_change_pp": 0.40694682913824387
+      }
+    },
+    "method": "Integer sums, exact fractions; deterministic top water subsets and leave one row out; sensitivity not uncertainty interval, no extrapolation."
+  }
+}
