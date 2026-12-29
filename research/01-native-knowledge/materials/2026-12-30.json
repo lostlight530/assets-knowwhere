@@ -1,0 +1,78 @@
+{
+  "logical_date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "baseline": "fe8a28374a455771679e23b20f61a798d84ff3ea",
+  "actual_execution_start_utc": "2026-12-29T16:06:04.319130+00:00",
+  "actual_execution_end_utc": "2026-12-29T16:06:04.342517+00:00",
+  "result": {
+    "start": "2026-12-29T16:06:04.319130+00:00",
+    "end": "2026-12-29T16:06:04.342517+00:00",
+    "source": {
+      "path": "research/01-native-knowledge/inventory/records-2026-12-20.json",
+      "blob": "bb05f87062ab767832bd70c22bbe5a2d766ec3ba",
+      "sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1",
+      "bytes": 40449
+    },
+    "runtime": {
+      "path": "knowledge_assets/assets.py",
+      "blob": "f40dd7407fba02243de673cf45fb0f111081901c",
+      "sha256": "f93b947c343db383e225ae3e26f096522fdacd581fb95fabbcd08b2c7884d369",
+      "bytes": 10619
+    },
+    "rows": [
+      {
+        "asset_id": "anno-data-position-byte-range",
+        "revision_initial": "f7a5ba033923f22ee080b6e9e5e2dcad50a655f4f737124ed4f0b9558142da78",
+        "revision_source_changed": "a262ec0570d1706e41842aa715a337c0639dadb56eab684de218e82204875410",
+        "source_initial": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+        "source_new": "urn:fixture:corrected-source-identity",
+        "content_sha256": "d793628e733fb9feeace8de282cef7c70378aa2c91e16bc933506b71abef3f05",
+        "generation": 2,
+        "other_namespace_revision": "f7a5ba033923f22ee080b6e9e5e2dcad50a655f4f737124ed4f0b9558142da78",
+        "historical_equal": true
+      },
+      {
+        "asset_id": "anno-quote-with-context",
+        "revision_initial": "3866cba4f1273bd657f1854785bad8eddd62f7afd15678d9e25ee4066da9666e",
+        "revision_source_changed": "aa9621b81871e8075f96447b90c74fdd2ffedb3821cdf4df53894c0ab38a8b5f",
+        "source_initial": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+        "source_new": "urn:fixture:corrected-source-identity",
+        "content_sha256": "e81859b5c4d91b0935d6474c5f248af098aa512f88be827a8365819e148577be",
+        "generation": 2,
+        "other_namespace_revision": "3866cba4f1273bd657f1854785bad8eddd62f7afd15678d9e25ee4066da9666e",
+        "historical_equal": true
+      },
+      {
+        "asset_id": "anno-request-header-representation",
+        "revision_initial": "ead46e92cf4bd366870466bdda76ade277b2cec6bdaa6ec96458b71ea53d06d4",
+        "revision_source_changed": "3dce144043f04644145a2ce4857a5c70153e2781b123c8d264cec507fe605d37",
+        "source_initial": "https://www.w3.org/TR/2017/REC-annotation-model-20170223/",
+        "source_new": "urn:fixture:corrected-source-identity",
+        "content_sha256": "9f24a8900e3b3dc5527c94a9ed1deab739c80bc07036809ffb0de12e25677c31",
+        "generation": 2,
+        "other_namespace_revision": "ead46e92cf4bd366870466bdda76ade277b2cec6bdaa6ec96458b71ea53d06d4",
+        "historical_equal": true
+      }
+    ],
+    "audits": {
+      "a": {
+        "status": "PASS",
+        "namespace": "a",
+        "revisions": 6,
+        "heads": 3,
+        "active": 3,
+        "issues": [],
+        "scope": "local snapshot integrity only"
+      },
+      "b": {
+        "status": "PASS",
+        "namespace": "b",
+        "revisions": 3,
+        "heads": 3,
+        "active": 3,
+        "issues": [],
+        "scope": "local snapshot integrity only"
+      }
+    }
+  }
+}

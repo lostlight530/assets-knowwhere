@@ -1,0 +1,88 @@
+{
+  "logical_date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "baseline": "fe8a28374a455771679e23b20f61a798d84ff3ea",
+  "actual_execution_start_utc": "2026-12-29T16:07:02.885914+00:00",
+  "actual_execution_end_utc": "2026-12-29T16:07:02.885948+00:00",
+  "result": {
+    "source": {
+      "commit": "85078df795b810e4102080947cc408d01a3d6040",
+      "path": "apps/worker/app/local_parse/search.py",
+      "blob": "5515bdc8461545656923917981d0a9b5bd49d690"
+    },
+    "kind": "DESIGNED_CONSUMER_VISUAL_CHANNEL_FIXTURE",
+    "fixtures": [
+      {
+        "id": "lexical-only",
+        "status": "not_run",
+        "visual_other_model": [],
+        "visual_required": false,
+        "expected": "lexical_only",
+        "gate": "lexical_only",
+        "hit_only": "lexical_only"
+      },
+      {
+        "id": "visual-complete",
+        "status": "done",
+        "visual_other_model": [],
+        "visual_required": true,
+        "expected": "visual_review",
+        "gate": "visual_review",
+        "hit_only": "visual_review"
+      },
+      {
+        "id": "foreign-model",
+        "status": "done",
+        "visual_other_model": [
+          "doc-b"
+        ],
+        "visual_required": true,
+        "expected": "partial_visual",
+        "gate": "partial_visual",
+        "hit_only": "visual_review"
+      },
+      {
+        "id": "pending",
+        "status": "pending",
+        "visual_other_model": [],
+        "visual_required": true,
+        "expected": "wait_or_lexical",
+        "gate": "wait_or_lexical",
+        "hit_only": "visual_review"
+      },
+      {
+        "id": "failed",
+        "status": "failed",
+        "visual_other_model": [],
+        "visual_required": true,
+        "expected": "fallback",
+        "gate": "fallback",
+        "hit_only": "visual_review"
+      },
+      {
+        "id": "visual-not-run",
+        "status": "not_run",
+        "visual_other_model": [],
+        "visual_required": true,
+        "expected": "unavailable_visual",
+        "gate": "unavailable_visual",
+        "hit_only": "visual_review"
+      },
+      {
+        "id": "model-mismatch-not-run",
+        "status": "not_run",
+        "visual_other_model": [
+          "doc-b"
+        ],
+        "visual_required": true,
+        "expected": "repair_model",
+        "gate": "repair_model",
+        "hit_only": "visual_review"
+      }
+    ],
+    "task_gate_match": 7,
+    "hit_only_match": 2,
+    "service": "NOT_EXECUTED",
+    "user_research": "NOT_EXECUTED"
+  }
+}

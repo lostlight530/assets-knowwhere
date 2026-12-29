@@ -105,6 +105,10 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 
 [面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/README.md)
 
+## December 30 professional research / 12 月 30 日专业科研
+
+[Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-30.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-30.json) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-30.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-30.md)
+
 ## December 29 professional research / 12 月 29 日专业科研
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-29.md) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-29.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-29.json)

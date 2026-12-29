@@ -4,6 +4,10 @@ Standalone bilingual readings on generative discovery concepts, evaluation metho
 
 围绕生成式信息发现知识、评价方法与可用的公开信息实践提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 30 日 / December 30
+
+- [从静态信息完整性到可信发现 / From static information integrity to trustworthy discovery](2026-12-30.md)
+
 ## 12 月 29 日 / December 29
 
 - [技术证据与正式信息入口为什么要分开 / Why technical citations and official discovery destinations differ](2026-12-29.md)

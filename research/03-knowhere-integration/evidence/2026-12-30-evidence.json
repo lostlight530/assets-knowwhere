@@ -1,0 +1,71 @@
+{
+  "logical_date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "baseline": "fe8a28374a455771679e23b20f61a798d84ff3ea",
+  "actual_execution_start_utc": "2026-12-29T16:03:27.531743+00:00",
+  "actual_execution_end_utc": "2026-12-29T16:03:27.553729+00:00",
+  "result": {
+    "repository": "Ontos-AI/knowhere",
+    "before": "5159061494626078eb180c65b66da5c1eb3f3999",
+    "after": "85078df795b810e4102080947cc408d01a3d6040",
+    "pr": 729,
+    "path": "apps/worker/app/services/document_parser/support/identifiers.py",
+    "sources": [
+      {
+        "size": 362,
+        "blob": "c8d177c3a6e697ee5d5491174d5f0a930f6c8d45",
+        "sha256": "a465361a2d98009888fef08c2c3e3a99a40f7d37738db1bc657c42c15cca60e9"
+      },
+      {
+        "size": 552,
+        "blob": "c8872e17636f3a95664581c7a5ed23a0d6e4fd5b",
+        "sha256": "9c29beefbbcfc8162d7c5022ca4edf23f834573dcc30ad7886e452cd0673df0b"
+      }
+    ],
+    "fixtures": [
+      {
+        "path": "same.md / A",
+        "text": "identical paragraph",
+        "old_text_only": "b245f6a7-4b0b-5389-b770-e62560ac75c6",
+        "new_path_text": "f82b7437-96fc-5313-9864-dac97df0ca77"
+      },
+      {
+        "path": "same.md / B",
+        "text": "identical paragraph",
+        "old_text_only": "b245f6a7-4b0b-5389-b770-e62560ac75c6",
+        "new_path_text": "6dfddb36-acd1-5fe3-a4b2-9f09f87bce84"
+      },
+      {
+        "path": "same.md / A",
+        "text": "changed paragraph",
+        "old_text_only": "e7318191-e58d-50a7-bdfa-736a146dec06",
+        "new_path_text": "d105b1c5-35e9-531e-8b50-3b77d6c964af"
+      },
+      {
+        "path": "same.md / A::B",
+        "text": "C",
+        "old_text_only": "fee50755-133e-5393-a82f-9caed048595b",
+        "new_path_text": "a8479ad7-33b9-5303-898b-f2132e87e18a"
+      },
+      {
+        "path": "same.md / A",
+        "text": "B::C",
+        "old_text_only": "0455a4cd-0043-50b2-af1d-368143de4ea1",
+        "new_path_text": "a8479ad7-33b9-5303-898b-f2132e87e18a"
+      },
+      {
+        "path": "same.md / A",
+        "text": "",
+        "old_text_only": "4ebd0208-8328-5d69-8c44-ec50939c0967",
+        "new_path_text": "ddeead2f-adb4-5f15-8051-c27bc43cebd4"
+      },
+      {
+        "path": "same.md / B",
+        "text": "",
+        "old_text_only": "4ebd0208-8328-5d69-8c44-ec50939c0967",
+        "new_path_text": "376c1c31-9735-5387-b07d-923a9d82f2ed"
+      }
+    ],
+    "method": "Exact connector-returned Python source bodies recomputed Git blob and SHA-256, compile/exec in separate in-memory namespaces; seven synthetic pairs, four assertions. No parser or remote service execution."
+  }
+}

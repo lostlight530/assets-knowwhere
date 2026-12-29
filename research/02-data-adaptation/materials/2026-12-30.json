@@ -1,0 +1,346 @@
+{
+  "logical_date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "baseline": "fe8a28374a455771679e23b20f61a798d84ff3ea",
+  "actual_execution_start_utc": "2026-12-29T16:06:04.342729+00:00",
+  "actual_execution_end_utc": "2026-12-29T16:06:04.347758+00:00",
+  "result": {
+    "start": "2026-12-29T16:06:04.342729+00:00",
+    "end": "2026-12-29T16:06:04.347758+00:00",
+    "source": {
+      "path": "research/02-data-adaptation/inventory/census-2024-counties/counties-128.tsv",
+      "blob": "3b52047bdc9197316a42e473ca9b20eab0e48e22",
+      "sha256": "c6ffeae7280cf1520f000ee26379ee1f7892e6c52c5add71f2fd45188eb4e070",
+      "bytes": 11354
+    },
+    "n": 128,
+    "groups": 40,
+    "pooled_pct": 6.615287101893013,
+    "equal_state_pct": 8.093065703313876,
+    "equal_county_pct": 5.60437270798441,
+    "reconstructed_exact": "17949118337/271327881323",
+    "sqlite_match": true,
+    "detail": [
+      {
+        "state": "AK",
+        "n": 1,
+        "land": 1246773236,
+        "water": 952589575,
+        "pooled_rate_pct": 43.312070670453835,
+        "area_weight": 0.008105922621279701
+      },
+      {
+        "state": "AL",
+        "n": 1,
+        "land": 4117781416,
+        "water": 1132830835,
+        "pooled_rate_pct": 21.575214105445472,
+        "area_weight": 0.019351539640518743
+      },
+      {
+        "state": "AR",
+        "n": 4,
+        "land": 6996657077,
+        "water": 281104638,
+        "pooled_rate_pct": 3.862515001289789,
+        "area_weight": 0.02682275658333929
+      },
+      {
+        "state": "CO",
+        "n": 2,
+        "land": 10171059124,
+        "water": 53372806,
+        "pooled_rate_pct": 0.5220124341910505,
+        "area_weight": 0.03768293873871521
+      },
+      {
+        "state": "CT",
+        "n": 1,
+        "land": 2660835177,
+        "water": 48773550,
+        "pooled_rate_pct": 1.8000218819047227,
+        "area_weight": 0.009986473611882036
+      },
+      {
+        "state": "FL",
+        "n": 5,
+        "land": 11021909925,
+        "water": 2910909945,
+        "pooled_rate_pct": 20.892468087294663,
+        "area_weight": 0.051350490786510036
+      },
+      {
+        "state": "GA",
+        "n": 5,
+        "land": 5352356592,
+        "water": 63380862,
+        "pooled_rate_pct": 1.1703089844798078,
+        "area_weight": 0.019960121413224324
+      },
+      {
+        "state": "IA",
+        "n": 6,
+        "land": 10051342752,
+        "water": 22178573,
+        "pooled_rate_pct": 0.2201670328027027,
+        "area_weight": 0.03712674597200006
+      },
+      {
+        "state": "IL",
+        "n": 4,
+        "land": 4521673057,
+        "water": 23999366,
+        "pooled_rate_pct": 0.5279607452259214,
+        "area_weight": 0.016753429101481254
+      },
+      {
+        "state": "IN",
+        "n": 6,
+        "land": 6142883608,
+        "water": 40899440,
+        "pooled_rate_pct": 0.6613983654104418,
+        "area_weight": 0.022790813158779535
+      },
+      {
+        "state": "KS",
+        "n": 5,
+        "land": 9269701214,
+        "water": 115404985,
+        "pooled_rate_pct": 1.2296609388639268,
+        "area_weight": 0.03458953850683549
+      },
+      {
+        "state": "KY",
+        "n": 4,
+        "land": 3230471453,
+        "water": 166236644,
+        "pooled_rate_pct": 4.894051512604852,
+        "area_weight": 0.012518831756020006
+      },
+      {
+        "state": "LA",
+        "n": 3,
+        "land": 4152279524,
+        "water": 188728055,
+        "pooled_rate_pct": 4.347563360934643,
+        "area_weight": 0.01599912090800681
+      },
+      {
+        "state": "MD",
+        "n": 2,
+        "land": 1994507669,
+        "water": 389190907,
+        "pooled_rate_pct": 16.32718628598954,
+        "area_weight": 0.008785306413690476
+      },
+      {
+        "state": "ME",
+        "n": 2,
+        "land": 7626035394,
+        "water": 472674582,
+        "pooled_rate_pct": 5.836418187597042,
+        "area_weight": 0.02984842522084547
+      },
+      {
+        "state": "MI",
+        "n": 1,
+        "land": 1375198052,
+        "water": 25833528,
+        "pooled_rate_pct": 1.8438933403628204,
+        "area_weight": 0.005163610806115991
+      },
+      {
+        "state": "MN",
+        "n": 5,
+        "land": 12906274603,
+        "water": 5280623916,
+        "pooled_rate_pct": 29.035318531542305,
+        "area_weight": 0.06702922836503322
+      },
+      {
+        "state": "MO",
+        "n": 5,
+        "land": 6289034799,
+        "water": 188564007,
+        "pooled_rate_pct": 2.9110170704820275,
+        "area_weight": 0.023873693976509538
+      },
+      {
+        "state": "MS",
+        "n": 3,
+        "land": 4681077401,
+        "water": 1153407188,
+        "pooled_rate_pct": 19.768793119696763,
+        "area_weight": 0.021503446533216345
+      },
+      {
+        "state": "MT",
+        "n": 1,
+        "land": 3158799815,
+        "water": 9897218,
+        "pooled_rate_pct": 0.31234346158457743,
+        "area_weight": 0.011678479253769912
+      },
+      {
+        "state": "NC",
+        "n": 4,
+        "land": 4033152699,
+        "water": 16107668,
+        "pooled_rate_pct": 0.3977928446209989,
+        "area_weight": 0.014923863877371275
+      },
+      {
+        "state": "ND",
+        "n": 1,
+        "land": 4297393834,
+        "water": 17563451,
+        "pooled_rate_pct": 0.4070364974655827,
+        "area_weight": 0.01590311052428591
+      },
+      {
+        "state": "NE",
+        "n": 2,
+        "land": 2499560484,
+        "water": 10181140,
+        "pooled_rate_pct": 0.4056648661615376,
+        "area_weight": 0.009249847865845748
+      },
+      {
+        "state": "NJ",
+        "n": 1,
+        "land": 1342879999,
+        "water": 43881034,
+        "pooled_rate_pct": 3.1642823064527223,
+        "area_weight": 0.005111015595736517
+      },
+      {
+        "state": "NM",
+        "n": 1,
+        "land": 4988962636,
+        "water": 6093304,
+        "pooled_rate_pct": 0.12198670191469367,
+        "area_weight": 0.01840966698904665
+      },
+      {
+        "state": "NY",
+        "n": 1,
+        "land": 1696054034,
+        "water": 16691322,
+        "pooled_rate_pct": 0.9745361119519509,
+        "area_weight": 0.006312456160600306
+      },
+      {
+        "state": "OH",
+        "n": 5,
+        "land": 6607482777,
+        "water": 1157141178,
+        "pooled_rate_pct": 14.902733019734502,
+        "area_weight": 0.028617125218166093
+      },
+      {
+        "state": "OK",
+        "n": 2,
+        "land": 6629546310,
+        "water": 158649597,
+        "pooled_rate_pct": 2.3371393397235374,
+        "area_weight": 0.02501842373846958
+      },
+      {
+        "state": "OR",
+        "n": 2,
+        "land": 4009007231,
+        "water": 25735658,
+        "pooled_rate_pct": 0.6378512511953026,
+        "area_weight": 0.014870358583594563
+      },
+      {
+        "state": "PA",
+        "n": 7,
+        "land": 11947409986,
+        "water": 121132795,
+        "pooled_rate_pct": 1.0037068865572099,
+        "area_weight": 0.044479552643663274
+      },
+      {
+        "state": "PR",
+        "n": 1,
+        "land": 143256003,
+        "water": 94636772,
+        "pooled_rate_pct": 39.78127204577777,
+        "area_weight": 0.0008767723163577227
+      },
+      {
+        "state": "SC",
+        "n": 1,
+        "land": 2773033446,
+        "water": 24559163,
+        "pooled_rate_pct": 0.8778677396055417,
+        "area_weight": 0.010310745048975004
+      },
+      {
+        "state": "TN",
+        "n": 3,
+        "land": 2427746326,
+        "water": 8420240,
+        "pooled_rate_pct": 0.34563482306652754,
+        "area_weight": 0.008978681269765587
+      },
+      {
+        "state": "TX",
+        "n": 14,
+        "land": 52581294840,
+        "water": 1506726515,
+        "pooled_rate_pct": 2.785693536671989,
+        "area_weight": 0.19934560757731848
+      },
+      {
+        "state": "UT",
+        "n": 1,
+        "land": 4117605578,
+        "water": 32165095,
+        "pooled_rate_pct": 0.7751053620692451,
+        "area_weight": 0.015294302423936817
+      },
+      {
+        "state": "VA",
+        "n": 9,
+        "land": 7628838463,
+        "water": 341703661,
+        "pooled_rate_pct": 4.2870818030194,
+        "area_weight": 0.029376052638363157
+      },
+      {
+        "state": "VT",
+        "n": 1,
+        "land": 211782349,
+        "water": 288954848,
+        "pooled_rate_pct": 57.70588838440137,
+        "area_weight": 0.0018455058675075917
+      },
+      {
+        "state": "WA",
+        "n": 2,
+        "land": 10439979232,
+        "water": 133177334,
+        "pooled_rate_pct": 1.2595797023214155,
+        "area_weight": 0.03896819049500215
+      },
+      {
+        "state": "WI",
+        "n": 1,
+        "land": 3624605661,
+        "water": 389870112,
+        "pooled_rate_pct": 9.711607045236986,
+        "area_weight": 0.014795662551984478
+      },
+      {
+        "state": "WV",
+        "n": 3,
+        "land": 4412519210,
+        "water": 35126830,
+        "pooled_rate_pct": 0.7897847464498321,
+        "area_weight": 0.016392145246235633
+      }
+    ]
+  }
+}

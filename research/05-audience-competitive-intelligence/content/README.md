@@ -4,6 +4,10 @@ Standalone bilingual readings on product reasoning, audience needs, ux/dx/ax, de
 
 围绕产品判断、受众需求、UX/DX/AX、决策案例与实践工作表提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 30 日 / December 30
+
+- [视觉检索的证据与用户任务 / Visual retrieval evidence and the user's information task](2026-12-30.md)
+
 ## 12 月 29 日 / December 29
 
 - [选文档研究工具时重视不完整结果的处理 / Choose document research tools by how they handle incomplete results](2026-12-29.md)
