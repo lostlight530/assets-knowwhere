@@ -4,6 +4,10 @@ Independent bilingual application guides and worksheets. Identify the task, inpu
 
 独立双语实践与工作表，说明任务、输入、方法、预期或实际结果、解读与适用范围；教学示例及待执行步骤与真实复算、外部验收分别记录
 
+## 12 月 30 日 / December 30
+
+- [基于视觉状态的检索验收工作表 / A visual-status-aware retrieval acceptance worksheet](2026-12-30.md)
+
 ## 12 月 29 日 / December 29
 
 - [为多文档检索编写覆盖验收工作表 / Build a coverage acceptance worksheet for multi-document search](2026-12-29.md)

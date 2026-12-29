@@ -1,0 +1,57 @@
+{
+  "logical_date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "baseline": "fe8a28374a455771679e23b20f61a798d84ff3ea",
+  "actual_execution_start_utc": "2026-12-29T16:06:12.501609+00:00",
+  "actual_execution_end_utc": "2026-12-29T16:06:12.743022+00:00",
+  "result": {
+    "kind": "ACTUAL_OFFLINE_STATIC_NEGATIVE_CONTROL",
+    "source_sha256": "b6b917e3b44531316ce96c1191d2b002ed30b68decc7183c57fb80c43a41a873",
+    "source_path": "scripts/discovery.py",
+    "catalog_rows": 16,
+    "fixtures": [
+      {
+        "case": "baseline",
+        "status": "PASS",
+        "issues": []
+      },
+      {
+        "case": "hidden-fact",
+        "status": "FAILED",
+        "issues": [
+          "knowhere.html: static visible fact/source mismatch document-memory"
+        ]
+      },
+      {
+        "case": "removed-citation",
+        "status": "FAILED",
+        "issues": [
+          "knowhere.html: static visible fact/source mismatch document-memory"
+        ]
+      },
+      {
+        "case": "canonical-rewrite",
+        "status": "FAILED",
+        "issues": [
+          "knowhere.html: canonical/language route mismatch"
+        ]
+      },
+      {
+        "case": "robots-as-policy",
+        "status": "FAILED",
+        "issues": [
+          "robots-template.txt: robots policy/template mismatch"
+        ]
+      },
+      {
+        "case": "changed-catalog",
+        "status": "FAILED",
+        "issues": [
+          "knowhere.json: missing or inconsistent artifact"
+        ]
+      }
+    ],
+    "geo_observations": "NOT_EXECUTED",
+    "growth_outcomes": "NOT_MEASURED"
+  }
+}
