@@ -1,6 +1,6 @@
 # 人类阅读指南 / Human reading guide
 
-这里先按任务找文章和实践。若要核对结论、输入或实际是否执行，从[五区科研入口](research/README.md#research-routes-by-audience--两类受众怎么走)按区域和日期找分析及证据
+这里先按任务找文章和实践；若要核对结论、输入或实际是否执行，从[五区科研入口](research/README.md#research-routes-by-audience--两类受众怎么走)按区域和日期找分析及证据
 
 Choose a question to read or try below. To verify a conclusion, inspect inputs, or determine whether an exercise ran, use the [research entry point](research/README.md#research-routes-by-audience--两类受众怎么走) to find analysis and evidence by area and date
 
@@ -8,7 +8,7 @@ Each reading offers a complete explanation in Chinese and English, including rel
 
 每篇读物以中英文各自完整解释专业问题，纳入适用概念、机制、实例和边界；实践说明任务、输入、方法、预期或实际结果及解读方式；读物不必重述同日科研档案，教学示例不计为科学实验
 
-12 月 1–30 日共有 150 篇独立阅读与 60 份应用工作表，合计 210 份；按任务学习不必逐日阅读；若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档。练习中明确区分真实复算、教学样本与待执行步骤
+12 月 1–30 日共有 150 篇独立阅读与 60 份应用工作表，合计 210 份；按任务学习不必逐日阅读；若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档；练习中明确区分真实复算、教学样本与待执行步骤
 
 December 1–30 contains 150 standalone readings and 60 application worksheets, 210 works in total. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
 
