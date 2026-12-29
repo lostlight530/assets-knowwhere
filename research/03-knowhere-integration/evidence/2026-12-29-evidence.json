@@ -197,5 +197,155 @@
       }
     ],
     "live_service": "NOT_EXECUTED"
+  },
+  "afternoon_follow_up": {
+    "actual_execution_start_utc": "2026-12-29T08:34:45.086723+00:00",
+    "actual_execution_end_utc": "2026-12-29T08:34:45.097756+00:00",
+    "logical_date": "2026-12-29",
+    "timezone": "Asia/Shanghai",
+    "base_accepted_commit": "055962ae21362497763e809f015a04531a9da599",
+    "research_question": "Does finite-score coercion preserve finite normalization for all finite inputs?",
+    "source_path": "packages/shared-python/shared/services/retrieval/search/scoring.py",
+    "proposal": {
+      "pr": 685,
+      "state": "OPEN_UNMERGED",
+      "head": "9b4162b7c4814466728be92b96bf8eaf733dc6b7",
+      "commit_author_time_utc": "2026-12-29T00:45:24Z",
+      "reported_tests": "17 passed, author claim; not independently reproduced as suite",
+      "observed_actions": [
+        {
+          "id": 52419560765,
+          "conclusion": "action_required"
+        },
+        {
+          "id": 52419560776,
+          "conclusion": "action_required"
+        },
+        {
+          "id": 52419560805,
+          "conclusion": "action_required"
+        }
+      ]
+    },
+    "method": "Python -I -B, exact UTF-8 bytes Git SHA-1 blob recomputed and SHA-256, ast.parse and isolated exec of scoring.py only; call normalize_row_scores with source_field=score,target_field=normalized,default=0.5. No upstream full suite or service run.",
+    "python": "3.12.16",
+    "fixtures": {
+      "raw_nonfinite": [
+        "NaN",
+        "+Infinity",
+        1,
+        2
+      ],
+      "ordinary": [
+        0,
+        1,
+        2
+      ],
+      "extreme_finite": [
+        -1e+308,
+        1e+308
+      ]
+    },
+    "results": [
+      {
+        "commit": "5159061494626078eb180c65b66da5c1eb3f3999",
+        "blob": "e6000374110fbf758a08850e839929e9542c14dd",
+        "sha256": "891c3be8de347775587214f6ba83a0a96d1b06a395119db1c78dc2bbc28db5ab",
+        "controls": {
+          "raw_nonfinite": {
+            "normalized": [
+              "nan",
+              "nan",
+              "nan",
+              "nan"
+            ],
+            "all_finite": false
+          },
+          "ordinary": {
+            "normalized": [
+              "0.0",
+              "0.5",
+              "1.0"
+            ],
+            "all_finite": true
+          },
+          "extreme_finite": {
+            "normalized": [
+              "0.0",
+              "nan"
+            ],
+            "all_finite": false
+          }
+        }
+      },
+      {
+        "commit": "9b4162b7c4814466728be92b96bf8eaf733dc6b7",
+        "blob": "194f8179d973975f12693b73f302bdc894ab3a63",
+        "sha256": "61e477961f2b4705b3031bf7d0b82b8b36bdeff43e6ae719d3e0232deb49c894",
+        "controls": {
+          "raw_nonfinite": {
+            "normalized": [
+              "0.0",
+              "0.0",
+              "0.5",
+              "1.0"
+            ],
+            "all_finite": true
+          },
+          "ordinary": {
+            "normalized": [
+              "0.0",
+              "0.5",
+              "1.0"
+            ],
+            "all_finite": true
+          },
+          "extreme_finite": {
+            "normalized": [
+              "0.0",
+              "nan"
+            ],
+            "all_finite": false
+          }
+        }
+      }
+    ],
+    "observed_open_proposal": {
+      "pr": 683,
+      "state": "OPEN_UNMERGED",
+      "head": "b1061f23c487a1ed2578cd2374f01ff751c6fa75",
+      "committed_at_utc": "2026-12-29T08:11:58Z",
+      "prior_commit": "4cb780401b11d015e9e090093678672b62e5f0ae",
+      "source_files": [
+        {
+          "path": "packages/shared-python/shared/services/retrieval/lexical/grepbackfill.py",
+          "blob": "01efacd3dbd750c6dcec7cffa978a2d4051f25f2"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/lexical/legacypages.py",
+          "blob": "86a753ae6c582aefc5d1e1fca5fc7f200fc7c37b"
+        },
+        {
+          "path": "packages/shared-python/shared/tests/test_grep_backfill.py",
+          "blob": "1f9fbc55da6e0ae94ef716006eb49e75f95d4869"
+        }
+      ],
+      "method": "GitHub commit metadata and patch inspection; no local backfill execution",
+      "observed_actions": [
+        {
+          "id": 52479378582,
+          "conclusion": "success"
+        },
+        {
+          "id": 52479378553,
+          "conclusion": "success"
+        },
+        {
+          "id": 52479378576,
+          "conclusion": "success"
+        }
+      ]
+    },
+    "boundary": "Source-extracted normalization only; extreme signed scores are challenge fixtures, no production reachability or upstream deployment claim. No new GEO, SDK, user or remote acceptance."
   }
 }
