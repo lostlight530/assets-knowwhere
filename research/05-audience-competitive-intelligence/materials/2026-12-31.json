@@ -1,0 +1,113 @@
+{
+  "logical_date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "baseline": "d87d7a79d0c50b12cc9558f5c41a843535ab29b1",
+  "actual_execution_start_utc": "2026-12-30T16:31:02Z",
+  "actual_execution_end_utc": "2026-12-30T16:31:16Z",
+  "result": {
+    "kind": "ROOT_COLLABORATOR_ACTUAL_REPLAY_OF_RETAINED_HANDOFF_FIXTURES",
+    "source_identities": [
+      {
+        "path": "research/05-audience-competitive-intelligence/experiments/replay_handoff_20261205.py",
+        "blob": "723a78dec5559ff3ff2f883daa1ad4ffbfc3d60f"
+      },
+      {
+        "path": "research/05-audience-competitive-intelligence/materials/2026-12-05.json",
+        "blob": "282b4d6da99e2da795eff14d9b991f198d44c0ef"
+      }
+    ],
+    "historical_source_references": [
+      {
+        "id": "G1",
+        "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest/v1/Document",
+        "type": "official_documentation",
+        "reviewed_on": "2026-12-05",
+        "identity": "REST v1 Document schema, mutable documentation",
+        "supports": [
+          "ShardInfo shardIndex, shardCount, textOffset and splitter-specific pageOffset",
+          "TextSegment may cross shard bounds; text offsets described as UTF-8 character indexes",
+          "PageAnchor.pageRefs refer to Document.pages; default page index 0",
+          "Revision and parentIds are document-scoped provenance"
+        ],
+        "limits": "Not a live output sample; exact non-ASCII slicing convention requires representative acceptance."
+      },
+      {
+        "id": "G2",
+        "url": "https://docs.cloud.google.com/document-ai/docs/handle-response",
+        "type": "official_documentation",
+        "reviewed_on": "2026-12-05",
+        "identity": "Document AI response handling guide, mutable documentation",
+        "supports": [
+          "Text anchors refer to returned document text; client extraction example"
+        ],
+        "limits": "Guide examples are not our execution or a guarantee of all processors."
+      },
+      {
+        "id": "G3",
+        "url": "https://docs.cloud.google.com/document-ai/docs/splitters?hl=en",
+        "type": "official_documentation",
+        "reviewed_on": "2026-12-05",
+        "identity": "Document AI splitter guide, mutable documentation",
+        "supports": [
+          "Document splitting and classification can produce logical document boundaries"
+        ],
+        "limits": "No split-quality or throughput measurement."
+      },
+      {
+        "id": "K1",
+        "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/storage/readable-parsed-document-snapshots.ts",
+        "type": "pinned_source",
+        "reviewed_on": "2026-12-05",
+        "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+        "blob_sha": "0a9ddd62e3fca6ec25870f6d6b2378ab91e66b20",
+        "path": "src/storage/readable-parsed-document-snapshots.ts",
+        "supports": [
+          "Readable barrier separate from full archive commit",
+          "Pinned document, snapshot, job-result and checksum identities; essential object integrity"
+        ],
+        "limits": "Some object classes may be acquired on demand; readable does not mean every artifact is local."
+      },
+      {
+        "id": "K2",
+        "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/storage/streamed-parsed-document-sync.ts",
+        "type": "pinned_source",
+        "reviewed_on": "2026-12-05",
+        "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+        "blob_sha": "a09d81ce65327986c11a3361a2047ed1d53d30c9",
+        "path": "src/storage/streamed-parsed-document-sync.ts",
+        "supports": [
+          "Contiguous successful prefix checkpoint under concurrent transfers",
+          "Snapshot checksum and upstream job-result continuity; archive verification before completion"
+        ],
+        "limits": "Code inspection, not a crash-injection or network test."
+      },
+      {
+        "id": "K3",
+        "url": "https://github.com/Ontos-AI/knowhere-node-sdk/blob/1d04d804a625d7c861e57ebbea500f0dd69a5310/src/types/retrieval.ts",
+        "type": "pinned_source",
+        "reviewed_on": "2026-12-05",
+        "commit": "1d04d804a625d7c861e57ebbea500f0dd69a5310",
+        "blob_sha": "e2393b2c232e8b72dba1999c94568f791c4dcc68",
+        "path": "src/types/retrieval.ts",
+        "supports": [
+          "Retrieval references carry document and chunk identity with optional fields including jobResultId"
+        ],
+        "limits": "Optional revision identity must not be treated as guaranteed."
+      }
+    ],
+    "replay": {
+      "matched_expected": 28,
+      "mismatch": 0,
+      "stitch": 12,
+      "page": 7,
+      "prefix": 5,
+      "identity": 4
+    },
+    "combined_existing_unit_test_run": {
+      "command": "python -B -m unittest tests.test_discovery tests.test_intelligence_handoff_20261205",
+      "tests": 11,
+      "passed": 11
+    },
+    "scope": "Retained authored consumer-side fixtures; no vendor service or market study; historical sources not newly re-fetched"
+  }
+}

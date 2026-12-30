@@ -98,6 +98,14 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 
 [面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/README.md)
 
+## December 31 professional research / 12 月 31 日专业科研
+
+[Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-31.md) · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-31-evidence.json)
+
+## December 31 human works / 12 月 31 日人类知识与实践
+
+[A caller's scope must survive the integration boundary / 调用方的范围怎样通过接口边界](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-31.md)
+
 ## December 30 professional research / 12 月 30 日专业科研
 
 [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-30.md) · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-30-evidence.json) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-30.md)

@@ -4,6 +4,10 @@ Independent bilingual application guides and worksheets. Identify the task, inpu
 
 独立双语实践与工作表，说明任务、输入、方法、预期或实际结果、解读与适用范围；教学示例及待执行步骤与真实复算、外部验收分别记录
 
+## 12 月 31 日 / December 31
+
+- [在根域和项目子路径之间验证站点迁移 / Verify a publication across root and project-subpath mirrors](2026-12-31.md)
+
 ## 12 月 30 日 / December 30
 
 - [设计独立站点的完整性验收表 / Build an integrity acceptance worksheet for an independent reference site](2026-12-30.md)

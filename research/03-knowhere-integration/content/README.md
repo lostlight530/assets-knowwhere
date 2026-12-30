@@ -4,6 +4,10 @@ Standalone bilingual readings on technical mechanisms, interface semantics, life
 
 围绕技术机制、接口语义、资源生命周期与实际用例提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 31 日 / December 31
+
+- [A caller's scope must survive the integration boundary / 调用方的范围怎样通过接口边界](2026-12-31.md)
+
 ## 12 月 30 日 / December 30
 
 - [为什么完全相同的段落仍可能需要不同标识 / Why identical paragraphs can need distinct identifiers](2026-12-30.md)

@@ -8,9 +8,9 @@ Each reading offers a complete explanation in Chinese and English, including rel
 
 每篇读物以中英文各自完整解释专业问题，纳入适用概念、机制、实例和边界；实践说明任务、输入、方法、预期或实际结果及解读方式；读物不必重述同日科研档案，教学示例不计为科学实验
 
-12 月 1–30 日共有 150 篇独立阅读与 60 份应用工作表，合计 210 份；按任务学习不必逐日阅读；若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档；练习中明确区分真实复算、教学样本与待执行步骤
+12 月 1–31 日共有 155 篇独立阅读与 62 份应用工作表，合计 217 份；按任务学习不必逐日阅读；若按专业方向查找全历史，使用[五区阅读目录](#按主题开始--start-by-topic)，若按日期查找，使用下方各日和基础归档；练习中明确区分真实复算、教学样本与待执行步骤
 
-December 1–30 contains 150 standalone readings and 60 application worksheets, 210 works in total. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
+December 1–31 contains 155 standalone readings and 62 application worksheets, 217 works in total. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
 
 每篇顶部可直接跳转中文正文或 English reading；双语共用的表格、示例及来源可按需打开，不需要在两种语言间反复切换
 
@@ -50,6 +50,16 @@ The five areas are parallel. Choose the following readings to compare how a part
 选择方法时，先问自己需要检验的是身份、统计对象、接口算法、信息呈现还是用户任务，再选择相应案例；同一个工程问题可能要分别验收多个层面，但五个例子的通过次数没有共同分母，不应合并为一种综合正确率
 
 Start with the claim, not the available score. Identity, aggregation, integration, discovery and user-task acceptance answer different questions. A source-grounded example can teach a method even if external acceptance is unavailable; do not combine these heterogeneous fixtures into a single performance rate.
+
+## December 31 independent reading and practice / 12 月 31 日独立阅读与应用
+
+| Area | Reading / 阅读 | Practice / 实践 |
+|---|---|---|
+| 01 | [When a retired record must still be readable / 一条已归档知识为什么仍应可读](research/01-native-knowledge/content/2026-12-31.md) | — |
+| 02 | [Which group changes an aggregate most? / 怎样理解合并比例对分组的敏感性](research/02-data-adaptation/content/2026-12-31.md) | — |
+| 03 | [A caller's scope must survive the integration boundary / 调用方的范围怎样通过接口边界](research/03-knowhere-integration/content/2026-12-31.md) | — |
+| 04 | [一份产品事实如何形成多种可靠入口 / How one product fact becomes several reliable entry points](research/04-generative-engine-optimization/content/2026-12-31.md) | [在根域和项目子路径之间验证站点迁移 / Verify a publication across root and project-subpath mirrors](research/04-generative-engine-optimization/practice/2026-12-31.md) |
+| 05 | [文档读取者究竟需要怎样的完整性 / Which kind of completeness does a document consumer need?](research/05-audience-competitive-intelligence/content/2026-12-31.md) | [从现有失败夹具建立文档交接验收记录 / Build a document handoff acceptance record from retained failure cases](research/05-audience-competitive-intelligence/practice/2026-12-31.md) |
 
 ## December 30 independent reading and practice / 12 月 30 日独立阅读与应用
 
