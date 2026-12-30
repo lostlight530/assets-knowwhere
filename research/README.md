@@ -36,6 +36,10 @@ For evidence-first readers: select a logical day, follow its owning evidence rec
 
 14 professional and seven independent bilingual human owners, 21/21 today and 651/651 cumulative. Five separately scoped observations: 58-card local archive control, 128-row group-deletion sensitivity, pinned SDK source and seven local callback controls, explicit publication-base checks, and retained consumer handoff replay. No real service, deployment, GEO query or adoption measured. The logical day is partial; no natural-month or year-end closure.
 
+As-of cadence navigation: the next calendar ten-day window is December 31–January 9 (Asia/Shanghai, inclusive). The four December 21–30 owning cycle records retain their recorded OPEN status at their last observation; calendar passage does not create a scientific closeout. No distinct December 31–January 9 cycle owner has been opened by the December 31 daily increment. Read the dated daily evidence independently; do not infer a new cycle execution or closure from the present navigation. The existing prior-window and GEO observation records remain unchanged.
+
+周期导航：北京时间 12 月 31 日至 1 月 9 日属于下一自然十天窗口，四份 12 月 21–30 日主档保留其原截点 OPEN 状态；日历变化不构成科研结算，12 月 31 日的日度增量未另启下一窗口主档；各日证据独立阅读，不推断新周期执行或结算，原周期主档及 GEO 观测保持不变
+
 ## December 30 professional and human increment / 12 月 30 日专业科研增量
 
 - Area 01: [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-30.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-30.md)
