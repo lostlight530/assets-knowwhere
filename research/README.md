@@ -2,7 +2,7 @@
 
 ## Research routes by audience / 两类受众怎么走
 
-按问题学习或动手：从[人类指南 / HUMAN](https://github.com/lostlight530/assets-knowwhere/blob/main/HUMAN.md)开始。Bot 与科研复核：先读区域合同，再在下表选逻辑日期、分析和材料，按需要打开案例或复算记录
+按问题学习或动手：从[人类指南 / HUMAN](https://github.com/lostlight530/assets-knowwhere/blob/main/HUMAN.md)开始；Bot 与科研复核：先读区域合同，再在下表选逻辑日期、分析和材料，按需要打开案例或复算记录
 
 For a worked reading or practice, start with HUMAN. For a research or Bot review, read the area contract, then resolve the requested date to analysis and its independent evidence or replay material. A presence check does not answer whether a run was executed
 

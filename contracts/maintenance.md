@@ -54,8 +54,8 @@ Use Asia/Shanghai logical dates. The first reconciled ten-day window is December
 
 Daily archive presence is not execution or acceptance. The dated record identifies the logical research date; preserve actual collection, execution, review and filing dates separately. Historical receipts, scripts, failures and registry sources remain available and do not multiply the cycle count
 
-逻辑日期用北京时间，首个对账周期为 12 月 1–10 日（含首尾）。后续每十天，按需类有实质材料才启用对应周期记录，同一周期只维护这一份，不拆成日文件。未执行或无有效结果不写成完成
+逻辑日期用北京时间，首个对账周期为 12 月 1–10 日（含首尾）；后续每十天，按需类有实质材料才启用对应周期记录，同一周期只维护这一份，不拆成日文件；未执行或无有效结果不写成完成
 
-日度文件存在不代表执行或验收。逻辑日期与实际采集、执行、复核和归档时间分别保留；历史回执、脚本、失败和正式注册表原样留存，不重复计周期
+日度文件存在不代表执行或验收；逻辑日期与实际采集、执行、复核和归档时间分别保留；历史回执、脚本、失败和正式注册表原样留存，不重复计周期
 
 A dated Markdown reading or worksheet is the daily owner. Existing companion scripts are supporting assets, not a second daily record / 日期对应的 Markdown 文章或工作表是日度主文件，已有辅助脚本不另计一份日度记录
