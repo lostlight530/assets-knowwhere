@@ -63,7 +63,7 @@ As needed / 按需: [Current 12/21–30 cycle — OPEN / 当前周期未结束](
 
 ## Dated evidence index
 
-日度分析、材料与复验按北京时间日期对应。相对链接随当前检出版本；标有「Git」的材料只在仓库查阅，并固定至本次核对版本
+日度分析、材料与复验按北京时间日期对应；相对链接随当前检出版本；标有「Git」的材料只在仓库查阅，并固定至本次核对版本
 
 Select a logical date (Asia/Shanghai), then read the analysis and match it against material, evidence or case. Relative links follow the checked-out revision; links marked “Git” pin repository-only records to the reviewed revision. These are archive locations, not execution counts
 

@@ -44,7 +44,7 @@ A label-only change can produce a different bundle `release_id` without changing
 
 Keep approved input identities, validated bundles and retained local release directories according to the operator's retention policy; private source CSVs remain with their owner. No automatic upstream sync, reverse projection, history purge or retention schedule is implemented. If publication is interrupted, inspect the `.publish-lock`, retained releases and current pointer before deciding recovery; do not blindly remove a lock or invent an automatic repair guarantee.
 
-Input-schema changes require an explicit adapter contract review before adoption. Preserve current/historical identity separation and fail-closed behavior. Native runtime changes follow [Native contract](../01-native-knowledge/contract.md); optional remote plans follow [Integration contract](../03-knowhere-integration/contract.md), the separate integration contract.
+Input-schema changes require an explicit adapter contract review before adoption. Preserve current/historical identity separation and fail-closed behavior. Native runtime changes follow [Native contract](../01-native-knowledge/contract.md); optional remote plans follow the separate [Integration contract](../03-knowhere-integration/contract.md).
 
 ## Knowledge and evidence / 知识与证据
 
