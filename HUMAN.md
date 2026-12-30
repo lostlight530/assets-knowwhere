@@ -33,6 +33,24 @@ Use each article’s language links for continuous Chinese or English reading. S
 | 该不该投入历史复验 / Is historical replay worth the investment? | [先测能不能复验 / Check feasibility](research/05-audience-competitive-intelligence/practice/2026-12-11.md) | [测值不值 / Estimate value](research/05-audience-competitive-intelligence/practice/2026-12-12.md) |
 | 怎么交材料给离线读者 / What should I hand to an offline reader? | [三种产物怎么选 / Choose the right artifact](research/05-audience-competitive-intelligence/content/2026-12-17.md) | [按路径验收离线交付 / Verify the offline handoff](research/05-audience-competitive-intelligence/practice/2026-12-17.md) |
 
+## 按研究方法选择案例 / Choose a case by method
+
+五区不必顺序执行；当要理解工程结果为什么可靠、又在哪些条件下会失效时，可以从已有读物按下面五种方法切入，不必按日历逐篇读完
+
+The five areas are parallel. Choose the following readings to compare how a particular method answers an engineering question; the dated research links remain separate verification routes, not prerequisites for human reading.
+
+| 方法 / Method | 实际例子 / Worked question | 阅读入口 / Reading | 复核时的边界 / Verification boundary |
+|---|---|---|---|
+| 单变量对照 / Change one identity field | 来源字段变化、正文不变时，修订身份是否变化 / Does provenance alone change revision identity? | [01 修订身份 / Revision identity](research/01-native-knowledge/content/2026-12-30.md) | [科研记录](research/01-native-knowledge/analysis/2026-12-30.md): 三项合成来源替换、两个临时命名空间中仅一方改变，原始来源不变 / Three synthetic replacements in one of two temporary namespaces; retained source unchanged |
+| 独立计算对账 / Cross-check calculation | 同一份面积数据使用不同权重为什么得出不同占比 / Why can one dataset yield different shares? | [02 分母与权重 / Denominators and weighting](research/02-data-adaptation/content/2026-12-30.md) | [科研记录](research/02-data-adaptation/analysis/2026-12-30.md): 128 行与 40 个样本组，Fraction 与 SQLite 的四十组计数及面积合计一致，不代表全国覆盖 / 128 rows and 40 represented groups; Fraction and SQLite agree on group counts and area totals, not national coverage |
+| 最小反例 / Minimal counterexample | 路径与正文连接是否可能造成相同身份输入 / Can path-text serialization collide before hashing? | [03 正文身份 / Text identity](research/03-knowhere-integration/content/2026-12-30.md) | [科研记录](research/03-knowhere-integration/analysis/2026-12-30.md): 辅助函数输入反例，解析器实际可达性未知 / Helper input counterexample; parser reachability unknown |
+| 受控破坏 / Negative controls | 删除事实或改变 canonical 后，静态检测能否识别 / Can a static audit detect intentional representation damage? | [04 工作表 / Integrity worksheet](research/04-generative-engine-optimization/practice/2026-12-30.md) | [科研记录](research/04-generative-engine-optimization/analysis/2026-12-30.md): 五个受控破坏均被静态审计器识别为 FAILED、未改动基线为 PASS，不代表真实引擎索引 / All five mutated fixtures are rejected by the static audit; the unmodified baseline passes, not live engine indexing |
+| 任务验收与代理指标 / Acceptance vs proxy | 文本命中是否足以支撑视觉证据任务 / Are lexical hits sufficient for a visual evidence task? | [05 验收工作表 / Visual-task worksheet](research/05-audience-competitive-intelligence/practice/2026-12-30.md) | [科研记录](research/05-audience-competitive-intelligence/analysis/2026-12-30.md): 七项设计夹具对照作者声明的期望标签，显式门禁匹配 7/7、仅命中匹配 2/7，不代表真实采用 / Seven authored controls: gate matches expected labels 7/7, hit-only 2/7; not customer adoption |
+
+选择方法时，先问自己需要检验的是身份、统计对象、接口算法、信息呈现还是用户任务，再选择相应案例；同一个工程问题可能要分别验收多个层面，但五个例子的通过次数没有共同分母，不应合并为一种综合正确率
+
+Start with the claim, not the available score. Identity, aggregation, integration, discovery and user-task acceptance answer different questions. A source-grounded example can teach a method even if external acceptance is unavailable; do not combine these heterogeneous fixtures into a single performance rate.
+
 ## December 30 independent reading and practice / 12 月 30 日独立阅读与应用
 
 | Area | Reading | Practice |
