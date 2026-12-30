@@ -53,7 +53,7 @@ Accurate discovery and understanding of Knowhere for humans and machines
 
 Daily / 日度: `analysis`, `materials`, `content`, `practice` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
 
-As needed / 按需: [registry](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md), [observation](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
+As needed / 按需: registry / 注册表 [Current 12/21–30 cycle — OPEN / 当前周期未结束](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-21--2026-12-30.md) · [12/11–20](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-11--2026-12-20.md) · [12/1–10](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/cycle-2026-12-01--2026-12-10.md); observation / 观测 [12/1–10 historical owner / 历史主档](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/cycle-2026-12-01--2026-12-10.md); no later observation cycle was opened, real GEO remains NOT_EXECUTED / 后续观测周期未启用，真实 GEO 未执行 — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
 
 ## December 26 research / 12 月 26 日研究
 
