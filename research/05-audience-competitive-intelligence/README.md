@@ -99,7 +99,7 @@ The two original rounds were expanded on December 3. A later same-day revision u
 
 Daily / 日度: `analysis`, `materials`, `cases`, `strategy`, `content`, `practice` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
 
-As needed / 按需: [experiments](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
+As needed / 按需: [Current 12/21–30 cycle — OPEN / 当前周期未结束](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-21--2026-12-30.md) · [12/11–20](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-11--2026-12-20.md) · [12/1–10](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/cycle-2026-12-01--2026-12-10.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
 
 ## December 26 research / 12 月 26 日研究
 
