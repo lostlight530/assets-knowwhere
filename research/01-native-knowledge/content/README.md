@@ -4,6 +4,10 @@ Standalone bilingual readings on native knowledge concepts, identity, lifecycle,
 
 围绕原生知识概念、身份、生命周期、质量与应用提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 12 月 31 日 / December 31
+
+- [When a retired record must still be readable / 一条已归档知识为什么仍应可读](2026-12-31.md)
+
 ## 12 月 30 日 / December 30
 
 - [为什么只纠正来源也需要新修订 / Why a source correction deserves a new revision](2026-12-30.md)

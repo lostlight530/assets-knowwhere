@@ -1,0 +1,114 @@
+{
+  "logical_date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "baseline": "d87d7a79d0c50b12cc9558f5c41a843535ab29b1",
+  "actual_execution_start_utc": "2026-12-30T16:29:54.760317+00:00",
+  "actual_execution_end_utc": "2026-12-30T16:29:54.763373+00:00",
+  "result": {
+    "kind": "FIXED_OFFICIAL_SOURCE_AND_ACTUAL_LOCAL_CALLBACK_CONTROL",
+    "local": {
+      "path": "knowledge_assets/sdk.py",
+      "blob": "00fe3cb0daef651396ee82465d57911aec703342",
+      "bytes": 1966,
+      "sha256": "b90ef952f565c3630e7a30ff728dbd49e47dd78c01ae51dac35a49db0d615852"
+    },
+    "upstream": {
+      "repo": "Ontos-AI/knowhere-python-sdk",
+      "commit": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f",
+      "path": "src/knowhere/resources/retrieval.py",
+      "blob": "2ce427ed4448fe6805bb89d8d0004ff604f6bdd2",
+      "bytes": 5791,
+      "source_read_utc": "2026-12-30T16:29:15Z"
+    },
+    "observations": [
+      {
+        "ids": [
+          "b",
+          "a",
+          "b"
+        ],
+        "top_k": 5,
+        "result": "RETURNED_SAME_OBJECT",
+        "calls": [
+          {
+            "namespace": "notes",
+            "query": "source",
+            "include_document_ids": [
+              "b",
+              "a"
+            ],
+            "top_k": 5,
+            "use_agentic": false
+          }
+        ]
+      },
+      {
+        "ids": [
+          "a"
+        ],
+        "top_k": 1,
+        "result": "RETURNED_SAME_OBJECT",
+        "calls": [
+          {
+            "namespace": "notes",
+            "query": "source",
+            "include_document_ids": [
+              "a"
+            ],
+            "top_k": 1,
+            "use_agentic": false
+          }
+        ]
+      },
+      {
+        "ids": [
+          "a"
+        ],
+        "top_k": 20,
+        "result": "RETURNED_SAME_OBJECT",
+        "calls": [
+          {
+            "namespace": "notes",
+            "query": "source",
+            "include_document_ids": [
+              "a"
+            ],
+            "top_k": 20,
+            "use_agentic": false
+          }
+        ]
+      },
+      {
+        "ids": [],
+        "top_k": 5,
+        "result": "Select at least one existing document ID",
+        "calls": []
+      },
+      {
+        "ids": [
+          ""
+        ],
+        "top_k": 5,
+        "result": "Select at least one existing document ID",
+        "calls": []
+      },
+      {
+        "ids": [
+          "a"
+        ],
+        "top_k": true,
+        "result": "top_k must be between 1 and 20",
+        "calls": []
+      },
+      {
+        "ids": [
+          "a"
+        ],
+        "top_k": 21,
+        "result": "top_k must be between 1 and 20",
+        "calls": []
+      }
+    ],
+    "scope": "Caller-supplied dummy only; no SDK import, credential, service or actual retrieval"
+  }
+}

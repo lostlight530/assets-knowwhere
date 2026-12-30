@@ -1,0 +1,402 @@
+{
+  "logical_date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "baseline": "d87d7a79d0c50b12cc9558f5c41a843535ab29b1",
+  "actual_execution_start_utc": "2026-12-30T16:29:54.755948+00:00",
+  "actual_execution_end_utc": "2026-12-30T16:29:54.759771+00:00",
+  "result": {
+    "kind": "ACTUAL_RETAINED_SAMPLE_GROUP_DELETION_SENSITIVITY",
+    "input": {
+      "path": "research/02-data-adaptation/inventory/census-2024-counties/counties-128.tsv",
+      "blob": "3b52047bdc9197316a42e473ca9b20eab0e48e22",
+      "bytes": 11354,
+      "sha256": "c6ffeae7280cf1520f000ee26379ee1f7892e6c52c5add71f2fd45188eb4e070"
+    },
+    "n": 128,
+    "groups": 40,
+    "baseline_exact": "17949118337/271327881323",
+    "baseline_pct": 6.615287101893013,
+    "lowest_group_removed": {
+      "group": "MN",
+      "n": 5,
+      "land": 12906274603,
+      "water": 5280623916,
+      "without_exact": "12668494421/253140982804",
+      "without_pct": 5.004521306930716,
+      "delta_percentage_points": -1.6107657949622969
+    },
+    "highest_group_removed": {
+      "group": "TX",
+      "n": 14,
+      "land": 52581294840,
+      "water": 1506726515,
+      "without_exact": "2740398637/36206643328",
+      "without_pct": 7.568772979517666,
+      "delta_percentage_points": 0.9534858776246536
+    },
+    "sqlite_group_match": true,
+    "detail": [
+      {
+        "group": "AK",
+        "n": 1,
+        "land": 1246773236,
+        "water": 952589575,
+        "without_exact": "8498264381/134564259256",
+        "without_pct": 6.315394910941834,
+        "delta_percentage_points": -0.2998921909511787
+      },
+      {
+        "group": "AL",
+        "n": 1,
+        "land": 4117781416,
+        "water": 1132830835,
+        "without_exact": "8408143751/133038634536",
+        "without_pct": 6.3200767057818625,
+        "delta_percentage_points": -0.29521039611115035
+      },
+      {
+        "group": "AR",
+        "n": 4,
+        "land": 6996657077,
+        "water": 281104638,
+        "without_exact": "17668013699/264050119608",
+        "without_pct": 6.691159134951101,
+        "delta_percentage_points": 0.07587203305808803
+      },
+      {
+        "group": "CO",
+        "n": 2,
+        "land": 10171059124,
+        "water": 53372806,
+        "without_exact": "17895745531/261103449393",
+        "without_pct": 6.853890889838153,
+        "delta_percentage_points": 0.23860378794514045
+      },
+      {
+        "group": "CT",
+        "n": 1,
+        "land": 2660835177,
+        "water": 48773550,
+        "without_exact": "17900344787/268618272596",
+        "without_pct": 6.663859689814175,
+        "delta_percentage_points": 0.048572587921161904
+      },
+      {
+        "group": "FL",
+        "n": 5,
+        "land": 11021909925,
+        "water": 2910909945,
+        "without_exact": "15038208392/257395061453",
+        "without_pct": 5.84246189771825,
+        "delta_percentage_points": -0.7728252041747627
+      },
+      {
+        "group": "GA",
+        "n": 5,
+        "land": 5352356592,
+        "water": 63380862,
+        "without_exact": "17885737475/265912143869",
+        "without_pct": 6.7261830222433545,
+        "delta_percentage_points": 0.11089592035034124
+      },
+      {
+        "group": "IA",
+        "n": 6,
+        "land": 10051342752,
+        "water": 22178573,
+        "without_exact": "995941098/14514131111",
+        "without_pct": 6.861871994839526,
+        "delta_percentage_points": 0.24658489294651345
+      },
+      {
+        "group": "IL",
+        "n": 4,
+        "land": 4521673057,
+        "water": 23999366,
+        "without_exact": "17925118971/266782208900",
+        "without_pct": 6.719008379497678,
+        "delta_percentage_points": 0.10372127760466511
+      },
+      {
+        "group": "IN",
+        "n": 6,
+        "land": 6142883608,
+        "water": 40899440,
+        "without_exact": "17908218897/265144098275",
+        "without_pct": 6.754145769605665,
+        "delta_percentage_points": 0.13885866771265234
+      },
+      {
+        "group": "KS",
+        "n": 5,
+        "land": 9269701214,
+        "water": 115404985,
+        "without_exact": "4458428338/65485693781",
+        "without_pct": 6.808247848621812,
+        "delta_percentage_points": 0.1929607467287988
+      },
+      {
+        "group": "KY",
+        "n": 4,
+        "land": 3230471453,
+        "water": 166236644,
+        "without_exact": "17782881693/267931173226",
+        "without_pct": 6.637108134483529,
+        "delta_percentage_points": 0.021821032590515727
+      },
+      {
+        "group": "LA",
+        "n": 3,
+        "land": 4152279524,
+        "water": 188728055,
+        "without_exact": "8880195141/133493436872",
+        "without_pct": 6.6521585997630455,
+        "delta_percentage_points": 0.03687149787003243
+      },
+      {
+        "group": "MD",
+        "n": 2,
+        "land": 1994507669,
+        "water": 389190907,
+        "without_exact": "17559927430/268944182747",
+        "without_pct": 6.529208868041923,
+        "delta_percentage_points": -0.08607823385108966
+      },
+      {
+        "group": "ME",
+        "n": 2,
+        "land": 7626035394,
+        "water": 472674582,
+        "without_exact": "17476443755/263229171347",
+        "without_pct": 6.639250378508316,
+        "delta_percentage_points": 0.023963276615302696
+      },
+      {
+        "group": "MI",
+        "n": 1,
+        "land": 1375198052,
+        "water": 25833528,
+        "without_exact": "17923284809/269926849743",
+        "without_pct": 6.640052601682617,
+        "delta_percentage_points": 0.02476549978960419
+      },
+      {
+        "group": "MN",
+        "n": 5,
+        "land": 12906274603,
+        "water": 5280623916,
+        "without_exact": "12668494421/253140982804",
+        "without_pct": 5.004521306930716,
+        "delta_percentage_points": -1.6107657949622969
+      },
+      {
+        "group": "MO",
+        "n": 5,
+        "land": 6289034799,
+        "water": 188564007,
+        "without_exact": "17760554330/264850282517",
+        "without_pct": 6.7058846081691454,
+        "delta_percentage_points": 0.09059750627613253
+      },
+      {
+        "group": "MS",
+        "n": 3,
+        "land": 4681077401,
+        "water": 1153407188,
+        "without_exact": "16795711149/265493396734",
+        "without_pct": 6.326225569303993,
+        "delta_percentage_points": -0.28906153258901995
+      },
+      {
+        "group": "MT",
+        "n": 1,
+        "land": 3158799815,
+        "water": 9897218,
+        "without_exact": "17939221119/268159184290",
+        "without_pct": 6.689765695140122,
+        "delta_percentage_points": 0.0744785932471094
+      },
+      {
+        "group": "NC",
+        "n": 4,
+        "land": 4033152699,
+        "water": 16107668,
+        "without_exact": "5977670223/89092873652",
+        "without_pct": 6.709481890043189,
+        "delta_percentage_points": 0.0941947881501762
+      },
+      {
+        "group": "ND",
+        "n": 1,
+        "land": 4297393834,
+        "water": 17563451,
+        "without_exact": "1280825349/19072351717",
+        "without_pct": 6.715613092738562,
+        "delta_percentage_points": 0.10032599084554951
+      },
+      {
+        "group": "NE",
+        "n": 2,
+        "land": 2499560484,
+        "water": 10181140,
+        "without_exact": "17938937197/268818139699",
+        "without_pct": 6.673261416467846,
+        "delta_percentage_points": 0.05797431457483298
+      },
+      {
+        "group": "NJ",
+        "n": 1,
+        "land": 1342879999,
+        "water": 43881034,
+        "without_exact": "17905237303/269941120290",
+        "without_pct": 6.633015853147625,
+        "delta_percentage_points": 0.01772875125461209
+      },
+      {
+        "group": "NM",
+        "n": 1,
+        "land": 4988962636,
+        "water": 6093304,
+        "without_exact": "17943025033/266332825383",
+        "without_pct": 6.737068555930733,
+        "delta_percentage_points": 0.12178145403772059
+      },
+      {
+        "group": "NY",
+        "n": 1,
+        "land": 1696054034,
+        "water": 16691322,
+        "without_exact": "17932427015/269615135967",
+        "without_pct": 6.651120290663084,
+        "delta_percentage_points": 0.03583318877007132
+      },
+      {
+        "group": "OH",
+        "n": 5,
+        "land": 6607482777,
+        "water": 1157141178,
+        "without_exact": "16791977159/263563257368",
+        "without_pct": 6.37113736060494,
+        "delta_percentage_points": -0.24414974128807296
+      },
+      {
+        "group": "OK",
+        "n": 2,
+        "land": 6629546310,
+        "water": 158649597,
+        "without_exact": "4447617185/66134921354",
+        "without_pct": 6.725066113246383,
+        "delta_percentage_points": 0.10977901135337019
+      },
+      {
+        "group": "OR",
+        "n": 2,
+        "land": 4009007231,
+        "water": 25735658,
+        "without_exact": "17923382679/267293138434",
+        "without_pct": 6.705515444207948,
+        "delta_percentage_points": 0.09022834231493497
+      },
+      {
+        "group": "PA",
+        "n": 7,
+        "land": 11947409986,
+        "water": 121132795,
+        "without_exact": "8913992771/129629669271",
+        "without_pct": 6.8765066061880225,
+        "delta_percentage_points": 0.2612195042950097
+      },
+      {
+        "group": "PR",
+        "n": 1,
+        "land": 143256003,
+        "water": 94636772,
+        "without_exact": "5951493855/90363329516",
+        "without_pct": 6.586182566398476,
+        "delta_percentage_points": -0.029104535494537252
+      },
+      {
+        "group": "SC",
+        "n": 1,
+        "land": 2773033446,
+        "water": 24559163,
+        "without_exact": "995808843/14918349373",
+        "without_pct": 6.675060478220642,
+        "delta_percentage_points": 0.0597733763276295
+      },
+      {
+        "group": "TN",
+        "n": 3,
+        "land": 2427746326,
+        "water": 8420240,
+        "without_exact": "17940698097/268891714757",
+        "without_pct": 6.672090329452203,
+        "delta_percentage_points": 0.05680322755919043
+      },
+      {
+        "group": "TX",
+        "n": 14,
+        "land": 52581294840,
+        "water": 1506726515,
+        "without_exact": "2740398637/36206643328",
+        "without_pct": 7.568772979517666,
+        "delta_percentage_points": 0.9534858776246536
+      },
+      {
+        "group": "UT",
+        "n": 1,
+        "land": 4117605578,
+        "water": 32165095,
+        "without_exact": "526969213/7858179725",
+        "without_pct": 6.705995935973582,
+        "delta_percentage_points": 0.09070883408056912
+      },
+      {
+        "group": "VA",
+        "n": 9,
+        "land": 7628838463,
+        "water": 341703661,
+        "without_exact": "17607414676/263357339199",
+        "without_pct": 6.685750520396683,
+        "delta_percentage_points": 0.07046341850367009
+      },
+      {
+        "group": "VT",
+        "n": 1,
+        "land": 211782349,
+        "water": 288954848,
+        "without_exact": "17660163489/270827144126",
+        "without_pct": 6.520824766657718,
+        "delta_percentage_points": -0.09446233523529526
+      },
+      {
+        "group": "WA",
+        "n": 2,
+        "land": 10439979232,
+        "water": 133177334,
+        "without_exact": "17815941003/260754724757",
+        "without_pct": 6.832451845159415,
+        "delta_percentage_points": 0.21716474326640198
+      },
+      {
+        "group": "WI",
+        "n": 1,
+        "land": 3624605661,
+        "water": 389870112,
+        "without_exact": "702369929/10692536222",
+        "without_pct": 6.568786996997652,
+        "delta_percentage_points": -0.046500104895360786
+      },
+      {
+        "group": "WV",
+        "n": 3,
+        "land": 4412519210,
+        "water": 35126830,
+        "without_exact": "17913991507/266880235283",
+        "without_pct": 6.712370995927814,
+        "delta_percentage_points": 0.09708389403480101
+      }
+    ],
+    "scope": "Sensitivity within retained sample only; no resampling, national inference or source redownload"
+  }
+}

@@ -6,6 +6,18 @@ Professional research evidence identifies the actual source, method, input, obse
 
 专业科研证据对应实际来源、方法、输入、观测或执行、结果与边界；人类读物与实践可独立解释和应用相关知识，明确教学示例、源码复核与真实复算之间的区别；归档和内容完善不意味着新增执行或科研验收
 
+## December 31 five bounded evidence paths / 12 月 31 日五区有界证据
+
+| Area | Actual bounded result | Evidence |
+|---|---|---|
+| 01 | 58 revisions/58 heads/57 active after archive; query 0→38→37 and exact history retained | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-31.json) |
+| 02 | 128 rows, 40 groups, pooled 6.615287%; group deletion 5.004521–7.568773%; SQLite aggregates exact | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-31.json) |
+| 03 | Official pinned SDK bytes re-read; 3 accepted callbacks and 4 local rejections; no service | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-31-evidence.json) |
+| 04 | 16 catalog entries and 14 HTML/sitemap routes; two explicit-base checks pass, two default checks fail 20 items each | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-31.json) |
+| 05 | Retained 28/28 handoff replay and 11/11 combined tests, no vendor adoption | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-31.json) |
+
+The five evidence paths differ in method and denominator; execution of a local study is not a live GEO or product acceptance event. No cycle or month-end settlement is claimed.
+
 ## December 26 historical locator correction / 12 月 26 日历史定位纠正
 
 Correction at 2026-12-26T02:42:27+00:00 UTC, Asia/Shanghai logical date 2026-12-26, pinned pre-correction commit `e2eed55e82dc06b1b3a09420e7941d74a083a743`. A full-tree read identified 13 remaining URL occurrences with the incorrect repository path segment `assets-knowhere` instead of `assets-knowwhere`: nine in this verification index (original blob `92fccefd2a02e167ecf9e5cba2716540f2b51836`), three in [December 23 analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-23.md) (original blob `3cbdd44af73110c3b8dbebb065e6a15437a8d819`), and one in [December 23 materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-23.json) (original blob `d709f6fa8c19f509958646d607fb586c48e79c4b`). Correct only locator spelling; preserve the original commits, dates, input identities, computation, failure descriptions and evidence boundaries. Correct repository and three fixed commit identifiers were independently read back; known historical failing run details were not recoverable in the later individual read (404), even with the correct repository name. A repaired locator is not restored historical runtime evidence.

@@ -95,6 +95,14 @@ Select a logical date (Asia/Shanghai), then match analysis against its material.
 
 [面向读者的文章 / Human reading topics](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/README.md) · [实践 / Practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/README.md)
 
+## December 31 professional research / 12 月 31 日专业科研
+
+[Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-31.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-31.json)
+
+## December 31 human works / 12 月 31 日人类知识与实践
+
+[一份产品事实如何形成多种可靠入口 / How one product fact becomes several reliable entry points](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-31.md) · [在根域和项目子路径之间验证站点迁移 / Verify a publication across root and project-subpath mirrors](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-31.md)
+
 ## December 30 professional research / 12 月 30 日专业科研
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-30.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-30.json)

@@ -1,0 +1,74 @@
+{
+  "logical_date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "baseline": "d87d7a79d0c50b12cc9558f5c41a843535ab29b1",
+  "actual_execution_start_utc": "2026-12-30T16:31:02Z",
+  "actual_execution_end_utc": "2026-12-30T16:31:16Z",
+  "result": {
+    "kind": "ROOT_COLLABORATOR_ACTUAL_OFFLINE_STATIC_MIRROR_REPLAY",
+    "source_identities": [
+      {
+        "path": "scripts/discovery.py",
+        "blob": "7bdb172f72beda960a1597a12428c155b751f687"
+      },
+      {
+        "path": "scripts/build_site.py",
+        "blob": "eb2f254bb502c25bf84c3dc469980d98a967bf9d"
+      },
+      {
+        "path": "docs/knowhere.json",
+        "blob": "6205b6e7fb7244434236920f3ba1c98dcdd50b9d"
+      },
+      {
+        "path": "docs/sitemap.xml",
+        "blob": "b696b0f8d2d1cbb1de4414df8beb179a7a8a88e5"
+      },
+      {
+        "path": "research/04-generative-engine-optimization/registry/capabilities.json",
+        "blob": "a3730750d24b3c2908636e7ef8e6e26a1f47aab4"
+      },
+      {
+        "path": "research/04-generative-engine-optimization/registry/sources.json",
+        "blob": "cc47af90cedbe5141cbf3ed132978a1519e9ce8c"
+      }
+    ],
+    "catalog": {
+      "capabilities": 11,
+      "pitfalls": 5,
+      "rows": 16,
+      "source_reference_occurrences": 18,
+      "unique_reference_urls": 17
+    },
+    "current_docs": {
+      "audit_status": "PASS",
+      "issues": 0,
+      "html_routes": 14,
+      "sitemap_routes": 14
+    },
+    "mirror_controls": [
+      {
+        "base": "https://example.org/",
+        "explicit_audit": "PASS",
+        "explicit_issues": 0,
+        "default_audit": "FAILED",
+        "default_issues": 20,
+        "policy_artifact": "robots.txt"
+      },
+      {
+        "base": "https://example.org/reference/",
+        "explicit_audit": "PASS",
+        "explicit_issues": 0,
+        "default_audit": "FAILED",
+        "default_issues": 20,
+        "policy_artifact": "robots-template.txt"
+      }
+    ],
+    "default_mismatch_classes": {
+      "machine_files": 4,
+      "canonical_language_routes": 14,
+      "sitemap": 1,
+      "robots_policy_artifact": 1
+    },
+    "scope": "Existing local static builder and auditor; no network, deployment, actual engine observation or adoption"
+  }
+}
