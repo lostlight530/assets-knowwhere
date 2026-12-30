@@ -12,9 +12,9 @@ Each reading offers a complete explanation in Chinese and English, including rel
 
 December 1–31 contains 155 standalone readings and 62 application worksheets, 217 works in total. For complete area-specific navigation, use [Start by topic](#按主题开始--start-by-topic); for date-specific reading, use the dated entries below. Exercises distinguish observed replays, teaching examples and work still to be executed
 
-每篇顶部可直接跳转中文正文或 English reading；双语共用的表格、示例及来源可按需打开，不需要在两种语言间反复切换
+文章按中文与英文标题独立阅读；有顶部语言链接时可直接跳转，未提供时按正文语言标题定位；双语共用的表格、示例及来源可按需打开，不需要在两种语言间反复切换
 
-Use each article’s language links for continuous Chinese or English reading. Shared bilingual examples, tables and references remain available through their own navigation
+Read either language using its section heading; use the top language links where provided. Shared bilingual examples, tables and references remain available through their own navigation
 
 ## 按实际问题阅读 / Read by your task
 
