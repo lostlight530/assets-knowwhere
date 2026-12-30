@@ -52,6 +52,15 @@ assets-knowwhere --db notes.sqlite --namespace notes audit
 
 `read guide REVISION` retrieves a specific old revision by identifier even after the active head changes. The alias is `knowhere-assets`; Python imports use `knowledge_assets` / 历史版本按修订标识读取，不随活跃版本切换而消失
 
+### Native CLI result and store boundaries / 原生命令结果与存储边界
+
+- `prepare` is the only native command that initializes a missing store. `head`, `read`, `search` and `audit` open an existing database read-only; `activate` and `archive` open it for updates without creating it / 仅 prepare 可初始化缺失库，读取与审计使用只读方式，激活与归档仅更新现有库
+- `activate` and `archive` require the explicitly observed generation; stale generations fail, and an unchanged head does not advance its generation. Archiving removes the active head revision without deleting retained revisions / 激活与归档要求明确世代号，过期世代拒绝，目标不变时不增加世代；归档保留历史修订
+- Search is lexical, with `--empty-scope` returning no results and `--exclude` taking precedence over an inclusion list. Namespace is a logical filter, not a filesystem security boundary / 搜索为词项匹配，空范围无结果且排除优先，命名空间不是文件访问安全边界
+- The native CLI returns 1 for an audit JSON with `status: FAILED` and 2 on caught input/store errors. Audit checks the local namespace snapshot without repair; status PASS is not proof of external evidence authenticity / 本地审计失败返回1，捕获输入或存储错误返回2；审计不自动修复，也不验证外部证据真伪
+
+See [native runtime](knowledge_assets/assets.py), [command adapter](knowledge_assets/asset_cli.py) and [store regressions](tests/test_assets.py) / 原生实现、CLI 与既有回归路径
+
 ### Source checkout / 源码目录
 
 ```sh
