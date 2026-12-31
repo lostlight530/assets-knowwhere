@@ -132,3 +132,14 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 ## December 27 human works / 12 月 27 日人类知识与实践
 
 [Claim, source, version and locator / 主张、来源、版本与定位](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-27.md)
+
+## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
+
+58-card field coverage and token-set union / 58 卡字段覆盖与词项并集
+
+- [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2027-01-01.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2027-01-01.md)
+- [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2027-01-01.md)
+- [A field can explain a match without increasing its score / 字段能解释命中却不必增加分数](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2027-01-01.md)
+
+Daily records only; earlier cycle owner states are unchanged / 日度记录独立保留，前期周期主档状态不变

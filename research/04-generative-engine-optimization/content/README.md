@@ -4,6 +4,10 @@ Standalone bilingual readings on generative discovery concepts, evaluation metho
 
 围绕生成式信息发现知识、评价方法与可用的公开信息实践提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 2027 年 1 月 1 日 / January 1, 2027
+
+- [A valid publication address does not identify its owner / 合法发布地址并不证明发布者身份](2027-01-01.md)
+
 ## 12 月 31 日 / December 31
 
 - [一份产品事实如何形成多种可靠入口 / How one product fact becomes several reliable entry points](2026-12-31.md)

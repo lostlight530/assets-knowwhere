@@ -140,3 +140,14 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 ## December 27 human works / 12 月 27 日人类知识与实践
 
 [Weighting and the unit of analysis / 加权与分析单位](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-27.md)
+
+## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
+
+128-row group concentration and SQLite reconciliation / 128 行分组集中度与 SQL 对账
+
+- [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2027-01-01.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2027-01-01.md)
+- [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2027-01-01.md)
+- [Why the same set of groups can have different concentration / 相同分组数为何有不一样的集中度](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2027-01-01.md)
+
+Daily records only; earlier cycle owner states are unchanged / 日度记录独立保留，前期周期主档状态不变

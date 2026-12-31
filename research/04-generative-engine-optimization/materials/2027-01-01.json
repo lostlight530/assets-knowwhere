@@ -1,0 +1,135 @@
+{
+  "logical_date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "baseline": "a7550a0ca65a94bc6dccdf84af029a8e75f68e28",
+  "actual_execution_start_utc": "2026-12-31T16:36:29.751422+00:00",
+  "actual_execution_end_utc": "2026-12-31T16:36:30.112578+00:00",
+  "result": {
+    "kind": "ACTUAL_LOCAL_PUBLICATION_PREDICATE_ON_FIXED_ENTITY_REGISTRY",
+    "inputs": [
+      {
+        "path": "research/04-generative-engine-optimization/registry/entities.json",
+        "blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0",
+        "bytes": 5823,
+        "sha256": "fc79f5c4ede661cdc0a86a8e1eb940a7468fd2a78fd7ba42ca9dbfb93d3ece86"
+      },
+      {
+        "path": "scripts/discovery.py",
+        "blob": "7bdb172f72beda960a1597a12428c155b751f687",
+        "bytes": 11986,
+        "sha256": "b6b917e3b44531316ce96c1191d2b002ed30b68decc7183c57fb80c43a41a873"
+      }
+    ],
+    "entity_results": [
+      {
+        "id": "knowhere",
+        "scope": "primary_target",
+        "candidate": "https://github.com/Ontos-AI/knowhere/",
+        "state": "REJECTED"
+      },
+      {
+        "id": "ontos-ai",
+        "scope": "owner_context",
+        "candidate": "https://github.com/Ontos-AI/",
+        "state": "REJECTED"
+      },
+      {
+        "id": "knowhere-web",
+        "scope": "primary_target",
+        "candidate": "https://knowhereto.ai/",
+        "state": "REJECTED"
+      },
+      {
+        "id": "knowhere-docs",
+        "scope": "primary_target",
+        "candidate": "https://docs.knowhereto.ai/",
+        "state": "REJECTED"
+      },
+      {
+        "id": "python-sdk",
+        "scope": "target_ecosystem",
+        "candidate": "https://github.com/Ontos-AI/knowhere-python-sdk/",
+        "state": "REJECTED"
+      },
+      {
+        "id": "pypi-sdk",
+        "scope": "target_ecosystem",
+        "candidate": "https://pypi.org/project/knowhere-python-sdk/",
+        "state": "ACCEPTED_SYNTAX"
+      },
+      {
+        "id": "node-sdk",
+        "scope": "target_ecosystem",
+        "candidate": "https://github.com/Ontos-AI/knowhere-node-sdk/",
+        "state": "REJECTED"
+      },
+      {
+        "id": "npm-sdk",
+        "scope": "target_ecosystem",
+        "candidate": "https://www.npmjs.com/package/@ontos-ai/knowhere-sdk/",
+        "state": "ACCEPTED_SYNTAX"
+      },
+      {
+        "id": "self-hosted",
+        "scope": "target_ecosystem",
+        "candidate": "https://github.com/Ontos-AI/knowhere-self-hosted/",
+        "state": "REJECTED"
+      },
+      {
+        "id": "dashboard",
+        "scope": "target_ecosystem",
+        "candidate": "https://github.com/Ontos-AI/knowhere-dashboard/",
+        "state": "REJECTED"
+      },
+      {
+        "id": "hipohipo-plugins",
+        "scope": "related_context",
+        "candidate": "https://github.com/Ontos-AI/hipohipo-plugins/",
+        "state": "REJECTED"
+      },
+      {
+        "id": "hipohipo-install",
+        "scope": "related_context",
+        "candidate": "https://hipohipo.ai/install/README.md/",
+        "state": "ACCEPTED_SYNTAX"
+      },
+      {
+        "id": "hipohipo-web",
+        "scope": "related_context",
+        "candidate": "https://hipohipo.ai/",
+        "state": "ACCEPTED_SYNTAX"
+      }
+    ],
+    "controls": [
+      {
+        "candidate": "https://example.com/",
+        "state": "ACCEPTED_SYNTAX"
+      },
+      {
+        "candidate": "https://example.com/project/",
+        "state": "ACCEPTED_SYNTAX"
+      },
+      {
+        "candidate": "https://example.com/project/?q=x",
+        "state": "REJECTED"
+      },
+      {
+        "candidate": "https://example.com/a/../",
+        "state": "REJECTED"
+      },
+      {
+        "candidate": "https://example.com/%2e%2e/",
+        "state": "REJECTED"
+      },
+      {
+        "candidate": "http://example.com/",
+        "state": "REJECTED"
+      },
+      {
+        "candidate": "https://example.com/project",
+        "state": "REJECTED"
+      }
+    ],
+    "scope": "syntax/policy check only; accepted URL is not publisher authority or deployment; no network, GEO engine, indexing/adoption"
+  }
+}

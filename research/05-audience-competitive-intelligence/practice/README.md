@@ -4,6 +4,10 @@ Independent bilingual application guides and worksheets. Identify the task, inpu
 
 独立双语实践与工作表，说明任务、输入、方法、预期或实际结果、解读与适用范围；教学示例及待执行步骤与真实复算、外部验收分别记录
 
+## 2027 年 1 月 1 日 / January 1, 2027
+
+- [从乱序分片与恢复缺口建立交接验收表 / Build an acceptance worksheet for reordered shards and interrupted recovery](2027-01-01.md)
+
 ## 12 月 31 日 / December 31
 
 - [从现有失败夹具建立文档交接验收记录 / Build a document handoff acceptance record from retained failure cases](2026-12-31.md)

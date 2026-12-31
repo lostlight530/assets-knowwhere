@@ -1,0 +1,223 @@
+{
+  "logical_date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "baseline": "a7550a0ca65a94bc6dccdf84af029a8e75f68e28",
+  "actual_execution_start_utc": "2026-12-31T16:36:29.751422+00:00",
+  "actual_execution_end_utc": "2026-12-31T16:36:30.112578+00:00",
+  "result": {
+    "kind": "ACTUAL_LOCAL_QUERY_BOUND_WITH_CONTROLLED_CALLER_INTERFACES",
+    "inputs": [
+      {
+        "path": "knowledge_assets/composition.py",
+        "blob": "eb15e3c1d17a5c4186c810bf583c34d4288d3da6",
+        "bytes": 1901,
+        "sha256": "ddf8bd9b3694e6958af97e019ef74a5d42e798279bfed7ef4d21dd4122d565ae"
+      },
+      {
+        "path": "knowledge_assets/sdk.py",
+        "blob": "00fe3cb0daef651396ee82465d57911aec703342",
+        "bytes": 1966,
+        "sha256": "b90ef952f565c3630e7a30ff728dbd49e47dd78c01ae51dac35a49db0d615852"
+      },
+      {
+        "path": "knowledge_assets/assets.py",
+        "blob": "f40dd7407fba02243de673cf45fb0f111081901c",
+        "bytes": 10619,
+        "sha256": "f93b947c343db383e225ae3e26f096522fdacd581fb95fabbcd08b2c7884d369"
+      }
+    ],
+    "observations": [
+      {
+        "case": "valid_two",
+        "result": {
+          "status": "OPERATOR_ASSERTED_NOT_VERIFIED",
+          "same_response_object": true,
+          "remote_document_ids": [
+            "doc-a",
+            "doc-b"
+          ],
+          "local_citations": [
+            {
+              "namespace": "local",
+              "asset_id": "a",
+              "revision": "ra",
+              "source": "urn:fixture:a",
+              "content_sha256": "fixture"
+            },
+            {
+              "namespace": "local",
+              "asset_id": "b",
+              "revision": "rb",
+              "source": "urn:fixture:b",
+              "content_sha256": "fixture"
+            }
+          ]
+        },
+        "local_reads": [
+          [
+            "local",
+            "a",
+            "ra"
+          ],
+          [
+            "local",
+            "b",
+            "rb"
+          ]
+        ],
+        "callback_calls": [
+          {
+            "namespace": "remote",
+            "query": "evidence",
+            "include_document_ids": [
+              "doc-a",
+              "doc-b"
+            ],
+            "top_k": 5,
+            "use_agentic": false
+          }
+        ]
+      },
+      {
+        "case": "duplicate_remote",
+        "result": {
+          "error": "AssetError",
+          "message": "Ambiguous remote ID"
+        },
+        "local_reads": [
+          [
+            "local",
+            "a",
+            "ra"
+          ]
+        ],
+        "callback_calls": []
+      },
+      {
+        "case": "unavailable_local",
+        "result": {
+          "error": "AssetError",
+          "message": "fixture local revision unavailable"
+        },
+        "local_reads": [
+          [
+            "local",
+            "a",
+            "wrong"
+          ]
+        ],
+        "callback_calls": []
+      },
+      {
+        "case": "empty",
+        "result": {
+          "error": "AssetError",
+          "message": "Explicit nonempty bindings required"
+        },
+        "local_reads": [],
+        "callback_calls": []
+      },
+      {
+        "case": "invalid_remote",
+        "result": {
+          "error": "AssetError",
+          "message": "Invalid explicit binding"
+        },
+        "local_reads": [],
+        "callback_calls": []
+      },
+      {
+        "case": "invalid_topk",
+        "result": {
+          "error": "AssetError",
+          "message": "top_k must be between 1 and 20"
+        },
+        "local_reads": [
+          [
+            "local",
+            "a",
+            "ra"
+          ]
+        ],
+        "callback_calls": []
+      },
+      {
+        "case": "remote_failure",
+        "result": {
+          "error": "RuntimeError",
+          "message": "fixture remote failure"
+        },
+        "local_reads": [
+          [
+            "local",
+            "a",
+            "ra"
+          ]
+        ],
+        "callback_calls": [
+          {
+            "namespace": "remote",
+            "query": "evidence",
+            "include_document_ids": [
+              "doc-a"
+            ],
+            "top_k": 5,
+            "use_agentic": false
+          }
+        ]
+      },
+      {
+        "case": "same_local_distinct_remote",
+        "result": {
+          "status": "OPERATOR_ASSERTED_NOT_VERIFIED",
+          "same_response_object": true,
+          "remote_document_ids": [
+            "doc-a",
+            "doc-b"
+          ],
+          "local_citations": [
+            {
+              "namespace": "local",
+              "asset_id": "a",
+              "revision": "ra",
+              "source": "urn:fixture:a",
+              "content_sha256": "fixture"
+            },
+            {
+              "namespace": "local",
+              "asset_id": "a",
+              "revision": "ra",
+              "source": "urn:fixture:a",
+              "content_sha256": "fixture"
+            }
+          ]
+        },
+        "local_reads": [
+          [
+            "local",
+            "a",
+            "ra"
+          ],
+          [
+            "local",
+            "a",
+            "ra"
+          ]
+        ],
+        "callback_calls": [
+          {
+            "namespace": "remote",
+            "query": "evidence",
+            "include_document_ids": [
+              "doc-a",
+              "doc-b"
+            ],
+            "top_k": 5,
+            "use_agentic": false
+          }
+        ]
+      }
+    ],
+    "scope": "controlled local read interface and supplied retrieval callback; no real database, SDK import, credential, remote equivalence, or service"
+  }
+}
