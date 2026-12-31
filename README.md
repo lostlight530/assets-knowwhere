@@ -72,7 +72,7 @@ Model Atlas interoperability takes two explicit CSV inputs; it does not import o
 
 ## Release and archive identity / 版本与归档身份
 
-The repository's archived software family is [10.5281/zenodo.25039826](https://doi.org/10.5281/zenodo.25039826). The [2026-12-31 knowledge snapshot](https://github.com/lostlight530/assets-knowwhere/releases/tag/knowledge-snapshot-2026-12-31) has the version DOI [10.5281/zenodo.25827828](https://doi.org/10.5281/zenodo.25827828). It is a dated research repository archive, not a Python distribution upgrade. [CITATION.cff](CITATION.cff) preserves the v0.1.0 software release citation.
+The repository's archived software family is [10.5281/zenodo.25039826](https://doi.org/10.5281/zenodo.25039826). The [2026-12-31 knowledge snapshot](https://github.com/lostlight530/assets-knowwhere/releases/tag/knowledge-snapshot-2026-12-31) has the version DOI [10.5281/zenodo.25827828](https://doi.org/10.5281/zenodo.25827828). It is a dated research repository archive, not a Python distribution upgrade. [CITATION.cff](https://github.com/lostlight530/assets-knowwhere/blob/531a6c44e6b93441ec792a23ee321a575c026aac/CITATION.cff) preserves the v0.1.0 software release citation.
 
 软件家族与日期归档版本分别使用概念 DOI 和版本 DOI；12 月 31 日知识快照不是 Python 软件包升级，既有 v0.1.0 引用保持不变
 
