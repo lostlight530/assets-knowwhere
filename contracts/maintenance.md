@@ -31,7 +31,9 @@ Review the record against its own purpose and actual evidence, not against anoth
 
 - Update authoritative sources and relevant tests; regenerate public output and refresh the allowlisted SHA-256 manifest
 - For changes to an allowlisted Markdown owner, verify destination closure in both Git and the source ZIP before pushing: relative links must resolve to a member or directory of the explicit allowlist; links to Git-only daily/cycle records use the correct absolute repository URL (fixed commit for frozen evidence). Check the current Git target separately; an absolute URL is not a release member. Run the existing `python -m unittest discover -s tests -p test_quality.py` and `python -m unittest discover -s tests -p test_release.py` before the complete maintenance check; do not add files to the allowlist to conceal missing targets
+- Run `python scripts/maintain.py --preflight` to classify source ZIP relative links and verify the exact source manifest before opening a PR. `GIT_ONLY_TARGET` identifies a repository member outside the release allowlist; `MISSING_REPOSITORY_TARGET` and `OUTSIDE_RELEASE_ROOT` remain blocking errors. Use the corresponding canonical locator, do not widen the release scope. The full maintenance command also runs this preflight before tests
 - Run `python scripts/maintain.py`; verify affected languages/viewports for visual changes; build packages outside the source tree
+- GitHub verification runs the Python 3.10–3.12 matrix on pull requests, pushes to main and explicit dispatch. Intermediate topic-branch pushes do not run a redundant matrix; pre-PR validation is local or explicitly dispatched
 - Keep credentials, private inputs, observations, working databases and intermediate archives outside public sources
 - External operations and publication require appropriate authorization; preserve source licenses
 - Chinese maintained prose uses line breaks or semicolons; historical evidence remains verbatim
