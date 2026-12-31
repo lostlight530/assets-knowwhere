@@ -333,5 +333,112 @@
       "release_113": "Official release describes use of OpenSearch for private corpus grep; broad release has 169 changed blob paths, not an isolated table hotfix. No local grep or service execution"
     },
     "limits": "Read-only public API/tree/file inspection; no raw source hashes claimed, no upstream tests, service deployment, migration or query executed. Publication date is Dec 30 UTC; this is a separately timed Dec 31 readback, not a new Dec 31 upstream release."
+  },
+  "afternoon_release_readback": {
+    "actual_readback_end_utc": "2026-12-31T08:36:28Z",
+    "baseline": "6fcfb1543f5282d41183842d9bf3bc7c2fa90d87",
+    "kind": "OFFICIAL_RELEASE_TAG_COMPARISON_AND_FIXED_SOURCE_READBACK",
+    "releases": [
+      {
+        "tag": "v1.2.114",
+        "published_at": "2026-12-31T06:03:36Z",
+        "commit": "f0b4c1bcd28f4b12867d95774264a212e62a23a5",
+        "tag_object_type": "commit",
+        "release_url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.114",
+        "pr": "https://github.com/Ontos-AI/knowhere/pull/741"
+      },
+      {
+        "tag": "v1.2.115",
+        "published_at": "2026-12-31T07:25:26Z",
+        "commit": "c808745d0330a22f42a8147cbb151264a7ade792",
+        "tag_object_type": "commit",
+        "release_url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.115",
+        "pr": "https://github.com/Ontos-AI/knowhere/pull/742"
+      }
+    ],
+    "comparisons": [
+      {
+        "from": "b85bc50d4154dd7951eac4914268c4242c1e5837",
+        "to": "f0b4c1bcd28f4b12867d95774264a212e62a23a5",
+        "url": "https://api.github.com/repos/Ontos-AI/knowhere/compare/b85bc50d4154dd7951eac4914268c4242c1e5837...f0b4c1bcd28f4b12867d95774264a212e62a23a5",
+        "files": 17,
+        "modified": 14,
+        "added": 3
+      },
+      {
+        "from": "f0b4c1bcd28f4b12867d95774264a212e62a23a5",
+        "to": "c808745d0330a22f42a8147cbb151264a7ade792",
+        "url": "https://api.github.com/repos/Ontos-AI/knowhere/compare/f0b4c1bcd28f4b12867d95774264a212e62a23a5...c808745d0330a22f42a8147cbb151264a7ade792",
+        "files": 4,
+        "modified": 4,
+        "added": 0
+      }
+    ],
+    "source_files": [
+      {
+        "commit": "f0b4c1bcd28f4b12867d95774264a212e62a23a5",
+        "path": "packages/shared-python/shared/core/retrieval_timing.py",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/f0b4c1bcd28f4b12867d95774264a212e62a23a5/packages/shared-python/shared/core/retrieval_timing.py",
+        "bytes_read": 5249,
+        "computed_git_blob": "f2c15eb5922907a96b7c29a282e4caa84499a009",
+        "matches_official_comparison": true
+      },
+      {
+        "commit": "f0b4c1bcd28f4b12867d95774264a212e62a23a5",
+        "path": "packages/shared-python/shared/core/database_timing.py",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/f0b4c1bcd28f4b12867d95774264a212e62a23a5/packages/shared-python/shared/core/database_timing.py",
+        "bytes_read": 3824,
+        "computed_git_blob": "8b50cce4cdfd41bf0a5adc44e9a0b967bc886c98",
+        "matches_official_comparison": true
+      },
+      {
+        "commit": "f0b4c1bcd28f4b12867d95774264a212e62a23a5",
+        "path": "packages/shared-python/shared/services/retrieval/stats/recorder.py",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/f0b4c1bcd28f4b12867d95774264a212e62a23a5/packages/shared-python/shared/services/retrieval/stats/recorder.py",
+        "bytes_read": 3421,
+        "computed_git_blob": "712e97c48223d75594b11d34a5377ca6b15de243",
+        "matches_official_comparison": true
+      },
+      {
+        "commit": "c808745d0330a22f42a8147cbb151264a7ade792",
+        "path": "packages/shared-python/shared/services/retrieval/search/visual_discovery.py",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/c808745d0330a22f42a8147cbb151264a7ade792/packages/shared-python/shared/services/retrieval/search/visual_discovery.py",
+        "bytes_read": 27801,
+        "computed_git_blob": "c3050dd423969af21d3ed5ef34827e2eed25fc41",
+        "matches_official_comparison": true
+      },
+      {
+        "commit": "c808745d0330a22f42a8147cbb151264a7ade792",
+        "path": "packages/shared-python/shared/services/retrieval/search/visual_page_ranking.py",
+        "url": "https://github.com/Ontos-AI/knowhere/blob/c808745d0330a22f42a8147cbb151264a7ade792/packages/shared-python/shared/services/retrieval/search/visual_page_ranking.py",
+        "bytes_read": 10580,
+        "computed_git_blob": "7c0b197a3113f3c447e3f68d7fb32389205b9c65",
+        "matches_official_comparison": true
+      }
+    ],
+    "sdk_state": [
+      {
+        "repo": "Ontos-AI/knowhere-node-sdk",
+        "latest_release": "v3.1.3",
+        "latest_main": "4aea82f272556fdcd412758901dbba5cdb6a3132"
+      },
+      {
+        "repo": "Ontos-AI/knowhere-python-sdk",
+        "latest_release": "v2.2.1",
+        "latest_main": "5cd047c544972e3ed73bf00fe49cdf474f2a8c0f"
+      }
+    ],
+    "upstream_reported_not_reexecuted": {
+      "pr741_first_revision_focused_tests": 45,
+      "pr742_benchmark_commit": "7ce63b56a69e205742978bcb775a2d82d2fbd4af",
+      "baseline": "f0b4c1bcd28f4b12867d95774264a212e62a23a5",
+      "final_followup": "e59fdc8b0887278c18aa2144d839406f4eddab54",
+      "paired_result_arrays": 288,
+      "matching_arrays_reported": 288,
+      "all_request_p95_ms_before": 1593,
+      "all_request_p95_ms_after": 1058,
+      "scope": "Synthetic mixed-load upstream lab; measurements precede final follow-up; production effects unknown"
+    },
+    "scope": "Read-only actual official metadata and five source bytes inspected. No upstream test or vendor service executed, no deployment, no independent benchmark, no adoption or GEO observation. No new daily or cycle owner."
   }
 }
