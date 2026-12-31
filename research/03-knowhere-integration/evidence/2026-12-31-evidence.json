@@ -110,5 +110,228 @@
       }
     ],
     "scope": "Caller-supplied dummy only; no SDK import, credential, service or actual retrieval"
+  },
+  "noon_release_readback": {
+    "kind": "PUBLIC_RELEASE_TAG_TREE_AND_SOURCE_READBACK",
+    "retrieval_completed_utc": "2026-12-31T05:01:49Z",
+    "repository": "Ontos-AI/knowhere",
+    "tags": [
+      {
+        "tag": "v1.2.110",
+        "ref": "refs/tags/v1.2.110",
+        "commit": "930fff03f9e2968471a88667b45e3bf8ae058f73",
+        "release_url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.110",
+        "published_at_utc": "2026-12-25T08:52:33Z",
+        "recursive_tree_entries": 2967,
+        "tree_truncated": false,
+        "migration_directory_tree": "f14787182ecc39001bffb3f34ce86e9cbfb7d5a4"
+      },
+      {
+        "tag": "v1.2.111",
+        "ref": "refs/tags/v1.2.111",
+        "commit": "c01fb503ca0e0ead4cf5911c9f7dc0ab1e55634d",
+        "release_url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.111",
+        "published_at_utc": "2026-12-30T07:07:59Z",
+        "recursive_tree_entries": 2967,
+        "tree_truncated": false,
+        "migration_directory_tree": "f14787182ecc39001bffb3f34ce86e9cbfb7d5a4"
+      },
+      {
+        "tag": "v1.2.112",
+        "ref": "refs/tags/v1.2.112",
+        "commit": "a8aaa11316f54973a7e8daa9ed6e1fbb22ca736d",
+        "release_url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.112",
+        "published_at_utc": "2026-12-30T08:00:03Z",
+        "recursive_tree_entries": 2971,
+        "tree_truncated": false,
+        "migration_directory_tree": "31b92f55167a6f82eef6d9df84807894cc38e787"
+      },
+      {
+        "tag": "v1.2.113",
+        "ref": "refs/tags/v1.2.113",
+        "commit": "b85bc50d4154dd7951eac4914268c4242c1e5837",
+        "release_url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.113",
+        "published_at_utc": "2026-12-30T13:50:23Z",
+        "recursive_tree_entries": 3044,
+        "tree_truncated": false,
+        "migration_directory_tree": "31b92f55167a6f82eef6d9df84807894cc38e787"
+      }
+    ],
+    "tree_deltas": [
+      {
+        "from": "v1.2.110",
+        "to": "v1.2.111",
+        "changed_blob_paths": 6,
+        "added": 0,
+        "deleted": 0,
+        "modified": 6,
+        "paths": [
+          {
+            "path": "packages/shared-python/shared/services/retrieval/agent_tools/tools/query_table.py",
+            "before": "402c42a11ef0f4b1c295b13e96bccce09d9dd46e",
+            "after": "d4eccd137fd7451b66e05ff5bcc48449d3d845e7"
+          },
+          {
+            "path": "packages/shared-python/shared/services/retrieval/execution/routes.py",
+            "before": "07e841667cc42c6affe1c62fa50ee5ab3a3c2ba2",
+            "after": "1d47042c38aa2b44de05330ea1a848da80462513"
+          },
+          {
+            "path": "packages/shared-python/shared/services/retrieval/hydration/table_grid.py",
+            "before": "febe35025522e9b3be6a23c2052bfde249d27535",
+            "after": "6057597506f964f8faaa104190b15bccf5c8ed9f"
+          },
+          {
+            "path": "packages/shared-python/shared/tests/test_agent_native_failure.py",
+            "before": "a17f8c5623f6467ad75db4c8621be9339caa5834",
+            "after": "a703a90352a897ad33693c86084725bcc87a543f"
+          },
+          {
+            "path": "packages/shared-python/shared/tests/test_agent_tools_explore_table_image.py",
+            "before": "dbc9aaee53df45493f8d50353441cd04f55b4db2",
+            "after": "c525756c70481d923b3016945d821f7f94fff58e"
+          },
+          {
+            "path": "packages/shared-python/shared/tests/test_table_grid.py",
+            "before": "5ee405219ad6ae49e4b8aacd9724b0b2a4eafa4b",
+            "after": "f2ed042d647fdf9ed7c03c28036c3a610244ab52"
+          }
+        ]
+      },
+      {
+        "from": "v1.2.111",
+        "to": "v1.2.112",
+        "changed_blob_paths": 4,
+        "added": 4,
+        "deleted": 0,
+        "modified": 0,
+        "paths": [
+          {
+            "path": "apps/api/alembic/versions/6e8c2a4b19f0_add_grep_publication.py",
+            "before": null,
+            "after": "ce7a888ac4625387d7022eff9f2e5f84bef9640b"
+          },
+          {
+            "path": "apps/api/alembic/versions/7f9d3b5c2a10_add_grep_coverage_state.py",
+            "before": null,
+            "after": "dfcb360de3fe82262124004f38a921252ca31942"
+          },
+          {
+            "path": "apps/api/alembic/versions/8b1f4d6c2e90_merge_grep_and_page_prefix_heads.py",
+            "before": null,
+            "after": "061cab354e553abbde5ef89f3cd29b8d477c1ffb"
+          },
+          {
+            "path": "apps/api/alembic/versions/9c4e7a1d3f52_add_grep_document_checks.py",
+            "before": null,
+            "after": "dd49d98aa1d4f03ef43b77afbc51d81278127124"
+          }
+        ]
+      },
+      {
+        "from": "v1.2.112",
+        "to": "v1.2.113",
+        "changed_blob_paths": 169,
+        "added": 72,
+        "deleted": 0,
+        "modified": 97
+      }
+    ],
+    "integration_merge": {
+      "pr_urls": [
+        "https://github.com/Ontos-AI/knowhere/pull/737",
+        "https://github.com/Ontos-AI/knowhere/pull/738"
+      ],
+      "pr737_merge_commit": "46a8d4f182961bde65d4192fa8f6f10ffee2a0cb",
+      "pr738_merge_commit": "b85bc50d4154dd7951eac4914268c4242c1e5837",
+      "pr737_merge_tree": "b0eee278f81982c90bfbafaab5b40154a5fbc190",
+      "pr738_merge_tree": "b0eee278f81982c90bfbafaab5b40154a5fbc190",
+      "trees_equal": true
+    },
+    "selected_source_files": [
+      {
+        "path": "packages/shared-python/shared/services/retrieval/agent_tools/tools/query_table.py",
+        "read_at_ref": "a8aaa11316f54973a7e8daa9ed6e1fbb22ca736d",
+        "blob": "d4eccd137fd7451b66e05ff5bcc48449d3d845e7",
+        "tag_blob_readback": {
+          "v1.2.110": "402c42a11ef0f4b1c295b13e96bccce09d9dd46e",
+          "v1.2.111": "d4eccd137fd7451b66e05ff5bcc48449d3d845e7",
+          "v1.2.112": "d4eccd137fd7451b66e05ff5bcc48449d3d845e7",
+          "v1.2.113": "d4eccd137fd7451b66e05ff5bcc48449d3d845e7"
+        }
+      },
+      {
+        "path": "packages/shared-python/shared/services/retrieval/execution/routes.py",
+        "read_at_ref": "a8aaa11316f54973a7e8daa9ed6e1fbb22ca736d",
+        "blob": "1d47042c38aa2b44de05330ea1a848da80462513",
+        "tag_blob_readback": {
+          "v1.2.110": "07e841667cc42c6affe1c62fa50ee5ab3a3c2ba2",
+          "v1.2.111": "1d47042c38aa2b44de05330ea1a848da80462513",
+          "v1.2.112": "1d47042c38aa2b44de05330ea1a848da80462513",
+          "v1.2.113": "1d47042c38aa2b44de05330ea1a848da80462513"
+        }
+      },
+      {
+        "path": "packages/shared-python/shared/services/retrieval/hydration/table_grid.py",
+        "read_at_ref": "a8aaa11316f54973a7e8daa9ed6e1fbb22ca736d",
+        "blob": "6057597506f964f8faaa104190b15bccf5c8ed9f",
+        "tag_blob_readback": {
+          "v1.2.110": "febe35025522e9b3be6a23c2052bfde249d27535",
+          "v1.2.111": "6057597506f964f8faaa104190b15bccf5c8ed9f",
+          "v1.2.112": "6057597506f964f8faaa104190b15bccf5c8ed9f",
+          "v1.2.113": "6057597506f964f8faaa104190b15bccf5c8ed9f"
+        }
+      },
+      {
+        "path": "apps/api/alembic/versions/6e8c2a4b19f0_add_grep_publication.py",
+        "read_at_ref": "a8aaa11316f54973a7e8daa9ed6e1fbb22ca736d",
+        "blob": "ce7a888ac4625387d7022eff9f2e5f84bef9640b",
+        "tag_blob_readback": {
+          "v1.2.110": null,
+          "v1.2.111": null,
+          "v1.2.112": "ce7a888ac4625387d7022eff9f2e5f84bef9640b",
+          "v1.2.113": "ce7a888ac4625387d7022eff9f2e5f84bef9640b"
+        }
+      },
+      {
+        "path": "apps/api/alembic/versions/7f9d3b5c2a10_add_grep_coverage_state.py",
+        "read_at_ref": "a8aaa11316f54973a7e8daa9ed6e1fbb22ca736d",
+        "blob": "dfcb360de3fe82262124004f38a921252ca31942",
+        "tag_blob_readback": {
+          "v1.2.110": null,
+          "v1.2.111": null,
+          "v1.2.112": "dfcb360de3fe82262124004f38a921252ca31942",
+          "v1.2.113": "dfcb360de3fe82262124004f38a921252ca31942"
+        }
+      },
+      {
+        "path": "apps/api/alembic/versions/8b1f4d6c2e90_merge_grep_and_page_prefix_heads.py",
+        "read_at_ref": "a8aaa11316f54973a7e8daa9ed6e1fbb22ca736d",
+        "blob": "061cab354e553abbde5ef89f3cd29b8d477c1ffb",
+        "tag_blob_readback": {
+          "v1.2.110": null,
+          "v1.2.111": null,
+          "v1.2.112": "061cab354e553abbde5ef89f3cd29b8d477c1ffb",
+          "v1.2.113": "061cab354e553abbde5ef89f3cd29b8d477c1ffb"
+        }
+      },
+      {
+        "path": "apps/api/alembic/versions/9c4e7a1d3f52_add_grep_document_checks.py",
+        "read_at_ref": "a8aaa11316f54973a7e8daa9ed6e1fbb22ca736d",
+        "blob": "dd49d98aa1d4f03ef43b77afbc51d81278127124",
+        "tag_blob_readback": {
+          "v1.2.110": null,
+          "v1.2.111": null,
+          "v1.2.112": "dd49d98aa1d4f03ef43b77afbc51d81278127124",
+          "v1.2.113": "dd49d98aa1d4f03ef43b77afbc51d81278127124"
+        }
+      }
+    ],
+    "findings": {
+      "table_reuse_scope": "Agent episode context; document/chunk/job-result identity required for key; in-flight same-key loads shared; authorization/revision lookup and SQLite query path still per call; max entries 4 and estimated retained table bytes 16777216; no execution or measured latency",
+      "migration_history": "Four already-main migration files added in .112; migration directory tree identical .112/.113; no local migration execution",
+      "release_113": "Official release describes use of OpenSearch for private corpus grep; broad release has 169 changed blob paths, not an isolated table hotfix. No local grep or service execution"
+    },
+    "limits": "Read-only public API/tree/file inspection; no raw source hashes claimed, no upstream tests, service deployment, migration or query executed. Publication date is Dec 30 UTC; this is a separately timed Dec 31 readback, not a new Dec 31 upstream release."
   }
 }
