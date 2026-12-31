@@ -6,6 +6,20 @@ Professional research evidence identifies the actual source, method, input, obse
 
 专业科研证据对应实际来源、方法、输入、观测或执行、结果与边界；人类读物与实践可独立解释和应用相关知识，明确教学示例、源码复核与真实复算之间的区别；归档和内容完善不意味着新增执行或科研验收
 
+## January 1 five bounded evidence paths / 1 月 1 日五区有界证据
+
+The logical date is 2027-01-01 (Asia/Shanghai); the isolated execution ran 2026-12-31T16:36:29.751422Z–16:36:30.112578Z against baseline `a7550a0ca65a94bc6dccdf84af029a8e75f68e28`. Each receipt retains its source input identities and observed results. No new remote retrieval, live GEO measurement or adoption observation was executed.
+
+| Area | Actual bounded result | Evidence |
+|---|---|---|
+| 01 | 58 retained cards; 232 field-union checks; combined field sum overcounts one token occurrence | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/531a6c44e6b93441ec792a23ee321a575c026aac/research/01-native-knowledge/materials/2027-01-01.json) |
+| 02 | 128 retained rows in 40 groups; exact land and water group sums reconciled with SQLite | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/531a6c44e6b93441ec792a23ee321a575c026aac/research/02-data-adaptation/materials/2027-01-01.json) |
+| 03 | Eight local binding and retrieval-callback controls; no real remote store or SDK import | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/531a6c44e6b93441ec792a23ee321a575c026aac/research/03-knowhere-integration/evidence/2027-01-01-evidence.json) |
+| 04 | Thirteen registered entities: four local predicate passes and nine rejects; seven explicit controls: two passes and five rejects; not publisher authority or external visibility | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/531a6c44e6b93441ec792a23ee321a575c026aac/research/04-generative-engine-optimization/materials/2027-01-01.json) |
+| 05 | All 20 stitch permutations match retained expectations; 6 of 11 ordered-prefix permutations change the computed result | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/531a6c44e6b93441ec792a23ee321a575c026aac/research/05-audience-competitive-intelligence/materials/2027-01-01.json) |
+
+五区专业科研回执按原始输入和固定版本分别复核，结果不代表新增远程执行、真实 GEO 或产品采用；[元旦日度索引](README.md#january-1-professional-and-human-increment--1-月-1-日专业科研与人类知识)涵盖 21 个日度主档，其中 14 份科研与证据、7 份独立双语人类读物与实践
+
 ## December 31 five bounded evidence paths / 12 月 31 日五区有界证据
 
 | Area | Actual bounded result | Evidence |

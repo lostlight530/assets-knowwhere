@@ -10,7 +10,7 @@ Research-facing records can remain concise where the evidence is sufficient. Hum
 
 科研记录以充分证据为准；人类读物与实践以可独立阅读的双语知识为准；两层分别沿区域入口阅读，不要求逐项镜像
 
-| Area / 区域 | Evidence-first route / 科研复核入口 | Human route / 人类学习入口 | Daily coverage / 日度覆盖 |
+| Area / 区域 | Evidence-first route / 科研复核入口 | Human route / 人类学习入口 | December coverage / 12 月日度覆盖 |
 |---|---|---|---:|
 | 01 | [Contract / 合同](01-native-knowledge/contract.md) · [Evidence by date / 日期索引](01-native-knowledge/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/README.md) | 93 research + 31 human |
 | 02 | [Contract / 合同](02-data-adaptation/contract.md) · [Evidence by date / 日期索引](02-data-adaptation/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/README.md) | 93 research + 31 human |
@@ -18,9 +18,9 @@ Research-facing records can remain concise where the evidence is sufficient. Hum
 | 04 | [Contract / 合同](04-generative-engine-optimization/contract.md) · [Evidence by date / 日期索引](04-generative-engine-optimization/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/README.md) · [Practice / 实践](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/README.md) | 62 research + 62 human |
 | 05 | [Contract / 合同](05-audience-competitive-intelligence/contract.md) · [Evidence by date / 日期索引](05-audience-competitive-intelligence/README.md#dated-evidence-index) | [Reading / 阅读](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/README.md) · [Practice / 实践](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/README.md) | 124 research + 62 human |
 
-当前归档：12 月 1–31 日 **651/651**，科研与证据 434 份，人类读物与实操 217 份；归档不代表执行或验收
+12 月历史归档：12 月 1–31 日 **651/651**，科研与证据 434 份，人类读物与实操 217 份；归档不代表执行或验收
 
-Current archive: 651/651 positions for December 1–31 (434 research and 217 human). Presence is not execution or acceptance.
+Historical December archive: 651/651 positions for December 1–31 (434 research and 217 human). Presence is not execution or acceptance.
 
 For evidence-first readers: select a logical day, follow its owning evidence record, and check the exact source/actual-execution state before using a claim. Human-route links lead to standalone readings or worksheets; they may teach related concepts without duplicating the day’s scientific record. Later dated research and human pages are Git-only, not additions to the existing package allowlist
 
@@ -28,7 +28,7 @@ For evidence-first readers: select a logical day, follow its owning evidence rec
 
 ## 2027 navigation / 2027 年接续
 
-The five area paths and their two knowledge layers remain authoritative across the year boundary. Use existing daily directories with the new actual logical date (`2027-MM-DD`); do not create parallel year folders or pre-fill future records. The cross-year ten-day interval **2026-12-31–2027-01-09** retains its single owner per eligible category when substantive evidence exists. The next interval begins 2027-01-10. Historical December positions and cycle states below retain their original cutoff; no new January observation or execution is claimed.
+The five area paths and their two knowledge layers remain authoritative across the year boundary. Use existing daily directories with the new actual logical date (`2027-MM-DD`); do not create parallel year folders or pre-fill future records. The cross-year ten-day interval **2026-12-31–2027-01-09** retains its single owner per eligible category when substantive evidence exists. The next interval begins 2027-01-10. Historical December positions and cycle states below retain their original cutoff. The directory handoff alone establishes no January execution; the dated January increment below has its own actual evidence.
 
 五区及两层知识体系沿用既有目录，2027 年实际新增日度文件以逻辑日期命名，不迁移旧档或预填空文件；跨年周期 2026-12-31 至 2027-01-09 保持每类一个按需主档，下一周期从 2027-01-10 开始；下列历史覆盖和周期状态保留原截点，不构成新年科研、执行或验收声明
 

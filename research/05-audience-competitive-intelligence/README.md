@@ -37,7 +37,7 @@ Assurance-based selection / 按证据保障选型 — [Analysis](https://github.
 
 [Research contract](contract.md) · [Area 03 evidence](../03-knowhere-integration/analysis/2026-12-05.md) · [Area 04 discovery](../04-generative-engine-optimization/contract.md) · [Official product](https://github.com/Ontos-AI/knowhere)
 
-## Current findings / 当前研究要点 · 2026-12-05
+## Dated findings / 历史研究要点 · 2026-12-05
 
 [December 5 decision brief](analysis/2026-12-05.md) · [Sources and fixture results](materials/2026-12-05.json) · [UC17–UC20](cases/2026-12-05.md) · [Strategy](strategy/2026-12-05.md). Document output sharding versus readable snapshot/full archive recovery; evidence readiness and consumer identity. Source inspection and 28 synthetic cases, no live service
 
