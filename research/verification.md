@@ -12,7 +12,7 @@ Professional research evidence identifies the actual source, method, input, obse
 |---|---|---|
 | 01 | 58 revisions/58 heads/57 active after archive; query 0→38→37 and exact history retained | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-31.json) |
 | 02 | 128 rows, 40 groups, pooled 6.615287%; group deletion 5.004521–7.568773%; SQLite aggregates exact | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-31.json) |
-| 03 | Official pinned SDK bytes re-read; 3 accepted callbacks and 4 local rejections; no service | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-31-evidence.json) |
+| 03 | Official pinned SDK bytes re-read; 3 accepted callbacks and 4 local rejections; later fixed-source readback of three December 30 releases, four Git trees and seven source identities; no upstream test, migration, or service execution | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-31-evidence.json) |
 | 04 | 16 catalog entries and 14 HTML/sitemap routes; two explicit-base checks pass, two default checks fail 20 items each | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-31.json) |
 | 05 | Retained 28/28 handoff replay and 11/11 combined tests, no vendor adoption | [Receipt](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-31.json) |
 
