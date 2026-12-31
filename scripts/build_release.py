@@ -4,7 +4,10 @@ import base64
 import csv
 import hashlib
 import io
+import posixpath
+import re
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -236,6 +239,49 @@ def source_files():
             raise ValueError('Symlinked release input is not allowed')
         files[name] = p.read_text(encoding='utf-8').encode('utf-8')
     return files
+
+def source_link_diagnostics(source=None, *, root=ROOT):
+    """Classify relative Markdown links against the exact release allowlist.
+
+    An absolute GitHub locator is an external reference, not an archive member.
+    This check is offline and does not verify remote URL availability.
+    """
+    source = source_files() if source is None else source
+    paths = set(source) | {'SHA256SUMS.txt'}
+    dirs = {'.'}
+    for name in paths:
+        parent = posixpath.dirname(name)
+        while parent and parent not in dirs:
+            dirs.add(parent)
+            parent = posixpath.dirname(parent)
+    issues = []
+    for name in sorted(source):
+        if not name.endswith('.md'):
+            continue
+        body = source[name].decode('utf-8')
+        for match in re.finditer(r'\]\(([^)\s]+)\)', body):
+            target = match.group(1)
+            url = urlsplit(target)
+            if url.scheme or url.netloc or not url.path or url.path.startswith('/'):
+                continue
+            resolved = posixpath.normpath(posixpath.join(posixpath.dirname(name), unquote(url.path)))
+            if resolved.startswith('../') or resolved == '..' or resolved.startswith('/'):
+                status = 'OUTSIDE_RELEASE_ROOT'
+                advice = 'Use a repository-local archive member or an explicit absolute source locator'
+            elif resolved in paths or resolved in dirs:
+                continue
+            elif (root / resolved).exists():
+                status = 'GIT_ONLY_TARGET'
+                advice = 'Use the canonical absolute GitHub locator (fixed commit for frozen evidence); do not expand the allowlist just to satisfy a link'
+            else:
+                status = 'MISSING_REPOSITORY_TARGET'
+                advice = 'Correct the repository target or remove the invalid reference; do not bypass the release gate'
+            issues.append({
+                'source': name, 'line': body.count('\n', 0, match.start()) + 1,
+                'target': target, 'resolved': resolved, 'status': status, 'advice': advice,
+            })
+    return issues
+
 
 def artifacts():
     source = source_files()

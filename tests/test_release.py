@@ -7,7 +7,10 @@ import base64
 import unittest
 import zipfile
 from urllib.parse import unquote, urlsplit
-from scripts.build_release import artifacts, SOURCE_FILES
+from scripts.build_release import artifacts, SOURCE_FILES, source_link_diagnostics
+from scripts.maintain import preflight
+from pathlib import Path
+import tempfile
 
 class ReleaseTests(unittest.TestCase):
     def test_repeat_bytes_and_source_allowlist(self):
@@ -55,6 +58,49 @@ class ReleaseTests(unittest.TestCase):
                     if resolved not in paths and resolved not in dirs:
                         missing.append(f'{name} -> {target}')
             self.assertFalse(missing, '\n'.join(missing))
+
+    def test_preflight_differentiates_git_only_and_missing_targets(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'CITATION.cff').write_text('citation', encoding='utf-8')
+            source = {'README.md': b'[citation](CITATION.cff) [missing](absent.md) [escape](../escape.md)'}
+            issues = source_link_diagnostics(source, root=root)
+            self.assertEqual([(i['target'], i['status']) for i in issues], [
+                ('CITATION.cff', 'GIT_ONLY_TARGET'),
+                ('absent.md', 'MISSING_REPOSITORY_TARGET'),
+                ('../escape.md', 'OUTSIDE_RELEASE_ROOT'),
+            ])
+            self.assertTrue(all(i['source'] == 'README.md' and i['line'] == 1 for i in issues))
+
+    def test_preflight_preserves_archive_member_and_absolute_link_boundaries(self):
+        source = {
+            'README.md': b'[directory](docs/) [file](docs/a%20b.md#heading) [anchor](#here) [git](https://github.com/lostlight530/assets-knowwhere/blob/0123456789012345678901234567890123456789/CITATION.cff)',
+            'docs/a b.md': b'# heading',
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            self.assertEqual(source_link_diagnostics(source, root=Path(directory)), [])
+
+    def test_preflight_marks_stale_manifest_without_disabling_link_checks(self):
+        from scripts.build_release import source_manifest
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            source = {'README.md': b'[file](missing.md)'}
+            (root / 'SHA256SUMS.txt').write_bytes(b'stale')
+            status = preflight(source=source, root=root)
+            self.assertEqual(status['source_links'], 'FAILED')
+            self.assertEqual(status['source_manifest'], 'FAILED')
+            self.assertEqual(status['source_link_issues'][0]['status'], 'MISSING_REPOSITORY_TARGET')
+            source = {'README.md': b'# clean'}
+            (root / 'SHA256SUMS.txt').write_bytes(source_manifest(source))
+            self.assertEqual(preflight(source=source, root=root)['source_links'], 'PASS')
+            self.assertEqual(preflight(source=source, root=root)['source_manifest'], 'PASS')
+
+    def test_preflight_missing_manifest_does_not_mislabel_links(self):
+        with tempfile.TemporaryDirectory() as directory:
+            status = preflight(source={'README.md': b'# valid'}, root=Path(directory))
+            self.assertEqual(status['source_links'], 'PASS')
+            self.assertEqual(status['source_manifest'], 'FAILED')
+            self.assertIn('source_manifest_error', status)
 
     def test_wheel_record_hashes(self):
         raw = next(v for k, v in artifacts().items() if k.endswith('.whl'))
