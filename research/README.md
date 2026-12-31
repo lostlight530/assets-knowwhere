@@ -26,6 +26,14 @@ For evidence-first readers: select a logical day, follow its owning evidence rec
 
 先按研究合同和日期定位主记录，再区分来源、实际执行、派生结果与结论；人类入口可以按专业问题独立学习，不需要先读 Agent 台账，也不把教学练习记为科研执行；后续日期档案在 Git 查阅，不改变正式源码包边界
 
+## 2027 navigation / 2027 年接续
+
+The five area paths and their two knowledge layers remain authoritative across the year boundary. Use existing daily directories with the new actual logical date (`2027-MM-DD`); do not create parallel year folders or pre-fill future records. The cross-year ten-day interval **2026-12-31–2027-01-09** retains its single owner per eligible category when substantive evidence exists. The next interval begins 2027-01-10. Historical December positions and cycle states below retain their original cutoff; no new January observation or execution is claimed.
+
+五区及两层知识体系沿用既有目录，2027 年实际新增日度文件以逻辑日期命名，不迁移旧档或预填空文件；跨年周期 2026-12-31 至 2027-01-09 保持每类一个按需主档，下一周期从 2027-01-10 开始；下列历史覆盖和周期状态保留原截点，不构成新年科研、执行或验收声明
+
+[Daily and ten-day ownership rules / 日度与周期归属](../contracts/maintenance.md#daily-and-ten-day-records--日度与十天周期)
+
 ## December 31 professional and human increment / 12 月 31 日专业科研增量
 
 - Area 01: [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-31.md) · [Cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2026-12-31.md) · [Content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-31.md) · [Materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2026-12-31.json)
