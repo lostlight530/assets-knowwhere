@@ -1,0 +1,342 @@
+{
+  "logical_date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "baseline": "a7550a0ca65a94bc6dccdf84af029a8e75f68e28",
+  "actual_execution_start_utc": "2026-12-31T16:36:29.751422+00:00",
+  "actual_execution_end_utc": "2026-12-31T16:36:30.112578+00:00",
+  "result": {
+    "kind": "ACTUAL_RETAINED_SAMPLE_GROUP_CONCENTRATION",
+    "input": {
+      "path": "research/02-data-adaptation/inventory/census-2024-counties/counties-128.tsv",
+      "blob": "3b52047bdc9197316a42e473ca9b20eab0e48e22",
+      "bytes": 11354,
+      "sha256": "c6ffeae7280cf1520f000ee26379ee1f7892e6c52c5add71f2fd45188eb4e070"
+    },
+    "rows": 128,
+    "groups": 40,
+    "sqlite_group_match": true,
+    "land": {
+      "total": 253378762986,
+      "top_share_exact": {
+        "1": "8763549140/42229793831",
+        "3": "77434979429/253378762986",
+        "5": "16482811431/42229793831",
+        "10": "143643845533/253378762986"
+      },
+      "top_share_pct": {
+        "1": 20.752053,
+        "3": 30.560959,
+        "5": 39.031238,
+        "10": 56.691352
+      },
+      "hhi_exact": "2107574925670055146681/32100398766157781818098",
+      "hhi": 0.065655724,
+      "effective_groups": 15.230964,
+      "top_ranked": [
+        {
+          "group": "TX",
+          "value": 52581294840
+        },
+        {
+          "group": "MN",
+          "value": 12906274603
+        },
+        {
+          "group": "PA",
+          "value": 11947409986
+        },
+        {
+          "group": "FL",
+          "value": 11021909925
+        },
+        {
+          "group": "WA",
+          "value": 10439979232
+        }
+      ]
+    },
+    "water": {
+      "total": 17949118337,
+      "top_share_exact": {
+        "1": "5280623916/17949118337",
+        "3": "9698260376/17949118337",
+        "5": "12008808742/17949118337",
+        "10": "15345964753/17949118337"
+      },
+      "top_share_pct": {
+        "1": 29.419963,
+        "3": 54.03196,
+        "5": 66.904728,
+        "10": 85.497039
+      },
+      "hhi_exact": "44492763617129154091/322170849075629645569",
+      "hhi": 0.138103009,
+      "effective_groups": 7.240972,
+      "top_ranked": [
+        {
+          "group": "MN",
+          "value": 5280623916
+        },
+        {
+          "group": "FL",
+          "value": 2910909945
+        },
+        {
+          "group": "TX",
+          "value": 1506726515
+        },
+        {
+          "group": "OH",
+          "value": 1157141178
+        },
+        {
+          "group": "MS",
+          "value": 1153407188
+        }
+      ]
+    },
+    "group_totals": [
+      {
+        "group": "AK",
+        "n": 1,
+        "land": 1246773236,
+        "water": 952589575
+      },
+      {
+        "group": "AL",
+        "n": 1,
+        "land": 4117781416,
+        "water": 1132830835
+      },
+      {
+        "group": "AR",
+        "n": 4,
+        "land": 6996657077,
+        "water": 281104638
+      },
+      {
+        "group": "CO",
+        "n": 2,
+        "land": 10171059124,
+        "water": 53372806
+      },
+      {
+        "group": "CT",
+        "n": 1,
+        "land": 2660835177,
+        "water": 48773550
+      },
+      {
+        "group": "FL",
+        "n": 5,
+        "land": 11021909925,
+        "water": 2910909945
+      },
+      {
+        "group": "GA",
+        "n": 5,
+        "land": 5352356592,
+        "water": 63380862
+      },
+      {
+        "group": "IA",
+        "n": 6,
+        "land": 10051342752,
+        "water": 22178573
+      },
+      {
+        "group": "IL",
+        "n": 4,
+        "land": 4521673057,
+        "water": 23999366
+      },
+      {
+        "group": "IN",
+        "n": 6,
+        "land": 6142883608,
+        "water": 40899440
+      },
+      {
+        "group": "KS",
+        "n": 5,
+        "land": 9269701214,
+        "water": 115404985
+      },
+      {
+        "group": "KY",
+        "n": 4,
+        "land": 3230471453,
+        "water": 166236644
+      },
+      {
+        "group": "LA",
+        "n": 3,
+        "land": 4152279524,
+        "water": 188728055
+      },
+      {
+        "group": "MD",
+        "n": 2,
+        "land": 1994507669,
+        "water": 389190907
+      },
+      {
+        "group": "ME",
+        "n": 2,
+        "land": 7626035394,
+        "water": 472674582
+      },
+      {
+        "group": "MI",
+        "n": 1,
+        "land": 1375198052,
+        "water": 25833528
+      },
+      {
+        "group": "MN",
+        "n": 5,
+        "land": 12906274603,
+        "water": 5280623916
+      },
+      {
+        "group": "MO",
+        "n": 5,
+        "land": 6289034799,
+        "water": 188564007
+      },
+      {
+        "group": "MS",
+        "n": 3,
+        "land": 4681077401,
+        "water": 1153407188
+      },
+      {
+        "group": "MT",
+        "n": 1,
+        "land": 3158799815,
+        "water": 9897218
+      },
+      {
+        "group": "NC",
+        "n": 4,
+        "land": 4033152699,
+        "water": 16107668
+      },
+      {
+        "group": "ND",
+        "n": 1,
+        "land": 4297393834,
+        "water": 17563451
+      },
+      {
+        "group": "NE",
+        "n": 2,
+        "land": 2499560484,
+        "water": 10181140
+      },
+      {
+        "group": "NJ",
+        "n": 1,
+        "land": 1342879999,
+        "water": 43881034
+      },
+      {
+        "group": "NM",
+        "n": 1,
+        "land": 4988962636,
+        "water": 6093304
+      },
+      {
+        "group": "NY",
+        "n": 1,
+        "land": 1696054034,
+        "water": 16691322
+      },
+      {
+        "group": "OH",
+        "n": 5,
+        "land": 6607482777,
+        "water": 1157141178
+      },
+      {
+        "group": "OK",
+        "n": 2,
+        "land": 6629546310,
+        "water": 158649597
+      },
+      {
+        "group": "OR",
+        "n": 2,
+        "land": 4009007231,
+        "water": 25735658
+      },
+      {
+        "group": "PA",
+        "n": 7,
+        "land": 11947409986,
+        "water": 121132795
+      },
+      {
+        "group": "PR",
+        "n": 1,
+        "land": 143256003,
+        "water": 94636772
+      },
+      {
+        "group": "SC",
+        "n": 1,
+        "land": 2773033446,
+        "water": 24559163
+      },
+      {
+        "group": "TN",
+        "n": 3,
+        "land": 2427746326,
+        "water": 8420240
+      },
+      {
+        "group": "TX",
+        "n": 14,
+        "land": 52581294840,
+        "water": 1506726515
+      },
+      {
+        "group": "UT",
+        "n": 1,
+        "land": 4117605578,
+        "water": 32165095
+      },
+      {
+        "group": "VA",
+        "n": 9,
+        "land": 7628838463,
+        "water": 341703661
+      },
+      {
+        "group": "VT",
+        "n": 1,
+        "land": 211782349,
+        "water": 288954848
+      },
+      {
+        "group": "WA",
+        "n": 2,
+        "land": 10439979232,
+        "water": 133177334
+      },
+      {
+        "group": "WI",
+        "n": 1,
+        "land": 3624605661,
+        "water": 389870112
+      },
+      {
+        "group": "WV",
+        "n": 3,
+        "land": 4412519210,
+        "water": 35126830
+      }
+    ],
+    "scope": "fixed sample descriptor, not population inference, input refresh, omission sensitivity or confidence interval"
+  }
+}

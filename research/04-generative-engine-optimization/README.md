@@ -134,3 +134,14 @@ Select a logical date (Asia/Shanghai), then match analysis against its material.
 ## December 27 human works / 12 月 27 日人类知识与实践
 
 [Version-aware product discovery / 版本感知的产品信息发现](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-27.md) · [A versioned navigation reconciliation worksheet / 版本导航对账工作表](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-27.md)
+
+## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
+
+Thirteen registered entities and seven publication-base controls / 十三实体及七项发布地址对照
+
+- [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2027-01-01.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2027-01-01.md)
+- [A valid publication address does not identify its owner / 合法发布地址并不证明发布者身份](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2027-01-01.md)
+- [独立发布地址的身份核验工作表 / Independent publisher identity verification worksheet](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2027-01-01.md)
+
+Daily records only; earlier cycle owner states are unchanged / 日度记录独立保留，前期周期主档状态不变

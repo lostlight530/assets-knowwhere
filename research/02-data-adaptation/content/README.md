@@ -4,6 +4,10 @@ Standalone bilingual readings on input-driven data explanation, calculations, ve
 
 围绕数据结构解释、实际计算、版本比较与应用解读提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 2027 年 1 月 1 日 / January 1, 2027
+
+- [Why the same set of groups can have different concentration / 相同分组数为何有不一样的集中度](2027-01-01.md)
+
 ## 12 月 31 日 / December 31
 
 - [Which group changes an aggregate most? / 怎样理解合并比例对分组的敏感性](2026-12-31.md)

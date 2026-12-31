@@ -133,3 +133,13 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 ## December 27 human works / 12 月 27 日人类知识与实践
 
 [Commit, retention and recovery / 提交、归档保留与恢复](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-27.md)
+
+## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
+
+Eight local binding and callback controls / 八项本地绑定与回调控制
+
+- [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2027-01-01-evidence.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2027-01-01.md)
+- [Preserve local and remote identities at a retrieval boundary / 检索接入时保留本地与远端对象身份](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2027-01-01.md)
+
+Daily records only; earlier cycle owner states are unchanged / 日度记录独立保留，前期周期主档状态不变

@@ -51,6 +51,20 @@ The five areas are parallel. Choose the following readings to compare how a part
 
 Start with the claim, not the available score. Identity, aggregation, integration, discovery and user-task acceptance answer different questions. A source-grounded example can teach a method even if external acceptance is unavailable; do not combine these heterogeneous fixtures into a single performance rate.
 
+## January 1 independent reading and practice / 1 月 1 日独立阅读与应用
+
+January 1 contributes five readings and two application worksheets, 7 standalone bilingual human works. Each explains the method, example and limits independently. December's 217 works retain their historical scope.
+
+元旦新增 5 篇阅读与 2 份应用工作表，共 7 份中英文独立作品；此前 217 份历史作品不改写
+
+- [A field can explain a match without increasing its score / 字段能解释命中却不必增加分数](research/01-native-knowledge/content/2027-01-01.md)
+- [Why the same set of groups can have different concentration / 相同分组数为何有不一样的集中度](research/02-data-adaptation/content/2027-01-01.md)
+- [Preserve local and remote identities at a retrieval boundary / 检索接入时保留本地与远端对象身份](research/03-knowhere-integration/content/2027-01-01.md)
+- [A valid publication address does not identify its owner / 合法发布地址并不证明发布者身份](research/04-generative-engine-optimization/content/2027-01-01.md)
+- [Choose a document tool by the order its consumer needs / 依据消费任务需要的顺序理解文档产品](research/05-audience-competitive-intelligence/content/2027-01-01.md)
+- [独立发布地址的身份核验工作表 / Independent publisher identity verification worksheet](research/04-generative-engine-optimization/practice/2027-01-01.md)
+- [从乱序分片与恢复缺口建立交接验收表 / Build an acceptance worksheet for reordered shards and interrupted recovery](research/05-audience-competitive-intelligence/practice/2027-01-01.md)
+
 ## December 31 independent reading and practice / 12 月 31 日独立阅读与应用
 
 | Area | Reading / 阅读 | Practice / 实践 |

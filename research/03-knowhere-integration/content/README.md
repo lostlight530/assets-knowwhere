@@ -4,6 +4,10 @@ Standalone bilingual readings on technical mechanisms, interface semantics, life
 
 围绕技术机制、接口语义、资源生命周期与实际用例提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 2027 年 1 月 1 日 / January 1, 2027
+
+- [Preserve local and remote identities at a retrieval boundary / 检索接入时保留本地与远端对象身份](2027-01-01.md)
+
 ## 12 月 31 日 / December 31
 
 - [A caller's scope must survive the integration boundary / 调用方的范围怎样通过接口边界](2026-12-31.md)

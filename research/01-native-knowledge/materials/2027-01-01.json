@@ -1,0 +1,106 @@
+{
+  "logical_date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "baseline": "a7550a0ca65a94bc6dccdf84af029a8e75f68e28",
+  "actual_execution_start_utc": "2026-12-31T16:36:29.751422+00:00",
+  "actual_execution_end_utc": "2026-12-31T16:36:30.112578+00:00",
+  "result": {
+    "kind": "ACTUAL_PINNED_TOKEN_ROUTINE_AND_RETAINED_FIELD_COMPOSITION",
+    "inputs": [
+      {
+        "path": "research/01-native-knowledge/inventory/records-2026-12-20.json",
+        "blob": "bb05f87062ab767832bd70c22bbe5a2d766ec3ba",
+        "bytes": 40449,
+        "sha256": "a0e21e9828ad1492f3db03b8e3039e0e11ed22c2a04eb804ed73e1fabacba2f1"
+      },
+      {
+        "path": "knowledge_assets/assets.py",
+        "blob": "f40dd7407fba02243de673cf45fb0f111081901c",
+        "bytes": 10619,
+        "sha256": "f93b947c343db383e225ae3e26f096522fdacd581fb95fabbcd08b2c7884d369"
+      }
+    ],
+    "records": 58,
+    "queries": [
+      {
+        "query": "source",
+        "title_match": 1,
+        "body_match": 38,
+        "union_match": 38,
+        "title_only": 0,
+        "body_only": 37,
+        "both_fields": 1,
+        "sum_title_score": 1,
+        "sum_body_score": 38,
+        "sum_union_score": 38,
+        "overcount_if_field_scores_added": 1,
+        "examples": [
+          {
+            "asset_id": "native-provenance-url-admission",
+            "title_terms": [
+              "source"
+            ],
+            "body_terms": [
+              "source"
+            ],
+            "union_score": 1
+          }
+        ]
+      },
+      {
+        "query": "evidence",
+        "title_match": 4,
+        "body_match": 7,
+        "union_match": 11,
+        "title_only": 4,
+        "body_only": 7,
+        "both_fields": 0,
+        "sum_title_score": 4,
+        "sum_body_score": 7,
+        "sum_union_score": 11,
+        "overcount_if_field_scores_added": 0,
+        "examples": []
+      },
+      {
+        "query": "identity",
+        "title_match": 1,
+        "body_match": 3,
+        "union_match": 4,
+        "title_only": 1,
+        "body_only": 3,
+        "both_fields": 0,
+        "sum_title_score": 1,
+        "sum_body_score": 3,
+        "sum_union_score": 4,
+        "overcount_if_field_scores_added": 0,
+        "examples": []
+      },
+      {
+        "query": "source evidence",
+        "title_match": 5,
+        "body_match": 39,
+        "union_match": 39,
+        "title_only": 0,
+        "body_only": 34,
+        "both_fields": 5,
+        "sum_title_score": 5,
+        "sum_body_score": 45,
+        "sum_union_score": 49,
+        "overcount_if_field_scores_added": 1,
+        "examples": [
+          {
+            "asset_id": "native-provenance-url-admission",
+            "title_terms": [
+              "source"
+            ],
+            "body_terms": [
+              "source"
+            ],
+            "union_score": 1
+          }
+        ]
+      }
+    ],
+    "scope": "actual tokens function on retained title/text; derived set arithmetic; not a database search, live source read, or relevance evaluation"
+  }
+}

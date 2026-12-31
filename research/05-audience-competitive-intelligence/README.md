@@ -180,3 +180,16 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 ## December 27 human works / 12 月 27 日人类知识与实践
 
 [Task-specific product value / 任务特定的产品价值与验收](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-27.md) · [A task-gating worksheet / 任务门禁工作表](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-27.md)
+
+## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
+
+Twenty stitch and eleven ordered-prefix permutations / 二十种拼接与十一种前缀排列
+
+- [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2027-01-01.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2027-01-01.md)
+- [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2027-01-01.md)
+- [strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2027-01-01.md)
+- [Choose a document tool by the order its consumer needs / 依据消费任务需要的顺序理解文档产品](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2027-01-01.md)
+- [从乱序分片与恢复缺口建立交接验收表 / Build an acceptance worksheet for reordered shards and interrupted recovery](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2027-01-01.md)
+
+Daily records only; earlier cycle owner states are unchanged / 日度记录独立保留，前期周期主档状态不变

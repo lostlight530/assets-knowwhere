@@ -1,0 +1,229 @@
+{
+  "logical_date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "baseline": "a7550a0ca65a94bc6dccdf84af029a8e75f68e28",
+  "actual_execution_start_utc": "2026-12-31T16:36:29.751422+00:00",
+  "actual_execution_end_utc": "2026-12-31T16:36:30.112578+00:00",
+  "result": {
+    "kind": "ACTUAL_RETAINED_CONSUMER_MODEL_PERMUTATION_CONTROL",
+    "inputs": [
+      {
+        "path": "research/05-audience-competitive-intelligence/materials/2026-12-05.json",
+        "blob": "282b4d6da99e2da795eff14d9b991f198d44c0ef",
+        "bytes": 14546,
+        "sha256": "aad8d5f65c70c90cce491bcfcfe776a85d9962318c2a3167ee6a06ecfc0cee5b"
+      },
+      {
+        "path": "research/05-audience-competitive-intelligence/experiments/replay_handoff_20261205.py",
+        "blob": "723a78dec5559ff3ff2f883daa1ad4ffbfc3d60f",
+        "bytes": 2455,
+        "sha256": "3f529125afc9ea7c3cb332b0a45ea2f698d2d206221cfa00dee485cae4b4dcd2"
+      }
+    ],
+    "stitch": [
+      {
+        "id": "ordered_overlap",
+        "permutations": 2,
+        "matching_expected": 2,
+        "original_expected": "ABCDEF",
+        "outcomes": [
+          "\"ABCDEF\""
+        ]
+      },
+      {
+        "id": "out_of_order",
+        "permutations": 2,
+        "matching_expected": 2,
+        "original_expected": "ABCDEF",
+        "outcomes": [
+          "\"ABCDEF\""
+        ]
+      },
+      {
+        "id": "exact_adjacency",
+        "permutations": 2,
+        "matching_expected": 2,
+        "original_expected": "ABCD",
+        "outcomes": [
+          "\"ABCD\""
+        ]
+      },
+      {
+        "id": "contained_overlap",
+        "permutations": 2,
+        "matching_expected": 2,
+        "original_expected": "ABCD",
+        "outcomes": [
+          "\"ABCD\""
+        ]
+      },
+      {
+        "id": "conflicting_overlap",
+        "permutations": 2,
+        "matching_expected": 2,
+        "original_expected": {
+          "error": "overlap"
+        },
+        "outcomes": [
+          "{\"error\": \"overlap\"}"
+        ]
+      },
+      {
+        "id": "gap",
+        "permutations": 2,
+        "matching_expected": 2,
+        "original_expected": {
+          "error": "gap"
+        },
+        "outcomes": [
+          "{\"error\": \"gap\"}"
+        ]
+      },
+      {
+        "id": "missing_shard",
+        "permutations": 1,
+        "matching_expected": 1,
+        "original_expected": {
+          "error": "inventory"
+        },
+        "outcomes": [
+          "{\"error\": \"inventory\"}"
+        ]
+      },
+      {
+        "id": "duplicate_index",
+        "permutations": 2,
+        "matching_expected": 2,
+        "original_expected": {
+          "error": "inventory"
+        },
+        "outcomes": [
+          "{\"error\": \"inventory\"}"
+        ]
+      },
+      {
+        "id": "count_disagreement",
+        "permutations": 2,
+        "matching_expected": 2,
+        "original_expected": {
+          "error": "inventory"
+        },
+        "outcomes": [
+          "{\"error\": \"inventory\"}"
+        ]
+      },
+      {
+        "id": "non_ascii",
+        "permutations": 1,
+        "matching_expected": 1,
+        "original_expected": {
+          "error": "ascii"
+        },
+        "outcomes": [
+          "{\"error\": \"ascii\"}"
+        ]
+      },
+      {
+        "id": "initial_gap",
+        "permutations": 1,
+        "matching_expected": 1,
+        "original_expected": {
+          "error": "gap"
+        },
+        "outcomes": [
+          "{\"error\": \"gap\"}"
+        ]
+      },
+      {
+        "id": "empty_inventory",
+        "permutations": 1,
+        "matching_expected": 1,
+        "original_expected": {
+          "error": "inventory"
+        },
+        "outcomes": [
+          "{\"error\": \"inventory\"}"
+        ]
+      }
+    ],
+    "prefix": [
+      {
+        "id": "empty",
+        "original_input": [],
+        "original_expected": 0,
+        "distinct_permutations": 1,
+        "outputs": [
+          0
+        ],
+        "different_from_original": 0
+      },
+      {
+        "id": "all_success",
+        "original_input": [
+          true,
+          true,
+          true
+        ],
+        "original_expected": 3,
+        "distinct_permutations": 1,
+        "outputs": [
+          3
+        ],
+        "different_from_original": 0
+      },
+      {
+        "id": "hole",
+        "original_input": [
+          true,
+          false,
+          true
+        ],
+        "original_expected": 1,
+        "distinct_permutations": 3,
+        "outputs": [
+          0,
+          1,
+          2
+        ],
+        "different_from_original": 2
+      },
+      {
+        "id": "late_success",
+        "original_input": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "original_expected": 2,
+        "distinct_permutations": 4,
+        "outputs": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "different_from_original": 3
+      },
+      {
+        "id": "first_missing",
+        "original_input": [
+          false,
+          true
+        ],
+        "original_expected": 0,
+        "distinct_permutations": 2,
+        "outputs": [
+          0,
+          1
+        ],
+        "different_from_original": 1
+      }
+    ],
+    "stitch_total": 20,
+    "stitch_matches": 20,
+    "prefix_total": 11,
+    "prefix_changed": 6,
+    "scope": "small previously authored fixtures permuted locally; no provider/service behavior, user adoption, benchmark or observed market"
+  }
+}
