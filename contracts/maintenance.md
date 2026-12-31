@@ -52,6 +52,10 @@ For actual cycle owners and dated coverage, see the [research index](../research
 
 Use Asia/Shanghai logical dates. The first reconciled ten-day window is December 1–10 inclusive. For each subsequent ten-day window, use one owning record per listed as-needed area and category when there is material evidence; append within it instead of creating daily siblings. Empty or unexecuted work is not upgraded into a result
 
+Year rollover retains the same five area directories and daily owner positions. A 2027 date enters the existing directory when its substantive record is ready, without relocating 2026 files. The ten-day sequence does not reset at midnight on January 1: 2026-12-31 to 2027-01-09 is one inclusive window, followed by 2027-01-10 to 2027-01-19. Keep the full start/end dates in the existing cycle filename, open an eligible category only when evidence warrants it, and retain previous owners at their actual states.
+
+跨年仍使用原五区日度目录及职责，2027 日期文件按实际形成时间归档，不搬迁 2026 原件；十天周期不因 1 月 1 日重置，2026-12-31 至 2027-01-09 为同一窗口，随后 2027-01-10 至 2027-01-19；沿用包含完整起止日期的周期主档命名，按实质证据启用对应类别，保留此前主档原状态
+
 Daily archive presence is not execution or acceptance. The dated record identifies the logical research date; preserve actual collection, execution, review and filing dates separately. Historical receipts, scripts, failures and registry sources remain available and do not multiply the cycle count
 
 逻辑日期用北京时间，首个对账周期为 12 月 1–10 日（含首尾）；后续每十天，按需类有实质材料才启用对应周期记录，同一周期只维护这一份，不拆成日文件；未执行或无有效结果不写成完成
