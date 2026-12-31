@@ -63,7 +63,7 @@ Model Atlas two-CSV adapter: [bridge.py](../../knowledge_assets/bridge.py). SPDX
 
 Daily / 日度: `analysis`, `materials`, `cases`, `content` — one corresponding record per logical date in each named directory / 每个所列目录每个逻辑日一份对应记录
 
-As needed / 按需: [Current 12/21–30 cycle](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-21--2026-12-30.md) · [Previous 12/11–20 cycle](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
+As needed / 按需: [Latest retained 12/21–30 owner — recorded OPEN / 最近留存主档，原截点 OPEN](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-21--2026-12-30.md) · [Previous 12/11–20 cycle](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/cycle-2026-12-11--2026-12-20.md) — one active record per ten-day cycle; historic replay assets and receipts retain their own identity / 十天每类只维护一份周期记录；历史脚本与回执保留，不重复计数
 
 ## December 26 research / 12 月 26 日研究
 

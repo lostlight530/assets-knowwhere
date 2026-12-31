@@ -36,6 +36,8 @@ For evidence-first readers: select a logical day, follow its owning evidence rec
 
 14 professional and seven independent bilingual human owners, 21/21 today and 651/651 cumulative. Five separately scoped observations: 58-card local archive control, 128-row group-deletion sensitivity, pinned SDK source and seven local callback controls, explicit publication-base checks, and retained consumer handoff replay. No real service, deployment, GEO query or adoption measured. The logical day is partial; no natural-month or year-end closure.
 
+[Daily and ten-day index / 日度与十天周期索引](#daily-and-ten-day-index--日度与十天周期索引) records the current archive and cycle-owner states / 当前归档与周期主档状态见日度与十天周期索引
+
 ## December 30 professional and human increment / 12 月 30 日专业科研增量
 
 - Area 01: [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2026-12-30.md) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-30.md)
@@ -359,6 +361,10 @@ Historical paths and original research wording remain available at the [pre-reor
 December 1–5 classified coverage: 01/02 materials, analysis, cases; 03 analysis and evidence; 04 materials and analysis; 05 materials, analysis, cases, strategy. December 1 Area 05 is a December 5 retrospective; historical archives in 03/04 retain actual review dates. This describes the original rounds only; the dated archive matrix below is the current navigation contract
 
 ## Daily and ten-day index / 日度与十天周期索引
+
+December 31 partial-day readback: 651/651 daily positions (434 research/evidence, 217 human), with 13 retained cycle owners across the first three ten-day windows (5/4/4). The next calendar ten-day window is 2026-12-31 through 2027-01-09 (Asia/Shanghai, inclusive). The four December 21–30 owners retain their recorded OPEN status at their last observation; calendar passage does not create a scientific closeout. No distinct next-window owner has been opened by the December 31 daily increment; no additional GEO observation owner or live result is asserted. Read the dated daily evidence independently.
+
+12 月 31 日部分日回读：日度归档 651/651，科研与证据 434、人类知识与实践 217；前三期分别保留 5、4、4 份周期主档，合计 13 份；北京时间 2026 年 12 月 31 日至 2027 年 1 月 9 日为下一自然十天窗口，四份 12 月 21–30 日主档仍保留原观测截点 OPEN 状态；日历变化不构成科研结算，本次日度增量未另启下一窗口主档，未新增 GEO 观测主档或真实观测结果；各日证据独立阅读
 
 December 30 partial day: 630/630 positions (420 research, 210 human); 13 cycle owners retained; Areas 02, 03 and 05 experiment owners updated in place.
 
