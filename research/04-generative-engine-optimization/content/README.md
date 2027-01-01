@@ -4,6 +4,10 @@ Standalone bilingual readings on generative discovery concepts, evaluation metho
 
 围绕生成式信息发现知识、评价方法与可用的公开信息实践提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 2027 年 1 月 2 日 / January 2, 2027
+
+- [A citation index should explain what it actually identifies / 引用目录应说明它究竟定位了什么](2027-01-02.md)
+
 ## 2027 年 1 月 1 日 / January 1, 2027
 
 - [A valid publication address does not identify its owner / 合法发布地址并不证明发布者身份](2027-01-01.md)

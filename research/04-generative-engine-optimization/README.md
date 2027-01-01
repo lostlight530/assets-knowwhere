@@ -142,6 +142,15 @@ Select a logical date (Asia/Shanghai), then match analysis against its material.
 
 [Version-aware product discovery / 版本感知的产品信息发现](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-27.md) · [A versioned navigation reconciliation worksheet / 版本导航对账工作表](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-27.md)
 
+## January 2 professional research and human works / 1 月 2 日专业科研与人类知识
+
+Six fixed JSON identities; 13 entities, six source repository groups, eleven resolved internal citations / 六文件内引用闭合
+
+- [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2027-01-02.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2027-01-02.md)
+- [A citation index should explain what it actually identifies / 引用目录应说明它究竟定位了什么](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2027-01-02.md)
+- [Internal citation closure worksheet / 内部引用闭合工作表](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2027-01-02.md)
+
 ## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
 
 Thirteen registered entities and seven publication-base controls / 十三实体及七项发布地址对照

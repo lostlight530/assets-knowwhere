@@ -185,6 +185,17 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 
 [Task-specific product value / 任务特定的产品价值与验收](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-27.md) · [A task-gating worksheet / 任务门禁工作表](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-27.md)
 
+## January 2 professional research and human works / 1 月 2 日专业科研与人类知识
+
+Seven retained page fixtures with four inventory sizes; 28 controls, ten valid, eighteen refusals / 七夹具四库存大小，本地28项控制
+
+- [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2027-01-02.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2027-01-02.md)
+- [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2027-01-02.md)
+- [strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2027-01-02.md)
+- [Choose evidence handling by the consumer's required action / 根据消费任务选择证据处理方式](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2027-01-02.md)
+- [A worksheet for page inventory and citation locatability / 页库存与引文可定位性：一份可复核阅读工作表](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2027-01-02.md)
+
 ## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
 
 Twenty stitch and eleven ordered-prefix permutations / 二十种拼接与十一种前缀排列

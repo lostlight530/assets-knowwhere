@@ -4,6 +4,10 @@ Standalone bilingual readings on native knowledge concepts, identity, lifecycle,
 
 围绕原生知识概念、身份、生命周期、质量与应用提供独立双语读物，适用时呈现原理、背景、实例及边界；任一语言可独立阅读，具体发现通过来源和科研入口复核
 
+## 2027 年 1 月 2 日 / January 2, 2027
+
+- [A candidate is not a complete answer / 候选命中不等于完整回答](2027-01-02.md)
+
 ## 2027 年 1 月 1 日 / January 1, 2027
 
 - [A field can explain a match without increasing its score / 字段能解释命中却不必增加分数](2027-01-01.md)

@@ -31,7 +31,7 @@ The [public portal](https://lostlight530.github.io/assets-knowwhere/) and [中�
 
 公开门户从人类阅读与科研复核双入口展开五区导航和四类本地生命周期操作说明，展开内容仅用于阅读，不触发运行或外部服务；由既有生成器与权威文档维护
 
-The [January 1 baseline](research/README.md#january-1-professional-and-human-increment--1-月-1-日专业科研与人类知识) links the five actual machine receipts and 21 dated owners, including seven independent bilingual human works; the observed cumulative archive is 672 dated owners. This is a source-bound research increment, not a new live GEO observation, external execution or a separate cycle.
+The [January 2 increment](research/README.md#january-2-professional-and-human-increment--1-月-2-日专业科研与人类知识) links the five separately scoped research receipts and 21 new dated owners, including seven independent bilingual human works. The cumulative archive is 693 dated owners. The [January 1 baseline](research/README.md#january-1-professional-and-human-increment--1-月-1-日专业科研与人类知识) retains its own observed cutoff of 672. Neither archive count establishes external execution, acceptance or a live GEO observation.
 
 ## Run / 使用
 

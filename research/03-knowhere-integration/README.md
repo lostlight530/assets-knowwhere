@@ -138,6 +138,14 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 
 [Commit, retention and recovery / 提交、归档保留与恢复](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-27.md)
 
+## January 2 professional research and human works / 1 月 2 日专业科研与人类知识
+
+Upstream v1.2.116 release tag linked to the previously inspected merge; 22 fixed-tree modifications and no additions or removals / 上游正式发布身份及固定树对账
+
+- [evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2027-01-02-evidence.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2027-01-02.md)
+- [A release is an independently identifiable event / 正式发布是可独立识别的事件](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2027-01-02.md)
+
 ## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
 
 Eight local binding and callback controls / 八项本地绑定与回调控制

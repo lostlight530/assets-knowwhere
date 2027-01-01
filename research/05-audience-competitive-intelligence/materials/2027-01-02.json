@@ -1,0 +1,388 @@
+{
+  "logical_date": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "baseline": "09520d1138a81960f63d03eea5118c4ae86aad6d",
+  "actual_execution_start_utc": "2027-01-01T16:03:56.888393Z",
+  "actual_execution_end_utc": "2027-01-01T16:03:56.894501Z",
+  "result": {
+    "kind": "ACTUAL_RETAINED_PAGE_INDEX_CARDINALITY_CONTROLS",
+    "inputs": [
+      {
+        "path": "research/05-audience-competitive-intelligence/materials/2026-12-05.json",
+        "git_blob": "282b4d6da99e2da795eff14d9b991f198d44c0ef"
+      },
+      {
+        "path": "research/05-audience-competitive-intelligence/experiments/replay_handoff_20261205.py",
+        "git_blob": "723a78dec5559ff3ff2f883daa1ad4ffbfc3d60f"
+      }
+    ],
+    "basecases": 7,
+    "controls": 28,
+    "accepted": 10,
+    "changed_vs_original": 8,
+    "results": [
+      {
+        "case": "omitted",
+        "ref": {},
+        "count": 0,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": 0,
+        "changed": true
+      },
+      {
+        "case": "omitted",
+        "ref": {},
+        "count": 1,
+        "actual": 0,
+        "original_count": 3,
+        "baseline": 0,
+        "changed": false
+      },
+      {
+        "case": "omitted",
+        "ref": {},
+        "count": 2,
+        "actual": 0,
+        "original_count": 3,
+        "baseline": 0,
+        "changed": false
+      },
+      {
+        "case": "omitted",
+        "ref": {},
+        "count": 3,
+        "actual": 0,
+        "original_count": 3,
+        "baseline": 0,
+        "changed": false
+      },
+      {
+        "case": "explicit_zero",
+        "ref": {
+          "page": "0"
+        },
+        "count": 0,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": 0,
+        "changed": true
+      },
+      {
+        "case": "explicit_zero",
+        "ref": {
+          "page": "0"
+        },
+        "count": 1,
+        "actual": 0,
+        "original_count": 3,
+        "baseline": 0,
+        "changed": false
+      },
+      {
+        "case": "explicit_zero",
+        "ref": {
+          "page": "0"
+        },
+        "count": 2,
+        "actual": 0,
+        "original_count": 3,
+        "baseline": 0,
+        "changed": false
+      },
+      {
+        "case": "explicit_zero",
+        "ref": {
+          "page": "0"
+        },
+        "count": 3,
+        "actual": 0,
+        "original_count": 3,
+        "baseline": 0,
+        "changed": false
+      },
+      {
+        "case": "last",
+        "ref": {
+          "page": "2"
+        },
+        "count": 0,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": 2,
+        "changed": true
+      },
+      {
+        "case": "last",
+        "ref": {
+          "page": "2"
+        },
+        "count": 1,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": 2,
+        "changed": true
+      },
+      {
+        "case": "last",
+        "ref": {
+          "page": "2"
+        },
+        "count": 2,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": 2,
+        "changed": true
+      },
+      {
+        "case": "last",
+        "ref": {
+          "page": "2"
+        },
+        "count": 3,
+        "actual": 2,
+        "original_count": 3,
+        "baseline": 2,
+        "changed": false
+      },
+      {
+        "case": "outside",
+        "ref": {
+          "page": "3"
+        },
+        "count": 0,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "outside",
+        "ref": {
+          "page": "3"
+        },
+        "count": 1,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "outside",
+        "ref": {
+          "page": "3"
+        },
+        "count": 2,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "outside",
+        "ref": {
+          "page": "3"
+        },
+        "count": 3,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "negative",
+        "ref": {
+          "page": "-1"
+        },
+        "count": 0,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "negative",
+        "ref": {
+          "page": "-1"
+        },
+        "count": 1,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "negative",
+        "ref": {
+          "page": "-1"
+        },
+        "count": 2,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "negative",
+        "ref": {
+          "page": "-1"
+        },
+        "count": 3,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "noncanonical",
+        "ref": {
+          "page": "01"
+        },
+        "count": 0,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "noncanonical",
+        "ref": {
+          "page": "01"
+        },
+        "count": 1,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "noncanonical",
+        "ref": {
+          "page": "01"
+        },
+        "count": 2,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "noncanonical",
+        "ref": {
+          "page": "01"
+        },
+        "count": 3,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 3,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "missing_pages",
+        "ref": {},
+        "count": 0,
+        "actual": {
+          "error": "page"
+        },
+        "original_count": 0,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": false
+      },
+      {
+        "case": "missing_pages",
+        "ref": {},
+        "count": 1,
+        "actual": 0,
+        "original_count": 0,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": true
+      },
+      {
+        "case": "missing_pages",
+        "ref": {},
+        "count": 2,
+        "actual": 0,
+        "original_count": 0,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": true
+      },
+      {
+        "case": "missing_pages",
+        "ref": {},
+        "count": 3,
+        "actual": 0,
+        "original_count": 0,
+        "baseline": {
+          "error": "page"
+        },
+        "changed": true
+      }
+    ],
+    "official_schema": "https://docs.cloud.google.com/document-ai/docs/reference/rest/v1/Document#pageref",
+    "scope": "Actual fixed local prototype with original authored page fixtures and varied inventory count; no provider or user execution, no market prevalence"
+  }
+}
