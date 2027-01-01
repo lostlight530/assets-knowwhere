@@ -49,6 +49,39 @@ class QualityTests(unittest.TestCase):
             for l in p.links:
                 if not l.startswith(('https:','#')):self.assertTrue((f.parent/l).is_file(),l)
 
+    def test_home_audience_area_and_lifecycle_disclosures(self):
+        class HomeParser(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.disclosures = {}
+                self.links = set()
+                self.scripts = []
+            def handle_starttag(self, tag, attrs):
+                a = dict(attrs)
+                if tag == 'details':
+                    self.disclosures.setdefault(a.get('name'), []).append('open' in a)
+                if tag == 'a':
+                    self.links.add(a.get('href'))
+                if tag == 'script':
+                    self.scripts.append(a.get('type'))
+        site = self.root / 'site'
+        build(site)
+        repo = 'https://github.com/lostlight530/assets-knowwhere/blob/main/'
+        for prefix in ('', 'zh/'):
+            parser = HomeParser()
+            parser.feed((site / prefix / 'index.html').read_text(encoding='utf-8'))
+            self.assertEqual(parser.disclosures['research-area'], [True, False, False, False, False])
+            self.assertEqual(parser.disclosures['asset-lifecycle'], [True, False, False, False])
+            self.assertTrue({repo+'HUMAN.md', repo+'research/README.md',
+                             'architecture.html', 'guides.html', 'knowhere.html',
+                             'geo.html', 'intelligence.html', 'evidence.html'} <= parser.links)
+            for area in ('01-native-knowledge', '02-data-adaptation',
+                         '03-knowhere-integration', '04-generative-engine-optimization',
+                         '05-audience-competitive-intelligence'):
+                self.assertIn(repo+'research/'+area+'/README.md', parser.links)
+                self.assertIn(repo+'research/'+area+'/content/README.md', parser.links)
+            self.assertEqual(parser.scripts, ['application/ld+json'])
+
     def test_repository_layout_and_current_references(self):
         import re
         from urllib.parse import unquote, urlsplit
