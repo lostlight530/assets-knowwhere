@@ -90,6 +90,15 @@ The repository's archived software family is [10.5281/zenodo.25039826](https://d
 | `scripts/`, `tests/`, `examples/` | Build, validation and applications |
 | `.github/workflows/` | CI |
 
+### Directory routes and maintenance boundary / 目录入口与边界
+
+- [Historical evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/evidence/README.md) and [browser witnesses](https://github.com/lostlight530/assets-knowwhere/blob/main/evidence/ui/README.md) explain fixed initial receipts
+- [Examples](https://github.com/lostlight530/assets-knowwhere/blob/main/examples/README.md) distinguishes local demonstration and explicit optional remote query
+- [Scripts](https://github.com/lostlight530/assets-knowwhere/blob/main/scripts/README.md), [tests](https://github.com/lostlight530/assets-knowwhere/blob/main/tests/README.md) and [GitHub infrastructure](https://github.com/lostlight530/assets-knowwhere/blob/main/.github/README.md) explain the existing engineering entrypoints
+- [Shared maintenance](contracts/maintenance.md) and the [five-area index](research/README.md) own research, package and verification boundaries. Existing area guides explain dated folders, and independent on-demand directories have Git-only landing guides
+
+Generated docs/ and Chinese projections derive from reviewed registry facts and the site builder; knowledge_assets/, scripts/, tests/ and .github/ remain engineering-controlled namespaces. Keep unrelated navigation out of generated, package, fixture and dated-record directories. Update owners on material contract or content changes, not merely elapsed time.
+
 ## Build / 构建
 
 `python scripts/maintain.py` checks tests, generated content and the source manifest. `python scripts/build_release.py --output NEW_DIRECTORY` builds the deterministic offline Wheel, an allowlisted research source ZIP, and their SHA-256 checksums outside the checkout. The research ZIP is not the standard Python sdist / 离线 Wheel 用于安装，研究源码 ZIP 按白名单保留材料，标准 sdist 用于重建 Python 包

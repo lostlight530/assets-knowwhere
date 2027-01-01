@@ -61,6 +61,10 @@ As needed / 按需: [Latest retained 12/21–30 owner — recorded OPEN / 最近
 
 [Analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-26.md) · [Evidence](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/evidence/2026-12-26-evidence.json) · [Human reading](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/content/2026-12-26.md)
 
+## On-demand directory / 按需目录
+
+[Experiment directory guide](https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/experiments/README.md) distinguishes retained replay scripts and actual ten-day owners. Daily folders keep their existing dated owner files and are explained by the area guide and contract. This Git-only navigation is not an experiment record.
+
 ## Dated evidence index
 
 日度分析、材料与复验按北京时间日期对应；相对链接随当前检出版本；标有「Git」的材料只在仓库查阅，并固定至本次核对版本
