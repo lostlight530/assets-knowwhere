@@ -1,0 +1,60 @@
+{
+  "logical_date": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "baseline": "09520d1138a81960f63d03eea5118c4ae86aad6d",
+  "actual_execution_start_utc": "2027-01-01T16:03:40.159446Z",
+  "actual_execution_end_utc": "2027-01-01T16:03:40.161538Z",
+  "result": {
+    "kind": "ACTUAL_RETAINED_AREA_UNIT_ROUNDING_CONTROL",
+    "inputs": [
+      {
+        "path": "research/02-data-adaptation/inventory/census-2024-counties/counties-128.tsv",
+        "git_blob": "3b52047bdc9197316a42e473ca9b20eab0e48e22"
+      }
+    ],
+    "scope": "Retained 128-row published sample; exact international square-mile value from NIST, independent Decimal HALF_UP three-place diagnostic; original conversion/rounding procedure unknown; no full Census download",
+    "source_layout": "https://www.census.gov/programs-surveys/geography/technical-documentation/records-layout/gaz-record-layouts/gaz24-record-layouts.html",
+    "conversion_reference": "https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors",
+    "factor_m2_per_sqmi": "2589988.110336",
+    "candidate_precision": "0.001",
+    "rounding": "ROUND_HALF_UP",
+    "fields": {
+      "ALAND": {
+        "rows": 128,
+        "rounded_equal": 127,
+        "mismatches": [
+          [
+            "19055",
+            "577.684",
+            "577.683"
+          ]
+        ],
+        "max_abs_m2_record": [
+          "19055",
+          "1304.531341824"
+        ],
+        "signed_sum_error_m2": "1767.124589568",
+        "source_sum_m2": "253378762986",
+        "rounded_field_sum_sqmi": "97830.088",
+        "m2_converted_sum_sqmi": "97830.08731770938155436151705",
+        "sum_rounding_mi2_error": "0.00068229061844563848295",
+        "bound_abs_per_row_m2": "1294.994055168"
+      },
+      "AWATER": {
+        "rows": 128,
+        "rounded_equal": 128,
+        "mismatches": [],
+        "max_abs_m2_record": [
+          "29201",
+          "1269.338458624"
+        ],
+        "signed_sum_error_m2": "6905.298105856",
+        "source_sum_m2": "17949118337",
+        "rounded_field_sum_sqmi": "6930.196",
+        "m2_converted_sum_sqmi": "6930.193333849495949935681118",
+        "sum_rounding_mi2_error": "0.002666150504050064318882",
+        "bound_abs_per_row_m2": "1294.994055168"
+      }
+    }
+  }
+}

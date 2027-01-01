@@ -1,0 +1,151 @@
+{
+  "logical_date": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "baseline": "09520d1138a81960f63d03eea5118c4ae86aad6d",
+  "result": {
+    "kind": "FIXED_UPSTREAM_RELEASE_TAG_TREE_RECONCILIATION",
+    "review_checkpoint_upper_bound_utc": "2027-01-01T16:05:36Z",
+    "time_boundary": "Connector source responses retrieved within current review; per-response HTTP timestamps are not exposed or inferred",
+    "prior_review": "research/03-knowhere-integration/evidence/2027-01-01-evidence.json",
+    "upstream_repo": "Ontos-AI/knowhere",
+    "release": {
+      "id": 506538394,
+      "tag": "v1.2.116",
+      "published_at": "2027-01-01T14:10:04Z",
+      "url": "https://github.com/Ontos-AI/knowhere/releases/tag/v1.2.116",
+      "commit": "d1fc03b6f4a5911e0a2d1926715c98c800db3016"
+    },
+    "previous_release": {
+      "tag": "v1.2.115",
+      "commit": "c808745d0330a22f42a8147cbb151264a7ade792",
+      "published_at": "2026-12-31T07:25:26Z"
+    },
+    "tree_comparison": {
+      "truncated": false,
+      "old_blob_count": 2870,
+      "new_blob_count": 2870,
+      "modified": 22,
+      "added": 0,
+      "removed": 0,
+      "changes": [
+        {
+          "path": "apps/api/app/api/v1/routes/retrieval.py",
+          "old_blob": "369dc62c85c573216b102902bc6a4de324df9876",
+          "new_blob": "6a1a230e78463a63103a687bbb6199a43a7e28b7"
+        },
+        {
+          "path": "apps/api/app/api/v2/routes/retrieval.py",
+          "old_blob": "4dca1e6e58a777a3cf0eb1ad59c7315b0e155086",
+          "new_blob": "da9f4a58608f33ab871e27dbf0d3dbe143aa4aeb"
+        },
+        {
+          "path": "apps/api/main.py",
+          "old_blob": "6cc15361f5ce47789ae32777d053e092ae02e15d",
+          "new_blob": "44356c41a159300ce3bab7491f29961034d74a12"
+        },
+        {
+          "path": "apps/api/tests/contract/test_additive_enrichment_publication.py",
+          "old_blob": "1974f21804efa8868a2caba7759833cbdb60fd85",
+          "new_blob": "143d223a98c5d9862e3aa0b1ef62326e549948fe"
+        },
+        {
+          "path": "apps/api/tests/contract/test_evidence_renderer_contract.py",
+          "old_blob": "54eb423ccef62d5790194372bd2922514e7f0bd3",
+          "new_blob": "425bdaab9dc777a2e33e6f308ba0de896192ca66"
+        },
+        {
+          "path": "apps/api/tests/contract/test_logging_security_contract.py",
+          "old_blob": "fbe5a1e80efa5c375e25eefc9c1f5b3c09e34bdc",
+          "new_blob": "7b65dad0ddf42a580baed6fc4bb211ed7213533f"
+        },
+        {
+          "path": "apps/api/tests/contract/test_visual_page_ranking_contract.py",
+          "old_blob": "1dd82dd6e117a509017bd9649e6fbb69aff20c02",
+          "new_blob": "58b832bd885a7c802cb1adead69733e2e3230428"
+        },
+        {
+          "path": "apps/api/tests/unit/test_retrieval_purpose.py",
+          "old_blob": "cb0e1b4e4c1e42ad834ff6d4cb7a25e13c548338",
+          "new_blob": "63d51d0fbecb55765ca962c069a70dda9a724883"
+        },
+        {
+          "path": "packages/shared-python/shared/core/logging.py",
+          "old_blob": "a0c1db34798f6dde66ec389ff5d7ec497f139ffb",
+          "new_blob": "c9cc0a5dd53af165ebd0cc99bf92dd558d1609b9"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/app_service.py",
+          "old_blob": "6f3ccf08be41a5777ed1a43baab3a58f48c92e9a",
+          "new_blob": "02cd45a0717b64d8166cea7df28e9f6616e50d10"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/execution/plan.py",
+          "old_blob": "758769811de45ad0268e381fa98f3c17f34ee53b",
+          "new_blob": "96e5fd5355f61c0271c0d9b37c38797ffb0e10d9"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/execution/query_request.py",
+          "old_blob": "e8fc4c5d35ac49280b489b4f2ad2f8fcb27110a9",
+          "new_blob": "88fd0074d235dbfb56e1af9b62da75b700afdce2"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/execution/response_projection.py",
+          "old_blob": "c9cc1164bb1a42e809f1b1f3ed265a11d585e3b0",
+          "new_blob": "850d31113f9d21850cc6797f2a7f2ef7d714ee0b"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/hydration/assets.py",
+          "old_blob": "c7633bf26c5e3372a54a9e0f0bff1ca3cc7faf39",
+          "new_blob": "300fa87768d724e14a72000751c00e326300cd66"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/hydration/evidence_compose.py",
+          "old_blob": "7b07c4149e68f8844426c0377019d4677114fa00",
+          "new_blob": "eb55ff97de4c924048d67a697f6690eaa1a816cc"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/lexical/additivevisibility.py",
+          "old_blob": "0bbebe6501312488f970d34a87696db874af18a0",
+          "new_blob": "6b8ed990b59831f99cf9542f716349759bd1a8ae"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/search/rank_fusion.py",
+          "old_blob": "2753463363acbd06e1d101a28007b98417325990",
+          "new_blob": "127b04abf086aada8959a4f9e20e7bc9e177573d"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/search/visual_discovery.py",
+          "old_blob": "c3050dd423969af21d3ed5ef34827e2eed25fc41",
+          "new_blob": "dc2ada3dee40fa4f28b6c64a84bbb193c553f5f0"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/search/visual_page_ranking.py",
+          "old_blob": "7c0b197a3113f3c447e3f68d7fb32389205b9c65",
+          "new_blob": "a111965d7bdd4df09c089bd401c04d7c2d3dd119"
+        },
+        {
+          "path": "packages/shared-python/shared/tests/test_evidence_compose.py",
+          "old_blob": "66af4907aff58d338da87886b72740be83127d66",
+          "new_blob": "3f28904fbcafafc3c5700cec70c0922a523ff398"
+        },
+        {
+          "path": "packages/shared-python/shared/tests/test_required_query_embedding.py",
+          "old_blob": "9f0df347f29ef147af605611e93f05de3675c8e6",
+          "new_blob": "d32f6e6028acd95df76fee3be2de5d7177d0baf5"
+        },
+        {
+          "path": "packages/shared-python/shared/tests/test_retrieval_hit_purpose.py",
+          "old_blob": "b6db553d22ec4b613dbfba8fa30fa3f163e15ee9",
+          "new_blob": "c9e9db4e05930cbc72f8285b7d51783e6b502c48"
+        }
+      ]
+    },
+    "sdk": {
+      "repository": "Ontos-AI/knowhere-python-sdk",
+      "tag": "v2.2.1",
+      "commit": "3181528efb35b1b0637925b3a89e8083ecad9c40",
+      "published_at": "2026-10-08T10:03:17Z"
+    },
+    "scope": "Release and fixed source identity reconciliation only; prior source inspection remains its original observation, no migration, actual service, SDK compatibility, performance or independent test execution"
+  }
+}

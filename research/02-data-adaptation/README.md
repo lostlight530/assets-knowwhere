@@ -145,6 +145,15 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 
 [Weighting and the unit of analysis / 加权与分析单位](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-27.md)
 
+## January 2 professional research and human works / 1 月 2 日专业科研与人类知识
+
+Decimal unit conversion on 128 retained rows; land 127/128 and water 128/128 match the declared independent three-place rule / 固定样本陆水面积独立换算，保留一项末位差异
+
+- [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2027-01-02.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2027-01-02.md)
+- [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2027-01-02.md)
+- [Published units and derived units / 原单位、派生单位与可复核换算](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2027-01-02.md)
+
 ## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
 
 128-row group concentration and SQLite reconciliation / 128 行分组集中度与 SQL 对账

@@ -53,6 +53,20 @@ The five areas are parallel. Choose the following readings to compare how a part
 
 Start with the claim, not the available score. Identity, aggregation, integration, discovery and user-task acceptance answer different questions. A source-grounded example can teach a method even if external acceptance is unavailable; do not combine these heterogeneous fixtures into a single performance rate.
 
+## January 2 independent reading and practice / 1 月 2 日独立阅读与应用
+
+January 2 contributes five independent bilingual readings and two worksheets. Each language is complete in its own right; the exercises distinguish actual retained observations from suggested independent application. Through this dated increment the human archive contains 231 works, including December's 217 retained works and fourteen January works.
+
+1 月 2 日新增五篇独立双语阅读与两份应用工作表，实际复算结果与待执行示例独立，累计人类知识与实践231份，12 月217份历史作品不改写
+
+- [A candidate is not a complete answer / 候选命中不等于完整回答](research/01-native-knowledge/content/2027-01-02.md)
+- [Published units and derived units / 原单位、派生单位与可复核换算](research/02-data-adaptation/content/2027-01-02.md)
+- [A release is an independently identifiable event / 正式发布是可独立识别的事件](research/03-knowhere-integration/content/2027-01-02.md)
+- [A citation index should explain what it actually identifies / 引用目录应说明它究竟定位了什么](research/04-generative-engine-optimization/content/2027-01-02.md)
+- [Internal citation closure worksheet / 内部引用闭合工作表](research/04-generative-engine-optimization/practice/2027-01-02.md)
+- [Choose evidence handling by the consumer's required action / 根据消费任务选择证据处理方式](research/05-audience-competitive-intelligence/content/2027-01-02.md)
+- [A worksheet for page inventory and citation locatability / 页库存与引文可定位性：一份可复核阅读工作表](research/05-audience-competitive-intelligence/practice/2027-01-02.md)
+
 ## January 1 independent reading and practice / 1 月 1 日独立阅读与应用
 
 January 1 contributes five readings and two application worksheets, 7 standalone bilingual human works. Each explains the method, example and limits independently. December's 217 works retain their historical scope.

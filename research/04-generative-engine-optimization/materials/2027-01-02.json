@@ -1,0 +1,53 @@
+{
+  "logical_date": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "baseline": "09520d1138a81960f63d03eea5118c4ae86aad6d",
+  "actual_execution_start_utc": "2027-01-01T16:03:49.605747Z",
+  "actual_execution_end_utc": "2027-01-01T16:03:49.607310Z",
+  "result": {
+    "kind": "ACTUAL_FIXED_DISCOVERY_CITATION_CLOSURE",
+    "inputs": [
+      {
+        "path": "research/04-generative-engine-optimization/registry/entities.json",
+        "git_blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0"
+      },
+      {
+        "path": "research/04-generative-engine-optimization/registry/sources.json",
+        "git_blob": "cc47af90cedbe5141cbf3ed132978a1519e9ce8c"
+      },
+      {
+        "path": "docs/entities.json",
+        "git_blob": "55ef8536601547ae6fd080e44cdf4a33b02085f0"
+      },
+      {
+        "path": "docs/sources.json",
+        "git_blob": "11ac1081e81e7acf57bae12e1ed460f06067c4b6"
+      },
+      {
+        "path": "docs/knowhere.json",
+        "git_blob": "6205b6e7fb7244434236920f3ba1c98dcdd50b9d"
+      },
+      {
+        "path": "research/04-generative-engine-optimization/registry/capabilities.json",
+        "git_blob": "a3730750d24b3c2908636e7ef8e6e26a1f47aab4"
+      }
+    ],
+    "input_blobs": 6,
+    "entity_equal": true,
+    "source_projection_equal": true,
+    "entities": 13,
+    "scope_counts": {
+      "primary_target": 3,
+      "owner_context": 1,
+      "target_ecosystem": 6,
+      "related_context": 3
+    },
+    "machine_capabilities": 11,
+    "registry_capabilities": 11,
+    "citation_edges": 11,
+    "unique_source_quadruples": 11,
+    "failed": [],
+    "repo_groups": 6,
+    "scope": "Six fixed Git inputs; internal machine projection and source locator closure only. No live index, recommendation, traffic, adoption or external source availability inferred"
+  }
+}

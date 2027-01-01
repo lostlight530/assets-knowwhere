@@ -133,6 +133,15 @@ Select a logical date (Asia/Shanghai), then read the analysis and match it again
 
 [Claim, source, version and locator / 主张、来源、版本与定位](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2026-12-27.md)
 
+## January 2 professional research and human works / 1 月 2 日专业科研与人类知识
+
+Actual pinned token routine; 58 cards × 5 queries, any-token candidates and all-term coverage / 58卡五查询的词项覆盖对照
+
+- [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/materials/2027-01-02.json)
+- [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/analysis/2027-01-02.md)
+- [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/cases/2027-01-02.md)
+- [A candidate is not a complete answer / 候选命中不等于完整回答](https://github.com/lostlight530/assets-knowwhere/blob/main/research/01-native-knowledge/content/2027-01-02.md)
+
 ## January 1 professional research and human works / 1 月 1 日专业科研与人类知识
 
 58-card field coverage and token-set union / 58 卡字段覆盖与词项并集
