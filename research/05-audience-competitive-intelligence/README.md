@@ -105,6 +105,10 @@ As needed / 按需: [Latest retained 12/21–30 owner — recorded OPEN / 最近
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-26.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-26.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-26.md) · [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/content/2026-12-26.md) · [practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/practice/2026-12-26.md) · [strategy](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-26.md)
 
+## On-demand directory / 按需目录
+
+[Experiment directory guide](https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/experiments/README.md) distinguishes retained replay scripts and actual ten-day owners. Daily folders keep their existing dated owner files and are explained by the area guide and contract. This Git-only navigation is not an experiment record.
+
 ## Dated evidence index
 
 日度分析、材料与复验按北京时间日期对应；相对链接随当前检出版本，标有「Git」的 main 链接指向当前仓库权威记录，非固定历史证据；先前固定链接及原始查核口径保存在[本次修订前索引](https://github.com/lostlight530/assets-knowwhere/blob/a3a002e7a51fae2337b8af4857d986b1b3ee7606/research/05-audience-competitive-intelligence/README.md)

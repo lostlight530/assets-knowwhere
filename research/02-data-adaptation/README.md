@@ -69,6 +69,10 @@ As needed / 按需: [Latest retained 12/21–30 owner — recorded OPEN / 最近
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/analysis/2026-12-26.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/materials/2026-12-26.json) · [cases](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/cases/2026-12-26.md) · [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/content/2026-12-26.md)
 
+## On-demand directory / 按需目录
+
+[Experiment directory guide](https://github.com/lostlight530/assets-knowwhere/blob/main/research/02-data-adaptation/experiments/README.md) distinguishes retained replay scripts and actual ten-day owners. Daily folders keep their existing dated owner files and are explained by the area guide and contract. This Git-only navigation is not an experiment record.
+
 ## Dated evidence index
 
 日度分析、材料与复验按北京时间日期对应；下表指当前权威记录，标有「Git」的条目从主分支访问；历史固定版本在上方专题入口和各回执保留

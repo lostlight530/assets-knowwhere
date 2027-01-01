@@ -59,6 +59,13 @@ As needed / 按需: registry / 注册表 [Latest retained 12/21–30 owner — r
 
 [analysis](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/analysis/2026-12-26.md) · [materials](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/materials/2026-12-26.json) · [content](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/content/2026-12-26.md) · [practice](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/practice/2026-12-26.md)
 
+## On-demand directory guides / 按需目录入口
+
+- [Registry directory](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/registry/README.md): four current authority files, dated snapshots and retained cycle owners
+- [Observation directory](https://github.com/lostlight530/assets-knowwhere/blob/main/research/04-generative-engine-optimization/observation/README.md): actual protocol, historical controls and fixture boundary
+
+The area guide and [contract](contract.md) explain existing daily directories; these Git-only pages are navigation, not new registry observations or cycle records.
+
 ## Dated evidence index
 
 日度分析与材料按北京时间日期对应；相对链接随当前检出版本，「Git · latest」链接到仓库 main 当前版，「archive」明确保留历史固定提交；24 日×2 类共48个科研位置，两套人类主题索引另列24篇读物和24篇练习，不重复计为科研记录
