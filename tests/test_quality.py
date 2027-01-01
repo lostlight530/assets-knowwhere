@@ -82,21 +82,63 @@ class QualityTests(unittest.TestCase):
                 self.assertIn(repo+'research/'+area+'/content/README.md', parser.links)
             self.assertEqual(parser.scripts, ['application/ld+json'])
 
-    def test_repository_layout_and_current_references(self):
-        import re
-        from urllib.parse import unquote, urlsplit
-        root = Path(__file__).resolve().parents[1]
+    def assert_required_repository_layout(self, root):
         research = root / 'research'
         expected = {
             '01-native-knowledge', '02-data-adaptation', '03-knowhere-integration',
             '04-generative-engine-optimization', '05-audience-competitive-intelligence'
         }
-        self.assertEqual({p.name for p in research.iterdir() if p.is_dir() and not p.name.startswith('__')}, expected)
-        for name in expected:
-            self.assertTrue((research / name / 'README.md').is_file())
-            self.assertTrue((research / name / 'contract.md').is_file())
+        # The five area owners are required, not an inventory of every directory.
+        for name in sorted(expected):
+            for filename in ('README.md', 'contract.md'):
+                owner = research / name / filename
+                self.assertTrue(owner.is_file(), str(owner))
+        # Retain the canonical Area 04 location instead of a parallel GEO owner.
         self.assertFalse((root / 'geo').exists())
-        self.assertEqual({p.name for p in (root / 'contracts').glob('*.md')}, {'maintenance.md'})
+        owner = root / 'contracts' / 'maintenance.md'
+        self.assertTrue(owner.is_file(), str(owner))
+
+    def write_layout_fixture(self):
+        areas = (
+            '01-native-knowledge', '02-data-adaptation', '03-knowhere-integration',
+            '04-generative-engine-optimization', '05-audience-competitive-intelligence'
+        )
+        owners = [self.root / 'research' / area / filename
+                  for area in areas for filename in ('README.md', 'contract.md')]
+        owners.append(self.root / 'contracts' / 'maintenance.md')
+        for owner in owners:
+            owner.parent.mkdir(parents=True, exist_ok=True)
+            owner.write_text('# Fixture owner\n', encoding='utf-8')
+        return owners
+
+    def test_layout_allows_supporting_documentation(self):
+        self.write_layout_fixture()
+        auxiliary = self.root / 'research' / 'reference-notes' / 'README.md'
+        auxiliary.parent.mkdir()
+        auxiliary.write_text('# Cross-area reference notes\n', encoding='utf-8')
+        (self.root / 'contracts' / 'documentation.md').write_text(
+            '# Supporting documentation\n', encoding='utf-8')
+        self.assert_required_repository_layout(self.root)
+
+    def test_layout_rejects_missing_canonical_owners(self):
+        for owner in self.write_layout_fixture():
+            with self.subTest(owner=owner.relative_to(self.root)):
+                owner.unlink()
+                with self.assertRaises(AssertionError):
+                    self.assert_required_repository_layout(self.root)
+                owner.write_text('# Fixture owner\n', encoding='utf-8')
+
+    def test_layout_rejects_parallel_geo_owner(self):
+        self.write_layout_fixture()
+        (self.root / 'geo').mkdir()
+        with self.assertRaises(AssertionError):
+            self.assert_required_repository_layout(self.root)
+
+    def test_repository_layout_and_current_references(self):
+        import re
+        from urllib.parse import unquote, urlsplit
+        root = Path(__file__).resolve().parents[1]
+        self.assert_required_repository_layout(root)
         prefix = 'https://github.com/lostlight530/assets-knowwhere/'
         missing = []
         for p in root.rglob('*.md'):
