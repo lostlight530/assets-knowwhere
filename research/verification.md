@@ -222,6 +222,10 @@ Run `python scripts/maintain.py` for current source-tree acceptance; use the exa
 | [Browser receipt](https://github.com/lostlight530/assets-knowwhere/blob/ae00e5437fed5213542fcb1eb6eaeac2ce653370/evidence/ui/browser-check.json) | 36 initial render checks |
 | Live SDK / actual GEO | NOT_EXECUTED in the recorded research |
 
+These are fixed initial receipts, not rolling reports of current source acceptance. The Atlas receipt records two external input file digests and temporary-directory replay; it does not publish the original CSV files or establish new daily inventory. The original upstream receipt uses the historical `geo/sources.json` locator; its current counterpart is the registry linked above. The initial UI receipt and three retained screenshots describe the original rendering check, not a new navigation or accessibility audit. Use the current exact-commit maintenance/CI evidence and the five areas’ dated materials for later verification.
+
+历史回执的输入、执行环境、原始范围及状态按原件保留；原始 Atlas 输入摘要不等于已公开源文件，浏览器回执不替代本轮新测试；每日实际证据按五区日期索引追溯
+
 ## Native and adapter case index / 原生与适配器案例索引
 
 [Native records](01-native-knowledge/materials/) · [Lifecycle example](../examples/native_demo.py) · [Record regression](../tests/test_records.py) · [Adapter fixtures](../tests/test_bridge.py) · [Boundary tests](../tests/test_atlas_boundary.py)

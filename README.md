@@ -27,6 +27,8 @@ Areas 01–03 retain autonomous governance; 04–05 create external product valu
 
 [Research index](research/README.md) · [Architecture](research/architecture.md) · [Evidence](research/verification.md) · [English portal](docs/index.html) · [中文门户](docs/zh/index.html)
 
+The [January 1 baseline](research/README.md#january-1-professional-and-human-increment--1-月-1-日专业科研与人类知识) links the five actual machine receipts and 21 dated owners, including seven independent bilingual human works; the observed cumulative archive is 672 dated owners. This is a source-bound research increment, not a new live GEO observation, external execution or a separate cycle.
+
 ## Run / 使用
 
 Python 3.10+, no third-party dependencies for the native runtime / 原生运行时不依赖第三方包
@@ -84,7 +86,7 @@ The repository's archived software family is [10.5281/zenodo.25039826](https://d
 | `knowledge_assets/` | Native runtime, adapter and SDK boundary |
 | `contracts/` | Shared maintenance |
 | `docs/` | Generated bilingual portal and machine-readable references |
-| `evidence/` | Historical execution receipts |
+| `evidence/` | Initial fixed verification, interoperability and browser receipts; [historical evidence index](research/verification.md#historical-receipts) (not the dated five-area research evidence) |
 | `scripts/`, `tests/`, `examples/` | Build, validation and applications |
 | `.github/workflows/` | CI |
 
