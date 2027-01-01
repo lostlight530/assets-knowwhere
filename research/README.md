@@ -6,6 +6,8 @@
 
 For a worked reading or practice, start with HUMAN. For a research or Bot review, read the area contract, then resolve the requested date to analysis and its independent evidence or replay material. A presence check does not answer whether a run was executed
 
+The [public overview](https://lostlight530.github.io/assets-knowwhere/) ([中文](https://lostlight530.github.io/assets-knowwhere/zh/index.html)) exposes the five area navigation routes and dual audiences; each area README and its dated evidence remain authoritative / 公开门户提供五区可展开导航与双受众入口，各区索引与日度证据仍为正本
+
 Research-facing records can remain concise where the evidence is sufficient. Human readings and practices are standalone bilingual works, independently useful for each audience; follow the area-specific routes rather than requiring one layer to mirror another
 
 科研记录以充分证据为准；人类读物与实践以可独立阅读的双语知识为准；两层分别沿区域入口阅读，不要求逐项镜像

@@ -27,6 +27,10 @@ Areas 01–03 retain autonomous governance; 04–05 create external product valu
 
 [Research index](research/README.md) · [Architecture](research/architecture.md) · [Evidence](research/verification.md) · [English portal](docs/index.html) · [中文门户](docs/zh/index.html)
 
+The [public portal](https://lostlight530.github.io/assets-knowwhere/) and [中文门户](https://lostlight530.github.io/assets-knowwhere/zh/index.html) offer two audience routes, expandable five-area navigation and four local lifecycle explanations. These native HTML disclosures open documentation rather than executing commands; the generated site remains a projection of its builder and the authoritative records.
+
+公开门户从人类阅读与科研复核双入口展开五区导航和四类本地生命周期操作说明，展开内容仅用于阅读，不触发运行或外部服务；由既有生成器与权威文档维护
+
 The [January 1 baseline](research/README.md#january-1-professional-and-human-increment--1-月-1-日专业科研与人类知识) links the five actual machine receipts and 21 dated owners, including seven independent bilingual human works; the observed cumulative archive is 672 dated owners. This is a source-bound research increment, not a new live GEO observation, external execution or a separate cycle.
 
 ## Run / 使用

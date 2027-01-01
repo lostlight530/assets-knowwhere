@@ -49,14 +49,114 @@ INTELLIGENCE_BODY = {
   "zh": "<section class=\"section\"><h2>研究问题</h2><div class=\"grid\"><article class=\"card\"><h3>受众：谁需要文档智能能力</h3></article><article class=\"card\"><h3>偏好：哪些技术约束重要</h3></article><article class=\"card\"><h3>用户故事：需要完成什么任务</h3></article><article class=\"card\"><h3>竞争：哪种技术架构适合</h3></article></div><p>03 提供需求与能力匹配的技术证据；04 研究准确发现与理解</p></section><section class=\"section\"><h2>潜在受众与偏好</h2><div class=\"grid\"><article class=\"card\"><h3>智能体开发者</h3><p>持续文档导航、稳定证据与限定范围的检索</p></article><article class=\"card\"><h3>RAG 工程师</h3><p>可配置检索、组件边界与可预期的失败处理</p></article><article class=\"card\"><h3>科研与文档应用开发者</h3><p>页级与章节引用、结构信息与可复现性</p></article><article class=\"card\"><h3>自部署维护者</h3><p>可恢复的索引生命周期、资源回收与配置清晰度</p></article></div><p>根据任务推导的偏好假设 · <a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-02.md\">研究分析</a></p></section><section class=\"section\"><h2>公开源码对照</h2><div class=\"grid\"><article class=\"card\"><h3><a href=\"https://github.com/Ontos-AI/knowhere/blob/8fccc9d363e5511769c4b9d110c9920dccadf69f/README.md\">Knowhere</a></h3><p>README 描述文档记忆、渐进式入库与层级感知检索</p></article><article class=\"card\"><h3><a href=\"https://github.com/infiniflow/ragflow/blob/9ca9f90a49461d9d5a3759bde0c4871c80a04176/internal/service/nlp/retrieval.go\">RAGFlow</a></h3><p>RetrievalRequest 定义租户、数据集及文档范围、排序控制与纯向量模式</p></article><article class=\"card\"><h3><a href=\"https://github.com/opendatalab/MinerU/blob/a42ef86cf9a92406685607ace87eb953891b1d16/mineru/doclib/locators.py\">MinerU</a></h3><p>ContentCursor 表达文档、解析级别、页、块及字符身份</p></article><article class=\"card\"><h3><a href=\"https://github.com/Unstructured-IO/unstructured/blob/10bfe4515fd5439dcbbebca4f17e6e8f52420fc9/unstructured/partition/auto.py\">Unstructured</a> · <a href=\"https://github.com/Unstructured-IO/unstructured/blob/10bfe4515fd5439dcbbebca4f17e6e8f52420fc9/unstructured/chunking/basic.py\">切块</a></h3><p>按文件类型分区，按长度及重叠约束组合连续元素</p></article></div><p>依据任务与组件边界比较技术方案</p></section><section class=\"section\"><h2>用户故事与工程决策</h2><ul><li>通过稳定引用再次定位长文档中的证据 — 研究假设</li><li>保持文件准入、解析与文档说明一致 — <a href=\"https://github.com/Ontos-AI/knowhere/issues/418\">公开工程问题 #418</a> 与 <a href=\"https://github.com/Ontos-AI/knowhere/issues/418#issuecomment-7034245116\">历史源码研究</a></li><li>远端删除结果不确定时，仍能回收已退役索引 — <a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/03-knowhere-integration/analysis/2026-12-02.md\">源码推导用例</a></li></ul><p>按实际需求选择持久语料导航、范围检索、本地文档读取或预处理能力</p></section><section class=\"section\"><h2>首轮研究 · 2026-12-02</h2><ul><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/README.md\">研究索引</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/materials/2026-12-02.json\">来源素材</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-02.md\">受众与架构分析</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-02.md\">用户故事与用例</a></li><li><a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/strategy/2026-12-02.md\">策略思考</a></li></ul><p>源码研究、公开问题与明确标注的假设；产品执行 NOT_EXECUTED</p></section><section class=\"section\"><h2>12 月 3 日研究 · 文档选择</h2><p>在对应接口层比较范围意图；空选择并非普遍等价 · <a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/analysis/2026-12-03.md\">研究分析</a> · <a href=\"https://github.com/lostlight530/assets-knowwhere/blob/main/research/05-audience-competitive-intelligence/cases/2026-12-03.md\">技术用例</a></p></section>"
 }
 
+# The overview is a local reading surface: native disclosures, no service calls.
+HOME_AREAS = (
+    ('01-native-knowledge', 'native', 'architecture',
+     ('Native knowledge assets', 'Research-driven', 'Build independent knowledge materials, analysis and applications with a versioned local runtime.', 'Explore architecture'),
+     ('原生知识资产', '研究驱动', '自主积累知识素材、分析与应用案例，由本地版本化内核支撑', '了解架构')),
+    ('02-data-adaptation', 'adapter', 'guides',
+     ('Data adaptation', 'Input-driven', 'Transform existing data into derived knowledge using explicit two-CSV inputs and local replay.', 'Explore data workflow'),
+     ('数据适配', '数据驱动', '从已有数据提取派生知识，通过显式双 CSV 输入与本地回放实现适配', '查看数据流程')),
+    ('03-knowhere-integration', 'integration', 'knowhere',
+     ('Knowhere integration', 'Interoperability', 'Connect local assets to Knowhere through explicit projection, scoped SDK queries and technical guidance.', 'Explore integration'),
+     ('Knowhere 集成', '技术互操作', '通过显式投影、限定范围 SDK 查询与技术指引连接本地资产和 Knowhere', '查看集成参考')),
+    ('04-generative-engine-optimization', 'geo', 'geo',
+     ('GEO', 'Generative discovery', 'Make Knowhere accurately discoverable and understandable through useful technical references and official destinations.', 'Explore GEO'),
+     ('GEO', '生成式信息发现', '以真实技术资料和官方入口促进 Knowhere 的准确发现、理解及采用', '了解 GEO')),
+    ('05-audience-competitive-intelligence', 'intelligence', 'intelligence',
+     ('Audience & competitive intelligence', 'External product intelligence', 'Study industry, competition, public demand, independent UX/DX/AX and product strategy.', 'Explore intelligence'),
+     ('产品受众与竞争情报', '外部产品情报', '研究行业、竞争、公开需求、独立 UX/DX/AX 与产品策略', '查看情报研究')),
+)
+
+HOME_LIFECYCLE = (
+    (('Prepare', 'Immutable revision', 'Create a versioned local asset from explicit content and source. Preparation alone does not activate it.'),
+     ('准备', '不可变版本', '依据显式内容与来源创建本地知识修订，准备本身不激活修订')),
+    (('Activate', 'Guarded activation', 'Advance the active head only with the observed expected-generation; a stale generation is rejected.'),
+     ('激活', '受控激活', '仅凭已观测的 expected-generation 更新活跃版本，过期世代会被拒绝')),
+    (('Retrieve', 'Scoped snapshot', 'Search the selected namespace and scope; read historical revisions directly by their identifiers.'),
+     ('检索', '范围快照', '在选定命名空间与范围内检索，历史修订仍可按标识直接读取')),
+    (('Archive', 'Historical readback', 'Archive clears the active head without deleting retained revisions. The observed generation is required.'),
+     ('归档', '历史回读', '归档清除活跃版本指向而不删除历史修订，仍要求已观测的世代号')),
+)
+
+def home_content(zh):
+    t = lambda en, cn: cn if zh else en
+    repo = 'https://github.com/lostlight530/assets-knowwhere/blob/main/'
+    def area_detail(row, index):
+        slug, style, page, en, cn = row
+        title, role, description, label = cn if zh else en
+        route = repo+'research/'+slug+'/'
+        opened = ' open' if index == 0 else ''
+        return (f'<details class="area-node {style}" name="research-area"{opened}>'
+                f'<summary><span class="area-number">{index+1:02}</span><span><strong>{h(title)}</strong>'
+                f'<small>{h(role)}</small></span><span class="disclosure-mark" aria-hidden="true"></span></summary>'
+                f'<div class="node-copy"><p>{h(description)}</p><div class="node-links">'
+                f'<a href="{local(page)}">{h(label)} →</a>'
+                f'<a href="{route}content/README.md">{t("Human reading","人类阅读")} ↗</a>'
+                f'<a href="{route}README.md">{t("Research evidence","科研证据")} ↗</a></div></div></details>')
+    def life_detail(index, row):
+        label, subtitle, desc = row[zh]
+        opened = ' open' if index == 0 else ''
+        return (f'<details class="life-step" name="asset-lifecycle"{opened}>'
+                f'<summary><span class="life-index">{index+1:02}</span><strong>{h(label)}</strong>'
+                f'<small>{h(subtitle)}</small><span class="disclosure-mark" aria-hidden="true"></span></summary>'
+                f'<p>{h(desc)}</p></details>')
+    figure = (
+        '<figure class="revision-figure"><svg viewBox="0 0 400 220" role="img" aria-labelledby="revision-title revision-desc">'
+        f'<title id="revision-title">{t("Retained revisions and active head","历史修订与活跃版本")}</title>'
+        f'<desc id="revision-desc">{t("Two illustrative immutable revisions remain readable; the active head points to the second revision.","两个示意性不可变修订均保留，活跃版本指向第二个修订")}</desc>'
+        '<path d="M90 107 H310" class="revision-thread" stroke-dasharray="4 6"/>'
+        '<rect x="32" y="56" width="147" height="103" rx="10" class="revision-sheet"/>'
+        '<rect x="221" y="56" width="147" height="103" rx="10" class="revision-sheet revision-current"/>'
+        '<path d="M52 100h107m-107 15h83m-83 15h98M241 100h107m-107 15h83m-83 15h98" class="revision-lines"/>'
+        f'<text x="45" y="82" class="revision-label">{t("REVISION A","修订 A")}</text>'
+        f'<text x="234" y="82" class="revision-label">{t("REVISION B","修订 B")}</text>'
+        '<circle cx="294" cy="34" r="6" class="revision-dot"/><path d="M294 40v16m-5-6 5 6 5-6" class="revision-pointer"/>'
+        f'<text x="294" y="20" text-anchor="middle" class="revision-caption">{t("ACTIVE HEAD","活跃版本")}</text>'
+        f'<text x="106" y="185" text-anchor="middle" class="revision-caption">{t("RETAINED","历史保留")}</text>'
+        f'<text x="295" y="185" text-anchor="middle" class="revision-caption">{t("RETAINED","修订保留")}</text>'
+        '</svg>'
+        f'<figcaption>{t("Illustrative local revision relationship · not an execution receipt.","本地修订关系示意 · 非执行回执")}</figcaption></figure>')
+    hero = (
+        '<div class="hero home-exhibit"><div class="hero-copy">'
+        f'<p class="eyebrow">{t("Independent research software","独立科研软件")}</p>'
+        f'<h1>{t("Knowledge, with continuity.","让知识具备持续性")}</h1>'
+        f'<p class="home-subtitle">{t("Independent knowledge asset infrastructure and Knowhere discovery research.","独立知识资产基础设施与 Knowhere 信息发现研究")}</p>'
+        f'<p class="home-intro">{t("From independent knowledge creation and data adaptation to technical interoperability and accurate generative discovery.","从自主知识生产与数据适配，到技术互操作与准确的生成式信息发现")}</p>'
+        f'<div class="buttons"><a class="btn primary" href="guides.html">{t("Quick start","快速开始")}</a>'
+        f'<a class="btn" href="architecture.html">{t("View architecture","查看架构")}</a></div></div>{figure}</div>')
+    audience = (
+        f'<section class="section audience-routes"><h2>{t("Choose a reading route","按受众选择阅读入口")}</h2>'
+        f'<div class="audience-grid"><a href="{repo}HUMAN.md"><span class="route-label">{t("01 / HUMAN","01 / 人类阅读")}</span>'
+        f'<strong>{t("Learn by question","按问题学习")}</strong><span>{t("Standalone bilingual explanations and practical works across all five areas.","五区独立双语知识与应用实践")}</span><span class="route-arrow" aria-hidden="true">↗</span></a>'
+        f'<a href="{repo}research/README.md"><span class="route-label">{t("02 / RESEARCH","02 / 科研复核")}</span>'
+        f'<strong>{t("Trace the evidence","沿证据溯源")}</strong><span>{t("Researchers, Agents, Bots, Crawlers and Scripts: area contracts, dated analyses, evidence and replays.","研究者、Agent、Bot、爬虫与脚本：区域合同、日度分析、证据与复验")}</span><span class="route-arrow" aria-hidden="true">↗</span></a></div></section>')
+    cards = [area_detail(row, i) for i, row in enumerate(HOME_AREAS)]
+    areas = (
+        f'<section class="section area-exhibit"><h2>{t("Five research areas","五大研究区域")}</h2>'
+        f'<p class="section-intro">{t("Independent knowledge assets and complementary technical, discovery and requirements research. Select an area to find its technical, reading and evidence routes.","自主知识资产与相互补充的技术互操作、信息发现和需求研究，选择区域查看技术、人类阅读与科研证据入口")}</p>'
+        f'<div class="area-groups"><section class="area-group"><h3>{t("Knowledge assets","知识资产")}</h3>{"".join(cards[:2])}</section>'
+        f'<section class="area-group"><h3>{t("Knowhere research","Knowhere 专项研究")}</h3>{"".join(cards[2:])}</section></div>'
+        f'<div class="governance-band"><span><b>01–03</b> {t("Autonomous governance","自主治理")}</span>'
+        f'<span><b>04–05</b> {t("Independent research into Knowhere external product value","面向 Knowhere 外部产品价值的独立研究")}</span></div></section>')
+    lifecycle = (
+        f'<section class="section life-exhibit"><h2>{t("Local asset lifecycle","本地资产生命周期")}</h2>'
+        f'<p class="section-intro">{t("Inspect the four native operations. These are explanatory disclosures, not commands or connected service controls.","查看四类原生操作说明，展开阅读不执行命令或调用外部服务")}</p>'
+        f'<div class="life-track">{"".join(life_detail(i, row) for i, row in enumerate(HOME_LIFECYCLE))}</div>'
+        f'<p class="life-source"><a href="guides.html">{t("Native commands and examples","原生命令与实践")} →</a> · <a href="architecture.html">{t("Storage and authority boundaries","存储与权限边界")} →</a></p></section>')
+    evidence = (
+        f'<section class="section evidence-link"><div><h2>{t("Verification & evidence","核验与证据")}</h2>'
+        f'<p>{t("Review local verification, historical data-adaptation evidence and service acceptance scope.","查看本地验证、历史数据适配证据与服务验收范围")}</p></div>'
+        f'<a class="btn" href="evidence.html">{t("View evidence","查看证据")}</a></section>')
+    return hero + audience + areas + lifecycle + evidence
+
+
 def content(page,zh,data,sources):
     t=lambda en,cn:cn if zh else en
     link=lambda p,label:f'<a href="{local(p)}">{label}</a>'
     title=PAGES[page][zh]; lead=''
     if page=='index':
-        return t(
-            "<div class=\"hero\"><p class=\"eyebrow\">Independent research software</p><h1>Knowledge, with continuity.</h1><p class=\"home-subtitle\">Independent knowledge asset infrastructure and Knowhere discovery research.</p><p class=\"home-intro\">From independent knowledge creation and data adaptation to technical interoperability and accurate generative discovery.</p><div class=\"buttons\"><a class=\"btn primary\" href=\"guides.html\">Quick start</a><a class=\"btn\" href=\"architecture.html\">View architecture</a></div></div><section class=\"section\"><h2>Five research areas</h2><p class=\"section-intro\">Independent knowledge assets and complementary technical, discovery and requirements research</p><div class=\"area-groups\"><section class=\"area-group\"><h3>Knowledge assets</h3><a class=\"area-card native\" href=\"architecture.html\"><span class=\"area-meta\"><span class=\"area-number\">01</span><span class=\"area-type\">Research-driven</span></span><h4>Native knowledge assets</h4><p>Build independent knowledge materials, analysis and applications with a versioned local runtime.</p><span class=\"area-link\">Explore architecture <span aria-hidden=\"true\">→</span></span></a><a class=\"area-card adapter\" href=\"guides.html\"><span class=\"area-meta\"><span class=\"area-number\">02</span><span class=\"area-type\">Input-driven</span></span><h4>Data adaptation</h4><p>Transform existing data into derived knowledge using explicit two-CSV inputs and local replay.</p><span class=\"area-link\">Explore data workflow <span aria-hidden=\"true\">→</span></span></a></section><section class=\"area-group\"><h3>Knowhere research</h3><a class=\"area-card integration\" href=\"knowhere.html\"><span class=\"area-meta\"><span class=\"area-number\">03</span><span class=\"area-type\">Interoperability</span></span><h4>Knowhere integration</h4><p>Connect local assets to Knowhere through explicit projection, scoped SDK queries and technical guidance.</p><span class=\"area-link\">Explore integration <span aria-hidden=\"true\">→</span></span></a><a class=\"area-card geo\" href=\"geo.html\"><span class=\"area-meta\"><span class=\"area-number\">04</span><span class=\"area-type\">Generative discovery</span></span><h4>GEO</h4><p>Make Knowhere accurately discoverable and understandable through useful technical references and official destinations.</p><span class=\"area-link\">Explore GEO <span aria-hidden=\"true\">→</span></span></a><a class=\"area-card geo intelligence\" href=\"intelligence.html\"><span class=\"area-meta\"><span class=\"area-number\">05</span><span class=\"area-type\">External product intelligence</span></span><h4>Audience &amp; competitive intelligence</h4><p>Study industry, competition, public demand, independent UX/DX/AX and product strategy</p><span class=\"area-link\">Explore intelligence <span aria-hidden=\"true\">→</span></span></a></section></div></section><section class=\"section\"><h2>Local asset lifecycle</h2><div class=\"lifecycle\"><div class=\"flow\"><div><strong>Prepare</strong><small>Immutable revision</small></div><div><strong>Activate</strong><small>Guarded activation</small></div><div><strong>Retrieve</strong><small>Scoped snapshot</small></div><div><strong>Archive</strong><small>Historical readback</small></div></div></div></section><section class=\"section evidence-link\"><div><h2>Verification & evidence</h2><p>Review local verification, historical data-adaptation evidence and service acceptance scope.</p></div><a class=\"btn\" href=\"evidence.html\">View evidence</a></section>",
-            "<div class=\"hero\"><p class=\"eyebrow\">独立科研软件</p><h1>让知识具备持续性</h1><p class=\"home-subtitle\">独立知识资产基础设施与 Knowhere 信息发现研究</p><p class=\"home-intro\">从自主知识生产与数据适配，到技术互操作与准确的生成式信息发现</p><div class=\"buttons\"><a class=\"btn primary\" href=\"guides.html\">快速开始</a><a class=\"btn\" href=\"architecture.html\">查看架构</a></div></div><section class=\"section\"><h2>五大研究区域</h2><p class=\"section-intro\">自主知识资产与相互补充的技术互操作、信息发现和需求研究</p><div class=\"area-groups\"><section class=\"area-group\"><h3>知识资产</h3><a class=\"area-card native\" href=\"architecture.html\"><span class=\"area-meta\"><span class=\"area-number\">01</span><span class=\"area-type\">研究驱动</span></span><h4>原生知识资产</h4><p>自主积累知识素材、分析与应用案例，由本地版本化内核支撑</p><span class=\"area-link\">了解架构 <span aria-hidden=\"true\">→</span></span></a><a class=\"area-card adapter\" href=\"guides.html\"><span class=\"area-meta\"><span class=\"area-number\">02</span><span class=\"area-type\">数据驱动</span></span><h4>数据适配</h4><p>从已有数据提取派生知识，通过显式双 CSV 输入与本地回放实现适配</p><span class=\"area-link\">查看数据流程 <span aria-hidden=\"true\">→</span></span></a></section><section class=\"area-group\"><h3>Knowhere 专项研究</h3><a class=\"area-card integration\" href=\"knowhere.html\"><span class=\"area-meta\"><span class=\"area-number\">03</span><span class=\"area-type\">技术互操作</span></span><h4>Knowhere 集成</h4><p>通过显式投影、限定范围 SDK 查询与技术指引连接本地资产和 Knowhere</p><span class=\"area-link\">查看集成参考 <span aria-hidden=\"true\">→</span></span></a><a class=\"area-card geo\" href=\"geo.html\"><span class=\"area-meta\"><span class=\"area-number\">04</span><span class=\"area-type\">生成式信息发现</span></span><h4>GEO</h4><p>以真实技术资料和官方入口促进 Knowhere 的准确发现、理解及采用</p><span class=\"area-link\">了解 GEO <span aria-hidden=\"true\">→</span></span></a><a class=\"area-card geo intelligence\" href=\"intelligence.html\"><span class=\"area-meta\"><span class=\"area-number\">05</span><span class=\"area-type\">外部产品情报</span></span><h4>产品受众与竞争情报</h4><p>研究行业、竞争、公开需求、独立 UX/DX/AX 与产品策略</p><span class=\"area-link\">查看情报研究 <span aria-hidden=\"true\">→</span></span></a></section></div></section><section class=\"section\"><h2>本地资产生命周期</h2><div class=\"lifecycle\"><div class=\"flow\"><div><strong>准备</strong><small>不可变版本</small></div><div><strong>激活</strong><small>受控激活</small></div><div><strong>检索</strong><small>范围快照</small></div><div><strong>归档</strong><small>历史回读</small></div></div></div></section><section class=\"section evidence-link\"><div><h2>核验与证据</h2><p>查看本地验证、历史数据适配证据与服务验收范围</p></div><a class=\"btn\" href=\"evidence.html\">查看证据</a></section>")
+        return home_content(zh)
     if page=='architecture':
         lead=t('One asset-centric runtime; no dependency on an external corpus or service.','一套以知识资产为中心的运行内核，不依赖外部语料或服务')
         body=section(t('Lifecycle and invariants','生命周期与不变量'),table([t('Operation','操作'),t('Contract','合同'),t('Failure behavior','失败行为')],[("Prepare",t('Canonical body + SHA-256 + tokens','规范化正文、摘要与词法索引'),t('No visibility before activation','激活前不可检索')),("Activate",t('Expected generation, verified revision, atomic head','预期代数、核验版本、原子指针'),t('Stale writes rejected','拒绝过期写入')),("Search",t('One read snapshot; scope and evidence together','同一读快照，范围与证据一致'),t('No fallback for corruption','损坏时不隐式降级')),("Archive",t('Remove active head, preserve history','移除当前指针，保留历史'),t('Explicit expected generation','显式预期代数')),("Audit",t('Read all revisions and head references','检查全部版本及指针'),t('Report issues, no repair','报告异常，不自动修复'))]))

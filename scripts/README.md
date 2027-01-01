@@ -4,7 +4,7 @@
 |---|---|
 | [maintain.py](maintain.py) | Local tests, explicit source ZIP link preflight, source manifest, generated site and discovery verification |
 | [build_release.py](build_release.py) | Deterministic offline wheel / explicit allowlisted source ZIP; caller-selected external output directory |
-| [build_site.py](build_site.py) and [site.css](site.css) | Authoritative static site builder and stylesheet; generated docs/ is downstream output |
+| [build_site.py](build_site.py) and [site.css](site.css) | Authoritative static site builder and stylesheet; generated docs/ is downstream output; the bilingual overview uses native HTML disclosures and a local revision diagram, without runtime JavaScript |
 | [discovery.py](discovery.py) | Local product discovery representation and publisher-origin predicates |
 | [check_ui.py](check_ui.py) | Optional browser checks, not accessibility certification |
 | [geo_ledger.py](geo_ledger.py), [observe.py](observe.py) | Operator-run observation ledger and separate legacy JSONL compatibility interface |

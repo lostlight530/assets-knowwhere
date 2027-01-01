@@ -4,6 +4,8 @@
 
 Choose a question to read or try below. To verify a conclusion, inspect inputs, or determine whether an exercise ran, use the [research entry point](research/README.md#research-routes-by-audience--两类受众怎么走) to find analysis and evidence by area and date
 
+[Overview / 门户](https://lostlight530.github.io/assets-knowwhere/) · [中文门户](https://lostlight530.github.io/assets-knowwhere/zh/index.html) includes five expandable area routes to these readings and their separate research evidence / 门户按五区展开阅读与科研复核入口
+
 Each reading offers a complete explanation in Chinese and English, including relevant concepts, mechanisms, examples and limits. Practice entries explain the task, inputs, method, expected or observed outputs and how to interpret them. A reading need not repeat a dated research report, and a teaching example is not counted as a scientific experiment
 
 每篇读物以中英文各自完整解释专业问题，纳入适用概念、机制、实例和边界；实践说明任务、输入、方法、预期或实际结果及解读方式；读物不必重述同日科研档案，教学示例不计为科学实验
