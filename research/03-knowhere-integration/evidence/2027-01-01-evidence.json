@@ -219,5 +219,76 @@
       }
     ],
     "scope": "controlled local read interface and supplied retrieval callback; no real database, SDK import, credential, remote equivalence, or service"
+  },
+  "evening_source_readback": {
+    "kind": "FIXED_UPSTREAM_MERGE_AND_SOURCE_READBACK",
+    "review_checkpoint_utc": "2027-01-01T13:27:01Z",
+    "repository": "Ontos-AI/knowhere",
+    "merges": [
+      {
+        "pr": 744,
+        "commit": "f23258e3126eace24f0eb7558a1b3c7267a327ba",
+        "merged_at_utc": "2027-01-01T02:41:40Z",
+        "merge_commit_timestamp_utc": "2027-01-01T02:41:39Z",
+        "selected_sources": [
+          {
+            "path": "apps/api/main.py",
+            "blob": "44356c41a159300ce3bab7491f29961034d74a12"
+          },
+          {
+            "path": "packages/shared-python/shared/core/logging.py",
+            "blob": "c9cc0a5dd53af165ebd0cc99bf92dd558d1609b9"
+          },
+          {
+            "path": "apps/api/tests/contract/test_logging_security_contract.py",
+            "blob": "7b65dad0ddf42a580baed6fc4bb211ed7213533f"
+          }
+        ],
+        "observation": "FastAPI Logfire request mapper replaces top-level Pydantic query fields on model copies and removes validation error input; retrieval_runs still retains searched text; scope does not cover all telemetry."
+      },
+      {
+        "pr": 745,
+        "commit": "d1fc03b6f4a5911e0a2d1926715c98c800db3016",
+        "merged_at_utc": "2027-01-01T13:09:36Z",
+        "selected_sources": [
+          {
+            "path": "apps/api/app/api/v2/routes/retrieval.py",
+            "blob": "da9f4a58608f33ab871e27dbf0d3dbe143aa4aeb"
+          },
+          {
+            "path": "packages/shared-python/shared/services/retrieval/execution/plan.py",
+            "blob": "96e5fd5355f61c0271c0d9b37c38797ffb0e10d9"
+          },
+          {
+            "path": "packages/shared-python/shared/services/retrieval/execution/query_request.py",
+            "blob": "88fd0074d235dbfb56e1af9b62da75b700afdce2"
+          },
+          {
+            "path": "packages/shared-python/shared/services/retrieval/hydration/assets.py",
+            "blob": "300fa87768d724e14a72000751c00e326300cd66"
+          },
+          {
+            "path": "apps/api/tests/unit/test_retrieval_purpose.py",
+            "blob": "63d51d0fbecb55765ca962c069a70dda9a724883"
+          },
+          {
+            "path": "packages/shared-python/shared/tests/test_retrieval_hit_purpose.py",
+            "blob": "c9e9db4e05930cbc72f8285b7d51783e6b502c48"
+          }
+        ],
+        "observation": "V2 include_page_asset_urls defaults true independently of include_images; false mode preserves page/artifact references with conditional page URL removal; response projection runs for cache hits and fresh paths. Source tests assert unchanged cache identity and stored reference."
+      }
+    ],
+    "local_wrapper": {
+      "path": "knowledge_assets/sdk.py",
+      "blob": "00fe3cb0daef651396ee82465d57911aec703342",
+      "sdk_version": "2.2.1",
+      "new_flag_exposed": false
+    },
+    "workflow_push_receipt": "NO_RUN_RETURNED_FOR_TWO_MERGE_SHAS",
+    "upstream_tests": "NOT_EXECUTED",
+    "release_tag": "NOT_VERIFIED",
+    "live_service": "NOT_EXECUTED",
+    "scope": "Fixed source and commit metadata only; no runtime, deployment, latency benchmark, privacy acceptance, or release claim; original daily receipt unchanged."
   }
 }
