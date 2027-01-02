@@ -8,7 +8,7 @@ The current development target is the default branch, main. No formal release-su
 
 Please do not disclose a suspected vulnerability in a public issue, discussion or pull request
 
-1. If GitHub's private vulnerability reporting is available for this repository, use the Report a vulnerability action in the Security tab
+1. Use [GitHub Private Vulnerability Reporting](https://github.com/lostlight530/assets-knowwhere/security/advisories/new) for this repository; alternatively select Report a vulnerability in the Security tab
 2. If that action is unavailable, use a private contact method listed on the repository owner's GitHub profile: https://github.com/lostlight530
 3. If no suitable private route is published, open only a minimal request for a private reporting channel. Do not include exploit details, credentials, personal data or affected private records in that public request
 
