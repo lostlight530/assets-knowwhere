@@ -147,5 +147,176 @@
       "published_at": "2026-10-08T10:03:17Z"
     },
     "scope": "Release and fixed source identity reconciliation only; prior source inspection remains its original observation, no migration, actual service, SDK compatibility, performance or independent test execution"
+  },
+  "later_release_source_readback": {
+    "kind": "FIXED_UPSTREAM_RELEASE_AND_BATCH_SOURCE_READBACK",
+    "review_checkpoint_upper_bound_utc": "2027-01-02T09:26:14.816Z",
+    "repository": "Ontos-AI/knowhere",
+    "release": {
+      "id": 507181565,
+      "tag": "v1.2.117",
+      "published_at": "2027-01-02T03:08:39Z",
+      "commit": "9bc992c53777a1ae4d277ebfda216c87320aff02"
+    },
+    "previous_release": {
+      "tag": "v1.2.116",
+      "commit": "d1fc03b6f4a5911e0a2d1926715c98c800db3016"
+    },
+    "tree_comparison": {
+      "truncated": false,
+      "old_blob_count": 2870,
+      "new_blob_count": 2873,
+      "modified": 25,
+      "added": 3,
+      "removed": 0,
+      "changes": [
+        {
+          "path": "apps/api/app/api/v1/routes/retrieval.py",
+          "old_blob": "6a1a230e78463a63103a687bbb6199a43a7e28b7",
+          "new_blob": "d871bd570aa3f532c8d64ef274333ef033848d4b"
+        },
+        {
+          "path": "apps/api/app/api/v2/routes/retrieval.py",
+          "old_blob": "da9f4a58608f33ab871e27dbf0d3dbe143aa4aeb",
+          "new_blob": "6a00d3f352a571e843d3915df981ba4b4b2fb792"
+        },
+        {
+          "path": "apps/api/app/api/v2/routes/retrieval_batch.py",
+          "old_blob": null,
+          "new_blob": "58cf6c1cddb2cebb839384a62b77f76bd0f44493"
+        },
+        {
+          "path": "apps/api/app/core/middleware/telemetry.py",
+          "old_blob": "de6d8d18d915053c039d27220c4b9ee07baf2e4a",
+          "new_blob": "da3e174625d820aa5835ad6b9356a88d0074d073"
+        },
+        {
+          "path": "apps/api/app/services/rate_limit/data_structures.py",
+          "old_blob": "af206917b68d656fed29cebeb1b47d54e18b5a8d",
+          "new_blob": "20a28bf462aeb5a1e052f8b0a76e87ab335f71ec"
+        },
+        {
+          "path": "apps/api/app/services/rate_limit/job_admission_route_policy_service.py",
+          "old_blob": "72158587594405fccf7d825ea434d486371e6c68",
+          "new_blob": "4406c66d241797443f9697c3c6956d08c8ec85d7"
+        },
+        {
+          "path": "apps/api/app/services/rate_limit/limiter.py",
+          "old_blob": "aec767ae97012e45c6d83094b65b22c170cb51a2",
+          "new_blob": "243862f61b695e6fa1d070aff4990b96eadeb08e"
+        },
+        {
+          "path": "apps/api/tests/contract/test_retrieval_active_days_contract.py",
+          "old_blob": "d34f43e0ebe4abb0a7be71761a35df20e1686e31",
+          "new_blob": "76f21b79c4c591630da2544d0b36d88332cb67f8"
+        },
+        {
+          "path": "apps/api/tests/contract/test_retrieval_batch.py",
+          "old_blob": null,
+          "new_blob": "d348d30db6b9f5165658e45e9ec781b432d43b99"
+        },
+        {
+          "path": "apps/api/tests/contract/test_retrieval_timing.py",
+          "old_blob": "1d4b28b04e7036f33d0edea6bcc86007f0efd145",
+          "new_blob": "1a2f173df00881ba47e86f07c8c8dd5392ec45c1"
+        },
+        {
+          "path": "apps/api/tests/contract/test_visual_page_ranking_contract.py",
+          "old_blob": "58b832bd885a7c802cb1adead69733e2e3230428",
+          "new_blob": "3c3fc5761f7359fcb95721b9fda8481da9ee3ccf"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/app_service.py",
+          "old_blob": "02cd45a0717b64d8166cea7df28e9f6616e50d10",
+          "new_blob": "2633e69d5457ec62b59d86bc63ad2c58bda53b42"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/execution/batch.py",
+          "old_blob": null,
+          "new_blob": "273c2a8e2a45b47751c3105e2778190d5674ebb9"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/execution/plan.py",
+          "old_blob": "96e5fd5355f61c0271c0d9b37c38797ffb0e10d9",
+          "new_blob": "614ee96d06d0506bab6ae0dd1eb46f86d1f697cd"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/execution/route_types.py",
+          "old_blob": "5e68423ef503643b89b70c0f9a089dc0c2fcbba0",
+          "new_blob": "9c17b2f2793dbf7c83d9577ce50323f77a5f2583"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/execution/routes.py",
+          "old_blob": "997338f2260cad72a76a163000c6527f660b7cd2",
+          "new_blob": "ae8dc455b36e60739a02a9292185f2de40f00996"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/lexical/asyncnative.py",
+          "old_blob": "79ade03a59949f77f5bfbb93dc340f609c37f172",
+          "new_blob": "b59db506500f776cf44b318b931524e3a12febf4"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/lexical/asyncread.py",
+          "old_blob": "62cc742d181c6644a15b266f94084d5c83aa0337",
+          "new_blob": "21ce8fe79a43e3b43d81a8a175d65e2bf31ab454"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/lexical/discovery.py",
+          "old_blob": "0a4d2d45eede1ac03bad77685e0d051a0c227123",
+          "new_blob": "027df292b9f82e9de470af12fef7f7563a97a814"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/lexical/searchplan.py",
+          "old_blob": "954cfba92a0b4bd65bd0fd4e66f8125ecb3e84f2",
+          "new_blob": "a45c04fb5bf98d3c940f0a6f7838faade514e349"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/search/ranking.py",
+          "old_blob": "fa9fd3882308de08ece98bc87f16eb7c4f9866cd",
+          "new_blob": "c8a233af87bc75c9d4c0f397de9936a1c8380261"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/search/visual_discovery.py",
+          "old_blob": "dc2ada3dee40fa4f28b6c64a84bbb193c553f5f0",
+          "new_blob": "d67d944979635344f09aa76a647fce84a279d949"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/stats/active_days.py",
+          "old_blob": "bf736204cd775086fdfa53a1530f79e75a265d43",
+          "new_blob": "36e3fd50547d1e1ab681ff26ae6539a7ecdb727b"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/stats/recorder.py",
+          "old_blob": "712e97c48223d75594b11d34a5377ca6b15de243",
+          "new_blob": "e73a70a4e58acab4182cb12a3c881e29143eb1b7"
+        },
+        {
+          "path": "packages/shared-python/shared/services/retrieval/trace/recorder.py",
+          "old_blob": "a444fd860c6fa9b765511fb169e2c9afb5adba9a",
+          "new_blob": "06a421dadc048df6c2a39edc6db79b2600469c22"
+        },
+        {
+          "path": "packages/shared-python/shared/tests/test_additive_lexical_search.py",
+          "old_blob": "bb9e857bfd80af461d2fc6ea4f1141f5d1b510b3",
+          "new_blob": "7578bc5a3143dbc09aa7d73685bfa1a5e930adaa"
+        },
+        {
+          "path": "packages/shared-python/shared/tests/test_required_query_embedding.py",
+          "old_blob": "d32f6e6028acd95df76fee3be2de5d7177d0baf5",
+          "new_blob": "064d27c03d603a5d67e9d71031af886cfe6fbeeb"
+        },
+        {
+          "path": "packages/shared-python/shared/tests/test_retrieval_rank_fusion.py",
+          "old_blob": "180c61a5e74bfb4a2af3355f94dca7d3222b557f",
+          "new_blob": "f7818a223bef28af7f7cfc03fff83338b7d38beb"
+        }
+      ]
+    },
+    "selected_source": {
+      "path": "apps/api/app/api/v2/routes/retrieval_batch.py",
+      "blob": "58cf6c1cddb2cebb839384a62b77f76bd0f44493",
+      "observation": "The batch endpoint admits 1–13 unique group IDs, per-group success/error/timeout NDJSON records in completion order; shared principal/rate window and group-count admission cost; batch-owned shared query embedding; group failure sets retryable=false because activity may already be recorded."
+    },
+    "scope": "Source and release identity only; no runtime, deployment, callback, SDK change, performance, or independent test execution."
   }
 }
